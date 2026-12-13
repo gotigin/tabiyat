@@ -1,0 +1,237 @@
+# Gujarati — ગુજરાતી (gu). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ઉદાહરણ
+download_free	મફત ડાઉનલોડ કરો
+whatsapp_for_a_demo	ડેમો માટે WhatsApp કરો
+free_on_android_windows_and	Android, Windows અને Linux પર મફત.
+the_pharmacy_counter	ફાર્મસી કાઉન્ટર
+pharmacy_counter	ફાર્મસી કાઉન્ટર
+tabiyat_the_pharmacy_counter	TABIYAT · ફાર્મસી કાઉન્ટર
+pharmacy_counter_offline_your_books	ફાર્મસી કાઉન્ટર. ઑફલાઇન. તમારા પોતાના ચોપડા.
+medicines_barcode_and_salt_search	દવાઓ, બારકોડ અને સૉલ્ટથી શોધ, બૅચ અને મુદત — તમારા પોતાના ચોપડા માટે, તમારાં ઉપકરણો પર. નિશાનીઓ ફક્ત માલિક માટે; ડ્રગ્સ ઍક્ટના પાલનનો ડોળ ક્યારેય નહીં.
+tap_the_bill_to_walk	કાઉન્ટરનું એક વેચાણ જોવા બિલ પર ટૅપ કરો
+cash_memo	કૅશ મેમો
+ready	તૈયાર
+total	કુલ
+tap_to_add_the_first	પહેલી દવા ઉમેરવા ટૅપ કરો
+example_pharmacy_lines_not_a	ઉદાહરણ ફાર્મસી લાઇનો, સાચું બિલિંગ કાઉન્ટર નહીં. Tabiyat પણ આ જ રસ્તે ચાલે છે: વેચાણ → હિસાબ → રોજમેળ.
+n_2_counter_sell	2 · કાઉન્ટર વેચાણ
+medicine_quantity_pay_three_taps	દવા, જથ્થો, ચુકવણી — ત્રણ ટૅપ.
+upi_qr_ready	UPI QR તૈયાર
+example_bill	ઉદાહરણ બિલ
+fast_counter_billing	ઝડપી કાઉન્ટર બિલિંગ
+add_the_line_set_the	લાઇન ઉમેરો, જથ્થો લખો, હિસાબ પતાવો — રોકડ, UPI કે વહેંચીને.
+gst_tax_invoice_or_cash	GST ટૅક્સ ઇન્વૉઇસ કે કૅશ મેમો
+the_bill_lane_you_need	વેચાણ માટે જોઈતું બિલ.
+day_book_follows	રોજમેળ સાથે ચાલે છે
+every_tender_lands_in_books	વેચાણ પૂરું થતાં જ દરેક ચુકવણી રોજમેળમાં નોંધાય છે.
+n_3_barcode_salt	3 · બારકોડ અને સૉલ્ટ
+scan_the_barcode_or_find	બારકોડ સ્કૅન કરો — અથવા સૉલ્ટથી શોધો.
+search	શોધો
+composition_paracetamol_strip_of_10	ઘટકો: Paracetamol · 10 ગોળીની સ્ટ્રિપ
+salt_amoxicillin	સૉલ્ટ: amoxicillin
+ranks_barcode_name_and_composition	બારકોડ, નામ અને ઘટકોને સાથે ક્રમ આપે છે.
+wedge_scanner_or_type_enter	વેજ સ્કૅનર કે Enter દબાવો — લાઇન બિલ પર આવી જાય છે.
+barcode_first	પહેલાં બારકોડ
+scan_or_paste_the_code	કોડ સ્કૅન કે પેસ્ટ કરો; કૅટલૉગમાં મળતી દવા સામે આવે છે.
+salt_composition	સૉલ્ટ / ઘટકો
+type_the_salt_when_the	ગ્રાહકે બ્રાન્ડનું નામ ન કહ્યું હોય ત્યારે સૉલ્ટ લખો.
+owner_rx_schedule_h_flags	માલિકની Rx / Schedule H નિશાનીઓ
+reminders_you_set_not_a	તમે મૂકેલાં રિમાઇન્ડર — કાયદેસર રજિસ્ટર નહીં, તબીબી સલાહ નહીં.
+n_4_batch_expiry	4 · બૅચ અને મુદત
+batch_and_expiry_on_your	તમારા ચોપડામાં બૅચ અને મુદત — માલિક માટે ચેતવણી.
+buy_batch_a12	ખરીદી · બૅચ A12
+expires_2027_03_alert_in	મુદત 2027-03 · 7 દિવસમાં ચેતવણી
+ors_sachets_batch_b04	ORS પાઉચ · બૅચ B04
+expires_2026_11_near_expiry	મુદત 2026-11 · રોજમેળ પર મુદત નજીકની પટ્ટી
+shop_bookkeeping_only_not_drugs	ફક્ત દુકાનનો હિસાબ — ડ્રગ્સ ઍક્ટનું પાલન નહીં.
+batch_on_buy	ખરીદી પર બૅચ
+record_batch_and_expiry_when	સ્ટૉક આવે ત્યારે બૅચ અને મુદત નોંધો.
+near_expiry_alerts	મુદત નજીકની ચેતવણી
+books_and_sell_can_hint	તારીખ વીતે તે પહેલાં રોજમેળ અને વેચાણ સ્ક્રીન સંકેત આપી શકે છે.
+owner_practice	માલિકની રીત
+fefo_hints_and_rx_notes	FEFO સંકેતો અને Rx નોંધો પાળવાનું તમારા હાથમાં — તમે લખો તે જ Tabiyat નોંધે છે.
+n_5_khata	5 · ખાતું
+customer_credit_and_supplier_dues	ગ્રાહકનું ઉધાર અને સપ્લાયરનું દેવું એક જ પાર્ટી ચોપડામાં.
+mehta_clinic_customer	મહેતા ક્લિનિક · ગ્રાહક
+due_from_earlier	અગાઉનું બાકી
+today_s_sale_due	+ આજનું વેચાણ (ઉધાર)
+balance	બાકી
+settle_later_part_cash_part	પછી હિસાબ પતાવો — થોડું રોકડ, થોડું UPI. સપ્લાયરનું દેવું (AP) પણ એ જ પાર્ટી સ્ક્રીન પર.
+due_on_the_bill	બિલ પર ઉધાર
+leave_a_balance_on_khata	અલગ ખાતાવહી ઍપ વગર ખાતામાં બાકી રાખો.
+supplier_buys_too	સપ્લાયર પાસેથી ખરીદી પણ
+who_you_owe_updates_when	સ્ટૉક આવતાં જ તમારે કોને ચૂકવવાનું છે તે અપડેટ થાય છે.
+auditable	ચકાસી શકાય તેવું
+who_when_and_how_much	કોણે, ક્યારે અને કેટલું — બધું રોજમેળમાં રહે છે.
+n_6_internet_down	6 · ઇન્ટરનેટ બંધ?
+the_internet_drops_the_counter	ઇન્ટરનેટ જાય છે. કાઉન્ટર વેચતું રહે છે.
+router_no_internet	રાઉટર: ઇન્ટરનેટ નથી
+main_counter_selling_and_settling	મુખ્ય કાઉન્ટર: વેચાણ અને હિસાબ ચાલુ
+second_till_joined_on_your	બીજું બિલિંગ કાઉન્ટર: તમારા પોતાના Wi-Fi પર જોડાયેલું
+books_live_on_the_shop	ચોપડા દુકાનનાં ઉપકરણો પર રહે છે
+when_the_internet_drops_nothing	ઇન્ટરનેટ જાય તો પણ ફાર્મસી કાઉન્ટર પર કંઈ તેની રાહ જોતું નથી.
+one_server_lan_clients	એક સર્વર, LAN ક્લાયન્ટ
+extra_tills_share_the_same	વધારાનાં બિલિંગ કાઉન્ટર દુકાનના નેટવર્ક પર એ જ ચોપડા વાપરે છે.
+n_7_free_forever_locally	7 · લોકલ પર કાયમ મફત
+free_forever_on_your_devices	તમારાં ઉપકરણો પર કાયમ મફત.
+no_per_bill_charge	બિલ દીઠ કોઈ ચાર્જ નહીં
+no_fee_per_sale_medicine	લોકલ ઇન્સ્ટૉલ પર વેચાણ, દવા, બિલિંગ કાઉન્ટર કે સ્ટાફ PIN દીઠ કોઈ ફી નહીં.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	ફોન પર અને ડેસ્કટૉપ બિલિંગ કાઉન્ટર પર એ જ Tabiyat.
+optional_kumkaj_cloud	વૈકલ્પિક Kumkaj Cloud
+yearly_steady_6k_swift_12k	વાર્ષિક Steady ₹6k · Swift ₹14k · Priority ₹28k, કર સિવાય (અથવા કસ્ટમ ભાવપત્રક). /shop પર ખરીદો.
+n_8_start	8 · શરૂ કરો
+put_tabiyat_on_the_counter	Tabiyat ને કાઉન્ટર પર લાવો.
+download_free_or_whatsapp_for	મફત ડાઉનલોડ કરો, અથવા તમારી ફાર્મસી અને શહેર જણાવી આખા ડેમો માટે WhatsApp કરો.
+privacy	ગોપનીયતા
+terms	શરતો
+cancellation	રદ કરવાની નીતિ
+cloud_shop	ક્લાઉડ શૉપ
+account	ખાતું
+chapter_counter_sell	કાઉન્ટર વેચાણ
+chapter_barcode_salt	બારકોડ અને સૉલ્ટ
+chapter_batch_expiry	બૅચ અને મુદત
+chapter_khata	ખાતું
+chapter_extra_till	વધારાનું બિલિંગ કાઉન્ટર
+chapter_offline	ઑફલાઇન
+chapter_start	શરૂ કરો
+bill_selling	વેચાણ ચાલુ
+bill_settle	ચુકવણી
+bill_paid	ચૂકવાયું
+bill_next_line	આગલી લાઇન ઉમેરવા ટૅપ કરો
+bill_settle_hint	ચુકવણી માટે ટૅપ કરો — રોકડ કે UPI
+bill_upi_paid	UPI ₹ 162 · ચૂકવાયું
+bill_paid_line	ચૂકવાયું · રોજમેળ અપડેટ
+lan_eyebrow	6 · વધારાનું બિલિંગ કાઉન્ટર
+lan_title	દુકાનના Wi-Fi પર બીજું એક બિલિંગ કાઉન્ટર.
+cta_installers_note	દરેક ઇન્સ્ટોલર સ્વચ્છ મશીન પર ઇન્સ્ટોલની ચકાસણી પાસ કરે કે તરત અહીં આવશે. ત્યાં સુધી WhatsApp પર ડેમો માગો.
+cta_whatsapp_soon	WhatsApp ડેમો લાઇન જલદી શરૂ થશે. તમારો મેસેજ આવો હશે: “{message}”.
+acct_page_title	ખાતું — Tabiyat
+acct_lede	સાઇટ અને ઍપ માટે એક જ ખાતું — નવા હો કે પાછા આવ્યા હો, એ જ ફૉર્મ.
+acct_email	ઈમેલ
+acct_name_optional	નામ (વૈકલ્પિક)
+acct_password	પાસવર્ડ
+acct_continue	આગળ વધો
+acct_forgot	પાસવર્ડ ભૂલી ગયા?
+acct_reset_hint	અમે રીસેટ લિંક ઈમેલ કરીશું. જે સરનામાથી સાઇન અપ કર્યું હતું તે જ વાપરો.
+acct_send_reset	રીસેટ લિંક મોકલો
+acct_cancel	રદ
+acct_or_continue	અથવા આનાથી આગળ વધો
+acct_phone	ફોન
+acct_mobile	મોબાઇલ નંબર
+acct_send_sms	SMS કોડ મોકલો
+acct_sms_code	SMS કોડ
+acct_sms_expired	SMS સત્રની મુદત પૂરી થઈ — નવો કોડ માંગો.
+acct_auth_timeout	સાઇન-ઇન સેવાઓનો સંપર્ક થઈ શક્યો નહીં. તમારું ઇન્ટરનેટ તપાસો અને પેજ રિફ્રેશ કરો.
+acct_confirm_code	કોડની પુષ્ટિ કરો
+acct_signed_in	સાઇન ઇન છે
+acct_signed_in_as	સાઇન ઇન થયેલું ખાતું
+acct_status	સ્થિતિ
+acct_sign_in_methods	સાઇન-ઇનની રીતો
+acct_cloud_username	ક્લાઉડ યુઝરનેમ
+acct_plan	પ્લાન
+acct_resend_verify	ચકાસણી ઈમેલ ફરી મોકલો
+acct_sign_out	સાઇન આઉટ
+acct_current_password	હાલનો પાસવર્ડ
+acct_email_for_password	પાસવર્ડ સાઇન-ઇન માટે ઈમેલ
+acct_new_password	નવો પાસવર્ડ
+acct_confirm_new_password	નવા પાસવર્ડની પુષ્ટિ કરો
+acct_add_way	સાઇન ઇનની બીજી રીત ઉમેરો
+acct_link_hint	રીતોને એક જ ખાતા સાથે જોડો, જેથી એક નિષ્ફળ જાય તોય પ્રવેશ પાછો મેળવી શકો.
+acct_link_google	Google જોડો
+acct_link_microsoft	Microsoft જોડો
+acct_link_github	GitHub જોડો
+acct_link_phone	ફોન જોડો
+acct_send_sms_link	જોડવા માટે SMS મોકલો
+acct_confirm_link_phone	પુષ્ટિ કરી ફોન જોડો
+shop_page_title	શૉપ — Tabiyat
+shop_lede	વાર્ષિક ક્લાઉડ પ્લાન — કર ચેકઆઉટ વખતે ઉમેરાય છે. તમારાં પોતાનાં ઉપકરણો પર આખી Tabiyat ઍપ કાયમ મફત, જાહેરાત વગર.
+shop_cart	કાર્ટ
+shop_cart_empty_hint	તમારું કાર્ટ ખાલી છે. Steady, Swift કે Priority ઉમેરો.
+shop_checkout	ચેકઆઉટ
+shop_clear	સાફ કરો
+shop_checkout_hint	ચેકઆઉટ તમને ખાતામાં સાઇન ઇન કરાવે છે, પછી ચુકવણી શરૂ કરે છે.
+acct_billing_hint	વાર્ષિક પ્લાન — ચેકઆઉટ વખતે ગેટવે કર ઉમેરે છે. લોકલ ઉપયોગ કાયમ મફત. કસ્ટમ માટે ભાવપત્રક (Steady કરતાં ઓછું કે Priority કરતાં વધુ હોઈ શકે).
+shop_cloud_plans	ક્લાઉડ પ્લાન
+acct_federated	ફેડરેટેડ સાઇન-ઇન
+acct_err_invalid_email	માન્ય ઈમેલ સરનામું લખો.
+acct_err_weak_password	ઓછામાં ઓછા 6 અક્ષરનો પાસવર્ડ વાપરો.
+acct_err_wrong_password	ખોટો પાસવર્ડ.
+acct_err_invalid_credential	ઈમેલ કે પાસવર્ડ ખોટો છે.
+acct_err_popup_closed	સાઇન-ઇન વિન્ડો બંધ થઈ.
+acct_err_popup_cancelled	સાઇન-ઇન રદ થયું.
+acct_err_unauthorized_domain	આ ડોમેન Firebase Auth માટે અધિકૃત નથી.
+acct_err_method_disabled	આ સાઇન-ઇન રીત હજી ચાલુ નથી.
+acct_err_too_many	બહુ વધારે પ્રયત્નો. પછીથી ફરી પ્રયત્ન કરો.
+acct_err_phone_format	દેશ કોડ સાથે આખો ફોન નંબર લખો (જેમ કે +91…).
+acct_err_sms_code	એ SMS કોડ ખોટો છે અથવા તેની મુદત પૂરી થઈ છે.
+acct_err_no_account	એ ઈમેલનું કોઈ ખાતું નથી. નવું બનાવવા આગળ વધો, અથવા બીજી રીત વાપરો.
+acct_err_recent_login	સુરક્ષા માટે ફરી સાઇન ઇન કરો, પછી આ ફેરફાર ફરી કરો.
+acct_err_credential_in_use	એ સાઇન-ઇન રીત પહેલેથી બીજા ખાતામાં વપરાય છે.
+acct_err_email_in_use	એ ઈમેલ પહેલેથી બીજા ખાતામાં વપરાય છે.
+acct_err_already_linked	એ રીત પહેલેથી આ ખાતા સાથે જોડાયેલી છે.
+acct_err_exists_other_method	આ ઈમેલથી બીજી સાઇન-ઇન રીતવાળું ખાતું પહેલેથી છે. પહેલાં એ રીતથી સાઇન ઇન કરો, પછી તમારા ખાતાના પાનેથી આ રીત જોડો.
+acct_err_generic	કંઈક ખોટું થયું.
+acct_method_password	ઈમેલ અને પાસવર્ડ
+acct_pw_hint_change	તમારો પાસવર્ડ બદલો. હાલના પાસવર્ડથી પુષ્ટિ કરશો.
+acct_pw_hint_add	પાસવર્ડ ઉમેરો જેથી ઈમેલથી પણ સાઇન ઇન કરી શકો (કોઈ પ્રોવાઇડર ઉપલબ્ધ ન હોય ત્યારે કામ આવે).
+acct_pw_change	પાસવર્ડ બદલો
+acct_pw_add	પાસવર્ડ ઉમેરો
+acct_billing_off	ક્લાઉડ API પર બિલિંગ હજી ચાલુ નથી.
+price_quote	ભાવપત્રક
+price_per_year	₹{amount}/વર્ષ, કર સિવાય
+acct_pay_received	ચુકવણી મળી — તમારો પ્લાન તાજો થાય છે…
+acct_pay_declined	ચુકવણી નકારાઈ કે નિષ્ફળ ગઈ
+acct_pay_failed_detail	{detail}. તમારો પ્લાન બદલાયો નથી.
+acct_checkout_closed	ચેકઆઉટ બંધ થયું — કોઈ ચુકવણી પૂરી થઈ નથી. તમારો પ્લાન એ જ છે.
+acct_checkout_failed	ચેકઆઉટ નિષ્ફળ
+acct_pay_with	{provider} થી ચૂકવો
+acct_plan_until	{plan} · {date} સુધી
+acct_unavailable	ઉપલબ્ધ નથી
+acct_continue_hint	ઈમેલ, કોઈ પ્રોવાઇડર કે ફોનથી આગળ વધો.
+acct_signed_in_fallback	(સાઇન ઇન છે)
+acct_email_verified	ઈમેલની ચકાસણી થઈ
+acct_email_unverified	ઈમેલની ચકાસણી હજી થઈ નથી — તમારું ઇનબૉક્સ જુઓ
+acct_signed_in_phone	ફોનથી સાઇન ઇન છે
+acct_none_listed	હજી કોઈ નથી
+acct_signed_in_status	તમે સાઇન ઇન છો.
+acct_created	ખાતું બન્યું. સમય મળે ત્યારે ચકાસણી માટે તમારો ઈમેલ જુઓ.
+acct_reset_sent	એ ઈમેલનું ખાતું હશે તો રીસેટ લિંક આવી રહી છે. તમારું ઇનબૉક્સ જુઓ.
+acct_another_method	બીજી રીત
+acct_exists_via	{email} નું ખાતું પહેલેથી {method} દ્વારા છે. પહેલાં એ રીતે સાઇન ઇન કરો, પછી તમારા ખાતાના પાનેથી આ પ્રોવાઇડર જોડો.
+acct_enter_current_pw	તમારો હાલનો પાસવર્ડ લખો.
+acct_relogin_retry	સાઇન આઉટ કરી ફરી સાઇન ઇન કરો, પછી ફરી પ્રયત્ન કરો.
+acct_pw_mismatch	નવો પાસવર્ડ અને પુષ્ટિ મેળ ખાતાં નથી.
+acct_pw_updated	પાસવર્ડ બદલાયો.
+acct_enter_email_pw	પાસવર્ડ સાઇન-ઇન માટે એક ઈમેલ લખો.
+acct_pw_added	પાસવર્ડ ઉમેરાયો. હવે તમે ઈમેલથી પણ સાઇન ઇન કરી શકો છો.
+acct_method_linked	સાઇન-ઇન રીત જોડાઈ.
+acct_phone_linked	ફોન આ ખાતા સાથે જોડાયો.
+acct_verify_sent	ચકાસણી ઈમેલ મોકલાયો — તમારું ઇનબૉક્સ જુઓ.
+shop_pricing_soon	ભાવ જલદી આવશે
+shop_request_quote	ભાવપત્રક માગો
+shop_add_to_cart	કાર્ટમાં ઉમેરો
+shop_notify_later	પછી જણાવજો
+shop_included	સામેલ
+shop_in_cart	{plan} તમારા કાર્ટમાં છે.
+shop_remove	કાઢો
+shop_cart_is_empty	કાર્ટ ખાલી છે.
+shop_prices_unpublished	આ પ્રોડક્ટના સ્વ-સેવા ભાવ હજી પ્રકાશિત થયા નથી. કસ્ટમ ભાવપત્રક માગો અથવા પછીથી જુઓ.
+shop_cart_cleared	કાર્ટ સાફ થયું.
+plan_free_title	કાયમ મફત
+plan_free_blurb	તમારાં ઉપકરણો પર આખી લોકલ પ્રોડક્ટ. ક્લાઉડની કોઈ ફી નહીં.
+plan_steady_blurb	લાઇવ ક્લાઉડ · 10 GB · ઓછી બૅન્ડવિડ્થ
+plan_swift_blurb	લાઇવ ક્લાઉડ · 25 GB · મધ્યમ બૅન્ડવિડ્થ
+plan_priority_blurb	લાઇવ ક્લાઉડ · 50 GB · સૌથી ઊંચી માનક બૅન્ડવિડ્થ
+plan_custom_title	કસ્ટમ
+plan_custom_blurb	નક્કી થયેલ ક્વોટા અને બૅન્ડવિડ્થ. ભાવપત્રક Steady કરતાં ઓછું કે Priority કરતાં વધુ હોઈ શકે.
+boot_loading	લોડ થઈ રહ્યું છે…
+boot_starting	શરૂ થઈ રહ્યું છે…
+boot_reload	ફરીથી લોડ કરો
+boot_slow	ધીમા કનેક્શન પર થોડો વધુ સમય લાગી શકે છે.
+boot_load_failed	આ પેજ લોડ થઈ શક્યું નહીં. તમારું કનેક્શન તપાસો.
+boot_start_failed	આ પેજ શરૂ થઈ શક્યું નહીં.
+boot_no_webgl	આ પેજને WebGL જોઈએ, પણ આ બ્રાઉઝરમાં તે બંધ કરેલું છે.
+lang_search_placeholder	{n} ભાષાઓમાં શોધો…
+lang_search_label	ભાષાઓ શોધો
+lang_no_match	કંઈ મળતું નથી

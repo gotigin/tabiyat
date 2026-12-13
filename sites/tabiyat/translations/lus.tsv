@@ -1,0 +1,237 @@
+# Mizo — Mizo ṭawng (lus). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Entirna
+download_free	A man lovin download rawh
+whatsapp_for_a_demo	Demo atan WhatsApp rawh
+free_on_android_windows_and	Android, Windows leh Linux-ah a man lovin.
+the_pharmacy_counter	damdawi zuarna dawhkan
+pharmacy_counter	Damdawi zuarna dawhkan
+tabiyat_the_pharmacy_counter	TABIYAT · DAMDAWI ZUARNA DAWHKAN
+pharmacy_counter_offline_your_books	Damdawi zuarna dawhkan. Net tel lo. I lehkha te.
+medicines_barcode_and_salt_search	Damdawi, barcode leh salt hmanga zawnna, i lehkha ngei atan batch leh a hman theih hun — i hmanruaah. Neitu chhinchhiahna chauh; Drugs Act zawm a ni tih dawt engtikah mah a sawi lo.
+tap_the_bill_to_walk	Zuar dawhkan hralh pakhat en turin bil hmet rawh
+cash_memo	Sum bil
+ready	A peih
+total	A zawng
+tap_to_add_the_first	Damdawi hmasa belh turin hmet rawh
+example_pharmacy_lines_not_a	Damdawi zuarna entirna, pawisa bawm tak tak a ni lo. Tabiyat chuan kawng ang chiah a zawh: hralh → inchhiar fel → ni lehkha.
+n_2_counter_sell	2 · ZUAR DAWHKAN HRALH
+medicine_quantity_pay_three_taps	Damdawi, zat, pe — hmet vawi thum.
+upi_qr_ready	UPI QR a peih
+example_bill	Bil entirna
+fast_counter_billing	Zuar dawhkan bil rang
+add_the_line_set_the	Tlar belh la, zat dah la, inchhiar fel rawh — sum, UPI emaw ṭhenin.
+gst_tax_invoice_or_cash	GST chhiah invoice emaw sum bil
+the_bill_lane_you_need	Hralh atana i mamawh bil chi.
+day_book_follows	Ni lehkha a zui
+every_tender_lands_in_books	Hralh i khar veleh pek tin Lehkha-ah a lut.
+n_3_barcode_salt	3 · BARCODE LEH SALT
+scan_the_barcode_or_find	Barcode scan rawh — emaw salt hmangin zawng rawh.
+search	Zawng rawh
+composition_paracetamol_strip_of_10	A chhunga awm: Paracetamol · 10 awmna strip
+salt_amoxicillin	Damdawi bulpui: amoxicillin
+ranks_barcode_name_and_composition	Barcode, hming leh a chhunga awm a rualin a indawt.
+wedge_scanner_or_type_enter	Wedge scanner emaw Enter hmet rawh — tlar chu bil-ah a lang.
+barcode_first	Barcode hmasa
+scan_or_paste_the_code	Code scan emaw paste rawh; catalogue inmil a lang.
+salt_composition	Salt / a chhunga awm
+type_the_salt_when_the	Khualin brand hming a sawi loh chuan salt ziak rawh.
+owner_rx_schedule_h_flags	Neitu Rx / Schedule H chhinchhiahna
+reminders_you_set_not_a	I siam hriatnawntirna — dan anga register a ni lo, damdawi thurawn a ni lo.
+n_4_batch_expiry	4 · BATCH LEH A HMAN THEIH HUN
+batch_and_expiry_on_your	I lehkhaah batch leh a hman theih hun — neitu tan hriattirna.
+buy_batch_a12	Lei · batch A12
+expires_2027_03_alert_in	Hman theih hun a tawp 2027-03 · ni 7-ah hriattirna
+ors_sachets_batch_b04	ORS paket · batch B04
+expires_2026_11_near_expiry	Hman theih hun a tawp 2026-11 · Lehkha-ah hun tawp hnaih tlar
+shop_bookkeeping_only_not_drugs	Dawr lehkha chauh — Drugs Act zawmna a ni lo.
+batch_on_buy	Leinaah batch
+record_batch_and_expiry_when	Thil khawl a lo luh hunah batch leh a hman theih hun ziak rawh.
+near_expiry_alerts	Hun tawp hnaih hriattirna
+books_and_sell_can_hint	Ni a ral hmain Lehkha leh Hralh chuan an hriattir thei.
+owner_practice	Neitu hmang dan
+fefo_hints_and_rx_notes	FEFO hriattirna leh Rx note zawm chu i mawh a ni — Tabiyat chuan i ziak chauh a dah ṭha.
+n_5_khata	5 · BA LEHKHA
+customer_credit_and_supplier_dues	Khual ba leh pek tu ba chu mi lehkha pakhatah.
+mehta_clinic_customer	Mehta Clinic · Khual
+due_from_earlier	Ba hlui
+today_s_sale_due	+ vawiin hralh (ba)
+balance	Ba awm zat
+settle_later_part_cash_part	A hnuah inchhiar fel rawh — ṭhenkhat sum, ṭhenkhat UPI. Pek tu AP chu Mi screen ang chiahah a awm.
+due_on_the_bill	Bil-a ba
+leave_a_balance_on_khata	Lehkha app hrang tel lovin khata-ah ba dah rawh.
+supplier_buys_too	Pek tu hnen aṭanga lei pawh
+who_you_owe_updates_when	Thil khawl a lo thlen hunah tu nge i bat tih a inthlak.
+auditable	Enfiah theih
+who_when_and_how_much	Tu nge, engtikah nge, engzat nge — ni lehkhaah a awm reng.
+n_6_internet_down	6 · INTERNET A AWM LO?
+the_internet_drops_the_counter	Internet a thi. Zuar dawhkan chu a hralh zel.
+router_no_internet	Router: internet a awm lo
+main_counter_selling_and_settling	Zuar dawhkan ber: hralh leh inchhiar fel a kal
+second_till_joined_on_your	Pawisa bawm pahnihna: i Wi-Fi ngeiah inzawm
+books_live_on_the_shop	Lehkha te dawr hmanruaah a awm
+when_the_internet_drops_nothing	Internet a thih pawhin damdawi zuarna dawhkanah engmah a nghak lo.
+one_server_lan_clients	Server pakhat, LAN hmangtu te
+extra_tills_share_the_same	Pawisa bawm belh te’n dawr network-ah lehkha ang chiah an hmang ho.
+n_7_free_forever_locally	7 · LOCAL-AH CHATUANIN A MAN LOVIN
+free_forever_on_your_devices	I hmanruaah chatuanin a man lovin.
+no_per_bill_charge	Bil tin man a awm lo
+no_fee_per_sale_medicine	Local install-ah hralh, damdawi, pawisa bawm emaw hnathawktu PIN tin man a awm lo.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Fon leh desktop pawisa bawmah Tabiyat ang chiah.
+optional_kumkaj_cloud	I duh chuan Kumkaj Cloud
+yearly_steady_6k_swift_12k	Kum tin Steady ₹6k · Swift ₹14k · Priority ₹28k, chhiah tel lovin (emaw duh ang man chhut). /shop-ah lei rawh.
+n_8_start	8 · ṬAN RAWH
+put_tabiyat_on_the_counter	Tabiyat zuar dawhkanah dah rawh.
+download_free_or_whatsapp_for	A man lovin download rawh, emaw i damdawi dawr leh khawpui sawiin kaihhruaina atan WhatsApp rawh.
+privacy	Mimal thuruk
+terms	Dan te
+cancellation	Tihbo dan
+cloud_shop	Cloud dawr
+account	Akaunt
+chapter_counter_sell	Zuar dawhkan hralh
+chapter_barcode_salt	Barcode leh salt
+chapter_batch_expiry	Batch leh a hman theih hun
+chapter_khata	Ba lehkha
+chapter_extra_till	Pawisa bawm belh
+chapter_offline	Net tel lo
+chapter_start	Ṭan rawh
+bill_selling	Hralh mek
+bill_settle	Pe rawh
+bill_paid	Pe tawh
+bill_next_line	Tlar dawt leh belh turin hmet rawh
+bill_settle_hint	Pek turin hmet rawh — sum emaw UPI
+bill_upi_paid	UPI ₹ 162 · pe tawh
+bill_paid_line	Pe tawh · ni lehkha thlak a ni
+lan_eyebrow	6 · PAWISA BAWM BELH
+lan_title	Dawr Wi-Fi-ah pawisa bawm dang pakhat.
+cta_installers_note	Installer tin hmanrua thar-ah install enfiahna an hlawhtlin hnuah heta lo awm an ni ang. Chumi thleng chu WhatsApp-ah demo dil rawh.
+cta_whatsapp_soon	WhatsApp demo line a lo hawng dawn. I thuchah chu hetiang hi a ni ang: “{message}”.
+acct_page_title	Akaunt — Tabiyat
+acct_lede	Website leh app atan akaunt pakhat — mi thar emaw kir leh emaw, form ang chiah.
+acct_email	E-mail
+acct_name_optional	Hming (i duh chuan)
+acct_password	Thuruk
+acct_continue	Chhunzawm
+acct_forgot	Thuruk i theihnghilh em?
+acct_reset_hint	Thuruk siam ṭhatna link kan e-mail ang che. I sign up nana i e-mail address ang chiah hmang rawh.
+acct_send_reset	Siam ṭhatna link thawn rawh
+acct_cancel	Tihbo
+acct_or_continue	emaw hei hmangin chhunzawm rawh
+acct_phone	Fon
+acct_mobile	Fon number
+acct_send_sms	SMS code thawn rawh
+acct_sms_code	SMS-a code
+acct_sms_expired	SMS session a tawp tawh — code thar dil rawh.
+acct_auth_timeout	Luhna rawngbawlna nen kan inzawm thei lo. I internet inzawmna en la, phek hi tihthar leh rawh.
+acct_confirm_code	Code finfiah rawh
+acct_signed_in	I lut tawh
+acct_signed_in_as	Lut tawh
+acct_status	Dinhmun
+acct_sign_in_methods	Luh kawng te
+acct_cloud_username	Cloud hming
+acct_plan	Ruahmanna
+acct_resend_verify	Finfiahna e-mail thawn leh rawh
+acct_sign_out	Chhuak rawh
+acct_current_password	Tun thuruk
+acct_email_for_password	Thuruk hmanga luh nan e-mail
+acct_new_password	Thuruk thar
+acct_confirm_new_password	Thuruk thar finfiah rawh
+acct_add_way	Luh kawng dang belh rawh
+acct_link_hint	Kawng te akaunt pakhatah zawm rawh, pakhat a hlawhchham pawhin luh theihna i hmu leh theih nan.
+acct_link_google	Google zawm rawh
+acct_link_microsoft	Microsoft zawm rawh
+acct_link_github	GitHub zawm rawh
+acct_link_phone	Fon zawm rawh
+acct_send_sms_link	Zawm nan SMS thawn rawh
+acct_confirm_link_phone	Finfiah la fon zawm rawh
+shop_page_title	Dawr — Tabiyat
+shop_lede	Kum tin cloud ruahmanna — chhiah chu pawisa pekna-ah belh a ni. I hmanrua ngeiah Tabiyat app pum chu chatuanin a man lovin a awm, advertisement tel lovin.
+shop_cart	Leina bawm
+shop_cart_empty_hint	I leina bawm a ruak. Steady, Swift emaw Priority belh rawh.
+shop_checkout	Pawisa pekna
+shop_clear	Thai fai rawh
+shop_checkout_hint	Pawisa pekna chuan Akaunt-ah a luttir che a, chumi hnuah pawisa pek a ṭan.
+acct_billing_hint	Kum tin ruahmanna — pawisa pekna-ah gateway-in chhiah a belh. Local hmanna chu chatuanin a man lovin a awm. Duh ang chu man chhut a ni (Steady aiin a hniam emaw Priority aiin a sang thei).
+shop_cloud_plans	Cloud ruahmanna te
+acct_federated	Inzawm luhna
+acct_err_invalid_email	E-mail address dik ziak rawh.
+acct_err_weak_password	Hawrawp 6 tal awmna thuruk hmang rawh.
+acct_err_wrong_password	Thuruk a dik lo.
+acct_err_invalid_credential	E-mail emaw thuruk a dik lo.
+acct_err_popup_closed	Luhna tukverh a khar.
+acct_err_popup_cancelled	Luhna tihbo a ni.
+acct_err_unauthorized_domain	He domain hi Firebase Auth atan phalsak a ni lo.
+acct_err_method_disabled	He luh kawng hi tun thleng hian a ṭan lo.
+acct_err_too_many	Tum tam lutuk. A hnuah tum leh rawh.
+acct_err_phone_format	Ram code nen fon number pum hmang rawh (entirnan +91…).
+acct_err_sms_code	SMS code chu a dik lo emaw a hun a tawp tawh.
+acct_err_no_account	He e-mail hian akaunt a nei lo. Thar siam turin chhunzawm rawh, emaw kawng dang hmang rawh.
+acct_err_recent_login	Himna atan lut leh la, chumi hnuah he danglamna hi ti leh rawh.
+acct_err_credential_in_use	He luh kawng hi akaunt dangin a hmang tawh.
+acct_err_email_in_use	He e-mail hi akaunt dangin a hmang tawh.
+acct_err_already_linked	He kawng hi he akaunt-ah hian zawm a ni tawh.
+acct_err_exists_other_method	He e-mail hian luh kawng dang hmangin akaunt a nei tawh. A hmasain chu kawng chuan lut la, chumi hnuah i akaunt phek aṭangin hei hi zawm rawh.
+acct_err_generic	Engemaw a dik lo.
+acct_method_password	E-mail leh thuruk
+acct_pw_hint_change	I thuruk thlak rawh. Tun thuruk hmangin i finfiah ang.
+acct_pw_hint_add	E-mail hmanga i luh theih nan thuruk belh rawh (provider pakhat a awm loh chuan a ṭangkai).
+acct_pw_change	Thuruk thlak rawh
+acct_pw_add	Thuruk belh rawh
+acct_billing_off	Cloud API-ah bil siamna a la ṭan lo.
+price_quote	Man chhut
+price_per_year	₹{amount}/kum, chhiah tel lovin
+acct_pay_received	Pawisa kan dawng — i ruahmanna kan siam thar mek…
+acct_pay_declined	Pawisa pek a hnawl emaw a hlawhchham
+acct_pay_failed_detail	{detail}. I ruahmanna thlak a ni lo.
+acct_checkout_closed	Pawisa pekna a khar — pawisa pek a zo lo. I ruahmanna a danglam lo.
+acct_checkout_failed	Pawisa pekna a hlawhchham
+acct_pay_with	{provider} hmangin pe rawh
+acct_plan_until	{plan} · {date} thleng
+acct_unavailable	A awm lo
+acct_continue_hint	E-mail, provider emaw fon hmangin chhunzawm rawh.
+acct_signed_in_fallback	(lut tawh)
+acct_email_verified	E-mail finfiah a ni
+acct_email_unverified	E-mail a la finfiah lo — i inbox en rawh
+acct_signed_in_phone	Fon hmangin i lut
+acct_none_listed	Tun thleng hian engmah a awm lo
+acct_signed_in_status	I lut tawh.
+acct_created	Akaunt siam a ni. I theih hunah finfiah turin i e-mail en rawh.
+acct_reset_sent	Chu e-mail-in akaunt a neih chuan, siam ṭhatna link a lo kal mek. I inbox en rawh.
+acct_another_method	kawng dang
+acct_exists_via	{email} tan akaunt {method} hmangin a awm tawh. A hmasain chu kawng chuan lut la, chumi hnuah i akaunt phek aṭangin he provider hi zawm rawh.
+acct_enter_current_pw	I tun thuruk ziak rawh.
+acct_relogin_retry	Chhuak la lut leh rawh, chumi hnuah tum leh rawh.
+acct_pw_mismatch	Thuruk thar leh finfiahna a inmil lo.
+acct_pw_updated	Thuruk thlak a ni.
+acct_enter_email_pw	Thuruk hmanga luh nan e-mail ziak rawh.
+acct_pw_added	Thuruk belh a ni. Tunah e-mail hmangin i lut thei bawk.
+acct_method_linked	Luh kawng zawm a ni.
+acct_phone_linked	Fon chu he akaunt-ah zawm a ni.
+acct_verify_sent	Finfiahna e-mail thawn a ni — i inbox en rawh.
+shop_pricing_soon	Man a lo chhuak dawn
+shop_request_quote	Man chhut dil rawh
+shop_add_to_cart	Leina bawmah dah rawh
+shop_notify_later	A hnuah min hrilh rawh
+shop_included	A tel
+shop_in_cart	{plan} chu i leina bawmah a awm.
+shop_remove	Paih rawh
+shop_cart_is_empty	Leina bawm a ruak.
+shop_prices_unpublished	He thil siam atan hian mahni leina man a la tichhuak lo. Duh ang man chhut dil rawh, emaw a hnuah en leh rawh.
+shop_cart_cleared	Leina bawm thai fai a ni.
+plan_free_title	Chatuanin a man lovin
+plan_free_blurb	I hmanruaah local thil siam pum. Cloud man a awm lo.
+plan_steady_blurb	Live cloud · 10 GB · bandwidth hniam
+plan_swift_blurb	Live cloud · 25 GB · bandwidth lai
+plan_priority_blurb	Live cloud · 50 GB · bandwidth sang ber
+plan_custom_title	Duh ang
+plan_custom_blurb	Remruat kota leh bandwidth. Man chhut chu Steady aiin a hniam emaw Priority aiin a sang thei.
+boot_loading	A hawng mek…
+boot_starting	A ṭan mek…
+boot_reload	Tihthar leh
+boot_slow	Inzawmna a muan chuan hun rei deuh a duh thei.
+boot_load_failed	He phek hi a hawng thei lo. Inzawmna en rawh.
+boot_start_failed	He phek hi a ṭan thei lo.
+boot_no_webgl	He phek hian WebGL a mamawh a, he browser-ah hian tihthih a ni.
+lang_search_placeholder	Ṭawng {n} zawng rawh…
+lang_search_label	Ṭawng zawng rawh
+lang_no_match	Hmuh tur a awm lo

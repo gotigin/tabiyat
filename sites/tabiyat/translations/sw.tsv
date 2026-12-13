@@ -1,0 +1,237 @@
+# Swahili — Kiswahili (sw). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Mfano
+download_free	Pakua bure
+whatsapp_for_a_demo	Onyesho kupitia WhatsApp
+free_on_android_windows_and	Bure kwenye Android, Windows na Linux.
+the_pharmacy_counter	kaunta ya duka la dawa
+pharmacy_counter	Kaunta ya duka la dawa
+tabiyat_the_pharmacy_counter	TABIYAT · KAUNTA YA DUKA LA DAWA
+pharmacy_counter_offline_your_books	Kaunta ya duka la dawa. Nje ya mtandao. Vitabu vyako.
+medicines_barcode_and_salt_search	Dawa, utafutaji kwa msimbopau na kiambato hai, kundi na tarehe ya mwisho kwa vitabu vyako mwenyewe — kwenye vifaa vyako. Alama za mmiliki tu; haijifanyi kamwe kutii Sheria ya Dawa.
+tap_the_bill_to_walk	Gusa bili ili kupitia mauzo ya kaunta
+cash_memo	Risiti ya taslimu
+ready	Tayari
+total	Jumla
+tap_to_add_the_first	Gusa ili kuongeza dawa ya kwanza
+example_pharmacy_lines_not_a	Mistari ya mfano ya duka la dawa, si kaunta halisi. Tabiyat inafuata njia ile ile: uza → lipa → kitabu cha siku.
+n_2_counter_sell	2 · MAUZO YA KAUNTA
+medicine_quantity_pay_three_taps	Dawa, kiasi, lipa — miguso mitatu.
+upi_qr_ready	QR ya UPI iko tayari
+example_bill	Bili ya mfano
+fast_counter_billing	Utozaji wa haraka kwenye kaunta
+add_the_line_set_the	Ongeza mstari, weka kiasi, lipa — taslimu, UPI au kugawanywa.
+gst_tax_invoice_or_cash	Ankara ya kodi ya GST au risiti ya taslimu
+the_bill_lane_you_need	Aina ya bili unayohitaji kwa mauzo.
+day_book_follows	Kitabu cha siku kinafuata
+every_tender_lands_in_books	Kila malipo yanaingia kwenye Vitabu unapofunga mauzo.
+n_3_barcode_salt	3 · MSIMBOPAU NA KIAMBATO HAI
+scan_the_barcode_or_find	Changanua msimbopau — au ipate kwa kiambato hai.
+search	Tafuta
+composition_paracetamol_strip_of_10	Muundo: Paracetamol · ukanda wa vidonge 10
+salt_amoxicillin	Kiambato hai: amoxicillin
+ranks_barcode_name_and_composition	Inapanga msimbopau, jina na muundo pamoja.
+wedge_scanner_or_type_enter	Kichanganuzi cha kibodi au bonyeza Enter — mstari unaingia kwenye bili.
+barcode_first	Msimbopau kwanza
+scan_or_paste_the_code	Changanua au bandika msimbo; kinacholingana kwenye katalogi kinatokea.
+salt_composition	Kiambato hai / muundo
+type_the_salt_when_the	Andika kiambato hai wakati jina la chapa si lile alilosema mteja.
+owner_rx_schedule_h_flags	Alama za mmiliki: dawa ya cheti / Schedule H
+reminders_you_set_not_a	Vikumbusho unavyoweka — si daftari la kisheria, si ushauri wa kitabibu.
+n_4_batch_expiry	4 · KUNDI NA TAREHE YA MWISHO
+batch_and_expiry_on_your	Kundi na tarehe ya mwisho kwenye vitabu vyako — tahadhari kwa mmiliki.
+buy_batch_a12	Nunua · kundi A12
+expires_2027_03_alert_in	Inaisha 2027-03 · tahadhari baada ya siku 7
+ors_sachets_batch_b04	Paketi za ORS · kundi B04
+expires_2026_11_near_expiry	Inaisha 2026-11 · utepe wa “karibu kuisha” kwenye Vitabu
+shop_bookkeeping_only_not_drugs	Uwekaji wa vitabu vya duka tu — si kutii Sheria ya Dawa.
+batch_on_buy	Kundi wakati wa kununua
+record_batch_and_expiry_when	Rekodi kundi na tarehe ya mwisho stoku inapoingia.
+near_expiry_alerts	Tahadhari za karibu kuisha
+books_and_sell_can_hint	Vitabu na Uza vinaweza kudokeza kabla tarehe haijapita.
+owner_practice	Utaratibu wa mmiliki
+fefo_hints_and_rx_notes	Vidokezo vya FEFO na maelezo ya vyeti vya dawa ni vyako kufuata — Tabiyat inarekodi unachoingiza.
+n_5_khata	5 · DAFTARI LA MADENI
+customer_credit_and_supplier_dues	Mkopo wa wateja na madeni kwa wasambazaji katika kitabu kimoja cha wahusika.
+mehta_clinic_customer	Kliniki ya Mehta · Mteja
+due_from_earlier	Deni la awali
+today_s_sale_due	+ mauzo ya leo (deni)
+balance	Salio
+settle_later_part_cash_part	Lipa baadaye — sehemu taslimu, sehemu UPI. Madeni kwa wasambazaji yako kwenye skrini ile ile ya Wahusika.
+due_on_the_bill	Deni kwenye bili
+leave_a_balance_on_khata	Acha salio kwenye daftari la madeni bila programu tofauti ya leja.
+supplier_buys_too	Ununuzi kutoka kwa wasambazaji pia
+who_you_owe_updates_when	Deni lako linasasishwa stoku inapofika.
+auditable	Inakagulika
+who_when_and_how_much	Nani, lini na kiasi gani vinabaki kwenye kitabu cha siku.
+n_6_internet_down	6 · INTANETI IMEKATIKA?
+the_internet_drops_the_counter	Intaneti inakatika. Kaunta inaendelea kuuza.
+router_no_internet	Ruta: hakuna intaneti
+main_counter_selling_and_settling	Kaunta kuu: inauza na kulipisha
+second_till_joined_on_your	Kaunta ya pili: imeunganishwa kwenye Wi-Fi yako mwenyewe
+books_live_on_the_shop	Vitabu viko kwenye vifaa vya duka
+when_the_internet_drops_nothing	Intaneti inapokatika, hakuna kitu kwenye kaunta ya duka la dawa kinachoisubiri.
+one_server_lan_clients	Seva moja, vifaa vya LAN
+extra_tills_share_the_same	Kaunta za ziada zinashiriki vitabu vile vile kupitia mtandao wa duka.
+n_7_free_forever_locally	7 · BURE MILELE NDANI
+free_forever_on_your_devices	Bure milele kwenye vifaa vyako.
+no_per_bill_charge	Hakuna ada kwa kila bili
+no_fee_per_sale_medicine	Hakuna ada kwa kila mauzo, dawa, kaunta au PIN ya mfanyakazi kwenye usakinishaji wa ndani.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Tabiyat ile ile kwenye simu na kwenye kaunta ya kompyuta.
+optional_kumkaj_cloud	Kumkaj Cloud ya hiari
+yearly_steady_6k_swift_12k	Kila mwaka Steady ₹6k · Swift ₹14k · Priority ₹28k bila kodi (au nukuu maalum). Nunua kwenye /shop.
+n_8_start	8 · ANZA
+put_tabiyat_on_the_counter	Weka Tabiyat kwenye kaunta.
+download_free_or_whatsapp_for	Pakua bure, au tuma WhatsApp kwa onyesho kulingana na duka lako la dawa na mji wako.
+privacy	Faragha
+terms	Masharti
+cancellation	Ughairi
+cloud_shop	Duka la wingu
+account	Akaunti
+chapter_counter_sell	Mauzo ya kaunta
+chapter_barcode_salt	Msimbopau na kiambato hai
+chapter_batch_expiry	Kundi na tarehe ya mwisho
+chapter_khata	Daftari la madeni
+chapter_extra_till	Kaunta ya ziada
+chapter_offline	Nje ya mtandao
+chapter_start	Anza
+bill_selling	Inauza
+bill_settle	Lipa
+bill_paid	Imelipwa
+bill_next_line	Gusa ili kuongeza mstari unaofuata
+bill_settle_hint	Gusa ili kulipa — taslimu au UPI
+bill_upi_paid	UPI ₹ 162 · imelipwa
+bill_paid_line	Imelipwa · kitabu cha siku kimesasishwa
+lan_eyebrow	6 · KAUNTA YA ZIADA
+lan_title	Kaunta nyingine kwenye Wi-Fi ya duka.
+cta_installers_note	Visakinishi vitawekwa hapa kila kimoja kikipita usakinishaji kwenye mashine safi. Hadi wakati huo, omba onyesho kwenye WhatsApp.
+cta_whatsapp_soon	Laini ya onyesho ya WhatsApp itafunguliwa hivi karibuni. Ujumbe wako utasomeka: “{message}”.
+acct_page_title	Akaunti — Tabiyat
+acct_lede	Akaunti moja kwa tovuti na programu — fomu ile ile iwe wewe ni mgeni au unarudi.
+acct_email	Barua pepe
+acct_name_optional	Jina (hiari)
+acct_password	Nenosiri
+acct_continue	Endelea
+acct_forgot	Umesahau nenosiri?
+acct_reset_hint	Tutakutumia kiungo cha kuweka upya kwa barua pepe. Tumia anwani ile ile uliyojisajili nayo.
+acct_send_reset	Tuma kiungo cha kuweka upya
+acct_cancel	Ghairi
+acct_or_continue	au endelea na
+acct_phone	Simu
+acct_mobile	Nambari ya simu ya mkononi
+acct_send_sms	Tuma msimbo wa SMS
+acct_sms_code	Msimbo wa SMS
+acct_sms_expired	Kipindi cha SMS kimeisha — omba msimbo mpya.
+acct_auth_timeout	Imeshindwa kufikia huduma za kuingia. Angalia muunganisho wako wa intaneti kisha upakie upya ukurasa.
+acct_confirm_code	Thibitisha msimbo
+acct_signed_in	Umeingia
+acct_signed_in_as	Umeingia kama
+acct_status	Hali
+acct_sign_in_methods	Njia za kuingia
+acct_cloud_username	Jina la mtumiaji la wingu
+acct_plan	Mpango
+acct_resend_verify	Tuma tena barua pepe ya uthibitisho
+acct_sign_out	Toka
+acct_current_password	Nenosiri la sasa
+acct_email_for_password	Barua pepe ya kuingia kwa nenosiri
+acct_new_password	Nenosiri jipya
+acct_confirm_new_password	Thibitisha nenosiri jipya
+acct_add_way	Ongeza njia nyingine ya kuingia
+acct_link_hint	Unganisha njia kadhaa kwenye akaunti moja ili uweze kurejesha ufikiaji ikiwa moja itashindwa.
+acct_link_google	Unganisha Google
+acct_link_microsoft	Unganisha Microsoft
+acct_link_github	Unganisha GitHub
+acct_link_phone	Unganisha simu
+acct_send_sms_link	Tuma SMS ya kuunganisha
+acct_confirm_link_phone	Thibitisha na uunganishe simu
+shop_page_title	Duka — Tabiyat
+shop_lede	Mipango ya wingu ya kila mwaka — kodi huongezwa wakati wa malipo. Programu kamili ya Tabiyat kwenye vifaa vyako mwenyewe inabaki bure milele, bila matangazo.
+shop_cart	Kikapu
+shop_cart_empty_hint	Kikapu chako ni tupu. Ongeza Steady, Swift au Priority.
+shop_checkout	Lipa
+shop_clear	Futa
+shop_checkout_hint	Kubofya “Lipa” kunakuingiza kwenye Akaunti kwanza, kisha kunaanzisha malipo.
+acct_billing_hint	Mipango ya kila mwaka — kodi huongezwa na lango la malipo wakati wa kulipa. Matumizi ya ndani yanabaki bure milele. Mpango maalum ni kwa nukuu (unaweza kuwa chini ya Steady au juu ya Priority).
+shop_cloud_plans	Mipango ya wingu
+acct_federated	Kuingia kwa shirikisho
+acct_err_invalid_email	Weka anwani sahihi ya barua pepe.
+acct_err_weak_password	Tumia nenosiri lenye herufi angalau 6.
+acct_err_wrong_password	Nenosiri si sahihi.
+acct_err_invalid_credential	Barua pepe au nenosiri si sahihi.
+acct_err_popup_closed	Dirisha la kuingia lilifungwa.
+acct_err_popup_cancelled	Kuingia kulighairiwa.
+acct_err_unauthorized_domain	Kikoa hiki hakijaidhinishwa kwa Firebase Auth.
+acct_err_method_disabled	Njia hiyo ya kuingia bado haijawashwa.
+acct_err_too_many	Majaribio mengi mno. Jaribu tena baadaye.
+acct_err_phone_format	Tumia nambari kamili ya simu yenye msimbo wa nchi (mf. +91…).
+acct_err_sms_code	Msimbo huo wa SMS si sahihi au umeisha muda.
+acct_err_no_account	Hakuna akaunti yenye barua pepe hiyo. Endelea ili uunde moja, au tumia njia nyingine.
+acct_err_recent_login	Kwa usalama, ingia tena, kisha jaribu mabadiliko haya tena.
+acct_err_credential_in_use	Njia hiyo ya kuingia tayari inatumiwa na akaunti nyingine.
+acct_err_email_in_use	Barua pepe hiyo tayari inatumiwa na akaunti nyingine.
+acct_err_already_linked	Njia hiyo tayari imeunganishwa na akaunti hii.
+acct_err_exists_other_method	Akaunti yenye barua pepe hii tayari ipo kwa njia nyingine ya kuingia. Ingia kwanza kwa njia hiyo, kisha uunganishe hii kutoka ukurasa wa akaunti yako.
+acct_err_generic	Hitilafu imetokea.
+acct_method_password	Barua pepe na nenosiri
+acct_pw_hint_change	Badilisha nenosiri lako. Utathibitisha kwa lile la sasa.
+acct_pw_hint_add	Ongeza nenosiri ili uweze pia kuingia kwa barua pepe (inafaa ikiwa mtoa huduma hapatikani).
+acct_pw_change	Badilisha nenosiri
+acct_pw_add	Ongeza nenosiri
+acct_billing_off	Utozaji bado haujawashwa kwenye API ya wingu.
+price_quote	Nukuu ya bei
+price_per_year	₹{amount}/mwaka bila kodi
+acct_pay_received	Malipo yamepokelewa — tunasasisha mpango wako…
+acct_pay_declined	Malipo yamekataliwa au yameshindwa
+acct_pay_failed_detail	{detail}. Mpango wako haukubadilishwa.
+acct_checkout_closed	Dirisha la malipo limefungwa — hakuna malipo yaliyokamilika. Mpango wako haujabadilika.
+acct_checkout_failed	Malipo yameshindwa
+acct_pay_with	Lipa kwa {provider}
+acct_plan_until	{plan} · hadi {date}
+acct_unavailable	Haipatikani
+acct_continue_hint	Endelea kwa barua pepe, mtoa huduma au simu.
+acct_signed_in_fallback	(umeingia)
+acct_email_verified	Barua pepe imethibitishwa
+acct_email_unverified	Barua pepe bado haijathibitishwa — angalia kikasha chako
+acct_signed_in_phone	Umeingia kwa simu
+acct_none_listed	Bado hakuna kilichoorodheshwa
+acct_signed_in_status	Umeingia.
+acct_created	Akaunti imeundwa. Angalia barua pepe yako ili kuithibitisha unapoweza.
+acct_reset_sent	Ikiwa kuna akaunti ya barua pepe hiyo, kiungo cha kuweka upya kiko njiani. Angalia kikasha chako.
+acct_another_method	njia nyingine
+acct_exists_via	Akaunti ya {email} tayari ipo kupitia {method}. Ingia kwa njia hiyo kwanza, kisha uunganishe mtoa huduma huyu kutoka ukurasa wa akaunti yako.
+acct_enter_current_pw	Weka nenosiri lako la sasa.
+acct_relogin_retry	Toka na uingie tena, kisha jaribu tena.
+acct_pw_mismatch	Nenosiri jipya na uthibitisho havilingani.
+acct_pw_updated	Nenosiri limesasishwa.
+acct_enter_email_pw	Weka barua pepe ya kutumia kuingia kwa nenosiri.
+acct_pw_added	Nenosiri limeongezwa. Sasa unaweza pia kuingia kwa barua pepe.
+acct_method_linked	Njia ya kuingia imeunganishwa.
+acct_phone_linked	Simu imeunganishwa na akaunti hii.
+acct_verify_sent	Barua pepe ya uthibitisho imetumwa — angalia kikasha chako.
+shop_pricing_soon	Bei zinakuja hivi karibuni
+shop_request_quote	Omba nukuu ya bei
+shop_add_to_cart	Ongeza kwenye kikapu
+shop_notify_later	Nijulishe baadaye
+shop_included	Imejumuishwa
+shop_in_cart	{plan} iko kwenye kikapu chako.
+shop_remove	Ondoa
+shop_cart_is_empty	Kikapu ni tupu.
+shop_prices_unpublished	Bei za kujihudumia za bidhaa hii bado hazijachapishwa. Omba nukuu maalum au angalia tena baadaye.
+shop_cart_cleared	Kikapu kimesafishwa.
+plan_free_title	Bure milele
+plan_free_blurb	Bidhaa kamili ya ndani kwenye vifaa vyako. Hakuna ada ya wingu.
+plan_steady_blurb	Wingu hai · 10 GB · kipimo data cha chini
+plan_swift_blurb	Wingu hai · 25 GB · kipimo data cha kati
+plan_priority_blurb	Wingu hai · 50 GB · kipimo data cha juu kabisa cha kawaida
+plan_custom_title	Maalum
+plan_custom_blurb	Kiwango na kipimo data vilivyokubaliwa. Nukuu inaweza kuwa chini ya Steady au juu ya Priority.
+boot_loading	Inapakia…
+boot_starting	Inaanza…
+boot_reload	Pakia upya
+boot_slow	Muunganisho wa polepole unaweza kuchukua muda kidogo zaidi.
+boot_load_failed	Ukurasa huu haukuweza kupakiwa. Angalia muunganisho.
+boot_start_failed	Ukurasa huu haukuweza kuanza.
+boot_no_webgl	Ukurasa huu unahitaji WebGL, ambayo imezimwa kwenye kivinjari hiki.
+lang_search_placeholder	Tafuta kati ya lugha {n}…
+lang_search_label	Tafuta lugha
+lang_no_match	Hakuna kinacholingana

@@ -1,0 +1,237 @@
+# German — Deutsch (de). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Beispiel
+download_free	Kostenlos herunterladen
+whatsapp_for_a_demo	Demo per WhatsApp
+free_on_android_windows_and	Kostenlos für Android, Windows und Linux.
+the_pharmacy_counter	die Apothekenkasse
+pharmacy_counter	Apothekenkasse
+tabiyat_the_pharmacy_counter	TABIYAT · DIE APOTHEKENKASSE
+pharmacy_counter_offline_your_books	Apothekenkasse. Offline. Ihre Bücher.
+medicines_barcode_and_salt_search	Arzneimittel, Suche nach Barcode und Wirkstoff, Charge und Verfallsdatum für Ihre eigenen Bücher — auf Ihren Geräten. Nur Markierungen des Inhabers; niemals vorgetäuschte Konformität mit dem Arzneimittelgesetz.
+tap_the_bill_to_walk	Tippen Sie auf den Beleg, um einen Kassenverkauf durchzuspielen
+cash_memo	Barbeleg
+ready	Fertig
+total	Gesamt
+tap_to_add_the_first	Tippen, um das erste Arzneimittel hinzuzufügen
+example_pharmacy_lines_not_a	Beispielzeilen aus der Apotheke, keine echte Kasse. Tabiyat folgt demselben Weg: verkaufen → abrechnen → Tagesbuch.
+n_2_counter_sell	2 · VERKAUF AN DER KASSE
+medicine_quantity_pay_three_taps	Arzneimittel, Menge, bezahlen — drei Tipper.
+upi_qr_ready	UPI-QR bereit
+example_bill	Beispielbeleg
+fast_counter_billing	Schnelle Abrechnung an der Kasse
+add_the_line_set_the	Zeile hinzufügen, Menge setzen, abrechnen — bar, UPI oder geteilt.
+gst_tax_invoice_or_cash	GST-Steuerrechnung oder Barbeleg
+the_bill_lane_you_need	Die Belegart, die Sie für den Verkauf brauchen.
+day_book_follows	Das Tagesbuch folgt
+every_tender_lands_in_books	Jede Zahlung landet in den Büchern, wenn Sie den Verkauf abschließen.
+n_3_barcode_salt	3 · BARCODE & WIRKSTOFF
+scan_the_barcode_or_find	Barcode scannen — oder per Wirkstoff finden.
+search	Suche
+composition_paracetamol_strip_of_10	Zusammensetzung: Paracetamol · Blister mit 10
+salt_amoxicillin	Wirkstoff: Amoxicillin
+ranks_barcode_name_and_composition	Ordnet Barcode, Name und Zusammensetzung gemeinsam.
+wedge_scanner_or_type_enter	Tastatur-Scanner oder tippen und Enter — die Zeile landet auf dem Beleg.
+barcode_first	Barcode zuerst
+scan_or_paste_the_code	Code scannen oder einfügen; der Katalogtreffer erscheint.
+salt_composition	Wirkstoff / Zusammensetzung
+type_the_salt_when_the	Tippen Sie den Wirkstoff, wenn der Markenname nicht dem entspricht, was der Kunde gesagt hat.
+owner_rx_schedule_h_flags	Inhaber-Markierungen Rx / Schedule H
+reminders_you_set_not_a	Erinnerungen, die Sie setzen — kein gesetzliches Register, keine medizinische Beratung.
+n_4_batch_expiry	4 · CHARGE & VERFALL
+batch_and_expiry_on_your	Charge und Verfallsdatum in Ihren Büchern — Hinweise für den Inhaber.
+buy_batch_a12	Einkauf · Charge A12
+expires_2027_03_alert_in	Verfällt 2027-03 · Hinweis in 7 Tagen
+ors_sachets_batch_b04	ORS-Beutel · Charge B04
+expires_2026_11_near_expiry	Verfällt 2026-11 · Leiste „bald verfallend“ in den Büchern
+shop_bookkeeping_only_not_drugs	Nur Buchführung des Ladens — keine Konformität mit dem Arzneimittelgesetz.
+batch_on_buy	Charge beim Einkauf
+record_batch_and_expiry_when	Charge und Verfallsdatum erfassen, wenn Ware eintrifft.
+near_expiry_alerts	Hinweise bei bald verfallender Ware
+books_and_sell_can_hint	Bücher und Verkauf können vor Ablauf des Datums Hinweise geben.
+owner_practice	Praxis des Inhabers
+fefo_hints_and_rx_notes	FEFO-Hinweise und Rx-Notizen befolgen Sie selbst — Tabiyat erfasst, was Sie eingeben.
+n_5_khata	5 · ANSCHREIBEBUCH
+customer_credit_and_supplier_dues	Kundenkredit und Lieferantenschulden in einem Kontenbuch.
+mehta_clinic_customer	Mehta-Klinik · Kunde
+due_from_earlier	Offen von früher
+today_s_sale_due	+ heutiger Verkauf (offen)
+balance	Saldo
+settle_later_part_cash_part	Später begleichen — teils bar, teils UPI. Lieferantenverbindlichkeiten teilen denselben Bildschirm Konten.
+due_on_the_bill	Offen auf dem Beleg
+leave_a_balance_on_khata	Einen Saldo im Anschreibebuch lassen, ohne separate Buchhaltungs-App.
+supplier_buys_too	Auch Lieferanteneinkäufe
+who_you_owe_updates_when	Ihre Schulden aktualisieren sich, wenn Ware eintrifft.
+auditable	Prüfbar
+who_when_and_how_much	Wer, wann und wie viel bleibt im Tagesbuch.
+n_6_internet_down	6 · INTERNET WEG?
+the_internet_drops_the_counter	Das Internet fällt aus. Die Kasse verkauft weiter.
+router_no_internet	Router: kein Internet
+main_counter_selling_and_settling	Hauptkasse: verkauft und rechnet ab
+second_till_joined_on_your	Zweite Kasse: im eigenen WLAN verbunden
+books_live_on_the_shop	Die Bücher liegen auf den Geräten des Ladens
+when_the_internet_drops_nothing	Fällt das Internet aus, wartet an der Apothekenkasse nichts darauf.
+one_server_lan_clients	Ein Server, LAN-Clients
+extra_tills_share_the_same	Zusätzliche Kassen teilen über das Ladennetz dieselben Bücher.
+n_7_free_forever_locally	7 · LOKAL FÜR IMMER KOSTENLOS
+free_forever_on_your_devices	Für immer kostenlos auf Ihren Geräten.
+no_per_bill_charge	Keine Gebühr pro Beleg
+no_fee_per_sale_medicine	Keine Gebühr pro Verkauf, Arzneimittel, Kasse oder Mitarbeiter-PIN bei der lokalen Installation.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Dasselbe Tabiyat auf dem Handy und an der Desktop-Kasse.
+optional_kumkaj_cloud	Optionale Kumkaj Cloud
+yearly_steady_6k_swift_12k	Jährlich Steady ₹6k · Swift ₹14k · Priority ₹28k zzgl. Steuern (oder individuelles Angebot). Kaufen unter /shop.
+n_8_start	8 · LOSLEGEN
+put_tabiyat_on_the_counter	Stellen Sie Tabiyat an die Kasse.
+download_free_or_whatsapp_for	Kostenlos herunterladen oder per WhatsApp eine Einführung für Ihre Apotheke und Stadt anfragen.
+privacy	Datenschutz
+terms	Bedingungen
+cancellation	Kündigung
+cloud_shop	Cloud-Shop
+account	Konto
+chapter_counter_sell	Kassenverkauf
+chapter_barcode_salt	Barcode & Wirkstoff
+chapter_batch_expiry	Charge & Verfall
+chapter_khata	Anschreibebuch
+chapter_extra_till	Zusatzkasse
+chapter_offline	Ohne Internet
+chapter_start	Loslegen
+bill_selling	Verkauf läuft
+bill_settle	Abrechnen
+bill_paid	Bezahlt
+bill_next_line	Tippen, um die nächste Zeile hinzuzufügen
+bill_settle_hint	Tippen zum Abrechnen — bar oder UPI
+bill_upi_paid	UPI ₹ 162 · bezahlt
+bill_paid_line	Bezahlt · Tagesbuch aktualisiert
+lan_eyebrow	6 · ZUSATZKASSE
+lan_title	Eine weitere Kasse im Laden-WLAN.
+cta_installers_note	Die Installationsprogramme erscheinen hier, sobald jedes eine Installation auf einem sauberen Rechner bestanden hat. Bis dahin fragen Sie per WhatsApp nach einer Demo.
+cta_whatsapp_soon	Die WhatsApp-Demo-Linie öffnet bald. Ihre Nachricht lautet: „{message}“.
+acct_page_title	Konto — Tabiyat
+acct_lede	Ein Konto für Website und Apps — dasselbe Formular, ob neu oder wiederkehrend.
+acct_email	E-Mail
+acct_name_optional	Name (freiwillig)
+acct_password	Passwort
+acct_continue	Weiter
+acct_forgot	Passwort vergessen?
+acct_reset_hint	Wir senden einen Link zum Zurücksetzen per E-Mail. Verwenden Sie die Adresse, mit der Sie sich registriert haben.
+acct_send_reset	Link zum Zurücksetzen senden
+acct_cancel	Abbrechen
+acct_or_continue	oder weiter mit
+acct_phone	Telefon
+acct_mobile	Handynummer
+acct_send_sms	SMS-Code senden
+acct_sms_code	SMS-Code
+acct_sms_expired	Die SMS-Sitzung ist abgelaufen – fordere einen neuen Code an.
+acct_auth_timeout	Die Anmeldedienste konnten nicht erreicht werden. Prüfen Sie Ihre Internetverbindung und laden Sie die Seite neu.
+acct_confirm_code	Code bestätigen
+acct_signed_in	Angemeldet
+acct_signed_in_as	Angemeldet als
+acct_status	Kontostatus
+acct_sign_in_methods	Anmeldemethoden
+acct_cloud_username	Cloud-Benutzername
+acct_plan	Tarif
+acct_resend_verify	Bestätigungs-E-Mail erneut senden
+acct_sign_out	Abmelden
+acct_current_password	Aktuelles Passwort
+acct_email_for_password	E-Mail für die Anmeldung mit Passwort
+acct_new_password	Neues Passwort
+acct_confirm_new_password	Neues Passwort bestätigen
+acct_add_way	Weitere Anmeldemethode hinzufügen
+acct_link_hint	Verknüpfen Sie Methoden mit demselben Konto, damit Sie den Zugang wiederherstellen können, falls eine ausfällt.
+acct_link_google	Google verknüpfen
+acct_link_microsoft	Microsoft verknüpfen
+acct_link_github	GitHub verknüpfen
+acct_link_phone	Telefon verknüpfen
+acct_send_sms_link	SMS zum Verknüpfen senden
+acct_confirm_link_phone	Bestätigen und Telefon verknüpfen
+shop_page_title	Cloud-Shop — Tabiyat
+shop_lede	Jährliche Cloud-Tarife — Steuer wird an der Kasse hinzugefügt. Die komplette Tabiyat-App auf Ihren eigenen Geräten bleibt für immer kostenlos und werbefrei.
+shop_cart	Warenkorb
+shop_cart_empty_hint	Ihr Warenkorb ist leer. Fügen Sie Steady, Swift oder Priority hinzu.
+shop_checkout	Zur Kasse
+shop_clear	Leeren
+shop_checkout_hint	„Zur Kasse“ meldet Sie zuerst im Konto an und startet dann die Zahlung.
+acct_billing_hint	Jährliche Tarife — die Steuer fügt der Zahlungsdienst an der Kasse hinzu. Die lokale Nutzung bleibt für immer kostenlos. Individuell ist ein Angebot (kann unter Steady oder über Priority liegen).
+shop_cloud_plans	Cloud-Tarife
+acct_federated	Föderierte Anmeldung
+acct_err_invalid_email	Geben Sie eine gültige E-Mail-Adresse ein.
+acct_err_weak_password	Verwenden Sie ein Passwort mit mindestens 6 Zeichen.
+acct_err_wrong_password	Falsches Passwort.
+acct_err_invalid_credential	E-Mail oder Passwort ist falsch.
+acct_err_popup_closed	Das Anmeldefenster wurde geschlossen.
+acct_err_popup_cancelled	Die Anmeldung wurde abgebrochen.
+acct_err_unauthorized_domain	Diese Domain ist für Firebase Auth nicht autorisiert.
+acct_err_method_disabled	Diese Anmeldemethode ist noch nicht aktiviert.
+acct_err_too_many	Zu viele Versuche. Versuchen Sie es später erneut.
+acct_err_phone_format	Verwenden Sie die vollständige Telefonnummer mit Ländervorwahl (z. B. +91…).
+acct_err_sms_code	Dieser SMS-Code ist falsch oder abgelaufen.
+acct_err_no_account	Kein Konto mit dieser E-Mail. Fahren Sie fort, um eines zu erstellen, oder verwenden Sie eine andere Methode.
+acct_err_recent_login	Melden Sie sich aus Sicherheitsgründen erneut an und wiederholen Sie dann diese Änderung.
+acct_err_credential_in_use	Diese Anmeldemethode wird bereits von einem anderen Konto verwendet.
+acct_err_email_in_use	Diese E-Mail wird bereits von einem anderen Konto verwendet.
+acct_err_already_linked	Diese Methode ist bereits mit diesem Konto verknüpft.
+acct_err_exists_other_method	Für diese E-Mail gibt es bereits ein Konto mit einer anderen Anmeldemethode. Melden Sie sich zuerst mit dieser Methode an und verknüpfen Sie dann diese hier auf Ihrer Kontoseite.
+acct_err_generic	Etwas ist schiefgelaufen.
+acct_method_password	E-Mail und Passwort
+acct_pw_hint_change	Ändern Sie Ihr Passwort. Sie bestätigen mit dem aktuellen.
+acct_pw_hint_add	Fügen Sie ein Passwort hinzu, damit Sie sich auch per E-Mail anmelden können (nützlich, wenn ein Anbieter nicht verfügbar ist).
+acct_pw_change	Passwort ändern
+acct_pw_add	Passwort hinzufügen
+acct_billing_off	Die Abrechnung ist in der Cloud-API noch nicht aktiviert.
+price_quote	Angebot
+price_per_year	₹{amount}/Jahr zzgl. Steuern
+acct_pay_received	Zahlung erhalten — Ihr Tarif wird aktualisiert…
+acct_pay_declined	Zahlung abgelehnt oder fehlgeschlagen
+acct_pay_failed_detail	{detail}. Ihr Tarif wurde nicht geändert.
+acct_checkout_closed	Kasse geschlossen — keine Zahlung abgeschlossen. Ihr Tarif ist unverändert.
+acct_checkout_failed	Bezahlung fehlgeschlagen
+acct_pay_with	Mit {provider} bezahlen
+acct_plan_until	{plan} · bis {date}
+acct_unavailable	Nicht verfügbar
+acct_continue_hint	Weiter mit E-Mail, einem Anbieter oder Telefon.
+acct_signed_in_fallback	(angemeldet)
+acct_email_verified	E-Mail bestätigt
+acct_email_unverified	E-Mail noch nicht bestätigt — prüfen Sie Ihren Posteingang
+acct_signed_in_phone	Mit Telefon angemeldet
+acct_none_listed	Noch keine vorhanden
+acct_signed_in_status	Sie sind angemeldet.
+acct_created	Konto erstellt. Prüfen Sie Ihre E-Mails, um es bei Gelegenheit zu bestätigen.
+acct_reset_sent	Falls zu dieser E-Mail ein Konto existiert, ist ein Link zum Zurücksetzen unterwegs. Prüfen Sie Ihren Posteingang.
+acct_another_method	eine andere Methode
+acct_exists_via	Für {email} gibt es bereits ein Konto über {method}. Melden Sie sich zuerst auf diesem Weg an und verknüpfen Sie dann diesen Anbieter auf Ihrer Kontoseite.
+acct_enter_current_pw	Geben Sie Ihr aktuelles Passwort ein.
+acct_relogin_retry	Melden Sie sich ab und wieder an, dann versuchen Sie es erneut.
+acct_pw_mismatch	Neues Passwort und Bestätigung stimmen nicht überein.
+acct_pw_updated	Passwort aktualisiert.
+acct_enter_email_pw	Geben Sie eine E-Mail für die Anmeldung mit Passwort ein.
+acct_pw_added	Passwort hinzugefügt. Sie können sich jetzt auch per E-Mail anmelden.
+acct_method_linked	Anmeldemethode verknüpft.
+acct_phone_linked	Telefon mit diesem Konto verknüpft.
+acct_verify_sent	Bestätigungs-E-Mail gesendet — prüfen Sie Ihren Posteingang.
+shop_pricing_soon	Preise folgen bald
+shop_request_quote	Angebot anfordern
+shop_add_to_cart	In den Warenkorb
+shop_notify_later	Später benachrichtigen
+shop_included	Enthalten
+shop_in_cart	{plan} liegt im Warenkorb.
+shop_remove	Entfernen
+shop_cart_is_empty	Der Warenkorb ist leer.
+shop_prices_unpublished	Für dieses Produkt sind noch keine Self-Service-Preise veröffentlicht. Fordern Sie ein individuelles Angebot an oder schauen Sie später wieder vorbei.
+shop_cart_cleared	Warenkorb geleert.
+plan_free_title	Für immer kostenlos
+plan_free_blurb	Das komplette lokale Produkt auf Ihren Geräten. Keine Cloud-Gebühr.
+plan_steady_blurb	Live-Cloud · 10 GB · geringere Bandbreite
+plan_swift_blurb	Live-Cloud · 25 GB · mittlere Bandbreite
+plan_priority_blurb	Live-Cloud · 50 GB · höchste Standardbandbreite
+plan_custom_title	Individuell
+plan_custom_blurb	Vereinbartes Kontingent und Bandbreite. Das Angebot kann unter Steady oder über Priority liegen.
+boot_loading	Wird geladen…
+boot_starting	Wird gestartet…
+boot_reload	Neu laden
+boot_slow	Bei einer langsamen Verbindung kann es etwas länger dauern.
+boot_load_failed	Diese Seite konnte nicht geladen werden. Prüfen Sie Ihre Verbindung.
+boot_start_failed	Diese Seite konnte nicht gestartet werden.
+boot_no_webgl	Diese Seite benötigt WebGL, das in diesem Browser deaktiviert ist.
+lang_search_placeholder	{n} Sprachen durchsuchen…
+lang_search_label	Sprachen durchsuchen
+lang_no_match	Keine passende Sprache

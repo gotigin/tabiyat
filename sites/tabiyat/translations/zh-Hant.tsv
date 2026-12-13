@@ -1,0 +1,237 @@
+# Chinese (Traditional) — 繁體中文 (zh-Hant). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	範例
+download_free	免費下載
+whatsapp_for_a_demo	WhatsApp 預約示範
+free_on_android_windows_and	Android、Windows 和 Linux 上都免費。
+the_pharmacy_counter	藥局櫃檯
+pharmacy_counter	藥局櫃檯
+tabiyat_the_pharmacy_counter	TABIYAT · 藥局櫃檯
+pharmacy_counter_offline_your_books	藥局櫃檯。離線。您的帳本。
+medicines_barcode_and_salt_search	藥品、條碼與成分搜尋、批號與有效期限，記入您自己的帳本——都在您的裝置上。僅供店家標記；絕不假裝符合藥事法規。
+tap_the_bill_to_walk	點一下收據，走一遍櫃檯銷售
+cash_memo	現金收據
+ready	已備妥
+total	總計
+tap_to_add_the_first	點一下新增第一種藥品
+example_pharmacy_lines_not_a	範例藥品明細，並非真實收銀。Tabiyat 遵循同樣的流程：銷售 → 結算 → 日記帳。
+n_2_counter_sell	2 · 櫃檯銷售
+medicine_quantity_pay_three_taps	藥品、數量、付款——點三下。
+upi_qr_ready	UPI QR 碼已就緒
+example_bill	範例收據
+fast_counter_billing	快速櫃檯開單
+add_the_line_set_the	新增一行、設定數量、結算——現金、UPI 或分開付。
+gst_tax_invoice_or_cash	GST 稅務發票或現金收據
+the_bill_lane_you_need	依銷售需要選擇單據類型。
+day_book_follows	日記帳隨之更新
+every_tender_lands_in_books	完成銷售時，每筆付款都會記入帳本。
+n_3_barcode_salt	3 · 條碼與成分
+scan_the_barcode_or_find	掃描條碼——或依成分查找。
+search	搜尋
+composition_paracetamol_strip_of_10	成分：乙醯胺酚 · 每板 10 錠
+salt_amoxicillin	成分：安莫西林
+ranks_barcode_name_and_composition	綜合條碼、名稱和成分排序。
+wedge_scanner_or_type_enter	用掃描槍或輸入後按 Enter——該行就會出現在收據上。
+barcode_first	條碼優先
+scan_or_paste_the_code	掃描或貼上條碼；目錄中的相符項目隨即出現。
+salt_composition	成分 / 組成
+type_the_salt_when_the	顧客說的不是品牌名稱時，輸入成分即可。
+owner_rx_schedule_h_flags	店家的處方 / Schedule H 標記
+reminders_you_set_not_a	您自己設定的提醒——不是法定登記簿，也不是醫療建議。
+n_4_batch_expiry	4 · 批號與有效期限
+batch_and_expiry_on_your	批號和有效期限記入您的帳本——提醒店家。
+buy_batch_a12	採購 · 批號 A12
+expires_2027_03_alert_in	2027-03 到期 · 7 天後提醒
+ors_sachets_batch_b04	ORS 口服電解液 · 批號 B04
+expires_2026_11_near_expiry	2026-11 到期 · 帳本上顯示即期提示條
+shop_bookkeeping_only_not_drugs	僅供店內記帳——不代表符合藥事法規。
+batch_on_buy	採購時記批號
+record_batch_and_expiry_when	到貨時記錄批號和有效期限。
+near_expiry_alerts	即期提醒
+books_and_sell_can_hint	帳本和銷售畫面會在到期前給出提示。
+owner_practice	店家慣例
+fefo_hints_and_rx_notes	先到期先出（FEFO）提示和處方備註由您自行決定是否遵循——Tabiyat 只記錄您輸入的內容。
+n_5_khata	5 · 賒帳簿
+customer_credit_and_supplier_dues	顧客賒帳和供應商欠款在同一本往來帳中。
+mehta_clinic_customer	梅塔診所 · 顧客
+due_from_earlier	前欠
+today_s_sale_due	+ 今日銷售（欠款）
+balance	餘額
+settle_later_part_cash_part	之後再結——部分現金、部分 UPI。供應商應付帳款也在同一個往來方畫面中。
+due_on_the_bill	收據欠款
+leave_a_balance_on_khata	餘額直接留在賒帳簿上，不必另裝記帳 App。
+supplier_buys_too	向供應商進貨也一樣
+who_you_owe_updates_when	到貨時，應付對象會隨之更新。
+auditable	可稽核
+who_when_and_how_much	誰、何時、多少，都留在日記帳裡。
+n_6_internet_down	6 · 網路斷了？
+the_internet_drops_the_counter	網路斷了。櫃檯照常銷售。
+router_no_internet	路由器：沒有網路
+main_counter_selling_and_settling	主櫃檯：照常銷售和結算
+second_till_joined_on_your	第二台收銀機：透過您自己的 Wi-Fi 連線
+books_live_on_the_shop	帳本存放在店內裝置上
+when_the_internet_drops_nothing	斷網時，藥局櫃檯上沒有任何事需要等網路。
+one_server_lan_clients	一台伺服器，區域網路用戶端
+extra_tills_share_the_same	其他收銀機透過店內網路共用同一套帳本。
+n_7_free_forever_locally	7 · 本機永久免費
+free_forever_on_your_devices	在您的裝置上永久免費。
+no_per_bill_charge	不按單收費
+no_fee_per_sale_medicine	本機安裝不按銷售、藥品、收銀機或員工 PIN 收費。
+android_windows_linux	Android、Windows、Linux
+the_same_tabiyat_on_the	手機和桌上型收銀機運行的是同一個 Tabiyat。
+optional_kumkaj_cloud	選用的 Kumkaj Cloud
+yearly_steady_6k_swift_12k	年度 Steady ₹6k · Swift ₹14k · Priority ₹28k（未稅，或客製報價）。在 /shop 購買。
+n_8_start	8 · 開始
+put_tabiyat_on_the_counter	把 Tabiyat 放上櫃檯。
+download_free_or_whatsapp_for	免費下載，或透過 WhatsApp 告訴我們您的藥局和城市，預約示範。
+privacy	隱私權
+terms	條款
+cancellation	取消政策
+cloud_shop	雲端商店
+account	帳戶
+chapter_counter_sell	櫃檯銷售
+chapter_barcode_salt	條碼與成分
+chapter_batch_expiry	批號與有效期限
+chapter_khata	賒帳簿
+chapter_extra_till	加開收銀機
+chapter_offline	離線
+chapter_start	開始
+bill_selling	銷售中
+bill_settle	結算
+bill_paid	已付款
+bill_next_line	點一下新增下一行
+bill_settle_hint	點一下結算——現金或 UPI
+bill_upi_paid	UPI ₹ 162 · 已付款
+bill_paid_line	已付款 · 日記帳已更新
+lan_eyebrow	6 · 加開收銀機
+lan_title	店內 Wi-Fi 上再接一台收銀機。
+cta_installers_note	每個安裝檔在全新電腦上安裝測試通過後，都會發佈在這裡。在那之前，請透過 WhatsApp 預約示範。
+cta_whatsapp_soon	WhatsApp 示範專線即將開通。您的訊息內容會是：「{message}」。
+acct_page_title	帳戶 — Tabiyat
+acct_lede	網站和 App 共用一個帳戶——新用戶和舊用戶都用同一張表單。
+acct_email	電子郵件
+acct_name_optional	姓名（選填）
+acct_password	密碼
+acct_continue	繼續
+acct_forgot	忘記密碼？
+acct_reset_hint	我們會以電子郵件寄送重設連結。請使用您註冊時的電子郵件地址。
+acct_send_reset	寄送重設連結
+acct_cancel	取消
+acct_or_continue	或透過以下方式繼續
+acct_phone	電話
+acct_mobile	手機號碼
+acct_send_sms	傳送簡訊驗證碼
+acct_sms_code	簡訊驗證碼
+acct_sms_expired	簡訊工作階段已過期，請重新索取驗證碼。
+acct_auth_timeout	無法連線至登入服務。請檢查網路連線並重新整理頁面。
+acct_confirm_code	確認驗證碼
+acct_signed_in	已登入
+acct_signed_in_as	目前登入的帳戶
+acct_status	狀態
+acct_sign_in_methods	登入方式
+acct_cloud_username	雲端使用者名稱
+acct_plan	方案
+acct_resend_verify	重新寄送驗證信
+acct_sign_out	登出
+acct_current_password	目前的密碼
+acct_email_for_password	用於密碼登入的電子郵件
+acct_new_password	新密碼
+acct_confirm_new_password	確認新密碼
+acct_add_way	新增其他登入方式
+acct_link_hint	將多種方式連結到同一個帳戶，這樣某一種方式失效時仍能恢復存取。
+acct_link_google	連結 Google
+acct_link_microsoft	連結 Microsoft
+acct_link_github	連結 GitHub
+acct_link_phone	連結手機
+acct_send_sms_link	傳送簡訊以連結
+acct_confirm_link_phone	確認並連結手機
+shop_page_title	商店 — Tabiyat
+shop_lede	年度雲端方案——結帳時計稅。您裝置上的完整 Tabiyat App 永久免費，而且沒有廣告。
+shop_cart	購物車
+shop_cart_empty_hint	購物車是空的。請加入 Steady、Swift 或 Priority。
+shop_checkout	結帳
+shop_clear	清除
+shop_checkout_hint	結帳會先在「帳戶」頁為您登入，然後開始付款。
+acct_billing_hint	年度方案——結帳時由金流閘道計稅。本機使用永久免費。客製方案需報價（可能低於 Steady，也可能高於 Priority）。
+shop_cloud_plans	雲端方案
+acct_federated	聯合登入
+acct_err_invalid_email	請輸入有效的電子郵件地址。
+acct_err_weak_password	密碼至少需要 6 個字元。
+acct_err_wrong_password	密碼錯誤。
+acct_err_invalid_credential	電子郵件或密碼錯誤。
+acct_err_popup_closed	登入視窗已關閉。
+acct_err_popup_cancelled	登入已取消。
+acct_err_unauthorized_domain	此網域未獲 Firebase Auth 授權。
+acct_err_method_disabled	該登入方式尚未啟用。
+acct_err_too_many	嘗試次數過多，請稍後再試。
+acct_err_phone_format	請輸入含國碼的完整電話號碼（例如 +91…）。
+acct_err_sms_code	該簡訊驗證碼錯誤或已過期。
+acct_err_no_account	這個電子郵件沒有對應的帳戶。繼續即可建立，或改用其他方式。
+acct_err_recent_login	為了安全，請重新登入後再試一次這項變更。
+acct_err_credential_in_use	該登入方式已被其他帳戶使用。
+acct_err_email_in_use	該電子郵件已被其他帳戶使用。
+acct_err_already_linked	該方式已連結到此帳戶。
+acct_err_exists_other_method	這個電子郵件已有一個使用其他登入方式的帳戶。請先用那種方式登入，再到帳戶頁面連結這個方式。
+acct_err_generic	發生了一些問題。
+acct_method_password	電子郵件和密碼
+acct_pw_hint_change	變更密碼。需要用目前的密碼確認。
+acct_pw_hint_add	新增密碼後也能用電子郵件登入（在第三方登入無法使用時很有用）。
+acct_pw_change	變更密碼
+acct_pw_add	新增密碼
+acct_billing_off	雲端 API 尚未啟用計費。
+price_quote	報價
+price_per_year	₹{amount}/年（未稅）
+acct_pay_received	已收到付款——正在更新您的方案…
+acct_pay_declined	付款遭拒或失敗
+acct_pay_failed_detail	{detail}。您的方案沒有變更。
+acct_checkout_closed	結帳已關閉——沒有完成付款。您的方案維持不變。
+acct_checkout_failed	結帳失敗
+acct_pay_with	使用 {provider} 付款
+acct_plan_until	{plan} · 有效至 {date}
+acct_unavailable	無法使用
+acct_continue_hint	透過電子郵件、第三方帳戶或手機繼續。
+acct_signed_in_fallback	（已登入）
+acct_email_verified	電子郵件已驗證
+acct_email_unverified	電子郵件尚未驗證——請查看收件匣
+acct_signed_in_phone	已透過手機登入
+acct_none_listed	目前沒有
+acct_signed_in_status	您已登入。
+acct_created	帳戶已建立。方便時請查收電子郵件完成驗證。
+acct_reset_sent	如果這個電子郵件有帳戶，重設連結正在寄送中。請查看收件匣。
+acct_another_method	其他方式
+acct_exists_via	{email} 已透過 {method} 建立帳戶。請先用該方式登入，再到帳戶頁面連結這個登入方式。
+acct_enter_current_pw	請輸入目前的密碼。
+acct_relogin_retry	請登出後重新登入，然後再試一次。
+acct_pw_mismatch	新密碼與確認密碼不一致。
+acct_pw_updated	密碼已更新。
+acct_enter_email_pw	請輸入用於密碼登入的電子郵件。
+acct_pw_added	密碼已新增。現在也能用電子郵件登入了。
+acct_method_linked	登入方式已連結。
+acct_phone_linked	手機已連結到此帳戶。
+acct_verify_sent	驗證信已寄出——請查看收件匣。
+shop_pricing_soon	價格即將公佈
+shop_request_quote	索取報價
+shop_add_to_cart	加入購物車
+shop_notify_later	稍後通知我
+shop_included	已包含
+shop_in_cart	{plan} 已在您的購物車中。
+shop_remove	移除
+shop_cart_is_empty	購物車是空的。
+shop_prices_unpublished	這項產品尚未公佈自助購買價格。請索取客製報價，或稍後再來查看。
+shop_cart_cleared	購物車已清除。
+plan_free_title	永久免費
+plan_free_blurb	您裝置上的完整本機產品。沒有雲端費用。
+plan_steady_blurb	即時雲端 · 10 GB · 較低頻寬
+plan_swift_blurb	即時雲端 · 25 GB · 中等頻寬
+plan_priority_blurb	即時雲端 · 50 GB · 最高標準頻寬
+plan_custom_title	客製
+plan_custom_blurb	依約定的配額和頻寬。報價可能低於 Steady，也可能高於 Priority。
+boot_loading	載入中…
+boot_starting	啟動中…
+boot_reload	重新載入
+boot_slow	網路較慢時可能需要多等一下。
+boot_load_failed	無法載入此頁面。請檢查網路連線。
+boot_start_failed	此頁面無法啟動。
+boot_no_webgl	此頁面需要 WebGL，但這個瀏覽器已將其關閉。
+lang_search_placeholder	搜尋 {n} 種語言…
+lang_search_label	搜尋語言
+lang_no_match	沒有符合的結果

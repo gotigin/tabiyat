@@ -1,0 +1,951 @@
+# Urdu — اردو (ur). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	بارکوڈ / EAN
+composition_ph	سالٹ / ترکیب (تلاش کے قابل)
+schedule_h_off	شیڈول H — بند (مالک کا نشان)
+schedule_h_on	شیڈول H — آن (مالک کا نشان)
+rx_expected_off	Rx متوقع — بند (مالک کا نشان)
+rx_expected_on	Rx متوقع — آن (مالک کا نشان)
+rx_note_ph	نسخے کا نوٹ (اختیاری — آپ کے الفاظ)
+batch_ph	بیچ نمبر
+expiry_ph	میعاد (YYYY-MM-DD)
+expiry_alerts	میعاد کے انتباہات (اگلے 7 دن)
+expiry_none	اگلے 7 دنوں میں کسی بیچ کی میعاد ختم نہیں ہو رہی۔
+rx_nudge	مالک نے Rx / شیڈول H نشان زد کیا — ضرورت ہو تو نوٹ شامل کریں۔
+unlock	ان لاک
+sell	فروخت
+buy	خرید
+books	روز بک
+books_help	آج کی صورتحال۔ فروخت = آیا پیسہ۔ خرید = خریداری اور اخراجات۔ پارٹیاں = ادھار گاہک اور سپلائرز۔
+buy_help	خرچ واؤچر اور سپلائر بل (رقم باہر)۔ کھاتے پر والا پارٹی لیجر میں رہتا ہے۔
+sell_money_in	دوائیں بیچیں
+buy_money_out	خرچ / سپلائر بل
+record_purchase	خرید درج
+add_expense	خرچ واؤچر
+bank_book	بینک بک
+credit_help	پارٹی آئی ڈی منفرد ہے (نام دہرائے جا سکتے ہیں)۔ گاہک کھاتہ چلاتا ہے (ہمارا مقروض)؛ سپلائر ہمیں مال بیچتا ہے (ہم اس کے مقروض)؛ دونوں ٹھیک ہیں۔ لیجر الگ رہتے ہیں؛ رپورٹ نیٹ دکھاتی ہے۔
+party_kind_ph	کردار: گاہک، سپلائر، دونوں…
+reports_help	روز بک، مقروض اور قرض دہندگان، بینک بک، خرچ واؤچر، نفع و نقصان۔
+reports_today	روز بک (آج)
+reports_month	نفع و نقصان (مہینہ)
+reports_aging	بقایا / Dr-Cr
+reports_balance_sheet	بیلنس شیٹ
+reports	رپورٹ
+undo	واپس
+stock_minus	− اسٹاک
+stock_plus	+ اسٹاک
+settle_cash	نقد ادا
+settle_card	کارڈ سے ادا
+items	ادویات
+nav_items	ادویات
+items_help	ترمیم کے لیے آئٹم دبائیں۔ نیا آئٹم فارم خالی کرتا ہے۔ نام یا مختصر کوڈ سے تلاش کریں، قیمت دیں (0 بھی چلے گا)، پھر شامل کریں۔ پہلے سے درج فروخت اسی نام سے رہتی ہے جس سے بل بنا تھا۔
+add_item	آئٹم شامل کریں
+new_item	نیا آئٹم
+adding_item	نیا آئٹم شامل کر رہا ہے
+editing_item	ترمیم
+save	محفوظ کریں
+remove	ہٹائیں
+removed_items	ہٹائی گئی آئٹمز
+removed_help	بحالی آئٹم کو آئٹمز میں بالکل پہلے جیسا واپس لاتی ہے — قیمت، تصویر اور زمرہ۔
+restore_item	بحال کریں
+empty_catalog	ابھی دوا نہیں۔
+total	کل
+cash	نقد
+upi	UPI
+card	کارڈ
+credit	پارٹیاں
+clear	صاف
+today_prefix	آج
+owed	باقی
+back	واپس
+sold_out	فروخت ہو گیا
+restock	اسٹاک بھریں
+not_tracked	گنتی نہیں
+in_stock	اسٹاک میں
+marked_sold_out	فروخت شدہ نشان
+qty	تعداد
+actual	اصل
+applied	لاگو
+note_ph	نوٹ (اختیاری)
+rounded	راؤنڈ
+split	تقسیم
+bill_item_layout	آئٹم لے آؤٹ
+bill_item_layout_columns	کالم
+bill_item_layout_stacked	قطاریں
+bill_item_header	کالم سرخیاں
+bill_item_name	دوا کا نام
+bill_item_qty	مقدار
+bill_item_price	نرخ
+bill_item_amount	رقم
+bill_item_note	Rx / فروخت نوٹ
+bill_item_col_sep	کالم لکیر
+slip_col_width	چوڑائی (mm)
+paper_heading	ورچوئل کاغذ
+paper_size	{w} × {h} mm
+paper_roll	{w} mm رول
+paper_not_set	کاغذ ابھی معلوم نہیں
+na	نہیں
+virtual_width_mm	ورچوئل چوڑائی (mm)
+virtual_length_mm	ورچوئل لمبائی (mm)
+reported_width_mm	بتائی گئی چوڑائی (mm)
+reported_length_mm	بتائی گئی لمبائی (mm)
+reported_paper	بتایا گیا: {paper}
+virtual_paper	ورچوئل: {paper}
+printer_paper_help	بتایا گیا وہ کاغذ ہے جس پر اس پرنٹر کا ڈرائیور سیٹ ہے؛ ایپ اسے صرف پڑھتی ہے، اور “نہیں” کا مطلب ہے کہ پوچھنے کے لیے کوئی ڈرائیور نہیں ہے۔ ورچوئل وہ کاغذ ہے جو آپ کہتے ہیں کہ واقعی پرنٹر میں ہے، mm میں؛ خالی لمبائی کا مطلب رول ہے۔ پرنٹر اپنے کاغذ پر چھاپتا ہے؛ ورچوئل کاغذ ایپ کو بتاتا ہے کہ اس میں سے کتنا اصل کاغذ ہے، پیش منظر، صفحے کی لمبائی اور پرچی کی جگہ کے لیے۔ پرنٹر تلاش کریں خالی ورچوئل کاغذ بھرتا ہے اور آپ کا طے کیا ہوا کاغذ کبھی نہیں بدلتا۔
+preview_help	یہ پرچی جیسے نیچے چنے گئے پرنٹر پر چھپتی ہے، اس کے ورچوئل کاغذ پر اصل ناپ میں۔ سفید جگہ پر چھپتا ہے، سرمئی کاغذ تک پرنٹر نہیں پہنچتا، اور پھیکی سیاہی کٹ جاتی ہے۔ نو خانے کاغذ ہیں: جہاں پرچی ہونی چاہیے وہاں ٹیپ کریں۔ لمبی پرچی مزید صفحات پر جاتی ہے۔ پرنٹر چننے سے صرف پیش منظر بدلتا ہے۔
+slip_col_start	آغاز کی جگہ (px)
+slip_col_end	اختتام کی جگہ (px)
+slip_columns	کالم
+slip_col_header	سرخی
+slip_columns_help	ہر کالم کی چوڑائی میں اس کی آغاز اور اختتام کی جگہ شامل ہے۔ متن اپنے کالم کے اندر ہی لپٹتا ہے؛ مواد کی چوڑائی سے باہر جو ہو وہ کاغذ اور پیش نظارہ دونوں میں کٹ جاتا ہے۔
+bill_total_qty_label	کل تعداد لیبل
+bill_total_subtotal_label	ذیلی کل لیبل
+bill_total_grand_label	کل لیبل
+bill_total_paid_label	ادا لیبل
+bill_meta_pair	ایک قطار میں ساتھ
+bill_pair_alone	اکیلا
+bill_item_piece_on	آن
+bill_item_piece_off	بند
+bill_total_qty	کل مقدار
+bill_total_subtotal	ذیلی کل
+bill_total_grand	کل
+bill_total_number_under	نمبر اس کے نیچے
+bill_total_caption_under	لیبل اس کے نیچے
+bill_total_own_line	اپنی قطار
+bill_total_caption_with	نمبر کے ساتھ
+bill_total_caption_none	لیبل نہیں
+bill_total_place_help	“اپنی قطار” اس کل کو اکیلا چھاپتا ہے۔ کالم کے نیچے ہو تو اس کا نمبر اسی آئٹم کالم میں، اس قطار کے ناپ اور موٹائی میں چھپتا ہے؛ جب تک کوئی کالم بھر نہ جائے کل ایک ہی صف بانٹتے ہیں، پھر نئی صف شروع ہوتی ہے۔ لیبل نمبر کے ساتھ، دوسرے کالم کے نیچے جاتا ہے، یا چھوڑ دیا جاتا ہے۔ ٹیکس، سروس، راؤنڈنگ اور ادائیگی کی قطاریں “ذیلی کل” کے پیچھے چلتی ہیں۔
+kot_unassigned	بغیر تفویض
+settings_hub_help	ایک وقت میں ایک حصہ کھولیں — کم اسکرول، واضح انتخاب۔
+settings_sec_language	زبان اور کرنسی
+settings_sec_country	ملک اور ٹیکس
+settings_sec_tills	اضافی ٹل اور شاخیں
+settings_sec_brand	آپ کا برانڈ
+settings_sec_units	اکائیاں اور تبادلے
+settings_sec_pickers	ٹیکس شرحیں
+settings_sec_printers	پرنٹرز
+settings_sec_bill	بل اور سلپ فارمیٹ
+settings_sec_selling	اسکیمیں اور فروخت
+settings_sec_alerts	اطلاعات
+alerts_help	حالت کے پیغامات آپ کے لیے اسکرین پر کتنی دیر رہیں (اس لاگ اِن کے لیے)۔
+snack_secs_ph	سیکنڈ (3–60، طے شدہ 10)
+snack_secs_save	اطلاع کا وقت محفوظ کریں
+snack_secs_saved	اطلاع کا وقت محفوظ ہو گیا — {n} سیکنڈ
+settings_sec_backup	بیک اپ اور بحالی
+settings_sec_diag	تشخیص
+diag_privacy_help	لاگ اسی ڈیوائس پر رہتے ہیں۔ راز (PIN، پاس ورڈ) کبھی محفوظ نہیں ہوتے۔ ڈیوائس سے باہر پیکج بھیجنے کے لیے ہر بار آپ کی واضح منظوری چاہیے — کبھی بیچا یا کسی تیسرے فریق کو نہیں دیا جاتا۔
+diag_level	تفصیل کی سطح
+diag_level_error	خرابیاں
+diag_level_warn	انتباہات
+diag_level_info	معلومات
+diag_level_debug	ڈیبگ
+diag_support_start	30 منٹ کا مدد سیشن شروع کریں
+diag_support_stop	مدد سیشن ختم کریں
+diag_support_started	مدد سیشن جاری — 30 منٹ ڈیبگ تفصیل
+diag_support_ended	مدد سیشن ختم ہوا
+diag_export_local	مقامی کاپی برآمد کریں
+diag_export_local_done	مقامی تشخیص {path} پر تیار — کاپی کہاں محفوظ کرنی ہے چنیں
+diag_approve_send	ڈیوائس سے باہر بھیجنے کی منظوری دیں
+diag_send_help	منظوری ایک پیکج کے لیے ہے، پھر ختم ہو جاتی ہے۔ عارضی — صرف پروڈکٹ ٹھیک یا بہتر کرنے کے لیے۔ کسی تیسرے فریق کو نہیں دیا جاتا۔ Linux، Windows، macOS اور Android پر چلتا ہے۔
+diag_send_approved	ایک پیکج بھیجنے کی منظوری ملی (جلد ختم ہوگی)
+diag_export_send	بھیجنے کا پیکج بنائیں (منظوری چاہیے)
+diag_export_send_done	بھیجنے کا پیکج {path} پر تیار — کہاں محفوظ کرنا ہے چنیں، پھر صرف Kumkaj مدد کو بھیجیں
+diag_save_bundle	تشخیصی کاپی محفوظ کریں
+diag_bundle_saved	تشخیصی کاپی {path} میں محفوظ ہوئی
+diag_bundle_failed	تشخیصی کاپی محفوظ نہیں ہو سکی — دوبارہ کوشش کریں
+diag_clear	تشخیصی لاگ صاف کریں
+diag_cleared	تشخیصی لاگ صاف ہو گئے
+sidebar_settings	سائیڈ بار
+sidebar_settings_help	سائیڈ پٹی جیسے ہی آئیکن۔ ترتیب بدلنے کے لیے قطار گھسیٹیں۔ دکھانے یا چھپانے کے لیے سوئچ بدلیں۔ سیٹنگز اور لاک ہمیشہ پٹی پر رہتے ہیں۔
+sidebar_always_on_short	ہمیشہ آن
+sidebar_menu_items	آئٹمز
+sidebar_enable_all	سب آن کریں
+sidebar_disable_all	سب بند کریں
+sidebar_order_saved	سائیڈ بار کی ترتیب محفوظ ہوئی
+sidebar_visibility_saved	سائیڈ بار کی نمائش محفوظ ہوئی
+sales	فروخت
+day_close	دن بند
+reports_expenses	رپورٹ اور خرچ
+nav_reports	رپورٹس
+nav_settings	سیٹنگز
+nav_lock	لاک
+all_items	تمام اشیاء
+frequent	اکثر
+added_items	شامل شدہ
+added_items_empty	اس بل پر ابھی کچھ نہیں — تمام آئٹمز یا کسی زمرے سے آئٹم شامل کریں۔
+frequent_config_help	مکمل بلوں سے سب سے زیادہ بکنے والے آئٹمز۔ کتنے دن دیکھیں اور کتنے آئٹمز دکھائیں، طے کریں۔
+frequent_days_ph	دن (1)
+frequent_limit_ph	آئٹمز (24)
+frequent_apply	لاگو کریں
+frequent_saved	اکثر: پچھلے {d} دن، سرفہرست {n} — {c} آئٹمز
+frequent_empty	اس مدت میں مکمل فروخت نہیں — بل نمٹائیں (سیٹنگز میں ₹0 جائز ہو تو) اور یہاں دکھیں گی۔
+zero_sales	صفر قیمت فروخت
+zero_sales_help	₹0 قیمت والے آئٹمز اور ₹0 پر نمٹائے بلوں کی اجازت دیں (مفت / مالک کی مرضی)۔ پہلے سے آن، تاکہ مفت فروخت بھی اکثر اور روز بہی میں دکھے۔
+zero_sales_on	صفر فروخت: آن
+zero_sales_off	صفر فروخت: آف
+zero_sales_saved_on	صفر فروخت کی اجازت محفوظ (آن)
+zero_sales_saved_off	صفر فروخت کی اجازت محفوظ (آف)
+added	شامل کر دیا
+owes_word	ادھار
+selected_word	منتخب
+chip_clear_credit	صاف — ادھار دیں یا ایڈوانس لیں
+chip_missing_customer	منتخب گاہک نہیں ملا — دوبارہ منتخب کریں
+chip_no_customer	ابھی کوئی گاہک نہیں — نام لکھیں، پھر Credit دبائیں
+credit_summary_fmt	{} گاہک · کھلا ادھار {} · ایڈوانس رکھا {}
+recent_label	حالیہ:
+inventory	اسٹاک
+branches	شاخیں
+credit_customers	پارٹیاں (کھاتہ اور سپلائر)
+customer_name_ph	پارٹی کا نام
+new_customer_ph	نئی پارٹی کا نام
+item_price_ph	قیمت
+start_template	پروڈکٹ
+team	ٹیم
+team_pins	ٹیم اور پن
+my_pin_settings	میرا PIN
+settings_hub_help_my_pin	اس ڈیوائس پر سائن ان شخص کا ان لاک PIN بدلیں۔
+team_self_help	صرف آپ اپنا ان لاک PIN (اور اختیاری لاگ اِن پاس ورڈ) بدل سکتے ہیں۔ الگ اسکرینیں یا حقوق چاہیں تو مالک سے کہیں۔
+pick	چنیں
+advance	ایڈوانس
+owner	مالک
+staff	عملہ
+photo	تصویر
+ok	ٹھیک
+this_shop	سرور موڈ
+extra_till	کلائنٹ موڈ
+off	بند
+server	سرور
+client	کلائنٹ
+language_currency	زبان اور کرنسی
+language	زبان
+language_setup_hint	اس ڈیوائس کی زبان کی پیروی کریں، یا خود ایک منتخب کریں۔
+lang_follow_platform	ڈیوائس کی زبان استعمال کریں
+lang_pick_user	منتخب زبان استعمال کریں
+lang_platform_now	ابھی ڈیوائس کی زبان
+selected_language	منتخب
+this_device	یہ ڈیوائس
+device_use_q	یہ ڈیوائس کیسے استعمال ہوگی؟
+choose_server	سرور چنیں
+choose_server_hint	اس ڈیوائس پر پہلے سے سرور موجود ہیں۔ ایک کھولیں، یا دوسرے کاروبار کے لیے نیا سرور بنائیں۔
+create_new_server	نیا سرور بنائیں
+open_server	کھولیں
+new_server_name_ph	نئے سرور کا نام (اختیاری)
+server_remove_pin_ph	سرور ہٹانے کے لیے Owner PIN
+only_owner_remove_server	صرف Owner سرور ہٹا سکتا ہے
+owner_pin_remove_server	سرور ہٹانے کے لیے Owner PIN درکار ہے
+device_setup_help	یہ ڈیوائس دکان (سرور) یا اضافی ٹل (کلائنٹ) ہو سکتی ہے۔ ایک کھولنے سے دوسری مٹتی نہیں۔ جڑا کلائنٹ دکان یاد رکھتا ہے — ہر ری اسٹارٹ پر جوڑنے کا کوڈ نہیں۔ ابھی سرور نہ ہو تو «بیک اپ بحال کریں» آپ کی چنی فائل سے کھاتے کھولتا ہے (جانچ سیٹنگز بحالی جیسی)۔
+currency	کرنسی
+backup	بیک اپ
+use	استعمال کریں
+dont_use	استعمال نہ کریں
+add_branch	شاخ شامل کریں
+add_conversion	تبدیلی شامل کریں
+add_dishes_items	آئٹمز شامل کریں
+add_item_plain	آئٹم شامل کریں
+add_note	نوٹ شامل کریں
+add_opening_balance	ابتدائی بیلنس شامل کریں
+add_staff	عملہ شامل کریں
+add_unit	یونٹ شامل کریں
+add_use_name	یہ نام شامل کریں / استعمال کریں
+allow_extra_tills	اضافی ٹل کی اجازت دیں
+amend	ترمیم
+apply_country_pack	ملکی پیک لاگو کریں
+datetime_appearance	تاریخ اور وقت کی شکل
+datetime_appearance_help	بہی اندر سال-پہلے RFC3339 رکھتی ہے۔ یہ صرف بل، رپورٹس اور اسکرین پر تاریخ اور گھڑی کی شکل بدلتے ہیں۔
+datetime_example	ابھی کی مثال: {ex}
+date_order	تاریخ کی ترتیب
+date_order_dmy	د/م/س
+date_order_mdy	م/د/س
+date_order_ymd	س-م-د
+time_format	گھڑی
+time_format_24h	24 گھنٹے
+time_format_12h	12 گھنٹے
+attach_bill_photo	بل تصویر منسلک کریں
+attach_pdf	PDF منسلک کریں
+attach_photo	تصویر منسلک کریں
+attachments_last_expense	منسلکات (آخری خرچ)
+bank	بینک
+bank_in	بینک میں ڈالیں
+bank_out	بینک سے نکالیں
+bank_reconciliation	بینک مفاہمت
+bank_to_till	بینک → ٹل
+book_add_dish	بہی — آئٹم شامل کریں
+book_opening_credit	بک — ابتدائی ادھار
+branch_name_sell_ph	جس شاخ سے بیچنا ہے اس کا نام
+bring_my_book	میری بک لائیں
+business_tax_id_ph	کاروباری ٹیکس آئی ڈی
+caption_bank	بینک
+caption_bills	بل
+caption_outstanding	بقایا
+caption_payments_today	آج کی ادائیگیاں
+caption_today	آج
+card_amount_ph	کارڈ رقم
+cash_amount_ph	نقد رقم
+cash_memo	کیش میمو
+choose_icon	آئیکن چنیں
+choose_logo	لوگو چنیں
+clear_icon	آئیکن ہٹائیں
+clear_photo	تصویر ہٹائیں
+copy_day_book_csv	روز بک CSV کاپی
+copy_day_close	دن بند کاپی کریں
+copy_items_csv	آئٹم CSV کاپی
+copy_outstanding_csv	بقایا CSV کاپی
+copy_parties_csv	پارٹی CSV کاپی
+copy_party_ledger_csv	پارٹی لیجر CSV کاپی
+copy_receipt	رسید کاپی کریں
+share_whatsapp	واٹس ایپ شیئر
+lan_pages_heading	Wi‑Fi پر گاہک صفحات
+lan_pages_help	اس دکان کے Wi‑Fi پر گاہک صفحات ڈسپلے بورڈ اور رائے کے لیے چلتے ہیں۔ موبائل ڈیٹا والوں کے لیے بعد میں Cloud چاہیے۔ کارڈ مشین یا ادائیگی لنک اختیاری ہے اور کاؤنٹر کو کبھی نہیں روکتا۔
+diag_send_heading	اس ڈیوائس سے باہر شیئر کریں
+crm_heading	گاہک اور پیغامات
+crm_help	سالگرہ، لائلٹی — SMS/WhatsApp قطار۔ {name}، {points}۔ مالک بھیجتا ہے۔
+crm_queue_sms	SMS قطار
+crm_queue_wa	WhatsApp قطار
+crm_seg_bday_week	سالگرہ ہفتہ
+crm_seg_bday_month	سالگرہ مہینہ
+crm_seg_phone	فون والے
+crm_seg_loyalty	لائلٹی
+crm_seg_inactive	غیر فعال
+crm_seg_top	ٹاپ خرچ
+birthday_ph	سالگرہ (MM-DD یا YYYY-MM-DD)
+crm_message_ph	سالگرہ مبارک {name}! آپ کے پاس {points} پوائنٹس ہیں۔
+till_apply_redeem	بل پر لگائیں
+till_clear_redeem	ریڈیم صاف
+till_wallet_topup	والیٹ ٹاپ اپ
+till_issue_voucher	واؤچر جاری
+till_points_ph	ریڈیم پوائنٹس
+till_wallet_ph	والیٹ خرچ
+till_voucher_code_ph	واؤچر کوڈ
+till_voucher_amt_ph	واؤچر رقم (خالی = سب)
+till_wallet_topup_ph	والیٹ ٹاپ اپ رقم
+till_voucher_issue_amt_ph	نیا واؤچر رقم
+till_voucher_issue_code_ph	نیا واؤچر کوڈ
+bulk_price_apply	بلک قیمت لگائیں
+copy_report	رپورٹ کاپی کریں
+counted_cash_ph	دراز میں گنی نقدی
+country_tax	ملک اور ٹیکس
+create_backup	بیک اپ بنائیں
+credit_limit_heading	کریڈٹ حد (منتخب / نامی پارٹی)
+delete_party	منتخب پارٹی حذف کریں
+done_open_books	ہو گیا — بکس کھولیں
+drawer_count	دراز گنتی (اختیاری)
+expense_heading	خرچ
+export_day	دن ایکسپورٹ کریں
+extra_note_bill_ph	اس بل / فروخت پر اضافی نوٹ
+extra_tills_heading	اضافی ٹل
+other_devices_help_heading	دیگر ڈیوائسز سیٹ کریں
+other_devices_help	اس ڈیوائس (سرور) پر: دوسری ڈیوائسز → اضافی ٹل کی اجازت دیں۔ پیئرنگ کوڈ اور Wi‑Fi پتہ نوٹ کریں۔ اگر دکھے تو دوسری ڈیوائسز کو جڑنے دیں دبائیں۔ کمپیوٹر پر، اس کمپیوٹر سے شروع کریں دبائیں۔ ہر دوسری ڈیوائس پر: ایپ انسٹال کریں، کلائنٹ موڈ چنیں، دکان کا سرور تلاش کریں (یا پتہ لکھیں)، پیئرنگ کوڈ دیں، ابھی جوڑیں۔ Wi‑Fi کٹے تو آرڈر ڈیوائس پر رکتے ہیں اور سرور دوبارہ جواب دے تو چلے جاتے ہیں۔ اضافی پرنٹر سرور پر لگتے ہیں (سیٹنگز → پرنٹرز) — اضافی ٹل بل وہیں بھیجتے ہیں۔
+forget_shop	یہ دکان بھول جائیں
+goods_received	مال موصول
+import_day	دن امپورٹ کریں
+import_items_csv_plain	آئٹم CSV امپورٹ…
+import_parties_csv	پارٹی CSV امپورٹ…
+item_name	آئٹم کا نام
+login_id_ph	لاگ ان آئی ڈی
+mark_cleared	کلیئر نشان زد کریں
+new_party_clear	نئی پارٹی (فارم صاف کریں)
+new_party_kind_supplier_ph	نئی پارٹی کی قسم (سپلائر)
+next_order	اگلا آرڈر (ڈیسک صاف)
+note_gstin_ph	نوٹ / GSTIN / معاہدہ یاددہانی
+notes_attach_party	نوٹس اور منسلکات (منتخب پارٹی)
+notes_attach_sale	نوٹس اور منسلکات (منتخب فروخت)
+on_account_ap	کھاتے پر (AP)
+org_optional_ph	تنظیم (اختیاری)
+paid_by	ادائیگی بذریعہ
+paid_now	ابھی ادا
+pair_now	ابھی جوڑیں
+pairing_code_ph	پیئرنگ کوڈ
+party_name_selected_ph	پارٹی کا نام (یا منتخب استعمال کریں)
+password_ph	پاس ورڈ
+pay_ap_card	AP کارڈ سے ادا کریں
+pay_ap_cash	AP نقد ادا کریں
+pay_ap_heading	جو ہمیں انہیں دینا ہے (AP)
+pay_ap_upi	AP UPI ادا کریں
+pay_selected_heading	منتخب ادا کریں (قرض نمٹائیں / ایڈوانس)
+print_open	چھاپیں / کھولیں
+reason_amend_ph	ترمیم / منسوخی / واپسی کی وجہ
+reason_note_ph	وجہ / نوٹ (ضیاع، گنتی، …)
+record_day_close	دن بند درج کریں
+business_day	«آج» کب نئے سرے سے شروع ہوتا ہے؟
+business_day_help	«دن بند تک» منتخب کرنے پر «روز بک» آدھی رات کے بعد بھی چلتی رہتی ہے، جب تک آپ دن بند درج نہ کریں۔ «کیلنڈر کی آدھی رات» منتخب کرنے پر دن مقامی وقت کے مطابق رات 00:00 بجے کٹتا ہے۔
+biz_day_until_close	دن بند تک
+biz_day_midnight	کیلنڈر کی آدھی رات
+business_day_saved	کاروباری دن محفوظ ہو گیا
+report_day_lens	«آج» کو ایسے دیکھیں
+report_day_lens_help	صرف دیکھنے کے لیے — اس سے یہ نہیں بدلتا کہ «دن بند» کب «آج» کو نئے سرے سے شروع کرتا ہے۔ «دن بند کے حساب سے» پچھلے دن بند سے گنتا ہے؛ «آدھی رات کے حساب سے» مقامی وقت کے مطابق رات 00:00 بجے کٹتا ہے۔
+report_lens_day_close	دن بند کے حساب سے
+report_lens_midnight	آدھی رات کے حساب سے
+refresh_from_shop	دکان سے تازہ کریں
+refund	واپسی
+remove_selected	منتخب ہٹائیں
+request_bill	بل مانگیں
+restaurant_name_ph	دکان کا نام (اختیاری)
+restore_backup	بیک اپ بحال کریں
+role_both	دونوں
+role_admin	ایڈمن
+role_cashier	کیشیئر
+role_customer	گاہک
+role_manager	مینیجر
+history_retention	کاروبار کی تاریخ
+history_retention_help	پرانی فروخت اور پرانے ٹکٹ خود بخود صاف کریں۔ دوائیں، عملہ اور سیٹنگز رہتی ہیں۔ ابھی صاف کریں تمام کاروباری قطاریں مٹاتا ہے اور سیٹ اپ رکھتا ہے۔
+history_off	رکھیں
+history_day_close	دن بند ہونے پر
+history_after_hours	گھنٹوں بعد
+history_hours_ph	گھنٹے (1–168، پہلے سے 4)
+history_hours_save	گھنٹے محفوظ کریں
+history_clear_now	تاریخ ابھی صاف کریں
+history_hours_saved	تاریخ کے گھنٹے محفوظ ہوئے
+rollup	رول اپ
+save_brand	برانڈ محفوظ کریں
+save_business_id	کاروباری آئی ڈی اور سروس % محفوظ کریں
+save_features	منتخب عملے کی خصوصیات محفوظ کریں
+save_features_named	{name} محفوظ کریں
+save_features_ok	{name} کا سیٹ اپ محفوظ ہوا
+save_names	نام محفوظ کریں
+second_way	دوسرا طریقہ
+server_ip_ph	سرور IP (مثلاً 192.168.1.10)
+set_credit_limit	کریڈٹ حد مقرر کریں
+set_login_selected	منتخب پر لاگ ان لگائیں
+set_login_named	{name} پر لاگ ان لگائیں
+shop	دکان
+show	دکھائیں
+spreadsheet_csv	اسپریڈشیٹ (CSV)
+start_fresh	نئے سرے سے شروع کریں
+stop_extra_tills	اضافی ٹل بند کریں
+backup_auto	روزانہ خودکار بیک اپ · آخری {when} · آخری 14 دن {dir} میں رکھے جاتے ہیں۔
+backup_auto_none	روزانہ خودکار بیک اپ — پہلا ابھی چلے گا۔
+backup_copy_to	نقول {dir} میں بھی جاتی ہیں۔
+backup_copy_btn	بیک اپ ایک فولڈر میں بھی کاپی کریں…
+autostart_off	اس کمپیوٹر کے ساتھ شروع کریں
+autostart_on	اس کمپیوٹر کے ساتھ شروع ہوتا ہے ✓ — روکنے کے لیے دبائیں
+autostart_done_on	اب کمپیوٹر شروع ہوتے ہی ایپ کھلے گی — بجلی جانے کے بعد بھی دکان کا سرور دوبارہ چلے گا۔
+autostart_done_off	اب کمپیوٹر شروع ہونے پر ایپ نہیں کھلے گی۔
+device_forgotten	دکان نے یہ ڈیوائس ہٹا دی — دکان کے موجودہ کوڈ سے دوبارہ جوڑیں۔ رکے ہوئے آرڈر محفوظ ہیں۔
+lan_offline	آف لائن
+forget_device	بھول جائیں
+last_seen	آخری بار
+copy_pair_code	پیئرنگ کوڈ کاپی کریں
+new_pair_code	نیا پیئرنگ کوڈ
+pair_finishing	پیئرنگ مکمل ہو رہی ہے… دکان کی کتابیں لگ رہی ہیں
+pair_opening	ٹل کھل رہا ہے…
+lan_offline_waiting	آف لائن · {n} انتظار میں
+lan_connecting	دکان سے جڑ رہے ہیں…
+lan_live	لائیو
+lan_sending	{n} بھیجے جا رہے ہیں
+lan_sign_in_to_send	{n} بھیجنے کے لیے دوبارہ سائن ان کریں
+lan_pair_again	اس ڈیوائس کو دوبارہ جوڑیں
+lan_update_app	ایپ اپ ڈیٹ کریں — اس آلے اور دکان کے سرور کے ورژن مختلف ہیں
+allow_firewall	دوسری ڈیوائسز کو جڑنے دیں
+firewall_blocked	اس کمپیوٹر کا فائر وال دوسری ڈیوائسز کو روک رہا ہے — “دوسری ڈیوائسز کو جڑنے دیں” دبائیں۔
+firewall_waiting	ایڈمن اجازت کا انتظار…
+lan_join_help	دوسرے ڈیوائس اس سے جڑ سکتے ہیں — جوڑنے کا کوڈ {code}۔ دوسرے ڈیوائس پر کلائنٹ موڈ چنیں، پھر دکان کا سرور تلاش کریں، یا یہ پتہ لکھیں: {addr}
+lan_pair_status	وائی فائی {addr}
+lan_join_help_no_addr	پتہ پانے کے لیے اس ڈیوائس کو Wi‑Fi سے جوڑیں۔
+lan_not_listening	ابھی ڈیوائس نہیں جڑ پا رہے — شاید کوئی دوسرا پروگرام پورٹ {port} استعمال کر رہا ہے۔ ایپ دوبارہ شروع کریں۔
+lan_tills_off	اضافی ٹل بند ہیں۔ اس دکان کے کھاتے اسی ڈیوائس پر رہتے ہیں۔ اگر کوئی دوسرا ڈیوائس بھی آرڈر لے یا بل بنائے تو اضافی ٹل کی اجازت دیں۔
+paired_with	{url} پر دکان سے جڑا ہوا
+not_paired	جڑا نہیں — دکان کے سرور سے جوڑیں۔
+choose_device_use	منتخب کریں کہ یہ ڈیوائس کیسے استعمال ہوگا۔
+paired_note	جڑ گیا۔ بیچنے کے لیے کھولیں، یا دکان سے تازہ ترین لینے کے لیے تازہ کریں۔
+last_update_at	دکان سے آخری اپ ڈیٹ: {time}۔
+pair_intro	سرور تلاش کریں، یا اس کا پتا اور پیئرنگ کوڈ لکھیں۔
+queue_waiting	دکان تک پہنچنے کے انتظار میں ({n}):
+queue_tries	{n} بار کوشش · آخری جواب: {e}
+save_backup_copy	بیک اپ کی کاپی محفوظ کریں…
+backup_copy_saved	بیک اپ کاپی محفوظ ہو گئی — اسے اس ڈیوائس سے باہر رکھیں (USB اسٹک یا دوسری ڈیوائس)
+backup_copy_overdue	{n} دن سے کوئی بیک اپ کاپی اس ڈیوائس سے باہر نہیں گئی — سیٹنگز → بیک اپ
+backup_copy_failed	بیک اپ کاپی وہاں محفوظ نہ ہو سکی — کوئی اور جگہ چنیں
+clock_off	اس ڈیوائس کی گھڑی دکان کے سرور سے {min} منٹ مختلف ہے — اس ڈیوائس پر درست وقت لگائیں
+printers_heading	اس ڈیوائس کے پرنٹر
+printers_help	پرنٹرز تلاش کریں، چننے کے لیے ایک دبائیں، پھر صرف اسی ڈیوائس پر ٹیسٹ صفحہ چھاپیں۔ بل پرنٹر: بل اور پرچی فارمیٹ → بل۔
+printers_host_only	پرنٹر دکان کی ڈیوائس (سرور) پر لگتے ہیں۔ یہ ٹل بل اور پرانے ٹکٹ وہیں بھیجتا ہے — تلاش / شامل / تفویض سرور پر ہی رہتے ہیں۔ ٹیسٹ صفحہ اور بل چھپائی کا سائز سرور کو جاتے ہیں۔
+printers_find_heading	پرنٹرز
+printers_find_tip	تلاش اس ڈیوائس کو اسکین کر کے فہرست تازہ رکھتی ہے۔ سسٹم پرنٹرز پہلے؛ نیٹ ورک اسکین پس منظر میں جاری رہ سکتا ہے۔
+printers_pool_empty	(ابھی کوئی نہیں — نیچے شامل کریں)
+printer_assign_dd	{place} کے لیے پرنٹر منتخب کریں
+printer_assign_pick	اصل پرنٹر منتخب کریں
+printer_profile_heading	لے آؤٹ
+vp_delivery_heading	ڈیلیوری
+vp_delivery_help	یہ ورچوئل پرنٹر کام کیسے بھیجتا ہے — OS دستاویز، خام بائٹس یا ESC/POS۔ پرچی کا مواد (حروف کا سائز، لپیٹ، حاشیے) بل / پرچی فارمیٹ طے کرتا ہے، یہ نہیں۔
+vp_delivery_spooler	OS دستاویز (سسٹم اسپولر)
+vp_delivery_escpos	ESC/POS تھرمل کمانڈز
+virtual_printer_new	نیا ورچوئل پرنٹر
+virtual_printer_selected	“{name}” ترمیم — فہرست میں دوسرے پر ٹیپ کر کے بدلیں
+config_layout_portrait	پورٹریٹ
+config_layout_landscape	لینڈسکیپ
+config_send_os	سسٹم اسپولر
+config_send_escpos	ESC/POS
+virtual_printers_heading	ورچوئل پرنٹر
+virtual_printers_empty	ابھی کوئی ورچوئل پرنٹر نہیں — نیچے قدریں سیٹ کر کے محفوظ کریں۔ کچھ ہونے کے بعد فہرست میں ٹیپ کر کے ترمیم کریں۔
+virtual_printer_name_ph	ورچوئل پرنٹر کا نام (اختیاری)
+virtual_printer_create	ورچوئل پرنٹر بنائیں
+virtual_printer_save	ورچوئل پرنٹر محفوظ کریں
+virtual_printer_delete	ورچوئل پرنٹر ہٹائیں
+virtual_printer_created	ورچوئل پرنٹر “{name}” بن گیا
+virtual_printer_deleted	ورچوئل پرنٹر “{name}” ہٹا دیا
+virtual_printer_updated	ورچوئل پرنٹر اپ ڈیٹ ہو گیا
+virtual_printer_updated_named	ورچوئل پرنٹر “{name}” اپ ڈیٹ ہو گیا
+virtual_draft_layout	اگلے ورچوئل پرنٹر کے لیے قدریں سیٹ
+virtual_need_real	پہلے اصل پرنٹر منتخب کریں
+virtual_need_select	ہٹانے کے لیے ورچوئل پرنٹر منتخب کریں
+real_printer_selected	اصل پرنٹر: {name}
+route_editing	ترمیم: {name}
+route_cleared	{name} صاف کیا
+route_tap_selected	منتخب
+printer_target_ph	پتہ یا سسٹم نام
+printer_target_default	ڈیفالٹ پرنٹر
+route_bill	بل
+station_print_pick_first	پہلے دواخانے کا حصہ چنیں
+bill_printers_dd	بل کے پرنٹر
+bill_printers_dd_n	بل کے لیے {n} پرنٹر · بدلنے کے لیے دبائیں
+printer_mode_first	جو پہلے چلے
+printer_mode_all	سب پر چھاپیں
+station_vp_attached	پرنٹر منسلک
+station_vp_detached	اسٹیشن سے پرنٹر ہٹا دیا
+print_test_page	ٹیسٹ صفحہ چھاپیں
+no_printer_assigned	کوئی پرنٹر نہیں
+test_page_pick_first	پہلے ٹیسٹ پرنٹر منتخب کریں — پھر ٹیسٹ صفحہ چھاپیں
+test_printers_dd	ٹیسٹ صفحہ کے پرنٹر
+test_printers_dd_n	{n} ٹیسٹ پرنٹر · بدلنے کے لیے تھپتھپائیں
+test_printer_picked	ٹیسٹ: {name}
+test_printer_cleared	ٹیسٹ نہیں: {name}
+test_page_sent_n	ٹیسٹ صفحہ {n} پرنٹروں کو بھیج دیا
+printers_saved	اس ڈیوائس کے پرنٹر محفوظ ہو گئے
+test_page_sent_one	ٹیسٹ صفحہ {name} کو بھیج دیا — وہی پرنٹر دیکھیں
+printers_found	{n} ملے: {list}
+printers_find_synced	{n} ملے — {new} نئے
+printer_already_added	پہلے سے شامل
+printer_already_saved	پہلے سے محفوظ: {name}
+find_printers	پرنٹر تلاش کریں
+printers_looking	اس ڈیوائس اور Wi‑Fi پر پرنٹر تلاش ہو رہے ہیں…
+saving_printer	پرنٹر شامل ہو رہا ہے…
+cancelled	منسوخ
+press_back_again_exit	باہر نکلنے کے لیے دوبارہ واپس دبائیں
+printers_tap_find	اس ڈیوائس کے پرنٹر دیکھنے کے لیے تلاش کریں دبائیں۔
+printers_none_found	کوئی پرنٹر نہیں ملا — سسٹم پرنٹر کا نام یا نیٹ ورک پتہ لکھیں (جیسے 192.168.1.50)।
+printer_from_find	{name} شامل کیا
+queue_refused	دکان نے قبول نہیں کیا ({n}) — ہر ایک کو کاؤنٹر پر جانچیں:
+clear_not_accepted	جانچ لیا — یہ فہرست صاف کریں
+device_name_ph	اس ڈیوائس کا نام
+lan_last_update	آخری اپ ڈیٹ {time}
+lan_not_accepted	{n} قبول نہیں ہوئے
+connected_now	ابھی جڑا ہوا
+backup_failed	پچھلا خودکار بیک اپ ناکام رہا: {e}
+backup_overdue	{n} دن سے بیک اپ نہیں ہوا — بیک اپ کے لیے اس ڈیوائس پر ایپ کھلی رکھیں۔
+disk_low	اس ڈیوائس پر صرف {mb} MB جگہ باقی ہے — جلد ہی بیک اپ ناکام ہوں گے۔ کچھ جگہ خالی کریں۔
+connection_to_shop	دکان سے کنکشن
+supplier_name_ph	سپلائر کا نام (یا پارٹی)
+supplier_ph	سپلائر
+switch_device	یہ ڈیوائس بدلیں
+take_payment	ادائیگی لیں
+tax_added_till	{tax} الگ
+tax_inside_price	{tax} شامل
+tax_invoice	ٹیکس انوائس
+till_to_bank	ٹل → بینک
+units_heading	یونٹس
+unlock_after_pairing	پن درج کریں
+unlock_with_login	لاگ ان سے ان لاک
+unmark	نشان ہٹائیں
+update_my_password	میرا پاس ورڈ بدلیں
+update_my_pin	میرا PIN بدلیں
+duress_heading	ہنگامی ان لاک PIN (صرف Owner)
+duress_help	اختیاری۔ اگر ان لاک پر آپ کی جگہ یہ PIN لکھا جائے تو بہی کی تمام اندراجات مٹ جاتی ہیں (فروخت، کھاتے، تاریخ) اور ٹل عام دکھتے ہوئے مالک کے طور پر کھلتا ہے — دوائیں، قیمتیں، کاؤنٹر، عملہ اور سیٹنگز رہتی ہیں۔ ڈھانچہ اور کنفیگ نہیں مٹتے۔ صرف تب استعمال کریں جب آپ کو زبردستی ان لاک کروایا جائے۔ بند کرنے کے لیے خالی چھوڑ کر محفوظ کریں۔ کبھی کسی کے PIN جیسا نہیں۔
+duress_pin_ph	ہنگامی PIN (4–12 ہندسے)
+duress_confirm_ph	دوبارہ ٹائپ کریں
+save_duress_pin	ہنگامی PIN محفوظ کریں
+clear_duress_pin	ہنگامی PIN بند کریں
+duress_on	ہنگامی ان لاک PIN آن ہے
+duress_off	ہنگامی ان لاک PIN آف ہے
+duress_saved	ہنگامی ان لاک PIN محفوظ ہو گیا
+duress_cleared	ہنگامی ان لاک PIN بند کر دیا
+upi_amount_ph	UPI رقم
+void	منسوخ کریں
+write_off_ap	AP معاف کریں
+write_off_heading	معاف کریں (ادائیگی کے بغیر نمٹائیں)
+write_off_nil	معاف کریں / بیلنس صفر
+your_brand	آپ کا برانڈ (ایپ میں)
+your_categories	آپ کے زمرے
+account_kind	کھاتے کی قسم (ایک دبائیں)
+actual_total_cap	اصل کل
+amend_help	ترمیم، منسوخی یا واپسی کے لیے فروخت منتخب کریں۔ ترامیم مکمل تاریخ رکھتی ہیں۔ راؤنڈڈ کل لاگو کے برابر شروع ہوتا ہے — صرف راؤنڈ کے لیے بدلیں۔ منسوخ اور واپسی کے لیے مالک یا مینیجر PIN درکار ہو سکتا ہے (اوپر لکھیں؛ آپ کے نام کے ساتھ درج)۔
+applied_total_cap	لاگو کل
+bank_balance	بینک بیلنس
+bank_net_today	آج کا بینک نیٹ
+branch_export_help	برآمد بیک اپ فولڈر میں branch_snapshot_CODE_DATE.json لکھتی ہے اور کلپ بورڈ پر کاپی کرتی ہے۔ دوسرے آؤٹ لیٹ کا دن درآمد کرنے کے لیے اس کی فائل اسی فولڈر میں import_branch_snapshot.json کے طور پر محفوظ کریں، پھر درآمد دبائیں۔
+brand_shown_help	ایپ کے اندر اسکرینوں پر دکھایا جاتا ہے۔ اس ڈیوائس پر انسٹال ایپ کا نام اور آئیکن پلیٹفارم لسٹنگ جیسا ہی رہتا ہے۔
+app_icon	ایپ آئیکن
+logo_help	ایپ کی اسکرینوں پر دکان کا اختیاری نشان۔
+onboard_layout	آپ کو کیا ملتا ہے
+item_photo_help	اختیاری۔ تصویر نہ ہو تو آئٹم کے نام کے پہلے حروف دکھاتے ہیں۔
+stamp_heading	مہر
+stamp_image_help	چھپے بلوں اور گاہک ڈسپلے پر اختیاری مہر کی تصویر۔
+payment_qr_heading	ادائیگی QR
+payment_qr_image_help	بلوں اور گاہک ڈسپلے پر مستقل QR؛ ورنہ ادائیگی اوپر کے VPA سے بنا ڈائنامک UPI QR لیتی ہے۔
+cash_in_hand	ہاتھ میں نقدی (ٹل)
+change_my_pin_heading	میرا PIN بدلیں (صرف آپ کا)
+connect_to_server	سرور سے جڑیں
+counter_locked	کاؤنٹر 01 · لاک
+country_pack_help	ملکی پیک ٹیکس کا نام اور حساب، فوری ادائیگی ریل، اور بلوں پر چھپنے والی کاروباری آئی ڈی مقرر کرتا ہے۔ Kumkaj کہیں بھی ٹیکس فائل نہیں کرتا یا سرکاری ای-انوائس جاری نہیں کرتا۔
+currency_use_help	اسکرول کریں اور کسی بھی معاون کرنسی کے لیے Use دبائیں۔
+day_close_help	دن بند درج کرنے سے یہ خلاصہ (گنتی ہو تو دراز فرق سمیت) آڈٹ لاگ میں محفوظ ہوتا ہے۔ یہ فروخت نہیں روکتا۔
+expenses_word	اخراجات
+feature_access_help	منتخب عملے کی خصوصیات تک رسائی (شامل کرنے کے بعد دبائیں)
+fresh_book_tabiyat	نیا = خالی کیٹلاگ (آئٹم بعد میں شامل کریں)۔ کتاب = نیچے ابتدائی اسٹاک اور کون آپ کا مقروض ہے لکھیں۔
+fresh_selected	Fresh منتخب — کیٹلاگ خالی رہے گا۔ تیار ہونے پر Done دبائیں۔
+gross_word	مجموعی
+how_start	آپ کیسے شروع کرنا چاہتے ہیں؟
+later_country_pack	بعد میں: سیٹنگز → ٹیکس اور ادائیگی کے لیبلوں کے لیے اپنا ملکی پیک لاگو کریں۔
+local_badge	مقامی
+mix_type_hint_tabiyat	ضرورت ہو تو نقد / UPI / کارڈ / ادھار میں بانٹیں۔ ادھار کے لیے اوپر گاہک چاہیے۔
+money_in_sales	رقم آئی (فروخت)
+net_word	نیٹ
+offline_badge	آف لائن
+optional_login_help	اختیاری لاگ ان (آئی ڈی + پاس ورڈ)۔ مالک ایک بار لگاتا ہے؛ بعد میں صرف صارف ہی پاس ورڈ بدل سکتا ہے۔
+or_unlock_login	یا لاگ ان آئی ڈی + پاس ورڈ سے ان لاک کریں
+or_unlock_shop_login	یا دکان لاگ اِن سے ان لاک کریں
+shop_login_help	اختیاری: PIN کی بجائے اس دکان کے عملے کے صارف نام اور پاس ورڈ سے ان لاک کریں (آف لائن کام کرتا ہے)۔
+cloud_account_title	طبیعت اکاؤنٹ
+cloud_account_help	tabiyat.shop/account والے ہی اکاؤنٹ سے رجسٹر یا سائن اِن کریں۔ آپ کی کلاؤڈ آئی ڈی اور مفت پلان بناتا ہے۔
+cloud_name_ph	نام (اختیاری)
+cloud_email_ph	ای میل
+cloud_password_ph	پاس ورڈ
+cloud_continue	جاری رکھیں
+cloud_forgot	پاس ورڈ بھول گئے؟
+cloud_web_methods	ویب سائٹ پر Google اور دیگر طریقے
+cloud_signing_in	سائن اِن ہو رہا ہے…
+cloud_sending_reset	ری سیٹ لنک بھیجا جا رہا ہے…
+cloud_forgot_sent	اگر اس ای میل کا اکاؤنٹ ہے تو ری سیٹ لنک بھیج دیا گیا ہے۔
+cloud_welcome	{user} · {plan} کے طور پر سائن اِن
+cloud_created	اکاؤنٹ بن گیا۔ جب ہو سکے تصدیق کے لیے اپنا ای میل چیک کریں۔
+cloud_cancel	منسوخ
+permission_preset	اجازت پری سیٹ
+product_only_tabiyat	Tabiyat دوا خانے کا آپریٹنگ سسٹم ہے: دوا فروخت، بیچ/میعاد کھاتہ، ادھار اور کتابیں — آپ کے آلات پر آف لائن۔ Schedule H / Rx نشانات مالک کے نوٹ ہیں، تعمیل نہیں۔
+purchases_cogs	خریداری (COGS)
+restore_help	Restore: ایک بیک اپ چنیں۔ کھاتے اُس وقت جیسے کھلیں گے؛ ابھی کے کھاتے پہلے محفوظ ہوتے ہیں، اس لیے یہ واپس ہو سکتا ہے۔
+wipe_data_heading	مقامی ڈیٹا حذف کریں
+wipe_data_help	صرف مالک — Windows ان انسٹال جیسے ہی اختیارات۔ کاروباری ریکارڈ کاروبار کی تاریخ صاف کرتا ہے مگر آئٹمز اور سیٹ اپ رکھتا ہے (ہنگامی ان لاک PIN کی طرح)۔ دکان کا سیٹ اپ بہی کا ڈیٹا بیس ہٹاتا ہے۔ اسکرین کی ترجیحات ونڈو/زبان صاف کرتی ہیں۔ مالک PIN سے تصدیق کریں۔ ٹیم پر ہنگامی ان لاک PIN الگ ہے (ان لاک پر چپکے سے مٹانا)۔
+wipe_trading	کاروباری ریکارڈ
+wipe_schema	دکان سیٹ اپ
+wipe_ui	اسکرین ترجیحات
+wipe_owner_pin_ph	حذف کے لیے Owner PIN
+wipe_delete_selected	منتخب حذف کریں
+wipe_owner_only	صرف Owner مقامی ڈیٹا حذف کر سکتا ہے۔
+restore_owner_only	صرف Owner بیک اپ واپس لگا سکتا ہے۔
+wipe_owner_pin_needed	مقامی ڈیٹا حذف کرنے کے لیے Owner PIN درج کریں۔
+wipe_nothing_selected	پہلے کیا حذف کرنا ہے منتخب کریں۔
+wipe_done	منتخب مقامی ڈیٹا حذف ہو گیا۔
+wipe_schema_done	دکان سیٹ اپ مٹا — جاری رکھنے کے لیے Server یا Client منتخب کریں۔
+rounded_total	راؤنڈ کل
+setup_app_tabiyat	Tabiyat سیٹ کریں
+shop_logo_optional	دکان لوگو (اختیاری)
+stock_type_help	آئٹم کا نام لکھیں (اس کا حصہ ہی کافی ہے)، مقدار لکھیں، پھر ایڈجسٹ کریں۔ جو آئٹمز ابھی گنے نہیں گئے انہیں ایک بار Start tracking چاہیے۔
+team_owner_help	مالک ہر شخص کو نام، کردار عنوان، اجازت پری سیٹ اور ابتدائی PIN کے ساتھ بناتا ہے۔ مالک بعد میں کسی کا PIN نہیں بدل سکتا — صرف وہی شخص اپنا PIN بدل سکتا ہے۔
+staff_name_ph	اسٹاف نام / آئی ڈی
+staff_copy_hire_ph	سیٹ اپ کہاں سے کاپی کریں (اختیاری)
+staff_copy_hire	اس شخص کا سیٹ اپ استعمال کریں
+staff_edit_name_ph	دکھنے والا نام
+staff_rename	نام محفوظ کریں
+staff_copy_edit_ph	کسی اور شخص سے سیٹ اپ کاپی کریں
+staff_copy_edit	ان کا سیٹ اپ منتخب شخص پر کاپی کریں
+staff_copy_edit_onto	ان کا سیٹ اپ {name} پر کاپی کریں
+staff_deactivate_named	{name} کو ہٹائیں
+staff_renamed	نام محفوظ ہوا
+staff_setup_copied_hire	{name} سے سیٹ اپ کاپی ہوا — نیا نام اور PIN دیں، پھر عملہ شامل کریں
+staff_setup_copied_edit	{from} کا سیٹ اپ {to} پر کاپی ہوا
+staff_copy_need_selected	پہلے چنیں کس میں ترمیم کرنی ہے
+staff_copy_same	یہ وہی شخص ہے — کوئی اور چنیں
+staff_rename_need_selected	پہلے چنیں کس کا نام بدلنا ہے
+team_pick_hint	چنیں کس میں ترمیم کرنی ہے — اسکرینیں، پیسے کے حقوق اور اسٹیشن صرف اسی شخص کے لیے دکھتے ہیں۔
+team_features_changed	اسکرینیں بدلیں — اس شخص کا سیٹ اپ محفوظ کریں
+team_rights_changed	حقوق بدلے — اس شخص کا سیٹ اپ محفوظ کریں
+they_owe_us	وہ ہمارے مقروض
+unit_at_cap	یونٹ نرخ
+units_help	آئٹم لیبلز کے کوڈ (kg, piece, bag)۔ ہر یونٹ کو — براہ راست یا دیگر یونٹس کے ذریعے — ایک معیار (kg · cm · ml · pc) سے منسلک ہونا چاہیے، مثلاً 1 crate = 2 box اور 1 box = 20 cm۔ تبدیلیاں: 1 from = factor to۔ کرنسیاں کبھی یونٹ نہیں ہوتیں۔
+units_picker_help	خرید اور آئٹمز کے انتخاب میں اکائی دکھانے کے لیے آن/بند دبائیں۔ بند اکائیاں بھی تبدیل ہوتی ہیں۔
+unit_picker_on	آن
+unit_picker_off	آف
+we_owe_them	ہم ان کے مقروض
+who_unlocking	کون ان لاک کر رہا ہے؟
+locked_word	لاک
+set_owner_pin	مالک PIN لگائیں
+enter_owner_passcode	مالک پاس کوڈ ڈالیں
+enter_staff_passcode	عملے کا پاس کوڈ ڈالیں
+pin_hint_choose	4–12 ہندسے چنیں (کی بورڈ یا پیڈ) · محفوظ کرنے کے لیے Enter/OK
+pin_hint_new	نیا 4–12 ہندسوں کا مالک PIN (کی بورڈ یا پیڈ) · Enter/OK
+pin_hint_shop_code	دکان ڈیوائس · پیئرنگ کوڈ {}
+pin_hint_books	یہ ڈیوائس بکس رکھتی ہے
+pin_hint_paired	اضافی ٹل جڑا ہوا — بیچنے کے لیے ان لاک کریں
+pin_hint_pair_first	اضافی ٹل — پہلے دکان ڈیوائس سے جوڑیں
+unlock_to_continue	جاری رکھنے کے لیے ان لاک کریں
+no_staff_yet	ابھی کوئی عملہ نہیں — مالک کے طور پر ان لاک کریں، پھر Team
+icon_new_selected	آئیکن: نئی فائل منتخب — برانڈ محفوظ کریں دبائیں
+icon_custom	آئیکن: آپ کی دکان کا نشان
+icon_default	آئیکن: Kumkaj نشان (پہلے سے طے شدہ) — اپنا منتخب کریں
+logo_yours	لوگو: آپ کی دکان کا لوگو — اسکرینوں اور رسیدوں پر دکھایا جائے گا
+logo_default	لوگو: Kumkaj نشان (پہلے سے طے شدہ) — اپنا ہو تو منتخب کریں
+setup_complete	سیٹ اپ مکمل
+onboard_fresh_tmpl	نیا · {} — کیٹلاگ خالی سے شروع؛ اشیاء میں شامل کریں، پھر Done دبائیں۔
+onboard_book_tmpl	کتاب · {} — اشیاء اور ابتدائی ادھار شامل کریں، پھر Done دبائیں۔
+tmpl_blurb	فارمیسی کاؤنٹر: دوائیں، بیچ/میعاد، کھاتہ، بہی۔
+reports_facet_title	رپورٹس
+reports_facet_help	دن کی کتابیں، فریق ایجنگ، بینک پوسٹس اور مدت کا نفع نقصان۔
+against_bill_ph	اوپر والے بل # کے خلاف (اختیاری)
+aliases_ph	متبادل نام، مختصر نام — کوما سے الگ
+amount_blank_full_ph	رقم (خالی = پورا بقایا)
+amount_owed_ph	واجب الادا رقم
+amount_ph	رقم
+amount_received_ph	موصولہ رقم
+amount_we_pay_ph	ہم جو رقم دیتے ہیں
+business_name_ph	کاروبار کا نام
+code_bag_ph	کوڈ (bag)
+conv_factor_ph	عامل (25 = 1 bag → 25 kg)
+country_code_ph	ملکی کوڈ مثلاً IN, GB, US, AE, BR
+credit_khata_amount_ph	ادھار / کھاتہ رقم
+credit_limit_ph	ادھار حد (0 = کوئی نہیں)
+from_code_ph	سے کوڈ (bag)
+login_id_opt_ph	لاگ ان آئی ڈی (اختیاری)
+manager_pin_ph	مینیجر PIN (صرف اس صورت میں جب آپ منسوخ نہ کر سکیں)
+new_branch_name_ph	نئی شاخ کا نام
+new_password_ph	نیا پاس ورڈ (اختیاری)
+new_pin_ph	نیا PIN (4–12 ہندسے)
+note_bank_ph	نوٹ (جمع، نکاسی، …)
+note_buy_expense_ph	نوٹ (ایندھن، کرایہ، …)
+options_tabiyat_ph	اختیارات (سائز*: چھوٹا=199، بڑا=399…)
+phone_ph	فون
+place_name_ph	اس جگہ کا نام
+qty_example_ph	مقدار (مثلاً kg کے لیے 1.5)
+quantity_ph	مقدار
+reason_required_ph	وجہ (لازمی)
+service_pct_ph	سروس % اختیاری 0/10/12
+short_code_ph	مختصر کوڈ (MG02)
+starting_password_ph	ابتدائی پاس ورڈ (اختیاری)
+starting_pin_ph	ابتدائی PIN (4–12 ہندسے)
+tax_rate_ph	ٹیکس شرح یا % (مثلاً 5، 18)
+to_code_ph	تک کوڈ (kg)
+uncleared_no_ph	اوپر والا غیر کلیئر #
+unit_cost_ph	فی یونٹ لاگت
+unit_name_bag_ph	نام (Bag)
+unit_plate_ph	اکائی (خالی = ہر ایک)
+pay_credit	ادھار
+book_kind_today	آج کی کتاب
+book_kind_month	اس مہینے کی کتاب
+book_kind_aging	بقایا / ڈیبٹ-کریڈٹ
+book_kind_balance	بیلنس شیٹ
+order_help	شامل کرنے کے لیے آئٹم پر ٹیپ کریں۔
+categories_help	اوپر والی آئٹم کو اس زمرے میں رکھنے کے لیے «استعمال» پر ٹیپ کریں۔ تصویر زمرے کو تصویر دیتی ہے؛ بغیر اس کے حروفِ اختصار دکھتے ہیں۔
+dish_search_ph	نام، سالٹ یا بارکوڈ تلاش کریں…
+sizes_as_items_ph	سائز الگ آئٹم کے طور پر (اختیاری) — Half=120, Full=200
+dish_group_ph	طاقت / پیک گروپ (اختیاری) — مثلاً 500mg پتہ
+discount	رعایت
+remove_discount	رعایت ہٹائیں
+apply_discount	رعایت لگائیں
+save_opening_cash	ابتدائی نقد محفوظ کریں
+close_shift_print	شفٹ بند کریں اور پرچی چھاپیں
+discount_ph	10% یا 50
+discount_reason_ph	وجہ (باقاعدہ گاہک، تاخیر…)
+opening_float_ph	آج صبح دراز میں رکھی نقدی
+shift_counted_ph	حوالگی پر گنی گئی نقدی
+opening_float	ابتدائی نقد
+shift_handover	شفٹ حوالگی
+shift_since	یہ شفٹ شروع
+expected_in_drawer	دراز میں متوقع
+right_discount	رعایت دینا
+new_category_row	نیا زمرہ — آئٹم محفوظ کرنے پر بنے گا
+your_category	آپ کا زمرہ
+suggested_category	تجویز — ہمارے آئٹمز سے
+category_search_ph	زمرہ — اپنا تلاش کریں یا نیا لکھیں
+cancel_item_short	منسوخ
+return_to_customer	گاہک کو واپس کریں
+short_by	کم ہے
+tip_not_sale	ٹپ (عملے کی، فروخت نہیں)
+right_settle	ادائیگی لینا
+right_allowed	اجازت ہے
+right_with_approval	منظوری کے ساتھ
+right_denied	اجازت نہیں
+editing_staff	ان کے اختیارات
+finding_server	اس وائی فائی پر دکان کا سرور تلاش ہو رہا ہے…
+no_server_found	کوئی سرور نہیں ملا۔ دیکھیں کہ دکان کا آلہ اسی وائی فائی پر اضافی ٹِل کی اجازت کے ساتھ ہے، یا اس کا IP لکھیں۔
+servers_found_pick	جس دکان سے جڑنا ہے اسے ٹیپ کریں۔
+server_host_selected	{host} استعمال — پیئرنگ کوڈ درج کریں، پھر ابھی پیئر کریں۔
+approval_pin_ph	مینیجر PIN (صرف پوچھنے پر)
+menu_search_ph	آئٹم یا شارٹ کوڈ تلاش کریں
+customer_paid_ph	گاہک نے دیے
+tip_ph	ٹپ
+find_server	دکان کا سرور تلاش کریں
+bill_format	بل کی ترتیب
+bill_header_ph	پتہ | فون
+fssai_ph	ڈرگ لائسنس نمبر (اختیاری — آپ کے الفاظ)
+bill_footer_ph	فوٹر (مثلاً شکریہ، پھر تشریف لائیں)
+kot_field_on	دکھائیں
+kot_field_off	چھپائیں
+kot_field_show	دکھائیں
+kot_field_hide	چھپائیں
+bill_line_shop	دکان
+bill_line_address	پتہ
+bill_line_fssai	FSSAI
+bill_line_title	عنوان
+bill_line_customer	گاہک
+bill_line_bill_no	بل نمبر
+bill_line_time	وقت
+bill_line_cashier	کیشیئر
+bill_line_items	آئٹمز
+bill_line_total	کل
+bill_line_footer	فوٹر
+bill_line_upi	UPI
+kot_weight_light	ہلکا
+bill_kot_panel_help	بل کی ترتیب اور چوڑائی۔ کیشیئر وہ ہے جس نے بل جاری کیا یا نمٹایا — فروخت کی پوری کہانی بہی میں رہتی ہے۔
+std_size_ph	جیسے 18, 20, 26…
+kot_weight_regular	عام
+kot_weight_bold	موٹا
+kot_align_start	شروع کریں
+kot_align_center	درمیان
+kot_align_end	آخر
+content_width_bill	بل کی چوڑائی (mm)
+content_width_ph	یا مواد کی چوڑائی لکھیں، 40–210 ملی میٹر
+content_width_bill_help	گاہک کا بل کتنا چوڑا چھپے۔ پہلے سے 210 mm (صفحہ)۔ 58 mm تنگ پرچی، 80 mm چوڑی پرچی، 112 mm 4-انچ، 210 mm A4-چوڑا۔ 40 سے 210 تک کوئی بھی قدر لکھیں۔ ٹکٹ کی اپنی چوڑائی پرچی ٹیب پر ہے۔
+vp_paper_width	مواد کی چوڑائی (ملی میٹر)
+vp_paper_width_ph	یا مواد کی چوڑائی لکھیں، 40–210 ملی میٹر
+vp_paper_width_help	چوڑائی بل اور پرچی فارمیٹ میں طے ہوتی ہے — بل (پہلے سے 210 mm) اور ٹکٹ (پہلے سے 80 mm) کے لیے الگ الگ۔
+std_size	حرف کا سائز
+kot_copies	کاپیاں
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	ٹیسٹ بل
+test_bill_sent	بل کا نمونہ بھیجا
+test_print_no_printer	اس کام کے لیے پرنٹر نہیں — اسی اسکرین پر ایک چنیں
+std_print	بل پرنٹ سائز
+std_print_help	OS / دستاویز پرنٹرز پر معیاری عمودی اور افقی بل کے لیے حروف کا سائز (پوائنٹ لکھیں — چھوٹا/عام/بڑا نہیں)۔ دونوں رخ پر ایک ہی سائز۔
+save_std_print	بل پرنٹ سائز محفوظ کریں
+std_print_saved	بل پرنٹ سائز محفوظ
+print_brand_kit	پرنٹ برانڈ کٹ
+print_brand_kit_help	بلوں پر اور LAN گاہک ڈسپلے پر اختیاری مہر اور ادائیگی QR تصاویر۔ ادائیگی QR تصویر نہ ہو تب بھی اوپر کے VPA سے ڈائنامک UPI QR چلتا ہے۔
+choose_stamp	اسٹیمپ چنیں
+clear_stamp	اسٹیمپ ہٹائیں
+stamp_set	مہر: فائل میں — گاہک ڈسپلے پر دکھتی ہے اور چھپے بلوں پر نام آتا ہے
+stamp_none	اسٹیمپ: نہیں
+choose_payment_qr	ادائیگی QR چنیں
+clear_payment_qr	ادائیگی QR ہٹائیں
+payment_qr_set	ادائیگی QR: فائل میں — گاہک ڈسپلے پر دکھتا ہے (وہاں رقم والے UPI QR کی جگہ)
+payment_qr_none	ادائیگی QR: نہیں — ادائیگی پر UPI ID سے رقم QR
+team_pick_ph	ترمیم کے لیے عملے کا نام
+select_staff	یہ عملہ منتخب کریں
+rights_help	اس شخص کے پیسے کے کام — بدلنے کے لیے دبائیں: اجازت → باس کا PIN چاہیے → اجازت نہیں۔ بل دوبارہ چھاپیں صرف بلوں کے لیے ہے؛ حصے نیچے کی فہرست میں ہیں۔
+own_item_name	اسے اپنے آئٹم کے نام کے طور پر استعمال کریں
+on_your_menu	دوا کی فہرست میں
+edit	ترمیم
+schemes	اسکیم / آفر
+schemes_help	ایک خریدیں ایک پائیں، فیصد رعایت، اور بنڈل۔ مثال: 2 پیراسیٹامول پر 1 وٹامن۔
+scheme_bogo_ph	2 پیراسیٹامول پر 1 وٹامن
+add_scheme	BOGO شامل کریں
+schedule_ph	اوقات (مثلاً پیر-جمعہ 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI وصول کنندہ (اختیاری)
+show_upi_qr	UPI QR دکھائیں
+close_upi_qr	بند
+upi_qr_help	گاہک اسکین کر کے ادائیگی کرتا ہے۔ ادائیگی کے بعد ادائیگی لیں دبائیں۔ دوسری اسکرین: LAN پر سرور URL /display کھولیں۔
+role_help_customer	کردار: گاہک — AR (وہ ہمارے مقروض)۔ وہی فرم سپلائر بھی ہو سکتی ہے۔
+role_help_both	کردار: بھیجنے والا + کیریئر — ایک فریق، AR اور AP کھاتے، رپورٹس میں نیٹ۔
+role_help_supplier	کردار: سپلائر — خریداری کے لیے AP۔
+price_ph	قیمت
+price_ph_gst_inside	قیمت ({tax} شامل)
+taxable_value	قابلِ ٹیکس قیمت
+gst_inside_price_note	({tax} شامل)
+template_heading	ابتدائی آئٹمز
+template_info	{c} زمرے اور تصاویر کے ساتھ {d} آئٹمز، شامل کرنے کو تیار۔ قیمتیں ₹0 سے شروع — بعد میں اپنی دیں۔
+template_import	مکمل ٹیمپلیٹ شامل کریں
+template_confirm	{d} آئٹمز ان کے زمروں کے ساتھ شامل کریں؟ جو آئٹمز پہلے سے ہیں وہ ویسے ہی رہیں گے۔
+template_yes	ہاں، شامل کریں
+template_importing	ادویات درآمد ہو رہی ہیں…
+template_import_progress	درآمد… {d}/{t}
+template_done	ہمارے ٹیمپلیٹ کا ہر آئٹم آپ کے آئٹمز میں ہے۔
+template_imported	{d} آئٹمز اور {c} زمرے شامل کیے — اسی اسکرین پر ان کی قیمتیں دیں
+client_template_heading	فہرست درآمد کریں
+client_template_info	{title}: {c} زمرے، قیمت، تصاویر اور متبادل ناموں کے ساتھ {d} آئٹمز۔ صرف جو نہیں ہیں — آپ کے موجود نام ویسے ہی رہیں گے۔
+client_template_import	یہ ادویات شامل کریں
+client_template_confirm	{title} سے {d} آئٹمز شامل کریں؟ جو آئٹمز پہلے سے ہیں وہ ویسے ہی رہیں گے۔
+client_template_importing	{title} درآمد…
+client_template_done	{title} کا ہر آئٹم آپ کے آئٹمز میں ہے۔
+client_template_imported	{title} سے {d} آئٹمز اور {c} زمرے شامل کیے
+app_template_heading	دکان کے ٹیمپلیٹ
+app_template_blurb	ابتدائی کیٹلاگ اور دکان سیٹنگز منتخب کریں۔ «ابھی چھوڑیں» دبانے پر شیلف خالی رہے گا۔
+app_template_skip	ابھی چھوڑیں
+app_template_status	سرور تیار ہے — ٹیمپلیٹ درآمد کریں، یا چھوڑ دیں
+app_template_importing	{title} لگا رہے ہیں…
+app_template_import_selected	منتخب درآمد کریں
+app_template_wipe_warn	اس سے کھاتوں کا کاروباری ڈیٹا (فروخت، لیجر) صاف ہو جائے گا اور ٹیمپلیٹ کی دکان سیٹنگز لاگو ہوں گی۔ جاری رکھیں؟
+app_template_wipe_continue	جاری رکھیں
+app_template_wipe_cancel	منسوخ
+app_template_from_device	اس ڈیوائس سے درآمد کریں
+app_template_from_device_help	وہ فولڈر منتخب کریں جس میں template.json ہو (shop_defaults.json ہو تو وہ بھی)۔
+settings_app_tmpl_note	مکمل دکان پیک: کیٹلاگ اور دکان سیٹنگز۔ کسی پیک کو دوبارہ درآمد کرنے سے فروخت اور لیجر صاف ہو جاتے ہیں، پھر پیک کی دکان سیٹنگز لاگو ہوتی ہیں۔
+app_tmpl_named	{name} دکان ٹیمپلیٹ
+cancel	منسوخ
+removing	ہٹایا جا رہا ہے…
+removed	ہٹا دیا گیا
+updating_order	اپ ڈیٹ ہو رہا ہے…
+order_updated	آرڈر اپ ڈیٹ ہو گیا
+opening_client	کلائنٹ کھل رہا ہے…
+preparing_desk	ڈیسک تیار ہو رہا ہے…
+opening_server	سرور کھل رہا ہے…
+creating_server	سرور بن رہا ہے…
+setup_restoring	بیک اپ بحال ہو رہا ہے…
+setup_restored	بحال ہو گیا — اس بیک اپ کے مالک PIN سے ان لاک کریں۔
+add_dishes	دوائیں شامل کریں
+order_so_far	اس آرڈر میں: {n} · {total}
+no_dish_match	“{q}” سے کوئی آئٹم میل نہیں کھاتا
+pick_done	ہو گیا
+dishes_n	{n} آئٹمز
+reorder_ph	اتنے پر مزید خریدیں
+set_reorder	دوبارہ آرڈر کی حد رکھیں
+low_stock_alert	کم ہو رہا ہے — جلد خریدیں: {items}
+unpriced_note	آپ کے {n} آئٹمز کی ابھی کوئی قیمت نہیں — قیمت دینے تک وہ 0 پر بل ہوتے ہیں۔
+show_unpriced	صرف بغیر قیمت والے آئٹمز دکھائیں
+show_all_dishes	تمام آئٹمز دکھائیں
+role_title_rest_ph	عہدہ (مثلاً کیپٹن، ہیڈ کک)
+preset_help_rest	کیشیئر: فروخت۔ مینیجر: فروخت + آئٹمز + منسوخی/ترمیم۔
+kind_resale	خریدی دوا
+kind_dish	گنتی نہیں
+buy_unit_ph	اکائی (کلو، لیٹر، عدد)
+add_another_way	+ ایک اور طریقہ
+parts_status	درج {a} / {b} · {c} باقی
+save_expense	خرچ محفوظ کریں
+rest_ph	باقی
+low_badge	کم
+stock_empty	ابھی اسٹاک میں کچھ نہیں — خرید میں درج کیا ہوا یہاں نظر آئے گا۔
+recent_changes	حالیہ تبدیلیاں
+lane_declared_label	ٹیکس انوائس
+lane_owner_label	کیش میمو
+money_lane_bill	بل: {lane}
+sel_copy	کاپی کریں
+sel_select_all	سب منتخب کریں
+sel_copied	کاپی ہو گیا
+nav_loading	لوڈ ہو رہا ہے…
+bill_line_logo	لوگو
+bill_logo_picture	تصویر
+bill_logo_help	چوڑائی اور اونچائی px میں۔ خالی رہے تو تصویر کے مطابق: ایک خالی ہو تو شکل برقرار رہتی ہے، دونوں خالی ہوں تو اس کا اپنا ناپ؛ دونوں بھریں تو اندر سما جاتی ہے، کبھی کھنچتی نہیں۔ تصویر نہ ہو تو: دکھایا گیا لوگو اپنی اونچائی خالی جگہ کے طور پر رکھتا ہے؛ چھپائیں اسے ہٹا دیتا ہے۔
+bill_logo_choose	تصویر چنیں
+bill_logo_remove	تصویر ہٹائیں
+bill_logo_none	کوئی تصویر نہیں
+bill_logo_unreadable	یہ ایسی تصویر نہیں جو ایپ پڑھ سکے
+bill_logo_width	چوڑائی (px)
+bill_logo_height	اونچائی (px)
+bill_logo_tones	سرمئی رنگ
+bill_logo_tones_help	ٹھوس: ہر نقطہ کالا یا سفید، صاف لوگو کے لیے۔ سایہ دار: سرمئی باریک نقطوں کا نمونہ بن جاتا ہے، تصاویر اور ہلکے سائے کے لیے۔
+bill_logo_solid	ٹھوس
+bill_logo_shaded	سایہ دار
+print_head_dots	پرنٹ ہیڈ کی چوڑائی (ڈاٹ)
+print_head_dots_help	تھرمل ہیڈ کے آر پار ڈاٹس کی تعداد — زیادہ تر 58 mm پرنٹرز میں 384، زیادہ تر 80 mm میں 576، کچھ 104 mm میں 832 (اس کا مینول دیکھیں)۔ صرف ESC/POS کے لیے۔ اس سے چوڑی پرچی ہیڈ کے کنارے پر کٹ جاتی ہے، اگلی لائن میں نہیں لپیٹی جاتی۔ خالی: جیسی بنی ویسی بھیجی جاتی ہے۔
+settings_sec_sms	مقامی SMS
+sms_local_help	فون پر: SMS Gateway کھولیں، نئی ایپ کو اجازت دیں، 6 ہندسوں کا کوڈ لکھیں۔ وہی Wi-Fi۔ فون جڑا نہ ہو تو SMS قطار میں رہتا ہے اور کاؤنٹر چلتا رہتا ہے۔
+sms_local_code_ph	6 ہندسوں کا اجازت کوڈ
+sms_local_pair	فون جوڑیں
+sms_local_forget	فون بھول جائیں
+sms_local_unpaired	کوئی فون نہیں جڑا — SMS قطار میں ہے
+sms_local_paired	جڑ گیا: {url}
+sms_local_server_only	دکان کے آلے پر SMS فون جوڑیں
+sms_local_pairing	Wi-Fi پر فون ڈھونڈا جا رہا ہے...
+sms_local_paired_ok	فون جڑ گیا۔ قطار کا SMS جائے گا۔
+sms_local_forgotten	SMS فون بھلا دیا گیا۔ پیغام قطار میں رہیں گے۔
+sms_local_bad_code	SMS Gateway کا 6 ہندسوں کا کوڈ لکھیں
+sms_local_busy	فون پہلے سے ڈھونڈا جا رہا ہے
+sms_local_not_allowed	SMS جوڑی بدلنے کی اجازت نہیں

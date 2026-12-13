@@ -1,0 +1,951 @@
+# Bodo — बर' (brx). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	बारक'ड / EAN
+composition_ph	संख्रि / सुजुनाय (नागिरनोहाथाव)
+schedule_h_off	फारिलाइ H — अफ (बिगोमानि फिरफिला)
+schedule_h_on	फारिलाइ H — आव (बिगोमानि फिरफिला)
+rx_expected_off	Rx मिजिंथिनाय
+rx_expected_on	Rx मिजिंथिनाय — अन (बिगोमानि फिरफिला)
+rx_note_ph	प्रिस्क्रिप्शन नट (सायखʼनाय — नोंथांनि सोदोब)
+batch_ph	Batch No.
+expiry_ph	जोबनाय अक्ट' (YYYY-MM-DD)
+expiry_alerts	एक्सपायरी एलार्ट (फैगौ 7 सान)
+expiry_none	फैगौ 7 साननि गेजेराव जेबो बैचफोरा जोबनाय नङा।
+rx_nudge	बिगोमाया Rx / Schedule H फ्लेग खालामदों — नांगौ जायोब्ला गांसे लिरथाय दाजाबदेर।
+unlock	खुलि हो
+sell	फान
+buy	बायनाय
+books	साननि बही
+books_help	दिनैनि थाथाय। फान = रां इन। बायनाय = बायनाय आरो खरसा। पार्टी = उधारिनि ग्राहक आरो सप्लायर।
+buy_help	खर्च भाउचार आरो सप्लायरनि बिल (रां बारहोयो)। खातायाव थानाय आ पार्टीनि बहीआव थायो।
+sell_money_in	मुलि फान
+buy_money_out	खर्च / सप्लायरनि बिल
+record_purchase	बायनाय लिर
+add_expense	खर्च भाउचार
+bank_book	बैंकनि बही
+credit_help	पार्टीनि id आ मोनसेल' (मुं फिन जायो)। ग्राहका खाता सालायो (बेयो जोंखा); सप्लायरा जोंनो स्टक फाननो (जों बेयोखौ जोंखा); मोननैबो गनांथि। बही आलादा थायो; रिपर्टआ नेट दिन्थिफुं।
+party_kind_ph	माव: ग्राहक, सप्लायर, मोननैबो…
+reports_help	साननि बही, जोंखा आरो लानाय, बैंकनि बही, खर्च भाउचार, मुनाफा आरो खहा।
+reports_today	साननि बही (दिनै)
+reports_month	मुनाफा आरो खहा (दान)
+reports_aging	बाकी / Dr-Cr
+reports_balance_sheet	ब्यालेन्स सिट
+reports	बैंकनि बही आरो मुनाफा
+undo	सिगांगनिखौ लाबफिन
+stock_minus	− स्टक
+stock_plus	+ स्टक
+settle_cash	नगद हो
+settle_card	कार्ड जों हो
+items	मुलि
+nav_items	मुलि
+items_help	बेखौ एडिट खालामनो थाखाय मोनसे आइटेमखौ थु। मोनसे गोदान आइटेमआ फर्मखौ स्रां खालामो। मुं एबा short code जों नागिर, बेसेन थि खालाम (0 आ मोजां), बेनि उनाव दाजाबदेर। फाननाया सिगांनिफ्रायनो रेबगान्थि खालामखानाय मुंखौनो लाखि जायजों बिसोरनो रां लानाय जादोंमोन।
+add_item	आइटम दाजाब
+new_item	गोदान आइटम
+adding_item	गोदान आइटम दाजाब गासिनो
+editing_item	एडिट खालाम गासिनो
+save	थिना दोन
+remove	बोखार
+removed_items	बोखारजानाय आइटम
+removed_help	Restore आ बेसादखौ आइटेमफोराव थिग बिदिनो दोनफिनो- बेसेन, फट' आरो केटेगरी।
+restore_item	लाबोफिन
+empty_catalog	दासिम जेबो मुलि गैया।
+total	गासै
+cash	नगद
+upi	युपिआइ
+card	कार्ड
+credit	पार्टी
+clear	खोमा
+today_prefix	दिनै
+owed	बाकी
+back	उनफिन
+sold_out	मोननो हानाय नङा
+restock	फिन दोन
+not_tracked	साननाय नङा
+in_stock	स्टकाव
+marked_sold_out	मोननो हानाय नङा होनना दिहुनबाय
+qty	लिरथि/बिबां
+actual	थार
+applied	बाहायबाय
+note_ph	नोट (नाङाब्लाबो)
+rounded	राउन्ड
+split	बाहाय रान
+bill_item_layout	आइटमनि साजायनाय
+bill_item_layout_columns	खाम्फा
+bill_item_layout_stacked	थाखो थाखो
+bill_item_header	खाम्फानि मुं
+bill_item_name	मुलिनि मुं
+bill_item_qty	बिबां
+bill_item_price	बेसेन
+bill_item_amount	रां
+bill_item_note	Rx / सेल नट
+bill_item_col_sep	खाम्फानि हांखो
+slip_col_width	गुवार (mm)
+paper_heading	भार्चुवेल कागज
+paper_size	{w} × {h} mm
+paper_roll	{w} mm रल
+paper_not_set	कागजखौ दानो मिथियाखैसो
+na	लागू नङा
+virtual_width_mm	भार्चुवेल गुवार (mm)
+virtual_length_mm	भार्चुवेल गुलाव (mm)
+reported_width_mm	फोरमायनाय गुवार (mm)
+reported_length_mm	फोरमायनाय गुलाव (mm)
+reported_paper	फोरमायनाय: {paper}
+virtual_paper	भार्चुवेल: {paper}
+printer_paper_help	फोरमायनाया बे प्रिन्टारनि ड्राइभारआ सेट जानाय कागज; एपआ बेखौ फरायो ल', आरो “लागू नङा” नि ओंथिया सोंनो थाखाय ड्राइभार गैया। भार्चुवेला प्रिन्टारआव थारैनो दं होननानै नोंथाङा बुंनाय कागज, mm आव; लांदां गुलावा रोल। प्रिन्टारा गावनि कागजआव छापा खालामो; भार्चुवेल कागजआ एपनो खिन्थायो बेनि बेसेबां थार कागज, सिगां नुथाय, बिलाइनि गुलाव आरो रसिदनि जायगानि थाखाय। प्रिन्टार नागिर आ लांदां भार्चुवेल कागजखौ आबुं खालामो आरो नोंथाङा सेट खालामनायखौ माब्लाबाबो सोलाया।
+preview_help	बे रसिदखौ गाहायाव सायखनाय प्रिन्टारआव छापा जानाय बादि, बेनि भार्चुवेल कागजआव थार महराव। गुफुर जायगायाव छापा जायो, गोमो कागजआव प्रिन्टारा सौथो हाया, आरो गोबां नङै कालिया दानजायो। गुबै खोनानि नथि खोनाया कागज: रसिदा थानो नांगौ जायगायाव नारसिन। गुलाव रसिदा बांसिन बिलाइआव थाङो। प्रिन्टार सायखनाया सिगां नुथायखौल' सोलायो।
+slip_col_start	जागायनायनि जायगा (px)
+slip_col_end	जोबनायनि जायगा (px)
+slip_columns	खाम्फाफोर
+slip_col_header	मुं
+slip_columns_help	खाम्फा फोरनि गुवारआव बेनि जागायनाय आरो जोबनायनि जायगा दं। लिरा बेनि खाम्फानि सिङाव खोसायो; बिबुंथि गुवारनिफ्राय बायजोआव थानाय बाहागोआ कागजआव आरो सिगाङाव नुनायाव खावनाय जायो।
+bill_total_qty_label	गासै बिबांनि लेबेल
+bill_total_subtotal_label	खाव गासैनि लेबेल
+bill_total_grand_label	गासै रांनि लेबेल
+bill_total_paid_label	होबाय रांनि लेबेल
+bill_meta_pair	सारिखौ रान लोगो
+bill_pair_alone	मोनसेल'
+bill_item_piece_on	अन
+bill_item_piece_off	अफ
+bill_total_qty	गासै बिबां
+bill_total_subtotal	खाव गासै
+bill_total_grand	गासै रां
+bill_total_number_under	अनजिमा बेनि सिङाव
+bill_total_caption_under	लेबेल बेनि सिङाव
+bill_total_own_line	गावनि सारि
+bill_total_caption_with	अनजिमाजों लोगोसे
+bill_total_caption_none	लेबेल गैया
+bill_total_place_help	“गावनि सारि” आ बे गासैखौ हारसिङै छापायो। खाम्फानि सिङाव दोनब्ला बेनि अनजिमाया बे बेसादनि खाम्फायाव, बे सारिनि महर आरो रोजानि बादि छापा जायो; मोनसे खाम्फा आबुं जायाब्ला गासैफोरा मोनसे सारिखौ रानो, बेनि उनाव गोदान सारि जागायो। लेबेला अनजिमाजों लोगोसे, गुबुन खाम्फानि सिङाव थाङो, एबा गारनाय जायो। खाजोना, सेबा, राउन्डिं आरो रां होनायनि सारिफोरा “खाव गासै” खौ फालियो।
+kot_unassigned	थि खालामजायै
+settings_hub_help	मोनसे समाव मोनसे ओनसोल खेव — खम स्क्रल, गोबां साफ सायख।
+settings_sec_language	राव आरो रांनि रोखोम
+settings_sec_country	हादोर आरो कर
+settings_sec_tills	गुबुन मेसिन
+settings_sec_brand	नोंनि ब्रान्ड
+settings_sec_units	साना आरो सोलायनाय
+settings_sec_pickers	करनि हार
+settings_sec_printers	प्रिन्टार
+settings_sec_bill	बिल आरो स्लिप फरमेट
+settings_sec_selling	सकिम आरो बायनाय
+settings_sec_alerts	सांग्रांथि
+alerts_help	थाखोनि खिन्था नोंनि स्क्रिनआव बेसेबा सम थागोन (बे लगइन)।
+snack_secs_ph	सेकेन्ड (3–60, गेजेर 10)
+snack_secs_save	सांग्रांथिनि सम थिना दोन
+snack_secs_saved	सांग्रांथिनि सम थिना दोनबाय — {n} सेकेन्ड
+settings_sec_backup	ब्याकआप आरो लाबोफिन
+settings_sec_diag	डायग्नोस्टिक
+diag_privacy_help	लग आ बे मेसिनआव थायो। गुप्त (PIN, पासवार्ड) जेब्लाबो दोननाय नङा। मेसिननि बायजो प्याकेज राननो मोनफ्रोम खेब नोंनि गोबां गनायथि नांगौ — गुबुन मानसिनो फाननाय एबा होनाय नङा।
+diag_level	गुवारनि थाखो
+diag_level_error	गोरोन्थि
+diag_level_warn	सांग्रांथि
+diag_level_info	खिन्था
+diag_level_debug	डिबाग
+diag_support_start	30 मिनिटनि हेल्प सेसन जागाय
+diag_support_stop	हेल्प सेसन जोब
+diag_support_started	हेल्प सेसन अन — 30 मिनिट डिबाग गुवार
+diag_support_ended	हेल्प सेसन जोबबाय
+diag_export_local	जानि कपि बारहो
+diag_export_local_done	जानि डायग्नोस्टिक आ {path} आव गथ' — कपि थिना दोननो जायगा सायख
+diag_approve_send	बे मेसिननिफ्राय राननायखौ गनायथि हो
+diag_send_help	गनायथि आ मोनसे प्याकेज, अब्ला सम जोबथारो। समसम — प्रडक्टखौ फोथांनो एबा फोथारनो ल'। गुबुन मानसिनो राननाय नङा। Linux, Windows, macOS आरो Android आव खामानि खालामो।
+diag_send_approved	मोनसे प्याकेजनि थाखाय राननाय गनायथि जाबाय (जोबथारगोन)
+diag_export_send	राननाय प्याकेज बानाय (गनायथि नांगौ)
+diag_export_send_done	राननाय प्याकेज आ {path} आव गथ' — थिना दोननो जायगा सायख, अब्ला खोथिया Kumkaj हेल्पआवनो दैथाय हो
+diag_save_bundle	डायग्नोस्टिकनि कपि थिना दोन
+diag_bundle_saved	डायग्नोस्टिकनि कपि {path} आव थिना दोनबाय
+diag_bundle_failed	डायग्नोस्टिकनि कपि थिना दोननो हायाखै — फिन नाजा
+diag_clear	डायग्नोस्टिक लग खोमा
+diag_cleared	डायग्नोस्टिक लग खोमाबाय
+sidebar_settings	साइडबार
+sidebar_settings_help	साइड रेलनि लोगोसे आइकन। फारि सोलायनो बोगो। दिन्थिफुं एबा दोनखोमानो सुइस सोलाय। सेटिं आरो लक आ जेब्लाबो बारआव थागोन।
+sidebar_always_on_short	जेब्लाबो अन
+sidebar_menu_items	आइटम
+sidebar_enable_all	गासैखौ अन खालाम
+sidebar_disable_all	गासैखौ अफ खालाम
+sidebar_order_saved	साइडबारनि फारि थिना दोनबाय
+sidebar_visibility_saved	साइडबारनि नुजायनाय थिना दोनबाय
+sales	बायनाय
+day_close	सान बन्द'
+reports_expenses	बैंकनि बही आरो मुनाफा
+nav_reports	रिपर्ट
+nav_settings	सेटिं
+nav_lock	लक
+all_items	गासै आइटम
+frequent	गोबां बायजानाय
+added_items	दाजाबजानाय आइटम
+added_items_empty	बे बिलाव दासिम जेबो गैया — गासैबो मुवा एबा मोनसे थाखोनिफ्राय मोनसे आयदा दाजाबदेर।
+frequent_config_help	आबुं बिलफोरनिफ्राय बांसिन फानजानाय मुवाफोर। बेसेबां सान नायनांगोन आरो बेसेबां आइटेमखौ दिन्थिनो नांगोन बेखौ सेट खालाम।
+frequent_days_ph	सान (1)
+frequent_limit_ph	आइटम (24)
+frequent_apply	बाहाय
+frequent_saved	गले गले : जोबथा {d} सान(s), जौसिन {n} — {c} आइटेमफोर
+frequent_empty	बे समसिम जोबथारजानाय बायनाय गैया — बिल हो (सेटिंआ खिन्था होब्ला ₹0 गनांथि) अब्ला बेयाव नुजागोन।
+zero_sales	₹0 बायनाय
+zero_sales_help	₹0 रांनि बेसाद आरो ₹0 आव थि खालामनाय बिलफोरखौ गनायथि हो (बेसेन नाङै / बिगोमानि सायख'नाय)। डिफल्टनि गेजेरजों सक्षम खालामजानाय, बेनिखायनो फ्रि कभार्स दाबो Frequent and Day Books आव नुजायो।
+zero_sales_on	₹0 गनायथि हो
+zero_sales_off	बेसेन नांगौ
+zero_sales_saved_on	₹0 बायनाय गनायथि जाबाय
+zero_sales_saved_off	बायनायाव ₹0 नि गोजौ बेसेन थानांगोन
+added	दाजाबबाय
+owes_word	जोंखा
+selected_word	सायखबाय
+chip_clear_credit	खोमा — उधारि एबा एडभान्स ला
+chip_missing_customer	सायखजानाय ग्राहक नुजायै — फिन सायख
+chip_no_customer	दासिम ग्राहक गैया — मुं लिर, अब्ला उधारिखौ सुदुं
+credit_summary_fmt	{} ग्राहक · खेवजानाय उधारि {} · दोनजानाय एडभान्स {}
+recent_label	दाखालि:
+inventory	स्टकनि हिसाब
+branches	ब्रान्च
+credit_customers	पार्टी (खाता आरो सप्लायर)
+customer_name_ph	पार्टीनि मुं
+new_customer_ph	गोदान पार्टीनि मुं
+item_price_ph	बेसेन
+start_template	प्रडक्ट
+team	टिम
+team_pins	टिम आरो PIN
+my_pin_settings	आंनि PIN
+settings_hub_help_my_pin	बे मेसिनआव साइन-इन जानाय मानसिनि खुलि PIN खौ सोलाय।
+team_self_help	मोनसे साइन-इन: गोदान PIN, गोदान पासवार्ड, एबा मोननैबो। थाखिथिंखौ लानो खाली दोन। गुबुन स्क्रिन एबा अधिकार नांगौब्ला गिबिखौ सोङो।
+pick	सायख
+advance	अग्रिम
+owner	गिबि
+staff	मावुरि
+photo	सावमुथि
+ok	OK
+this_shop	सर्वर
+extra_till	क्लाइन्ट
+off	अफ
+server	सर्वर
+client	क्लाइन्ट
+language_currency	राव आरो रांनि रोखोम
+language	राव
+language_setup_hint	बे मेसिननि रावखौ फालो, एबा नों आंखौ सायख।
+lang_follow_platform	मेसिननि राव
+lang_pick_user	राव सायख
+lang_platform_now	दा मेसिननि राव
+selected_language	सायखबाय
+this_device	बे मेसिन
+device_use_q	बे मेसिनखौ माबोरै बाहायगोन?
+choose_server	सर्वर सायख
+choose_server_hint	गोजाम सर्वर खेव, एबा गुबुन बिजनेसनि थाखाय गोदान मोनसे बानाय।
+create_new_server	गोदान सर्वर बानाय
+open_server	खेव
+new_server_name_ph	गोदान सर्वरनि मुं (नाङाब्लाबो)
+server_remove_pin_ph	सर्वर बोखारनो गिबिनि PIN
+only_owner_remove_server	खोथिया गिबिआ सर्वर बोखारनो हायो
+owner_pin_remove_server	बे सर्वर बोखारनो गिबिनि PIN नांगौ
+device_setup_help	बे डिभाइस दुकान (सर्भार) एबा एक्स्ट्रा टिल (क्लायेन्ट) जानो हागौ। मोनसे खेवनायजों गुबुनखौ खोमोरला। जरायखानाय क्लायेन्टआ दुकान गोसोआव लाखिया — गासै रिस्टार्टआव जरायनाय कोड नाङा। दा सर्भार गैयाब्ला «ब्याकआप लाबोफिन» नोंथां बासिखानाय फाइल निफ्राय बिलाइ खेवो (नैनाय सेटिंस लाबोफिनबादि)।
+currency	रांनि रोखोम
+backup	ब्याकआप
+use	बाहाय
+dont_use	बाहायनो नाङा
+add_branch	ब्रान्च दाजाब
+add_conversion	सोलायनाय दाजाब
+add_dishes_items	स्किप खालाम मुवाफोर दाजाबदेर
+add_item_plain	आइटम दाजाब
+add_note	नोट दाजाब
+add_opening_balance	जागायनाय ब्यालेन्स दाजाब
+add_staff	मावुरि दाजाब
+add_unit	साना दाजाब
+add_use_name	बे मुंखौ दाजाब / बाहाय
+allow_extra_tills	बांसिन टिलखौ गनायथि हो
+amend	सुधाय
+apply_country_pack	हादोर प्याक बाहाय
+datetime_appearance	अक्ट' आरो समनि नुथाय
+datetime_appearance_help	बिजाबफोरा बोसोरनि गिबि RFC3339 फरमेटखौ सिङाव लाखियो। बेयो खालि बिलफोर, रिपर्टफोर आरो स्क्रिनाव अक्ट' आरो घरिफोरा माबोरै नुजायो बेखौ सोलायो।
+datetime_example	दा बिदिं: {ex}
+date_order	अक्ट'नि फारि
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	घडि
+time_format_24h	24 घन्टा
+time_format_12h	12 घन्टा
+attach_bill_photo	बिलनि सावमुथि नांजाब
+attach_pdf	PDF नांजाब
+attach_photo	सावमुथि नांजाब
+attachments_last_expense	नांजाबनाय (जोबथा खर्च)
+bank	बैंक
+bank_in	बैंक हाब
+bank_out	बैंक बारहो
+bank_reconciliation	बैंक मिलानाय
+bank_to_till	बैंक → टिल
+book_add_dish	बिजाब — आइटेम दाजाबदेर
+book_opening_credit	बही — जागायनाय उधारि
+branch_name_sell_ph	बायनायनि ब्रान्चनि मुं
+bring_my_book	आंनि बही लाबो
+business_tax_id_ph	बिजनेस कर id
+caption_bank	बैंक
+caption_bills	बिल
+caption_outstanding	बाकी
+caption_payments_today	दिनैनि होनाय
+caption_today	दिनै
+card_amount_ph	कार्डनि रां
+cash_amount_ph	नगद रां
+cash_memo	नगद मेमो
+choose_icon	आइकन सायख
+choose_logo	लोगो सायख
+clear_icon	आइकन खोमा
+clear_photo	सावमुथि खोमा
+copy_day_book_csv	साननि बही CSV कपि खालाम
+copy_day_close	सान बन्द' कपि खालाम
+copy_items_csv	आइटम CSV कपि खालाम
+copy_outstanding_csv	बाकी CSV कपि खालाम
+copy_parties_csv	पार्टी CSV कपि खालाम
+copy_party_ledger_csv	पार्टीनि बही CSV कपि खालाम
+copy_receipt	रसिद कपि खालाम
+share_whatsapp	WhatsApp आव रान
+lan_pages_heading	कास्टमार पेजफोरखौ दाजाबदेर
+lan_pages_help	बे गलानि Wi-Fi आव कास्टमार पेजफोरा डिस्प्ले बर्ड आरो फिनजाथाइनि थाखाय हाबा मावो। मबाइल डाटानि सुबुंफोरा उनाव Cloud नि गोनांथि जायो। कार्ड टार्मिनेल एबा पेमेन्ट लिंकआ सायख'जाथाव आरो बेयो माब्लाबाबो काउन्टारखौ होबथाया।
+diag_send_heading	बे मेसिननिफ्राय रान
+crm_heading	बायग्राफोर आरो खौरांफोर
+crm_help	जन्म अक्ट', लयेल्टि, गैलाय आरो गोजौ मेहेन — SMS एबा WhatsApp खिन्था लाइन खालाम। खिन्थायाव {name} आरो {points} बाहाय। गिबिआ दैथाय होनो सुदुं; गावआं गाव गोसारनाय नङा।
+crm_queue_sms	SMS लाइन खालाम
+crm_queue_wa	WhatsApp लाइन खालाम
+crm_seg_bday_week	जन्म अक्ट'नि हफ्था
+crm_seg_bday_month	जन्म अक्ट'नि दान
+crm_seg_phone	फोन गोनां
+crm_seg_loyalty	लयेल्टि
+crm_seg_inactive	गैलाय
+crm_seg_top	गोजौ खर्च खालामग्रा
+birthday_ph	जन्म अक्ट' (MM-DD एबा YYYY-MM-DD)
+crm_message_ph	जन्म अक्ट' मोजां {name}! नोंहा {points} पोइन्ट दं।
+till_apply_redeem	बिलआव बाहाय
+till_clear_redeem	रिडिम खोमा
+till_wallet_topup	वालेट भरा
+till_issue_voucher	भाउचार हो
+till_points_ph	रिडिम खालामनो पोइन्ट
+till_wallet_ph	खर्च खालामनो वालेट रां
+till_voucher_code_ph	भाउचार कोड
+till_voucher_amt_ph	भाउचार रां (खाली = गासै)
+till_wallet_topup_ph	भरा वालेट रां
+till_voucher_issue_amt_ph	होनाय भाउचार रां
+till_voucher_issue_code_ph	गोदान भाउचार कोड
+bulk_price_apply	गोबां बेसेन बाहाय
+copy_report	रिपर्ट कपि खालाम
+counted_cash_ph	दराजआव सानजानाय नगद
+country_tax	हादोर आरो कर
+create_backup	ब्याकआप बानाय
+credit_limit_heading	उधारिनि सिमा (सायखजानाय / मुं गोनां पार्टी)
+delete_party	सायखजानाय पार्टी बोखार
+done_open_books	जोबबाय — बही खेव
+drawer_count	दराज साननाय (नाङाब्लाबो)
+expense_heading	खर्च
+export_day	सान बारहो
+extra_note_bill_ph	बे बिल / बायनायनि बांद्राय नोट
+extra_tills_heading	बांसिन टिल
+other_devices_help_heading	गुबुन मेसिन साजाय
+other_devices_help	बे डिभाइस (Server) आव: गुबुन डिभाइसफोरा → उफ्रा काशा गनायथि होयो। पेयरिंग कड आरो Wi-Fi थंखौ नोजोर हो। नुयोब्ला गुबुन दिभाइसफोरखौ फोनांजाबनो गनायथि हो (Allow ) आव थु। कम्पिउटाराव Start with बे कम्पिउटाराव थु। गुबुन मोनसे दिभाइसाव : एप इनस्टल खालाम, Client Mode खौ सायख, गलानि server नागिर (एबा थं type खालाम), पेरिं कड हो, दानो Pair खालाम। जुदि Wi-Fi आ गोग्लैयो अब्ला अर्डारफोरा दिभाइसआव नेयो आरो जेब्ला Server आ फिन्नाय होयो अब्ला थाङो। उफ्रा प्रिन्टारफोरखौ Server (Settings → Printers) आव सेट खालामनाय जायो - उफ्रा काशाफोरा बेयाव बिल दैथायहरो।
+forget_shop	बे दोकानखौ बाव
+goods_received	मुवा मोन्बाय
+import_day	सान हाबहो
+import_items_csv_plain	आइटम CSV हाबहो…
+import_parties_csv	पार्टी CSV हाबहो…
+item_name	आइटमनि मुं
+login_id_ph	युजार मुं
+mark_cleared	खोमाबाय होनना दिहुन
+new_party_clear	गोदान पार्टी (फर्म खोमा)
+new_party_kind_supplier_ph	गोदान पार्टीनि रोखोम (सप्लायर)
+next_order	उननि अर्डर (डेस्क खोमा)
+note_gstin_ph	नोट / GSTIN / गोरोबथाइनि गोसोखां
+notes_attach_party	नोट आरो नांजाबनाय (सायखजानाय पार्टी)
+notes_attach_sale	नोट आरो नांजाबनाय (सायखजानाय बायनाय)
+on_account_ap	खातायाव (AP)
+org_optional_ph	दफान (नाङाब्लाबो)
+paid_by	सोर होबाय
+paid_now	दा होबाय
+pair_now	दा जोरा
+pairing_code_ph	जोराना कोड
+party_name_selected_ph	पार्टीनि मुं (एबा सायखजानाय बाहाय)
+password_ph	पासवार्ड
+pay_ap_card	AP कार्ड जों हो
+pay_ap_cash	AP नगद हो
+pay_ap_heading	जांखौ जोंखा बेखौ हो (AP)
+pay_ap_upi	AP UPI हो
+pay_selected_heading	सायखजानायखौ हो (जोंखा फोजोब / एडभान्स ला)
+print_open	प्रिन्ट / खेव
+reason_amend_ph	सुधाय / भोइड / फिन होनायनि जाहोन
+reason_note_ph	जाहोन / नोट (खहा, साननाय, …)
+record_day_close	सान बन्द' लिर
+business_day	«दिनै»आ माब्ला गोदानै जागायो?
+business_day_help	«सान बन्द'सिम» सायखोब्ला, नोंथाङा सान बन्द' लिरनायसिम «साननि बही»आ हरगेजेरनि उनावबो सोलिबाय थायो। «केलेन्डारनि हरगेजेर» सायखोब्ला, सानआ थावनिनि सम बादियै हर 00:00 बाजियाव जोबो।
+biz_day_until_close	सान बन्द'सिम
+biz_day_midnight	केलेन्डारनि हरगेजेर
+business_day_saved	फालांगिनि सान थिना दोनबाय
+report_day_lens	«दिनै»खौ बेबादियै नाय
+report_day_lens_help	नायनो थाखायल' — «सान बन्द'»आ माब्ला «दिनै»खौ गोदानै जागायो बेखौ बेयो सोलाया। «सान बन्द' बादियै»आ जोबथा सान बन्द'निफ्राय सानो; «हरगेजेर बादियै»आ थावनिनि सम बादियै हर 00:00 बाजियाव जोबो।
+report_lens_day_close	सान बन्द' बादियै
+report_lens_midnight	हरगेजेर बादियै
+refresh_from_shop	दोकाननिफ्राय फिन नुजा
+refund	फिन हो
+remove_selected	सायखजानाय बोखार
+request_bill	बिल नांगौ
+restaurant_name_ph	दखाननि मुं (वैकल्पिक)
+restore_backup	ब्याकआप लाबोफिन
+role_both	मोननैबो
+role_admin	एडमिन
+role_cashier	केसियार
+role_customer	ग्राहक
+role_manager	मेनेजार
+history_retention	बायनायनि हिस्ट'री
+history_retention_help	गोजाम फाननाय आरो गोजाम टिकेटफोरखौ गाव हारसिङैनो क्लियर खालाम। मुलि, मावफारिया आरो सेटिंफोरा थायो। Clear दायो गासैबो trading rows खौ खोमोरो आरो setup लाखियो।
+history_off	दोन
+history_day_close	सान बन्द'आव
+history_after_hours	घन्टा उन
+history_hours_ph	घन्टा (1–168, गेजेर 4)
+history_hours_save	घन्टा थिना दोन
+history_clear_now	दा हिस्ट'री खोमा
+history_hours_saved	हिस्ट'रीनि घन्टा थिना दोनबाय
+rollup	रोल-आप
+save_brand	ब्रान्ड थिना दोन
+save_business_id	बिजनेस id थिना दोन
+save_features	थिना दोन
+save_features_named	{name} थिना दोन
+save_features_ok	{name} नि साजाय थिना दोनबाय
+save_names	मुं थिना दोन
+second_way	नैथि राहा
+server_ip_ph	सर्वर IP (बिदिं 192.168.1.10)
+set_credit_limit	पार्टीआव सिमा बाहाय
+set_login_selected	सायखजानायआव लगइन बाहाय
+set_login_named	{name} आव लगइन बाहाय
+shop	दोकान
+show	दिन्थिफुं
+spreadsheet_csv	स्प्रेडसिट (CSV)
+start_fresh	गोदानै जागाय
+stop_extra_tills	बांसिन टिल था
+backup_auto	साने साने गावआं ब्याकआप · जोबथा {when} · जोबथा 14 सान {dir} आव दोनजायो।
+backup_auto_none	साने साने गावआं ब्याकआप — गिबि आ दाबाउनि समाव सालायगोन।
+backup_copy_to	कपि आ {dir} आवबो थाङो।
+backup_copy_btn	ब्याकआपखौ फल्डारआवबो कपि खालाम…
+autostart_off	बे कम्प्युटार जों जागाय
+autostart_on	बे कम्प्युटार जों जागायो ✓ — थानो सुदुं
+autostart_done_on	बे कम्प्युटार आ जागायोब्ला एपखौ खेवो — बिजुथि बन्द' उन दोकाननि सर्वर फिन फैयो।
+autostart_done_off	बे कम्प्युटार आ जागायोब्ला एपखौ आरिबाव खेवा।
+device_forgotten	दोकाना बे मेसिनखौ बावबाय — दोकाननि दा कोड जों फिन जोरा। बेयाव नेथ'नाय अर्डर दोनजायो।
+lan_offline	दोकाननि सर्वर सिम सौहैया
+forget_device	बाव
+last_seen	नुबाय
+copy_pair_code	जोराना कोड कपि खालाम
+new_pair_code	गोदान जोराना कोड
+pair_finishing	जोरानाय जोबथार गासिनो… दोकाननि बही बाहाय गासिनो
+pair_opening	टिल खेव गासिनो…
+lan_offline_waiting	दोकाननि सर्वर सिम सौहैया · {n} नेथ'
+lan_connecting	दोकानजों जोरा गासिनो…
+lan_live	लाइभ
+lan_sending	{n} दैथाय हो गासिनो
+lan_sign_in_to_send	{n} दैथाय होनो फिन साइन-इन खालाम
+lan_pair_again	बे मेसिनखौ फिन जोरा
+lan_update_app	एप आपडेट खालाम — बे मेसिन आरो दोकाननि सर्वरनि भार्सन आलादा
+allow_firewall	गुबुन मेसिन जोरानो गनायथि हो
+firewall_blocked	बे कम्प्युटारनि फायारवालआ गुबुन मेसिनखौ होबथायो — गुबुन मेसिन जोरानो गनायथि होखौ सुदुं।
+firewall_waiting	एडमिननि प्रम्प्ट नेथ'…
+lan_join_help	गुबुन मेसिनआव: क्लाइन्ट मोड → दोकाननि सर्वर नागिर (एबा {addr} लिर) → जोराना कोड {code}।
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	थं मोननो बे मेसिनखौ Wi‑Fi आव जोरा।
+lan_not_listening	मेसिन लाबनाय नङा (पोर्ट {port} व्यस्त)। एपखौ फिन जागाय।
+lan_tills_off	बांसिन टिल अफ। गुबुन मेसिन हाबफानो बेफोरखौ गनायथि हो।
+paired_with	जोरजाय · {url}
+not_paired	जोरजायै
+choose_device_use	सर्वर एबा क्लाइन्ट सायख।
+paired_note	जोरजाय। बायनायनो खुलि हो, एबा गोदानखौ मोननो फिन नुजा।
+last_update_at	जोबथा आपडेट: {time}।
+pair_intro	सर्वर नागिर, एबा बेनि थं आरो जोराना कोड लिर।
+queue_waiting	दोकान सिम सौहैनो नेथ' ({n}):
+queue_tries	{n} खेब नाजाबाय · जोबथा फिनहोनाय: {e}
+save_backup_copy	ब्याकआपनि कपि थिना दोन…
+backup_copy_saved	ब्याकआपनि कपि थिना दोनबाय — बे मेसिननि बायजो दोन (USB एबा गुबुन मेसिन)
+backup_copy_overdue	{n} सानसिम बे मेसिननिफ्राय ब्याकआपनि कपि बारहोआखै — सेटिं → ब्याकआप
+backup_copy_failed	ब्याकआपनि कपि बेयाव थिना दोननो हायाखै — गुबुन जायगा सायख
+clock_off	बे मेसिननि घडि आ दोकाननि सर्वरनिफ्राय {min} मिनिट बाव — बे मेसिनआव थार सम साजाय
+printers_heading	प्रिन्टार
+printers_help	प्रिन्टार नागिर, बेखौ सायखनो थाखाय मोनसेयाव थु, बेनि उनाव बै डिभाइसआवल' मोनसे test page print खालाम। बिल प्रिन्टर: बिल आरो स्लिप फरमेटनि →।
+printers_host_only	प्रिन्टारफोरा शप डिभाइस (Server) आव सेट खालामनाय जायो। बेयो अब्लासिम बिल आरो गोजाम टिकेटफोरखौ बेयाव दैथायहरो — सर्भरआव स्टे नागिर / दाजाबदेर। आनजाद बिलाइ आरो बिल प्रिन्ट साइजखौ सर्भराव सेट खालामनाय जादों।
+printers_find_heading	प्रिन्टार नागिर
+printers_find_tip	नागिरा बे मेसिनखौ स्क्यान खालामो आरो लिस्टखौ गोदान दोनो।
+printers_pool_empty	(दासिम गैया — नागिर सुदुं)
+printer_assign_dd	थार प्रिन्टार: {place}
+printer_assign_pick	थार प्रिन्टार सायख
+printer_profile_heading	साजाय
+vp_delivery_heading	दैथाय होनाय
+vp_delivery_help	बे भार्सुयेल प्रिन्टारआ माबोरै साख्रि दैथायहरो - OS दकुमेन्ट, raw bytes, एबा ESC/POS। स्लिप कन्टेन्टआ (type size, wrap, margins) बिल / स्लिप फरमेटजों थि जायो, बेयाव नङा।
+vp_delivery_spooler	OS दस्तावेज (सिस्टम स्पुलार)
+vp_delivery_escpos	ESC/POS थर्मल बिथोन
+virtual_printer_new	गोदान भर्चुअल प्रिन्टार
+virtual_printer_selected	“{name}” एडिट खालाम गासिनो — सोलायनो लिस्टआव गुबुनखौ सुदुं
+config_layout_portrait	खड़ा
+config_layout_landscape	गोथै
+config_send_os	सिस्टम स्पुलार
+config_send_escpos	ESC/POS
+virtual_printers_heading	भर्चुअल प्रिन्टार
+virtual_printers_empty	दासिम भर्चुअल प्रिन्टार गैया — गाहाय मान साजाय, अब्ला थिना दोन। मोनसे मोनब्ला, एडिट खालामनो लिस्टआव सुदुं।
+virtual_printer_name_ph	भर्चुअल प्रिन्टारनि मुं (नाङाब्लाबो)
+virtual_printer_create	भर्चुअल प्रिन्टार बानाय
+virtual_printer_save	भर्चुअल प्रिन्टार थिना दोन
+virtual_printer_delete	भर्चुअल प्रिन्टार बोखार
+virtual_printer_created	भर्चुअल प्रिन्टार “{name}” बानायबाय
+virtual_printer_deleted	भर्चुअल प्रिन्टार “{name}” बोखारबाय
+virtual_printer_updated	भर्चुअल प्रिन्टार आपडेट जाबाय
+virtual_printer_updated_named	भर्चुअल प्रिन्टार “{name}” आपडेट जाबाय
+virtual_draft_layout	उननि भर्चुअल प्रिन्टारनि थाखाय मान साजायबाय
+virtual_need_real	सिगां थार प्रिन्टार सायख
+virtual_need_select	बोखारनो भर्चुअल प्रिन्टार सायख
+real_printer_selected	सायखबाय: {name}
+route_editing	एडिट: {name}
+route_cleared	{name} खोमाबाय
+route_tap_selected	सायखबाय
+printer_target_ph	सिस्टम प्रिन्टारनि मुं एबा हस्ट:9100
+printer_target_default	बे कम्प्युटारनि जेब्लाबो बाहाय प्रिन्टार (थं खाली)
+route_bill	बिल
+station_print_pick_first	गिबियाव डिस्पेन्सेरि खोन्दो सायख'
+bill_printers_dd	बिलनि प्रिन्टार
+bill_printers_dd_n	बिलनि थाखाय {n} प्रिन्टार · सोलायनो सुदुं
+printer_mode_first	गिबि जाखां
+printer_mode_all	गासैआव प्रिन्ट
+station_vp_attached	प्रिन्टार नांजाबबाय
+station_vp_detached	स्टेसननिफ्राय प्रिन्टार बोखारबाय
+print_test_page	टेस्ट पेग प्रिन्ट खालाम
+no_printer_assigned	प्रिन्टार गैया
+test_page_pick_first	सिगां टेस्ट पेगनि प्रिन्टार सायख — अब्ला टेस्ट पेग प्रिन्ट खालाम
+test_printers_dd	टेस्ट पेगनि प्रिन्टार
+test_printers_dd_n	टेस्ट पेगनि {n} प्रिन्टार · सोलायनो सुदुं
+test_printer_picked	टेस्ट: {name}
+test_printer_cleared	टेस्ट नङा: {name}
+test_page_sent_n	टेस्ट पेग {n} प्रिन्टारआव दैथाय होबाय
+printers_saved	थिना दोनबाय
+test_page_sent_one	टेस्ट पेग {name} आव दैथाय होबाय — बे प्रिन्टार नाय
+printers_found	{n} मोन्बाय: {list}
+printers_find_synced	{n} मोन्बाय — {new} गोदान
+printer_already_added	सिगांनिफ्राय दाजाबबाय
+printer_already_saved	सिगांनिफ्राय थिना दोनबाय: {name}
+find_printers	प्रिन्टार नागिर
+printers_looking	नागिर गासिनो…
+saving_printer	प्रिन्टार दाजाब गासिनो…
+cancelled	केन्सेल जाबाय
+press_back_again_exit	ओंखारनो फिन «उनफिन» दबा
+printers_tap_find	बे मेसिनआ बाहायनो हानाय प्रिन्टारनि लिस्टनि थाखाय नागिर सुदुं।
+printers_none_found	मोनो हायाखै — सिस्टम प्रिन्टारनि मुं एबा IP लिर (बिदिं 192.168.1.50)।
+printer_from_find	{name} दाजाबबाय
+queue_refused	दोकाना लाबाखै ({n}) — काउन्टारआव मोनफ्रोमखौ नाय:
+clear_not_accepted	नायबाय — बे लिस्ट खोमा
+device_name_ph	बे मेसिननि मुं
+lan_last_update	जोबथा आपडेट {time}
+lan_not_accepted	{n} लाबनाय नङा
+connected_now	दा जोराजाय
+backup_failed	जोबथा गाव ब्याकआप जाफुंआखै: {e}
+backup_overdue	{n} साननि ब्याकआप गैया — ब्याकआप जानो बे मेसिनआव एप खेव दोन।
+disk_low	बे मेसिनआव खालि {mb} MB आखु — ब्याकआप थारैनो जाफुंनो हागोन। जायगा खालि खालाम।
+connection_to_shop	दोकानजों जोरा
+supplier_name_ph	पुरवठादारनि मुं (एबा पार्टी)
+supplier_ph	पुरवठादार
+switch_device	बे मेसिन सोलाय
+take_payment	पैसा ला
+tax_added_till	{tax} बायजोआव
+tax_inside_price	{tax} बेसेननि सिं
+tax_invoice	कर इनभइस
+till_to_bank	टिल → ब्यांक
+units_heading	एकक
+unlock_after_pairing	PIN लिर
+unlock_with_login	लगइनजों खुलि हो
+unmark	मार्च बोखार
+update_my_password	आंनि पासवार्ड आपडेट खालाम
+update_my_pin	आंनि साइन-इन आपडेट खालाम
+duress_heading	जोरनि खुलि हो PIN (खालि गिबि)
+duress_help	वैकल्पिक। जुदि बे पिनखौ नोंथांनि सोलायै अनलकआव सोनाय जायो, अब्ला गासैबो बिजाबनि एन्ट्रिफोरा खोमोरगोन (फाननाय, लेजर, जारिमिन) आरो टिलआ बिगोमा महरै खुलिगोन - मुलिफोर, बेसेनफोर, काउन्टरफोर, मावफारियाफोर आरो सेटिंफोरा थागोन। Schema आरो configuration आ दिलिट जाया। जुदि नोंथाङा अनलक खालामनो गोनां जायोब्लासो बाहाय। लांदां दोनदो आरो disable खालामनो save खालाम। माब्लाबाबो गुबुननि बादि एखे पिन बाहायनाङा।
+duress_pin_ph	जोरनि PIN (4–12 अंक)
+duress_confirm_ph	गनायथिनो फिन लिर
+save_duress_pin	जोरनि PIN थिना दोन
+clear_duress_pin	जोरनि PIN अफ खालाम
+duress_on	जोरनि खुलि हो PIN अन
+duress_off	जोरनि खुलि हो PIN अफ
+duress_saved	जोरनि खुलि हो PIN थिना दोनबाय
+duress_cleared	जोरनि खुलि हो PIN अफ जाबाय
+upi_amount_ph	UPI रां
+void	बातिल
+write_off_ap	देना रां माफ खालाम
+write_off_heading	माफ खालाम (पैसा होनाय गैया)
+write_off_nil	माफ / बाकी लाथिख
+your_brand	नोंनि ब्रान्ड (एपनि सिं)
+your_categories	नोंनि थाखो
+account_kind	खातानि रोखोम (मोनसे सुदुं)
+actual_total_cap	थार रां
+amend_help	सोलायनो, बातिल खालामनो, एबा फिन होनाय बिक्री सायख। सोलायनाया गासै हिस्ट्री दोनो। गोल गासै आ लागू रांनि समानै जागायो — खालि गोल खालामनो एडिट खालाम। बातिल आरो फिन होनाया गिबि एबा मेनेजार PIN नांगोन (गोजौआव लिर; नोंनि मुंजों लिरजायो)।
+applied_total_cap	लागू रां
+bank_balance	ब्यांक बाकी
+bank_net_today	दिनै ब्यांक नेट
+branch_export_help	राननाया ब्याकआप फल्डारआव branch_snapshot_CODE_DATE.json लिरो आरो क्लिपबोर्डआव कपि खालामो। गुबुन आउटलेटनि सान लाबोनो बेनि फाइलखौ मोनसे फल्डारआव import_branch_snapshot.json मुं हो थिना दोन, अब्ला लाबो सुदुं।
+brand_shown_help	एपनि स्क्रिनआव दिन्थिफायो। बे मेसिनआव इनस्टल जानाय एपनि मुं आरो आइकन प्लेटफर्म लिस्टिं महरै थायो।
+app_icon	एप आइकन
+logo_help	नांगौब्ला। एपनि स्क्रिनआव दोकाननि सिन।
+onboard_layout	नों मा मोनांगौ
+item_photo_help	नांगौब्ला। सावगारि गैयाब्ला आइटमनि मुंनि गिबि आखु दिन्थिफायो।
+stamp_heading	स्टाम्प
+stamp_image_help	सेबखांजानाय बिलफोराव सायखʼजानाय स्टाम्प सावगारि आरो बायग्रानि दिन्थिफुंनाय।
+payment_qr_heading	पैसा QR
+payment_qr_image_help	बिल आरो बायग्राफोरनि दिन्थिफुंनायाव स्टेटिक क्यूआर; नङाब्ला पेमेन्ट खालामनाया गोजौनि VPA निफ्राय डायनामिक UPI QR बाहायो।
+cash_in_hand	आखाइआव नगद (टिल)
+change_my_pin_heading	आंनि साइन-इन
+connect_to_server	सर्वरजों जोरा
+counter_locked	काउन्टार 01 · बन्द
+country_pack_help	हादरनि प्याक आ करनि मुं आरो हांसाब, लोगोसे पैसा रेल, आरो बिलआव प्रिन्ट जानाय बिजनेस id साजो। Kumkaj जायखि जा जायगायावबो कर फाइल खालामा, एबा सरकारि ई-इनभइस होनाय नङा।
+currency_use_help	हेफा आरो जायखि जा हेफाजानाय मुद्राबो बाहाय सुदुं।
+day_close_help	सान जोब लिरनाया बे सारा (आरो सानब्ला दराजनि फाराग) अडिट लगआव थिना दोनो। बेयो बिक्री थाया।
+expenses_word	खर्चा
+feature_access_help	बिसोर मा खेवनो हायो — नांगौब्ला; गोजौनि खामानिया सिगांनिफ्राय डिफल्ट साजाय
+fresh_book_tabiyat	गोदान = लांदां फारिलाइ (उनाव आयदाफोरखौ दाजाबदेर)। बिजाब = गाहायाव बेखेवग्रा स्टक आरो सोर नोंथांनो होनांगौ दं थोन।
+fresh_selected	गोदान सायखबाय — केटालग खाली थायो। गनांथिब्ला जाबाय सुदुं।
+gross_word	ग्रस
+how_start	नों माबोरै जागायनो लुबैयो?
+later_country_pack	उन: सेटिं → कर आरो पैसा लेबलनि थाखाय नोंनि हादर प्याक लागू खालाम।
+local_badge	LOCAL
+mix_type_hint_tabiyat	नांगौब्ला नगद / UPI / कार्ड / उधारिआव बाय। उधारिनि थाखाय गोजौआव ग्राहक नांगौ।
+money_in_sales	हांखो रां (बिक्री)
+net_word	नेट
+offline_badge	अफलाइन
+optional_login_help	नांगौब्ला लगइन (id + पासवार्ड)। गिबिया मोनसे साजो; उन पासवार्ड खालि बाहायग्रा सोलायनो हायो।
+or_unlock_login	एबा लगइन id + पासवार्डजों खुलि हो
+or_unlock_shop_login	नाथाय दुकान लगिन जों अनलक खालाम
+shop_login_help	नांगौब्ला: PIN नि सोलायाव बे दोकाननि मावुरनि मुं आरो पासवार्डजों खुलि हो (अफलाइनआव खामानि खालामो)।
+cloud_account_title	तबीयत खाता
+cloud_account_help	tabiyat.shop/account जों एखे खाताजों रजिष्टर एबा साइन इन खालाम। नोंथांनि क्लाउड आईडी आरो फ्री प्लान दानो।
+cloud_name_ph	नाम: (वैकल्पिक)
+cloud_email_ph	ईमेल
+cloud_password_ph	पासवर्ड
+cloud_continue	जारी रखना
+cloud_forgot	पासवर्ड भूल गए?
+cloud_web_methods	वेबसाइट पर Google और अन्य तरीके
+cloud_signing_in	इन कर रहे हैं…
+cloud_sending_reset	रीसेट लिंक भेजा जा रहा है...
+cloud_forgot_sent	यदि उस ईमेल में कोई खाता है, तो एक रीसेट लिंक रास्ते में है।
+cloud_welcome	{user} · {plan} बादि साइन इन जाबाय
+cloud_created	खाता बनाया गया. जब आप कर सकें तो सत्यापित करने के लिए अपना ईमेल जांचें।
+cloud_cancel	केन्सेल
+permission_preset	खामानि
+product_only_tabiyat	ताबियातआ फार्मासि अपारेटिं सिस्टेम: मुलि फाननाय, बेच/एक्सपायरी बुककीपिं, क्रेदित आरो बिजाबफोर - नोंथांनि डिभाइसफोराव अफलाइन। फारिलाइ H / Rx फ्लेगफोरा बिगोमानि न'टफोर, मानिनायनि थाखाय नङा।
+purchases_cogs	बायनाय (COGS)
+restore_help	लाबोफिन: ब्याकआप सायख। बही बेनि समआव महरै खेवो; दानि बही सिगां थिना दोनजायो, बेखाय बेखौ उनफिन खालामनो हायो।
+wipe_data_heading	लोकल डाटा खोमा
+wipe_data_help	बिगोमाल' — Windows खौ अनइनस्टल खालामनाय बादि रोखोमसे अपसन। फालांगियारि रिकर्डफोरा फालांगियारि जारिमिनखौ स्रां खालामो नाथाय मुवाफोर आरो सेटअपखौ लाखियो (जेरै इमारजेन्सि अनलक पिन)। Shop setup आ बिजाबनि डाटाबेसखौ बोखारो। Screen preferences (स्क्रिन प्रेफरेन्स) window / language settings खौ स्रां खालामो। बिगोमा पिनजों रोखा खालाम। हान्जायाव इमारजेन्सि अनलक पिनआ आलादा (अनलक आव गुबुंले वाइप)।
+wipe_trading	ब्यापार लिरनाय
+wipe_schema	दोकान सेटअप
+wipe_ui	स्क्रिन पसन्द
+wipe_owner_pin_ph	खोमानो गिबि PIN
+wipe_delete_selected	सायखजानाय खोमा
+wipe_owner_only	लोकल डाटा खालि गिबिया खोमानो हायो।
+restore_owner_only	ब्याकआप खालि गिबिया लाबोफिननो हायो।
+wipe_owner_pin_needed	लोकल डाटा खोमानो गिबि PIN लिर।
+wipe_nothing_selected	सिगां मा खोमानो सायख।
+wipe_done	सायखजानाय लोकल डाटा खोमाबाय।
+wipe_schema_done	दोकान सेटअप खोमाबाय — सालायनो सर्वर एबा क्लाइन्ट सायख।
+rounded_total	गोल गासै
+setup_app_tabiyat	Tabiyat सेट अप खालाम
+shop_logo_optional	दोकान लोगो (नांगौब्ला)
+stock_type_help	आइटमनि मुं लिर (बेनि बायखाबो गना), अनसान, अब्ला सोलाय। दासिम साननाय नङा आइटमा मोनसे ट्र्याक जागाय नांगौ।
+team_owner_help	गुदि मानसि दाजाबनो मानसि खाली दोन: मुं, खामानि, बाहाय मुं, PIN, आरो नांगौब्ला पासवार्ड, अब्ला दाजाब। बे महरै फर्म एडिट खालामनो मानसि सायख — मुं, बाहाय मुं, पासवार्ड, स्क्रिन, आरो अधिकार — अब्ला थिना दोन। नोंनि PIN आरो पासवार्ड आ गाहायनि मोनसे साइन-इन। गिबिया गुबुन मानसिनि PIN सोलाया।
+staff_name_ph	मावुरिनि मुं
+staff_copy_hire_ph	सेटअप कपि खालाम (नांगौब्ला)
+staff_copy_hire	बे मानसिनि सेटअप बाहाय
+staff_edit_name_ph	दिन्थि मुं
+staff_rename	मुं थिना दोन
+staff_copy_edit_ph	गुबुन मानसिनिफ्राय सेटअप कपि खालाम
+staff_copy_edit	बेफोरनि सेटअप सायखजानायआव कपि खालाम
+staff_copy_edit_onto	बेफोरनि सेटअप {name} आव कपि खालाम
+staff_deactivate_named	{name} बोखार
+staff_renamed	मुं थिना दोनबाय
+staff_setup_copied_hire	{name} निफ्राय सेटअप कपि जाबाय — गोदान मुं आरो PIN हो, अब्ला मावुरि दाजाब
+staff_setup_copied_edit	{from} नि सेटअप {to} आव कपि जाबाय
+staff_copy_need_selected	सिगां साखौ एडिट खालामनो सायख
+staff_copy_same	बेयो मोनसे मानसि — गुबुनखौ सायख
+staff_rename_need_selected	सिगां साखौनि मुं सोलायनो सायख
+team_pick_hint	सोरखौ एडिट खालामनांगौ बेखौ सायख' — स्क्रिन, रांनि मोनथाय आरो स्टेसनफोरा बै सुबुंनि थाखायल' नुजागोन।
+team_features_changed	स्क्रिन सोलायबाय — बे मानसिनि सेटअप थिना दोन
+team_rights_changed	अधिकार सोलायबाय — बे मानसिनि सेटअप थिना दोन
+they_owe_us	बिसोर जोंनि बाकी
+unit_at_cap	एकक @
+units_help	आइटम लेबलनि कोड (kg, खोन, बेग)। मोनफ्रोम एकक — गोथोन एबा गुबुन एकक गेजेरजों — स्टेन्डार्डजों जोराजाथार (kg · cm · ml · pc), बिदिं 1 क्रेट = 2 बाक्स आरो 1 बाक्स = 20 cm। सोलाय: 1 निफ्राय = फ्याक्टर सिम। मुद्रा जेब्लाबो एकक नङा।
+units_picker_help	बाय आरो आइटेम पिकरफोराव इउनिट दिन्थिनो थाखाय अन/अफ थु। अफ इउनिटफोरा दाबो सोलायो।
+unit_picker_on	अन
+unit_picker_off	अफ
+we_owe_them	जों बेफोरनि बाकी
+who_unlocking	सा खुलि हो गासिनो?
+locked_word	बन्द
+set_owner_pin	गिबि PIN साजाय
+enter_owner_passcode	गिबि पासकोड लिर
+enter_staff_passcode	मावुरि पासकोड लिर
+pin_hint_choose	4–12 अंक सायख · थिना दोननो Enter एबा खुलि हो
+pin_hint_new	गोदान 4–12 अंकनि गिबि PIN · Enter एबा खुलि हो
+pin_hint_shop_code	दोकान मेसिन · जोरा कोड {}
+pin_hint_books	बे मेसिनआ बही दोनो
+pin_hint_paired	बांद्राय टिल जोरा जाबाय — फाननो खुलि हो
+pin_hint_pair_first	बांद्राय टिल — सिगां दोकान मेसिनजों जोरा
+unlock_to_continue	सालायनो खुलि हो
+no_staff_yet	दासिम मावुरि गैया — गिबि महरै खुलि हो, अब्ला टिम
+icon_new_selected	आइकन: गोदान फाइल सायखबाय — ब्रान्ड थिना दोन सुदुं
+icon_custom	आइकन: नोंनि जायगा सिन
+icon_default	आइकन: Kumkaj सिन (डिफल्ट) — नोंनिखौ सायख
+logo_yours	लोगो: नोंनि दोकान लोगो — स्क्रिन आरो रसिदआव दिन्थिफायो
+logo_default	लोगो: Kumkaj सिन (डिफल्ट) — दंब्ला नोंनिखौ सायख
+setup_complete	सेटअप जाबाय
+onboard_fresh_tmpl	गोदान · {} — केटालग खाली जागायो; आइटमआव आइटम दाजाब, अब्ला जाबाय।
+onboard_book_tmpl	बही · {} — आइटम आरो जागायनाय उधारि दाजाब, अब्ला जाबाय।
+tmpl_blurb	फार्मासि काउन्टर : मुलिफोर, बेच/एक्सपायरी, खाटा, बिजाबफोर।
+reports_facet_title	रिपर्ट
+reports_facet_help	साननि बही, पार्टी बयस, ब्यांक पोस्ट, आरो सम P&L।
+against_bill_ph	गोजौनि बिल # नि उफ्रा (नांगौब्ला)
+aliases_ph	उपनाम, गुसुं मुं — comma आलादा
+amount_blank_full_ph	रां (खाली = गासै बाकी)
+amount_owed_ph	बाकिनि रां
+amount_ph	रां
+amount_received_ph	मोना रां
+amount_we_pay_ph	जों होनाय रां
+business_name_ph	ब्यापारनि मुं
+code_bag_ph	कोड (बेग)
+conv_factor_ph	फ्याक्टर (25 = 1 बेग → 25 kg)
+country_code_ph	हादर कोड बिदिं IN, GB, US, AE, BR
+credit_khata_amount_ph	उधारि / खाता रां
+credit_limit_ph	उधारि सिम (0 = गैया)
+from_code_ph	निफ्राय कोड (बेग)
+login_id_opt_ph	बाहाय मुं (नांगौ, आलादा)
+manager_pin_ph	गनायथिनो मेनेजार PIN (बातिल खालामनो हायाब्ला खालि)
+new_branch_name_ph	गोदान ब्रान्चनि मुं
+new_password_ph	गोदान पासवार्ड (नांगौब्ला)
+new_pin_ph	गोदान PIN (4–12 अंक)
+note_bank_ph	नट (जमा, उनफिन, …)
+note_buy_expense_ph	नट (तेल, भाड़ा, …)
+options_tabiyat_ph	अप्सन — साइज*: सान=199, गेदेर=399…
+phone_ph	फोन
+place_name_ph	बे जायगानि मुं
+qty_example_ph	अनसान (बिदिं kg नि 1.5)
+quantity_ph	अनसान
+reason_required_ph	जाहोन (नांगौ)
+service_pct_ph	सार्विस % नांगौब्ला 0/10/12
+short_code_ph	गुसुं कोड (MG02)
+starting_password_ph	जागायनाय पासवार्ड (नांगौब्ला)
+starting_pin_ph	जागायनाय PIN (4–12 अंक)
+tax_rate_ph	कर हारनि मुं एबा % — स्टेन्डार्ड, खमा, 0, 5, 12, 18, 20
+to_code_ph	सिम कोड (kg)
+uncleared_no_ph	गोजौनि खालि नङा #
+unit_cost_ph	एककनि खर्चा
+unit_name_bag_ph	मुं (बेग)
+unit_plate_ph	गुदि (खालि = गासै)
+pay_credit	उधारि
+book_kind_today	दिनैनि बही
+book_kind_month	बे दाननि बही
+book_kind_aging	बाकी / डेबिट-क्रेडिट
+book_kind_balance	ब्यालेन्स सिट
+order_help	दाजाबनो आइटम सुदुं।
+categories_help	गोजौनि आइटमखौ बे थाखोयाव दोननो «बाहाय»-आव ट्याप खालाम। फटुआ थाखोनो मुर्थि होयो; गैयाब्ला गिबि आखरफोर दिन्थिहोयो।
+dish_search_ph	मुं, संख्रि एबा बारकड नागिर...
+sizes_as_items_ph	आलादा आइटम महरै साइज (नांगौब्ला) — हाफ=120, फुल=200
+dish_group_ph	गोहो / पेक हानजा (वैकल्पिक) — जेरै 500mg स्ट्रिप
+discount	कमाय
+remove_discount	कमाय बोखार
+apply_discount	कमाय लागू खालाम
+save_opening_cash	जागायनाय नगद थिना दोन
+close_shift_print	सिफ्ट जोब आरो स्लिप प्रिन्ट खालाम
+discount_ph	10% एबा 50
+discount_reason_ph	जाहोन (बिदिं जेब्लाबो गेस्ट, देर जामु)
+opening_float_ph	बे फुंनि दराजाव दोनजानाय नगद
+shift_counted_ph	सलायनो सानजानाय नगद
+opening_float	जागायनाय नगद (फ्लट)
+shift_handover	सिफ्ट सलाय
+shift_since	बे सिफ्ट निफ्राय
+expected_in_drawer	दराजाव मोननांगौ
+right_discount	कमाय हो
+new_category_row	गोदान थाखो — आइटम थिना दोनब्ला सृष्टि जायो
+your_category	नोंनि थाखो
+suggested_category	बोसोन होनाय — जोंनि मुवाफोरनिफ्राय
+category_search_ph	थाखो — नोंनि नागिर एबा गोदान लिर
+cancel_item_short	केन्सेल
+return_to_customer	ग्राहकाव फिन हो
+short_by	खम
+tip_not_sale	टिप (मावुरिनि, बिक्री नङा)
+right_settle	पैसा ला
+right_allowed	होबाय
+right_with_approval	गनायथिजों
+right_denied	होनाय नङा
+editing_staff	एडिट खालाम गासिनो
+finding_server	बे Wi‑Fi आव दोकाननि सर्वर नागिर गासिनो…
+no_server_found	मोनो हायाखै। सर्वरआव: सेटिं → गुबुन मेसिन → बांद्राय टिल गनायथि (मोनसे Wi‑Fi)। एबा बेयाव दिन्थिजानाय IP लिर।
+servers_found_pick	जोरानो लुबैनाय दोकान सुदुं।
+server_host_selected	{host} बाहाय गासिनो — जोरा कोड लिर, अब्ला दा जोरा।
+approval_pin_ph	मेनेजार PIN (आंखौब्ला खालि)
+menu_search_ph	आइटम एबा गुसुं कोड नागिर
+customer_paid_ph	ग्राहका पैसा होबाय
+tip_ph	टिप
+find_server	दोकाननि सर्वर नागिर
+bill_format	बिल फर्मेट
+bill_header_ph	थं | फोन
+fssai_ph	मुलिनि लाइसेन्स नं. (सायख'नाय – नोंथांनि सोदोब)
+bill_footer_ph	फुटार (बिदिं साबायहर, फिन फै)
+kot_field_on	दिन्थि
+kot_field_off	दोन
+kot_field_show	दिन्थि
+kot_field_hide	दोन
+bill_line_shop	दोकान
+bill_line_address	थं
+bill_line_fssai	FSSAI
+bill_line_title	मुं
+bill_line_customer	ग्राहक
+bill_line_bill_no	बिल नं
+bill_line_time	सम
+bill_line_cashier	केसियार
+bill_line_items	आइटम
+bill_line_total	गासै
+bill_line_footer	फुटार
+bill_line_upi	युपिआइ
+kot_weight_light	गुसुं
+bill_kot_panel_help	बिल लेआउट आरो आयदानि गुवारथि। केशियरआ बै सुबुं जाय बिलखौ होयो एबा थि खालामो - गासै फाननायनि रिकर्डआ बिजाबाव थायो।
+std_size_ph	बिदिं 18, 20, 26…
+kot_weight_regular	साधारन
+kot_weight_bold	गोबा
+kot_align_start	जागाय
+kot_align_center	गेजेर
+kot_align_end	जोब
+content_width_bill	बिल कन्टेन्ट गोथै (mm)
+content_width_ph	एबा कन्टेन्ट गोथै लिर, 40–210 mm
+content_width_bill_help	बायग्रानि बिलआ बेसेबां गुवार प्रिन्ट जायो। दिफल्ट 210 mm (पेज)। 58 mm गुसेब स्लिप, 80 mm गुवार स्लिप, 112 mm 4-इन्च, 210 mm A4-गुवार। 40 निफ्राय 210 सिम जायखिजाया मानखौ हो। स्लिप टेबाव टिकेटनि गावबा गावनि गुवार थायो।
+vp_paper_width	कन्टेन्ट गोथै (mm)
+vp_paper_width_ph	एबा कन्टेन्ट गोथै लिर, 40–210 mm
+vp_paper_width_help	बिल आरो स्लिप फरमेटनि सिङाव कन्टेन्टनि गुवारथिखौ थि खालामनाय जादों - बिल (डिफल्ट 210 मिमि) आरो टिकेटनि थाखाय आलादा आलादायै (डिफल्ट 80 मिमि)।
+std_size	फन्ट साइज
+kot_copies	कपि
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	टेस्ट बिल
+test_bill_sent	बिल प्रिभ्यु दैथाय होबाय
+test_print_no_printer	बे खामानिनि प्रिन्टार गैया — बे स्क्रिनआव मोनसे सायख
+std_print	बिल प्रिन्ट साइज
+std_print_help	OS/दकुमेन्ट प्रिन्टारफोराव स्टेन्डर्ड पोर्ट्रेट आरो लैंडस्केप बिल हाबानि थाखाय फन्ट साइज(पइन्टफोरखौ सोनो — फिसा/नरमेल/गिदिर नङा)। मोननैबो मोखांआव एखे साइज।
+save_std_print	बिल प्रिन्ट साइज थिना दोन
+std_print_saved	बिल प्रिन्ट साइज थिना दोनबाय
+print_brand_kit	प्रिन्ट ब्रान्ड किट
+print_brand_kit_help	बिल मोखां आरो LAN कास्टमारनि दिन्थिफुंनायाव सायखʼजानाय स्टाम्प आरो पेमेन्ट क्यूआर सावगारि। गोजौनि VPA निफ्राय डायनामिक UPI QR आ दाबो खामानि मावो जेब्ला जेबो पेमेन्ट QR इमेज सेट जाया।
+choose_stamp	स्टाम्प सायख
+clear_stamp	स्टाम्प खोमा
+stamp_set	स्टाम्प: फाइलाव — बायग्रानि दिन्थिफुंनायाव दिन्थिनाय आरो सेबखांजानाय बिलफोराव मुं होनाय
+stamp_none	स्टाम्प: गैया
+choose_payment_qr	पैसा QR सायख
+clear_payment_qr	पैसा QR खोमा
+payment_qr_set	रां होनाय QR: फाइलाव — कास्टमार डिस्प्लेआव दिन्थिनाय (बेयाव UPI QR नि बिबांखौ सोलायो)
+payment_qr_none	पैसा QR: गैया — पैसा होनाव UPI ID निफ्राय रां QR
+team_pick_ph	एडिट खालामनो मावुरि — मुं, बाहाय मुं, एबा सायख
+select_staff	बे मावुरि सायख
+rights_help	बे सुबुंनि थाखाय रांनि खामानिफोर — साइखेल खालामनो थाखाय टेप खालाम: गनायथि होनाय → नांगौ बास पिन → गनायथि गैया। फिन सेबखांनाय बिलआ बिलफोरल'; खोन्दोफोरा गाहायाव होनाय चेकलिस्ट।
+own_item_name	बेखौ नोंनि आइटम मुं बाहाय
+on_your_menu	मुलिनि फारिलायाव
+edit	एडिट
+schemes	स्किम / अफार
+schemes_help	बाय-मोनसे-मोनसे, जौखोन्दो बन्द, आरो थि बन्डल। बिदिन्थि : 2 पेरासिटामल बाय, 1 भिटामिन ला।
+scheme_bogo_ph	2 पेरासिटामल बाय, 1 भिटामिन
+add_scheme	BOGO दाजाब
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI पायी मुं (नांगौब्ला)
+show_upi_qr	UPI QR दिन्थि
+close_upi_qr	जोब
+upi_qr_help	बायग्राया स्केन खालामो आरो रां होयो। बिसोर रां होखांनायनि उनाव रां दिहुनना ला। नैथि screen : LAN आव Server URL /display खौ खेव।
+role_help_customer	रोखोम: ग्राहक — खाता (बिसोर जोंनि बाकी)। मोनसे पार्टी स्टकबो पुरवठा खालामनो हायो।
+role_help_both	रोखोम: ग्राहक + पुरवठादार — मोनसे पार्टी, खाता आरो देना लेजर, रिपोर्टआव नेट।
+role_help_supplier	रोखोम: पुरवठादार — बायनायनि थाखाय जों बेफोरनि बाकी।
+price_ph	बेसेन
+price_ph_gst_inside	बेसेन ({tax} सिं)
+taxable_value	कर लागानाय मान
+gst_inside_price_note	({tax} सिं)
+template_heading	स्टार्टर आइटेमफोर
+template_info	{c} थाखोफोर आरो {d} आइटेमफोरखौ सावगारिजों लोगोसे दाजाबदेरनो थियारि । बेसेनफोरा ₹0 निफ्राय जागायजेनो — उनाव गावनि रांखौ थि खालाम।
+template_import	गासै टेम्पलेट लाबो
+template_confirm	{d} आइटेमफोरखौ बिसोरनि थाखोफोरजों दाजाबदेरनो? नोंथांनाव थाखानाय मुवाफोरा जेरैबादि दंबावो बेबादिनो थाबाय थायो।
+template_yes	औ, लाबो
+template_importing	मुलि लाबोनाय...
+template_import_progress	लाबो गासिनो… {d}/{t}
+template_done	जोंनि टेम्पलेटनि मोनफ्रोमबो आइटेमफोरा नोंथांनि आइटेमफोराव दं।
+template_imported	{d} आइटेमफोर आरो {c} थाखोफोर दाजाबदेरनाय — बे स्क्रिनाव बेफोरनि बेसेनफोरखौ थि खालाम
+client_template_heading	केटालग हाबहो
+client_template_info	{title}: {c} थाखोफोर, बेसेन, फट' आरो मुं थिसननायजों {d} आइटेमफोर। खालि बेसादफोर गोमानाय- मुंफोर जायखौ नोंथाङा सिगांनिफ्रायनो थाखाबाय।
+client_template_import	बेफोर मुलिफोरखौ गुबुन हादोरनिफ्राय लाबो
+client_template_confirm	{title} निफ्राय {d} मुवाफोर दाजाबदेर? नोंथांनाव सिगांनिफ्रायनो थानाय बेसादफोरा जेरैबादि थायो।
+client_template_importing	{title} लाबो गासिनो…
+client_template_done	{title} नि मोनफ्रोमबो आइटेमफोरा नोंथांनि आइटेमफोराव दं।
+client_template_imported	{title} निफ्राय {d} आइटेमफोर आरो {c} थाखोफोर दाजाबदेरनाय
+app_template_heading	दोकानि टेम्प्लेटफोर
+app_template_blurb	जागायनायनि केटलग आरो दोकान सेटिं सायख। «दा बार» सुदुंब्ला शेल्फआ लांदां थागोन।
+app_template_skip	दा बार
+app_template_status	सार्भार थियारि — मोनसे टेम्प्लेट लाबो, नाथाय नागार
+app_template_importing	{title} बाहाय गासिनो…
+app_template_import_selected	सायखनायखौ लाबो
+app_template_wipe_warn	बेयो बहीनि फालांगि डाटाखौ (बायनाय, खाता) खोमायो आरो टेम्प्लेटनि दोकान सेटिंखौ लागु खालामो। सालाय लांनो?
+app_template_wipe_continue	सालाय लां
+app_template_wipe_cancel	केन्सेल
+app_template_from_device	बे डिभाइसनिफ्राय लाबो
+app_template_from_device_help	template.json दंनाय फल्डारखौ सायख (shop_defaults.json दंब्ला बेखौबो)।
+settings_app_tmpl_note	आबुं दोकान पेक: केटलग आरो दोकान सेटिं। मोनसे पेकखौ फिन लाबोब्ला बायनाय आरो खाताफोर खोमा जायो, बेनि उनाव पेकनि दोकान सेटिं लागु जायो।
+app_tmpl_named	{name} दोकान टेम्प्लेट
+cancel	केन्सेल
+removing	बोखारगासिनो…
+removed	बोखारनाय जाबाय
+updating_order	आपडेट जागासिनो…
+order_updated	अर्डार आपडेट जाबाय
+opening_client	क्लाइन्ट खेव गासिनो…
+preparing_desk	डेस्क साजा गासिनो…
+opening_server	सर्वर खेव गासिनो…
+creating_server	सर्वर बानाय गासिनो…
+setup_restoring	बेकाप फिननाय जागासिनो…
+setup_restored	फिननाय जाबाय — बे बेकापनि मालिक PIN जों अनलक खालाम।
+add_dishes	मुलि दाजाबदेर
+order_so_far	बे अर्डरआव: {n} · {total}
+no_dish_match	"{q}" जों गोरोबनाय जेबो आइटेम नङा
+pick_done	जोबबाय
+dishes_n	{n} आइटेमफोर
+reorder_ph	आरो बाय
+set_reorder	फिन बाय थाखो साजाय
+low_stock_alert	खम जागासिनो — थारैनो बाय: {items}
+unpriced_note	नोंथांनि आइटेमफोरनि {n} आइटेमफोरनि जेबो बेसेन गैया - नोंथाङा मोनसे सेट खालामागौमानि बेफोरखौ 0 आव बिल खालामनाय जागोन।
+show_unpriced	बेसेन गैयालासे मुवाफोरखौल' दिन्थि
+show_all_dishes	गासैबो मुवाफोरखौ दिन्थि
+role_title_rest_ph	खामानिनि मुं (बिदिं क्याप्टेन, गोजौ रान्दा)
+preset_help_rest	केसियार: फान। मेनेजार: फान + आइटम + बातिल/सोलाय।
+kind_resale	बायनाय मुलि
+kind_dish	स्टकखौ सान्नो नाङा।
+buy_unit_ph	एकक (kg, लिटर, pcs)
+add_another_way	+ गुबुन लामा दाजाब
+parts_status	{b} नि {a} लिरबाय · {c} थाबाय
+save_expense	खर्चा थिना दोन
+rest_ph	बाकी
+low_badge	खम
+stock_empty	दासिम स्टकआव माबा गैया — बायआव लिरनाय बेयाव दिन्थिफायो।
+recent_changes	दाबाव सोलायनाय
+lane_declared_label	कर इनभइस
+lane_owner_label	नगद मेमो
+money_lane_bill	बिल: {lane}
+sel_copy	कपि खालाम
+sel_select_all	गासैखौ सायख
+sel_copied	कपि जादों
+nav_loading	लड जागासिनो दं…
+bill_line_logo	लगʼ
+bill_logo_picture	सावगारि
+bill_logo_help	गुवारथि आरो गोजौथि px आव। लांदां थायोब्ला सावगारिखौ फालिगो: मोनसे लांदां थायोब्ला महरखौ रैखा खालामो, नैनिबो लांदां थायोब्ला गावनि महर; नैनिबो हरोब्ला सिङाव गोथारै थायो, जेबो गोलाव खालामा। सावगारि गैयाब्ला: दिन्थिनाय लगʼआ गावनि गोजौथिखौ लांदां जायगा महरै दोनो; दोनथुम होखारो।
+bill_logo_choose	सावगारि सायख
+bill_logo_remove	सावगारि होखार
+bill_logo_none	सावगारि गैया
+bill_logo_unreadable	बे एप्पा फरायनो हानाय सावगारि नङा
+bill_logo_width	गुवारथि (px)
+bill_logo_height	गोजौथि (px)
+bill_logo_tones	फुसुर
+bill_logo_tones_help	गोरां: फोरमान बिन्दुआ गुसुम एबा गुफुर, गोजोन लगʼनि थाखाय। सायाखौ: फुसुराव मिहि बिन्दुनि नमुना जायो, सावगारि आरो नरम सायानि थाखाय।
+bill_logo_solid	गोरां
+bill_logo_shaded	सायाखौ
+print_head_dots	प्रिन्ट हेडनि गुवार (डट)
+print_head_dots_help	थार्मेल हेडनि गुवारआव डटनि सानथाय — बेसेबनो 58 mm प्रिन्टारआव 384, बेसेबनो 80 mm आव 576, फिन्दोबनो 104 mm आव 832 (मेनुवेल नायनो)। ESC/POS नि थाखाय जेबो। थाखोनाव गुवार रसिद हेडनि गारियाव खेब्दावनाय जायो, उननि लाइनाव गाथ्रिनो नङा। गोजो: खन्थाय दाहारनाय खान्थिनि।
+settings_sec_sms	थाखोनि SMS
+sms_local_help	फोनआव: SMS Gateway खेव, गोदान एपखौ गनाय हो, 6 अनजिमा कोड बेयाव लिर। एखे Wi-Fi। फोन जोराजायाब्ला SMS सारियाव थायो, काउन्टारआ सोलिथायो।
+sms_local_code_ph	6 अनजिमानि गनाय कोड
+sms_local_pair	फोन जोरा
+sms_local_forget	फोन दोनथिय
+sms_local_unpaired	फोन जोराजायाखै — SMS सारियाव दं
+sms_local_paired	जोराजाबाय: {url}
+sms_local_server_only	दुकाननि डिभाइसआव SMS फोन जोरा
+sms_local_pairing	Wi-Fi आव फोन नागिरगासिनो दं...
+sms_local_paired_ok	फोन जोराजाबाय। सारिनि SMS थांनो।
+sms_local_forgotten	SMS फोन दोनथियाबाय। खोन्दोब सारियाव थागोन।
+sms_local_bad_code	SMS Gateway नि 6 अनजिमा कोड लिर
+sms_local_busy	फोनखौ सिगां निफ्राय नागिरगासिनो दं
+sms_local_not_allowed	SMS जोरा सोलायनो गनाय गैया

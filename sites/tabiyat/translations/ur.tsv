@@ -1,0 +1,237 @@
+# Urdu — اردو (ur). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مثال
+download_free	مفت ڈاؤن لوڈ کریں
+whatsapp_for_a_demo	ڈیمو کے لیے WhatsApp کریں
+free_on_android_windows_and	Android، Windows اور Linux پر مفت۔
+the_pharmacy_counter	فارمیسی کاؤنٹر
+pharmacy_counter	فارمیسی کاؤنٹر
+tabiyat_the_pharmacy_counter	TABIYAT · فارمیسی کاؤنٹر
+pharmacy_counter_offline_your_books	فارمیسی کاؤنٹر۔ آف لائن۔ آپ کے اپنے کھاتے۔
+medicines_barcode_and_salt_search	دوائیں، بارکوڈ اور سالٹ سے تلاش، بیچ اور میعاد — آپ کے اپنے کھاتوں کے لیے، آپ کے آلات پر۔ نشانات صرف مالک کے لیے؛ ڈرگز ایکٹ کی تعمیل کا دکھاوا کبھی نہیں۔
+tap_the_bill_to_walk	کاؤنٹر کی ایک فروخت دیکھنے کے لیے بل پر ٹیپ کریں
+cash_memo	کیش میمو
+ready	تیار
+total	کل
+tap_to_add_the_first	پہلی دوا شامل کرنے کے لیے ٹیپ کریں
+example_pharmacy_lines_not_a	مثالی فارمیسی لائنیں، اصل بلنگ کاؤنٹر نہیں۔ Tabiyat بھی یہی راستہ اپناتا ہے: فروخت ← حساب ← روز بک۔
+n_2_counter_sell	2 · کاؤنٹر فروخت
+medicine_quantity_pay_three_taps	دوا، مقدار، ادائیگی — تین ٹیپ۔
+upi_qr_ready	UPI QR تیار
+example_bill	مثالی بل
+fast_counter_billing	تیز کاؤنٹر بلنگ
+add_the_line_set_the	لائن شامل کریں، مقدار لکھیں، حساب چکائیں — نقد، UPI یا تقسیم کر کے۔
+gst_tax_invoice_or_cash	GST ٹیکس انوائس یا کیش میمو
+the_bill_lane_you_need	فروخت کے لیے جو بل چاہیے، وہی۔
+day_book_follows	روز بک ساتھ چلتی ہے
+every_tender_lands_in_books	فروخت مکمل ہوتے ہی ہر ادائیگی روز بک میں درج ہو جاتی ہے۔
+n_3_barcode_salt	3 · بارکوڈ اور سالٹ
+scan_the_barcode_or_find	بارکوڈ اسکین کریں — یا سالٹ سے ڈھونڈیں۔
+search	تلاش کریں
+composition_paracetamol_strip_of_10	ترکیب: Paracetamol · 10 گولیوں کی پٹی
+salt_amoxicillin	سالٹ: amoxicillin
+ranks_barcode_name_and_composition	بارکوڈ، نام اور ترکیب کو ساتھ ملا کر ترتیب دیتا ہے۔
+wedge_scanner_or_type_enter	ویج اسکینر یا Enter دبائیں — لائن بل پر آ جاتی ہے۔
+barcode_first	پہلے بارکوڈ
+scan_or_paste_the_code	کوڈ اسکین یا پیسٹ کریں؛ کیٹلاگ میں ملتی دوا سامنے آ جاتی ہے۔
+salt_composition	سالٹ / ترکیب
+type_the_salt_when_the	جب گاہک نے برانڈ کا نام نہ بتایا ہو تو سالٹ لکھیں۔
+owner_rx_schedule_h_flags	مالک کے Rx / Schedule H نشانات
+reminders_you_set_not_a	آپ کی لگائی یاد دہانیاں — کوئی قانونی رجسٹر نہیں، کوئی طبی مشورہ نہیں۔
+n_4_batch_expiry	4 · بیچ اور میعاد
+batch_and_expiry_on_your	آپ کے کھاتوں میں بیچ اور میعاد — مالک کے لیے انتباہ۔
+buy_batch_a12	خرید · بیچ A12
+expires_2027_03_alert_in	میعاد 2027-03 · 7 دن میں انتباہ
+ors_sachets_batch_b04	ORS ساشے · بیچ B04
+expires_2026_11_near_expiry	میعاد 2026-11 · روز بک پر قریبِ میعاد پٹی
+shop_bookkeeping_only_not_drugs	صرف دکان کا حساب کتاب — ڈرگز ایکٹ کی تعمیل نہیں۔
+batch_on_buy	خرید پر بیچ
+record_batch_and_expiry_when	اسٹاک آنے پر بیچ اور میعاد درج کریں۔
+near_expiry_alerts	قریبِ میعاد انتباہ
+books_and_sell_can_hint	تاریخ گزرنے سے پہلے روز بک اور فروخت کی اسکرین اشارہ دے سکتی ہیں۔
+owner_practice	مالک کا طریقہ
+fefo_hints_and_rx_notes	FEFO اشارے اور Rx نوٹ ماننا آپ کے ہاتھ میں ہے — Tabiyat وہی درج کرتا ہے جو آپ لکھتے ہیں۔
+n_5_khata	5 · کھاتہ
+customer_credit_and_supplier_dues	گاہک کا ادھار اور سپلائر کے بقایا ایک ہی پارٹی کھاتے میں۔
+mehta_clinic_customer	مہتا کلینک · گاہک
+due_from_earlier	پچھلا بقایا
+today_s_sale_due	+ آج کی فروخت (ادھار)
+balance	بقایا
+settle_later_part_cash_part	بعد میں حساب چکائیں — کچھ نقد، کچھ UPI۔ سپلائر کا واجب (AP) بھی اسی پارٹیوں کی اسکرین پر۔
+due_on_the_bill	بل پر ادھار
+leave_a_balance_on_khata	الگ لیجر ایپ کے بغیر کھاتے میں بقایا رکھیں۔
+supplier_buys_too	سپلائر سے خرید بھی
+who_you_owe_updates_when	اسٹاک آتے ہی جن کا آپ پر واجب ہے وہ اپ ڈیٹ ہو جاتا ہے۔
+auditable	قابلِ جانچ
+who_when_and_how_much	کس نے، کب اور کتنا — سب روز بک میں رہتا ہے۔
+n_6_internet_down	6 · انٹرنیٹ بند؟
+the_internet_drops_the_counter	انٹرنیٹ چلا جاتا ہے۔ کاؤنٹر بیچتا رہتا ہے۔
+router_no_internet	راؤٹر: انٹرنیٹ نہیں
+main_counter_selling_and_settling	مرکزی کاؤنٹر: فروخت اور حساب جاری
+second_till_joined_on_your	دوسرا بلنگ کاؤنٹر: آپ کے اپنے Wi-Fi پر جڑا
+books_live_on_the_shop	کھاتے دکان کے آلات پر رہتے ہیں
+when_the_internet_drops_nothing	انٹرنیٹ چلا جائے تو فارمیسی کاؤنٹر پر کچھ بھی اس کا انتظار نہیں کرتا۔
+one_server_lan_clients	ایک سرور، LAN کلائنٹس
+extra_tills_share_the_same	اضافی بلنگ کاؤنٹر دکان کے نیٹ ورک پر وہی کھاتے استعمال کرتے ہیں۔
+n_7_free_forever_locally	7 · لوکل پر ہمیشہ مفت
+free_forever_on_your_devices	آپ کے آلات پر ہمیشہ مفت۔
+no_per_bill_charge	فی بل کوئی فیس نہیں
+no_fee_per_sale_medicine	لوکل انسٹال پر فروخت، دوا، بلنگ کاؤنٹر یا عملے کے PIN پر کوئی فیس نہیں۔
+android_windows_linux	Android، Windows، Linux
+the_same_tabiyat_on_the	فون اور ڈیسک ٹاپ بلنگ کاؤنٹر پر وہی Tabiyat۔
+optional_kumkaj_cloud	اختیاری Kumkaj Cloud
+yearly_steady_6k_swift_12k	سالانہ Steady ₹6k · Swift ₹14k · Priority ₹28k، ٹیکس کے بغیر (یا کسٹم کوٹیشن)۔ /shop پر خریدیں۔
+n_8_start	8 · شروع کریں
+put_tabiyat_on_the_counter	Tabiyat کو کاؤنٹر پر لائیں۔
+download_free_or_whatsapp_for	مفت ڈاؤن لوڈ کریں، یا اپنی فارمیسی اور شہر بتا کر پورے ڈیمو کے لیے WhatsApp کریں۔
+privacy	رازداری
+terms	شرائط
+cancellation	منسوخی کی پالیسی
+cloud_shop	کلاؤڈ شاپ
+account	اکاؤنٹ
+chapter_counter_sell	کاؤنٹر فروخت
+chapter_barcode_salt	بارکوڈ اور سالٹ
+chapter_batch_expiry	بیچ اور میعاد
+chapter_khata	کھاتہ
+chapter_extra_till	اضافی بلنگ کاؤنٹر
+chapter_offline	آف لائن
+chapter_start	شروع کریں
+bill_selling	فروخت جاری
+bill_settle	ادائیگی
+bill_paid	ادا ہو گیا
+bill_next_line	اگلی لائن شامل کرنے کے لیے ٹیپ کریں
+bill_settle_hint	ادائیگی کے لیے ٹیپ کریں — نقد یا UPI
+bill_upi_paid	UPI ₹ 162 · ادا ہو گیا
+bill_paid_line	ادا ہو گیا · روز بک اپ ڈیٹ
+lan_eyebrow	6 · اضافی بلنگ کاؤنٹر
+lan_title	دکان کے Wi-Fi پر ایک اور بلنگ کاؤنٹر۔
+cta_installers_note	ہر انسٹالر صاف مشین پر انسٹال کی جانچ میں کامیاب ہوتے ہی یہاں آئے گا۔ تب تک WhatsApp پر ڈیمو مانگیں۔
+cta_whatsapp_soon	WhatsApp ڈیمو لائن جلد کھلے گی۔ آپ کا پیغام یوں ہوگا: “{message}”۔
+acct_page_title	اکاؤنٹ — Tabiyat
+acct_lede	سائٹ اور ایپس کے لیے ایک ہی اکاؤنٹ — نئے ہوں یا واپس آنے والے، فارم وہی۔
+acct_email	ای میل
+acct_name_optional	نام (اختیاری)
+acct_password	پاس ورڈ
+acct_continue	جاری رکھیں
+acct_forgot	پاس ورڈ بھول گئے؟
+acct_reset_hint	ہم ری سیٹ لنک ای میل کریں گے۔ وہی پتہ استعمال کریں جس سے آپ نے سائن اپ کیا تھا۔
+acct_send_reset	ری سیٹ لنک بھیجیں
+acct_cancel	منسوخ
+acct_or_continue	یا اس سے جاری رکھیں
+acct_phone	فون
+acct_mobile	موبائل نمبر
+acct_send_sms	SMS کوڈ بھیجیں
+acct_sms_code	SMS کوڈ
+acct_sms_expired	ایس ایم ایس سیشن کی میعاد ختم ہو گئی — نیا کوڈ طلب کریں۔
+acct_auth_timeout	سائن ان کی خدمات سے رابطہ نہیں ہو سکا۔ اپنا انٹرنیٹ جانچیں اور صفحہ تازہ کریں۔
+acct_confirm_code	کوڈ کی تصدیق کریں
+acct_signed_in	سائن ان ہیں
+acct_signed_in_as	سائن ان اکاؤنٹ
+acct_status	حالت
+acct_sign_in_methods	سائن ان کے طریقے
+acct_cloud_username	کلاؤڈ یوزر نیم
+acct_plan	پلان
+acct_resend_verify	تصدیقی ای میل دوبارہ بھیجیں
+acct_sign_out	سائن آؤٹ
+acct_current_password	موجودہ پاس ورڈ
+acct_email_for_password	پاس ورڈ سائن ان کے لیے ای میل
+acct_new_password	نیا پاس ورڈ
+acct_confirm_new_password	نئے پاس ورڈ کی تصدیق کریں
+acct_add_way	سائن ان کا ایک اور طریقہ شامل کریں
+acct_link_hint	طریقوں کو ایک ہی اکاؤنٹ سے جوڑیں تاکہ ایک ناکام ہو تو بھی رسائی واپس مل سکے۔
+acct_link_google	Google جوڑیں
+acct_link_microsoft	Microsoft جوڑیں
+acct_link_github	GitHub جوڑیں
+acct_link_phone	فون جوڑیں
+acct_send_sms_link	جوڑنے کے لیے SMS بھیجیں
+acct_confirm_link_phone	تصدیق کر کے فون جوڑیں
+shop_page_title	شاپ — Tabiyat
+shop_lede	سالانہ کلاؤڈ پلان — ٹیکس چیک آؤٹ پر جڑتا ہے۔ آپ کے اپنے آلات پر پوری Tabiyat ایپ ہمیشہ مفت، بغیر اشتہارات۔
+shop_cart	کارٹ
+shop_cart_empty_hint	آپ کا کارٹ خالی ہے۔ Steady، Swift یا Priority شامل کریں۔
+shop_checkout	چیک آؤٹ
+shop_clear	صاف کریں
+shop_checkout_hint	چیک آؤٹ آپ کو اکاؤنٹ پر سائن ان کراتا ہے، پھر ادائیگی شروع کرتا ہے۔
+acct_billing_hint	سالانہ پلان — چیک آؤٹ پر گیٹ وے ٹیکس جوڑتا ہے۔ لوکل استعمال ہمیشہ مفت رہتا ہے۔ کسٹم کا کوٹیشن ملتا ہے (Steady سے کم یا Priority سے زیادہ ہو سکتا ہے)۔
+shop_cloud_plans	کلاؤڈ پلان
+acct_federated	فیڈریٹڈ سائن ان
+acct_err_invalid_email	درست ای میل پتہ درج کریں۔
+acct_err_weak_password	کم از کم 6 حروف کا پاس ورڈ استعمال کریں۔
+acct_err_wrong_password	غلط پاس ورڈ۔
+acct_err_invalid_credential	ای میل یا پاس ورڈ غلط ہے۔
+acct_err_popup_closed	سائن ان کی ونڈو بند ہو گئی۔
+acct_err_popup_cancelled	سائن ان منسوخ ہو گیا۔
+acct_err_unauthorized_domain	یہ ڈومین Firebase Auth کے لیے مجاز نہیں۔
+acct_err_method_disabled	سائن ان کا یہ طریقہ ابھی فعال نہیں۔
+acct_err_too_many	بہت زیادہ کوششیں۔ بعد میں دوبارہ کوشش کریں۔
+acct_err_phone_format	ملک کے کوڈ کے ساتھ پورا فون نمبر درج کریں (مثلاً +91…)۔
+acct_err_sms_code	وہ SMS کوڈ غلط ہے یا اس کی میعاد ختم ہو گئی۔
+acct_err_no_account	اس ای میل کا کوئی اکاؤنٹ نہیں۔ نیا بنانے کے لیے جاری رکھیں، یا کوئی اور طریقہ استعمال کریں۔
+acct_err_recent_login	حفاظت کے لیے دوبارہ سائن ان کریں، پھر یہ تبدیلی دوبارہ کریں۔
+acct_err_credential_in_use	سائن ان کا یہ طریقہ پہلے ہی کسی دوسرے اکاؤنٹ میں استعمال ہو رہا ہے۔
+acct_err_email_in_use	یہ ای میل پہلے ہی کسی دوسرے اکاؤنٹ میں استعمال ہو رہا ہے۔
+acct_err_already_linked	یہ طریقہ پہلے ہی اس اکاؤنٹ سے جڑا ہے۔
+acct_err_exists_other_method	اس ای میل سے کسی دوسرے سائن ان طریقے والا اکاؤنٹ پہلے سے موجود ہے۔ پہلے اسی طریقے سے سائن ان کریں، پھر اپنے اکاؤنٹ صفحے سے یہ طریقہ جوڑیں۔
+acct_err_generic	کچھ غلط ہو گیا۔
+acct_method_password	ای میل اور پاس ورڈ
+acct_pw_hint_change	اپنا پاس ورڈ بدلیں۔ تصدیق موجودہ پاس ورڈ سے ہوگی۔
+acct_pw_hint_add	پاس ورڈ شامل کریں تاکہ آپ ای میل سے بھی سائن ان کر سکیں (جب کوئی فراہم کنندہ دستیاب نہ ہو تو کام آتا ہے)۔
+acct_pw_change	پاس ورڈ بدلیں
+acct_pw_add	پاس ورڈ شامل کریں
+acct_billing_off	کلاؤڈ API پر بلنگ ابھی فعال نہیں۔
+price_quote	کوٹیشن
+price_per_year	₹{amount}/سال، ٹیکس کے بغیر
+acct_pay_received	ادائیگی موصول — آپ کا پلان تازہ ہو رہا ہے…
+acct_pay_declined	ادائیگی مسترد یا ناکام ہو گئی
+acct_pay_failed_detail	{detail}۔ آپ کا پلان نہیں بدلا۔
+acct_checkout_closed	چیک آؤٹ بند ہو گیا — کوئی ادائیگی مکمل نہیں ہوئی۔ آپ کا پلان وہی ہے۔
+acct_checkout_failed	چیک آؤٹ ناکام
+acct_pay_with	{provider} سے ادائیگی کریں
+acct_plan_until	{plan} · {date} تک
+acct_unavailable	دستیاب نہیں
+acct_continue_hint	ای میل، کسی فراہم کنندہ یا فون سے جاری رکھیں۔
+acct_signed_in_fallback	(سائن ان ہیں)
+acct_email_verified	ای میل کی تصدیق ہو گئی
+acct_email_unverified	ای میل کی تصدیق ابھی نہیں ہوئی — اپنا ان باکس دیکھیں
+acct_signed_in_phone	فون سے سائن ان ہیں
+acct_none_listed	ابھی کوئی نہیں
+acct_signed_in_status	آپ سائن ان ہیں۔
+acct_created	اکاؤنٹ بن گیا۔ وقت ملے تو تصدیق کے لیے اپنا ای میل دیکھیں۔
+acct_reset_sent	اگر اس ای میل کا اکاؤنٹ ہے تو ری سیٹ لنک بھیجا جا رہا ہے۔ اپنا ان باکس دیکھیں۔
+acct_another_method	کوئی اور طریقہ
+acct_exists_via	{email} کا اکاؤنٹ پہلے سے {method} کے ذریعے موجود ہے۔ پہلے اسی طرح سائن ان کریں، پھر اپنے اکاؤنٹ صفحے سے یہ فراہم کنندہ جوڑیں۔
+acct_enter_current_pw	اپنا موجودہ پاس ورڈ درج کریں۔
+acct_relogin_retry	سائن آؤٹ کر کے دوبارہ سائن ان کریں، پھر دوبارہ کوشش کریں۔
+acct_pw_mismatch	نیا پاس ورڈ اور تصدیق آپس میں نہیں ملتے۔
+acct_pw_updated	پاس ورڈ بدل گیا۔
+acct_enter_email_pw	پاس ورڈ سائن ان کے لیے ایک ای میل درج کریں۔
+acct_pw_added	پاس ورڈ شامل ہو گیا۔ اب آپ ای میل سے بھی سائن ان کر سکتے ہیں۔
+acct_method_linked	سائن ان کا طریقہ جڑ گیا۔
+acct_phone_linked	فون اس اکاؤنٹ سے جڑ گیا۔
+acct_verify_sent	تصدیقی ای میل بھیج دیا گیا — اپنا ان باکس دیکھیں۔
+shop_pricing_soon	قیمتیں جلد آ رہی ہیں
+shop_request_quote	کوٹیشن مانگیں
+shop_add_to_cart	کارٹ میں شامل کریں
+shop_notify_later	بعد میں اطلاع دیں
+shop_included	شامل
+shop_in_cart	{plan} آپ کے کارٹ میں ہے۔
+shop_remove	ہٹائیں
+shop_cart_is_empty	کارٹ خالی ہے۔
+shop_prices_unpublished	اس پروڈکٹ کی سیلف سروس قیمتیں ابھی شائع نہیں ہوئیں۔ کسٹم کوٹیشن مانگیں یا بعد میں دیکھیں۔
+shop_cart_cleared	کارٹ صاف ہو گیا۔
+plan_free_title	ہمیشہ مفت
+plan_free_blurb	آپ کے آلات پر پورا لوکل پروڈکٹ۔ کلاؤڈ کی کوئی فیس نہیں۔
+plan_steady_blurb	لائیو کلاؤڈ · 10 GB · کم بینڈوڈتھ
+plan_swift_blurb	لائیو کلاؤڈ · 25 GB · درمیانی بینڈوڈتھ
+plan_priority_blurb	لائیو کلاؤڈ · 50 GB · سب سے زیادہ معیاری بینڈوڈتھ
+plan_custom_title	کسٹم
+plan_custom_blurb	طے شدہ کوٹا اور بینڈوڈتھ۔ کوٹیشن Steady سے کم یا Priority سے زیادہ ہو سکتا ہے۔
+boot_loading	لوڈ ہو رہا ہے…
+boot_starting	شروع ہو رہا ہے…
+boot_reload	دوبارہ لوڈ کریں
+boot_slow	سست کنکشن پر تھوڑا زیادہ وقت لگ سکتا ہے۔
+boot_load_failed	یہ صفحہ لوڈ نہیں ہو سکا۔ اپنا انٹرنیٹ کنکشن چیک کریں۔
+boot_start_failed	یہ صفحہ شروع نہیں ہو سکا۔
+boot_no_webgl	اس صفحے کو WebGL درکار ہے، جو اس براؤزر میں بند ہے۔
+lang_search_placeholder	{n} زبانوں میں تلاش کریں…
+lang_search_label	زبانیں تلاش کریں
+lang_no_match	کوئی زبان نہیں ملی

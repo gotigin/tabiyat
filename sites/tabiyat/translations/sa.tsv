@@ -1,0 +1,237 @@
+# Sanskrit — संस्कृतम् (sa). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	उदाहरणम्
+download_free	निःशुल्कम् अवतारयन्तु
+whatsapp_for_a_demo	प्रदर्शनाय WhatsApp कुर्वन्तु
+free_on_android_windows_and	Android, Windows, Linux इत्येतेषु निःशुल्कम्।
+the_pharmacy_counter	औषधालय-काउण्टर्
+pharmacy_counter	औषधालय-काउण्टर्
+tabiyat_the_pharmacy_counter	TABIYAT · औषधालय-काउण्टर्
+pharmacy_counter_offline_your_books	औषधालय-काउण्टर्। अन्तर्जालं विना। भवतः लेखाः।
+medicines_barcode_and_salt_search	औषधानि, बारकोड्-लवणयोः अन्वेषणम्, स्वलेखार्थं समूहः समाप्तितिथिः च — भवतः उपकरणेषु। केवलं स्वामिनः चिह्नानि; औषधनियमपालनस्य मिथ्याप्रदर्शनं कदापि न।
+tap_the_bill_to_walk	काउण्टर्-विक्रयं द्रष्टुं देयकं स्पृशन्तु
+cash_memo	नगद-पत्रकम्
+ready	सज्जम्
+total	योगफलम्
+tap_to_add_the_first	प्रथमम् औषधं योजयितुं स्पृशन्तु
+example_pharmacy_lines_not_a	उदाहरण-औषधपङ्क्तयः, न वास्तविकं काउण्टर्। Tabiyat समानं मार्गम् अनुसरति: विक्रयः → लेखासमाप्तिः → दैनिकलेखा।
+n_2_counter_sell	2 · काउण्टर्-विक्रयः
+medicine_quantity_pay_three_taps	औषधम्, परिमाणम्, भुगतानम् — त्रयः स्पर्शाः।
+upi_qr_ready	UPI QR सज्जम्
+example_bill	उदाहरण-देयकम्
+fast_counter_billing	शीघ्रा काउण्टर्-देयकव्यवस्था
+add_the_line_set_the	पङ्क्तिं योजयन्तु, परिमाणं लिखन्तु, लेखां समापयन्तु — नगदम्, UPI, विभक्तं वा।
+gst_tax_invoice_or_cash	GST कर-बीजकं नगदपत्रकं वा
+the_bill_lane_you_need	विक्रयाय यः देयकप्रकारः आवश्यकः।
+day_book_follows	दैनिकलेखा अनुगच्छति
+every_tender_lands_in_books	विक्रयं समापयन्ति एव प्रत्येकं भुगतानं लेखासु प्रविशति।
+n_3_barcode_salt	3 · बारकोड् लवणं च
+scan_the_barcode_or_find	बारकोड् स्कैन् कुर्वन्तु — अथवा लवणेन अन्विष्यन्तु।
+search	अन्विष्यन्तु
+composition_paracetamol_strip_of_10	संरचना: Paracetamol · 10 गुटिकानां पट्टिका
+salt_amoxicillin	लवणम्: amoxicillin
+ranks_barcode_name_and_composition	बारकोड्, नाम, संरचनां च सह क्रमयति।
+wedge_scanner_or_type_enter	वेज्-स्कैनर् अथवा Enter — पङ्क्तिः देयके आगच्छति।
+barcode_first	प्रथमं बारकोड्
+scan_or_paste_the_code	सङ्केतं स्कैन् कुर्वन्तु लेपयन्तु वा; सूच्याम् अनुरूपम् औषधं दृश्यते।
+salt_composition	लवणम् / संरचना
+type_the_salt_when_the	ग्राहकः ब्राण्ड्-नाम न वदति चेत् लवणं लिखन्तु।
+owner_rx_schedule_h_flags	स्वामिनः Rx / Schedule H चिह्नानि
+reminders_you_set_not_a	भवता स्थापिताः स्मारकाः — न विधिक-पञ्जी, न चिकित्सा-परामर्शः।
+n_4_batch_expiry	4 · समूहः समाप्तितिथिः च
+batch_and_expiry_on_your	भवतः लेखासु समूहः समाप्तितिथिः च — स्वामिने सूचनाः।
+buy_batch_a12	क्रयः · समूहः A12
+expires_2027_03_alert_in	समाप्तिः 2027-03 · 7 दिनेषु सूचना
+ors_sachets_batch_b04	ORS पुटकानि · समूहः B04
+expires_2026_11_near_expiry	समाप्तिः 2026-11 · लेखासु समाप्तिसमीप-पट्टिका
+shop_bookkeeping_only_not_drugs	केवलम् आपणस्य लेखाकर्म — न औषधनियमपालनम्।
+batch_on_buy	क्रये समूहः
+record_batch_and_expiry_when	भाण्डारः आगच्छति तदा समूहं समाप्तितिथिं च लिखन्तु।
+near_expiry_alerts	समाप्तिसमीप-सूचनाः
+books_and_sell_can_hint	तिथेः अतिक्रमणात् पूर्वं लेखाः विक्रयः च सूचयितुं शक्नुवन्ति।
+owner_practice	स्वामिनः अभ्यासः
+fefo_hints_and_rx_notes	FEFO सङ्केताः Rx टिप्पण्यः च भवद्भिः अनुसर्तव्याः — Tabiyat भवद्भिः लिखितम् एव अभिलिखति।
+n_5_khata	5 · खाता
+customer_credit_and_supplier_dues	ग्राहकस्य ऋणम् आपूर्तिकर्तुः देयं च एकस्यां पार्टी-पुस्तिकायाम्।
+mehta_clinic_customer	Mehta Clinic · ग्राहकः
+due_from_earlier	पूर्वतनं देयम्
+today_s_sale_due	+ अद्यतनः विक्रयः (देयम्)
+balance	शेषः
+settle_later_part_cash_part	पश्चात् लेखां समापयन्तु — किञ्चित् नगदम्, किञ्चित् UPI। आपूर्तिकर्तुः AP तस्मिन् एव पार्टी-पटले तिष्ठति।
+due_on_the_bill	देयके देयम्
+leave_a_balance_on_khata	पृथक् लेखा-अनुप्रयोगं विना खातायां शेषं त्यजन्तु।
+supplier_buys_too	आपूर्तिकर्तृतः क्रयः अपि
+who_you_owe_updates_when	भाण्डारः आगच्छति तदा कस्मै देयम् इति नवीक्रियते।
+auditable	परीक्षणीयम्
+who_when_and_how_much	कः, कदा, कियत् च — दैनिकलेखायां तिष्ठति।
+n_6_internet_down	6 · अन्तर्जालं नास्ति?
+the_internet_drops_the_counter	अन्तर्जालं गतम्। काउण्टर् विक्रयं निरन्तरं करोति।
+router_no_internet	रूटर्: अन्तर्जालं नास्ति
+main_counter_selling_and_settling	मुख्यं काउण्टर्: विक्रयः लेखासमाप्तिः च प्रचलतः
+second_till_joined_on_your	द्वितीयं काउण्टर्: भवतः स्व-Wi-Fi मध्ये संयुक्तम्
+books_live_on_the_shop	लेखाः आपणस्य उपकरणेषु तिष्ठन्ति
+when_the_internet_drops_nothing	अन्तर्जालं गच्छति चेदपि औषधालय-काउण्टर् मध्ये किमपि तत् न प्रतीक्षते।
+one_server_lan_clients	एकः सर्वर्, LAN ग्राहकयन्त्राणि
+extra_tills_share_the_same	अतिरिक्तानि काउण्टर् आपणजालेन ताः एव लेखाः सम्भूय उपयुञ्जते।
+n_7_free_forever_locally	7 · स्थानीयरूपेण सर्वदा निःशुल्कम्
+free_forever_on_your_devices	भवतः उपकरणेषु सर्वदा निःशुल्कम्।
+no_per_bill_charge	प्रतिदेयकं शुल्कं नास्ति
+no_fee_per_sale_medicine	स्थानीयसंस्थापने विक्रयम्, औषधम्, काउण्टर्, कर्मचारि-PIN वा प्रति शुल्कं नास्ति।
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	दूरभाषे डेस्क्टॉप्-काउण्टर् मध्ये च समानं Tabiyat।
+optional_kumkaj_cloud	ऐच्छिकः Kumkaj Cloud
+yearly_steady_6k_swift_12k	वार्षिकः Steady ₹6k · Swift ₹14k · Priority ₹28k, करं विना (अथवा अनुकूलितं मूल्योद्धरणम्)। /shop मध्ये क्रीणन्तु।
+n_8_start	8 · आरभन्ताम्
+put_tabiyat_on_the_counter	Tabiyat काउण्टर् मध्ये स्थापयन्तु।
+download_free_or_whatsapp_for	निःशुल्कम् अवतारयन्तु, अथवा स्वौषधालयं नगरं च उक्त्वा प्रदर्शनाय WhatsApp कुर्वन्तु।
+privacy	गोपनीयता
+terms	नियमाः
+cancellation	निरसन-नीतिः
+cloud_shop	मेघ-आपणम्
+account	खाता
+chapter_counter_sell	काउण्टर्-विक्रयः
+chapter_barcode_salt	बारकोड् लवणं च
+chapter_batch_expiry	समूहः समाप्तितिथिः च
+chapter_khata	खाता
+chapter_extra_till	अतिरिक्तं काउण्टर्
+chapter_offline	अन्तर्जालरहितम्
+chapter_start	आरभन्ताम्
+bill_selling	विक्रयः प्रचलति
+bill_settle	भुगतानम्
+bill_paid	शोधितम्
+bill_next_line	अग्रिमां पङ्क्तिं योजयितुं स्पृशन्तु
+bill_settle_hint	भुगतानाय स्पृशन्तु — नगदं UPI वा
+bill_upi_paid	UPI ₹ 162 · शोधितम्
+bill_paid_line	शोधितम् · दैनिकलेखा नवीकृता
+lan_eyebrow	6 · अतिरिक्तं काउण्टर्
+lan_title	आपणस्य Wi-Fi मध्ये अन्यत् काउण्टर्।
+cta_installers_note	प्रत्येकं संस्थापनसङ्कुलं शुद्धयन्त्रे संस्थापनपरीक्षायाम् उत्तीर्णं भवति चेत् अत्र आगमिष्यति। तावत् WhatsApp मध्ये प्रदर्शनं याचन्ताम्।
+cta_whatsapp_soon	WhatsApp प्रदर्शनरेखा शीघ्रम् उद्घटिष्यते। भवतः सन्देशः एवं भविष्यति: “{message}”।
+acct_page_title	खाता — Tabiyat
+acct_lede	जालस्थलाय अनुप्रयोगेभ्यः च एका खाता — नूतनाः वा पुनरागताः वा, समानं प्रपत्रम्।
+acct_email	ईपत्रम्
+acct_name_optional	नाम (ऐच्छिकम्)
+acct_password	गुप्तशब्दः
+acct_continue	निरन्तरं कुर्वन्तु
+acct_forgot	गुप्तशब्दं विस्मृतवन्तः?
+acct_reset_hint	वयं पुनःस्थापन-लिङ्कम् ईपत्रेण प्रेषयिष्यामः। येन सङ्केतेन पञ्जीकृतवन्तः तम् एव प्रयुञ्जताम्।
+acct_send_reset	पुनःस्थापन-लिङ्कं प्रेषयन्तु
+acct_cancel	निरस्यन्तु
+acct_or_continue	अथवा अनेन निरन्तरं कुर्वन्तु
+acct_phone	दूरभाषः
+acct_mobile	चलदूरभाष-सङ्ख्या
+acct_send_sms	SMS सङ्केतं प्रेषयन्तु
+acct_sms_code	SMS सङ्केतः
+acct_sms_expired	एसएमएस सत्रं समाप्तम् — नूतनं सङ्केतं याचत।
+acct_auth_timeout	प्रवेश-सेवाभिः सह सम्पर्कः न अभवत्। अन्तर्जाल-सम्पर्कं परीक्ष्य पृष्ठं नवीकुर्वन्तु।
+acct_confirm_code	सङ्केतं पुष्टीकुर्वन्तु
+acct_signed_in	प्रविष्टम्
+acct_signed_in_as	एतेन रूपेण प्रविष्टम्
+acct_status	स्थितिः
+acct_sign_in_methods	प्रवेश-विधयः
+acct_cloud_username	मेघ-उपयोक्तृनाम
+acct_plan	योजना
+acct_resend_verify	सत्यापन-ईपत्रं पुनः प्रेषयन्तु
+acct_sign_out	निर्गमनम्
+acct_current_password	वर्तमानः गुप्तशब्दः
+acct_email_for_password	गुप्तशब्द-प्रवेशाय ईपत्रम्
+acct_new_password	नूतनः गुप्तशब्दः
+acct_confirm_new_password	नूतनं गुप्तशब्दं पुष्टीकुर्वन्तु
+acct_add_way	प्रवेशाय अन्यं विधिं योजयन्तु
+acct_link_hint	विधीन् एकस्यां खातायां संयोजयन्तु, येन एकः विफलः चेत् अपि प्रवेशं पुनः प्राप्नुयुः।
+acct_link_google	Google संयोजयन्तु
+acct_link_microsoft	Microsoft संयोजयन्तु
+acct_link_github	GitHub संयोजयन्तु
+acct_link_phone	दूरभाषं संयोजयन्तु
+acct_send_sms_link	संयोजनाय SMS प्रेषयन्तु
+acct_confirm_link_phone	पुष्टीकृत्य दूरभाषं संयोजयन्तु
+shop_page_title	आपणम् — Tabiyat
+shop_lede	वार्षिकाः मेघयोजनाः — करः चेकआउट् समये योज्यते। भवतः स्वोपकरणेषु सम्पूर्णः Tabiyat अनुप्रयोगः सर्वदा निःशुल्कः, विज्ञापनैः विना।
+shop_cart	कार्ट्
+shop_cart_empty_hint	भवतः कार्ट् रिक्तम्। Steady, Swift, Priority वा योजयन्तु।
+shop_checkout	चेकआउट्
+shop_clear	मार्जयन्तु
+shop_checkout_hint	चेकआउट् भवन्तं खातायां प्रवेशयति, ततः भुगतानम् आरभते।
+acct_billing_hint	वार्षिकाः योजनाः — चेकआउट् समये द्वारमार्गः करं योजयति। स्थानीयः उपयोगः सर्वदा निःशुल्कः। अनुकूलितं मूल्योद्धरणम् (Steady तः न्यूनं Priority तः अधिकं वा भवितुम् अर्हति)।
+shop_cloud_plans	मेघ-योजनाः
+acct_federated	संघीय-प्रवेशः
+acct_err_invalid_email	शुद्धम् ईपत्र-सङ्केतं लिखन्तु।
+acct_err_weak_password	न्यूनातिन्यूनं 6 अक्षराणां गुप्तशब्दं प्रयुञ्जताम्।
+acct_err_wrong_password	अशुद्धः गुप्तशब्दः।
+acct_err_invalid_credential	ईपत्रं गुप्तशब्दः वा अशुद्धः।
+acct_err_popup_closed	प्रवेश-गवाक्षः पिहितः।
+acct_err_popup_cancelled	प्रवेशः निरस्तः अभवत्।
+acct_err_unauthorized_domain	एतत् डोमेन् Firebase Auth कृते अधिकृतं नास्ति।
+acct_err_method_disabled	अयं प्रवेशविधिः अद्यापि सक्रियः नास्ति।
+acct_err_too_many	अत्यधिकाः प्रयत्नाः। पश्चात् पुनः प्रयतन्ताम्।
+acct_err_phone_format	देशसङ्केतेन सह पूर्णां दूरभाषसङ्ख्यां लिखन्तु (यथा +91…)।
+acct_err_sms_code	सः SMS सङ्केतः अशुद्धः कालातीतः वा।
+acct_err_no_account	तेन ईपत्रेण खाता नास्ति। नूतनां कर्तुं निरन्तरं कुर्वन्तु, अथवा अन्यं विधिं प्रयुञ्जताम्।
+acct_err_recent_login	सुरक्षायै पुनः प्रविशन्तु, ततः इदं परिवर्तनं पुनः कुर्वन्तु।
+acct_err_credential_in_use	सः प्रवेशविधिः पूर्वमेव अन्यया खातया प्रयुज्यते।
+acct_err_email_in_use	तत् ईपत्रं पूर्वमेव अन्यया खातया प्रयुज्यते।
+acct_err_already_linked	सः विधिः पूर्वमेव अस्यां खातायां संयुक्तः।
+acct_err_exists_other_method	अनेन ईपत्रेण अन्येन प्रवेशविधिना खाता पूर्वमेव अस्ति। प्रथमं तेन विधिना प्रविशन्तु, ततः स्वखातापृष्ठात् इमं संयोजयन्तु।
+acct_err_generic	कश्चित् दोषः अभवत्।
+acct_method_password	ईपत्रं गुप्तशब्दः च
+acct_pw_hint_change	भवतः गुप्तशब्दं परिवर्तयन्तु। वर्तमानेन गुप्तशब्देन पुष्टीकर्तव्यम्।
+acct_pw_hint_add	गुप्तशब्दं योजयन्तु येन ईपत्रेण अपि प्रवेष्टुं शक्नुयुः (कोऽपि प्रदाता अनुपलब्धः चेत् उपयोगी)।
+acct_pw_change	गुप्तशब्दं परिवर्तयन्तु
+acct_pw_add	गुप्तशब्दं योजयन्तु
+acct_billing_off	मेघ-API मध्ये देयकव्यवस्था अद्यापि सक्रिया नास्ति।
+price_quote	मूल्योद्धरणम्
+price_per_year	₹{amount}/वर्षम्, करं विना
+acct_pay_received	भुगतानं प्राप्तम् — भवतः योजना नवीक्रियते…
+acct_pay_declined	भुगतानम् अस्वीकृतं विफलं वा
+acct_pay_failed_detail	{detail}। भवतः योजना न परिवर्तिता।
+acct_checkout_closed	चेकआउट् पिहितम् — किमपि भुगतानं न पूर्णम्। भवतः योजना अपरिवर्तिता।
+acct_checkout_failed	चेकआउट् विफलम्
+acct_pay_with	{provider} द्वारा भुगतानं कुर्वन्तु
+acct_plan_until	{plan} · {date} पर्यन्तम्
+acct_unavailable	अनुपलब्धम्
+acct_continue_hint	ईपत्रेण, प्रदात्रा, दूरभाषेण वा निरन्तरं कुर्वन्तु।
+acct_signed_in_fallback	(प्रविष्टम्)
+acct_email_verified	ईपत्रं सत्यापितम्
+acct_email_unverified	ईपत्रम् अद्यापि असत्यापितम् — स्व-इनबॉक्स् पश्यन्तु
+acct_signed_in_phone	दूरभाषेण प्रविष्टम्
+acct_none_listed	अद्यापि किमपि न सूचीकृतम्
+acct_signed_in_status	भवान् प्रविष्टः अस्ति।
+acct_created	खाता निर्मिता। यदा शक्नुवन्ति तदा सत्यापनाय स्व-ईपत्रं पश्यन्तु।
+acct_reset_sent	तस्य ईपत्रस्य खाता अस्ति चेत्, पुनःस्थापन-लिङ्कम् आगच्छति। स्व-इनबॉक्स् पश्यन्तु।
+acct_another_method	अन्यः विधिः
+acct_exists_via	{email} कृते खाता {method} द्वारा पूर्वमेव अस्ति। प्रथमं तथा प्रविशन्तु, ततः स्वखातापृष्ठात् इमं प्रदातारं संयोजयन्तु।
+acct_enter_current_pw	भवतः वर्तमानं गुप्तशब्दं लिखन्तु।
+acct_relogin_retry	निर्गम्य पुनः प्रविशन्तु, ततः पुनः प्रयतन्ताम्।
+acct_pw_mismatch	नूतनः गुप्तशब्दः तस्य पुष्टिः च समानौ न स्तः।
+acct_pw_updated	गुप्तशब्दः नवीकृतः।
+acct_enter_email_pw	गुप्तशब्द-प्रवेशाय एकम् ईपत्रं लिखन्तु।
+acct_pw_added	गुप्तशब्दः योजितः। इदानीम् ईपत्रेण अपि प्रवेष्टुं शक्नुवन्ति।
+acct_method_linked	प्रवेशविधिः संयुक्तः।
+acct_phone_linked	दूरभाषः अस्यां खातायां संयुक्तः।
+acct_verify_sent	सत्यापन-ईपत्रं प्रेषितम् — स्व-इनबॉक्स् पश्यन्तु।
+shop_pricing_soon	मूल्यानि शीघ्रम् आगमिष्यन्ति
+shop_request_quote	मूल्योद्धरणं याचन्ताम्
+shop_add_to_cart	कार्ट् मध्ये योजयन्तु
+shop_notify_later	पश्चात् मां सूचयन्तु
+shop_included	अन्तर्भूतम्
+shop_in_cart	{plan} भवतः कार्ट् मध्ये अस्ति।
+shop_remove	अपसारयन्तु
+shop_cart_is_empty	कार्ट् रिक्तम्।
+shop_prices_unpublished	अस्य उत्पादस्य स्वयंक्रय-मूल्यानि अद्यापि न प्रकाशितानि। अनुकूलितं मूल्योद्धरणं याचन्ताम्, अथवा पश्चात् पुनः पश्यन्तु।
+shop_cart_cleared	कार्ट् मार्जितम्।
+plan_free_title	सर्वदा निःशुल्कम्
+plan_free_blurb	भवतः उपकरणेषु सम्पूर्णः स्थानीयः उत्पादः। मेघशुल्कं नास्ति।
+plan_steady_blurb	सजीवः मेघः · 10 GB · न्यून-बैण्ड्विड्थ्
+plan_swift_blurb	सजीवः मेघः · 25 GB · मध्यम-बैण्ड्विड्थ्
+plan_priority_blurb	सजीवः मेघः · 50 GB · उच्चतम-मानक-बैण्ड्विड्थ्
+plan_custom_title	अनुकूलितम्
+plan_custom_blurb	सम्मतः कोटा बैण्ड्विड्थ् च। मूल्योद्धरणं Steady तः न्यूनं Priority तः अधिकं वा भवितुम् अर्हति।
+boot_loading	आरोप्यते…
+boot_starting	आरभ्यते…
+boot_reload	पुनः आरोपयन्तु
+boot_slow	मन्दे सम्पर्के किञ्चित् अधिकः कालः अपेक्ष्येत।
+boot_load_failed	इदं पृष्ठम् आरोपयितुं न अशक्यत। सम्पर्कं परीक्षन्ताम्।
+boot_start_failed	इदं पृष्ठम् आरब्धुं न अशक्यत।
+boot_no_webgl	अस्य पृष्ठस्य कृते WebGL आवश्यकम्, किन्तु अस्मिन् ब्राउजरे तत् निष्क्रियीकृतम् अस्ति।
+lang_search_placeholder	{n} भाषासु अन्विष्यन्तु…
+lang_search_label	भाषाः अन्विष्यन्तु
+lang_no_match	किमपि अनुरूपं नास्ति

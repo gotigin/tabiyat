@@ -1,0 +1,951 @@
+# Portuguese — Português (pt). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Código de barras/EAN
+composition_ph	Sal / princípio ativo (pesquisável)
+schedule_h_off	Schedule H — desativado (marcação do dono)
+schedule_h_on	Schedule H — ativado (marcação do dono)
+rx_expected_off	Rx esperado — desativado (marcação do dono)
+rx_expected_on	Rx esperado — ativado (marcação do dono)
+rx_note_ph	Nota da receita (opcional — seu texto)
+batch_ph	Nº do lote
+expiry_ph	Validade (AAAA-MM-DD)
+expiry_alerts	Alertas de validade (próximos 7 dias)
+expiry_none	Nenhum lote vence nos próximos 7 dias.
+rx_nudge	O dono marcou Rx / Schedule H — adicione uma nota, se necessário.
+unlock	Desbloquear
+sell	Vender
+buy	Compras
+books	Livro do dia
+books_help	Situação de hoje. Vender = entrada de dinheiro. Comprar = compras e despesas. Partes = clientes a prazo e fornecedores.
+buy_help	Vales de despesa e faturas de fornecedores (dinheiro que sai). O que for a prazo fica na conta do contato.
+sell_money_in	Vender medicamentos
+buy_money_out	Despesa / fatura de fornecedor
+record_purchase	Registrar compra
+add_expense	Vale de despesa
+bank_book	Livro bancário
+credit_help	O ID da parte é único (os nomes podem se repetir). Um cliente tem uma conta khata (nos deve); um fornecedor nos vende estoque (devemos a ele); pode ser os dois. Os livros ficam separados; os relatórios mostram o saldo líquido.
+party_kind_ph	Funções: cliente, fornecedor, ambos…
+reports_help	Livro do dia, devedores e credores, livro bancário, vales de despesa, lucros e perdas.
+reports_today	Livro do dia (hoje)
+reports_month	Lucros e perdas (mês)
+reports_aging	Pendente / Dr-Cr
+reports_balance_sheet	Balanço
+reports	Livro bancário e DRE
+undo	Desfazer
+stock_minus	− Estoque
+stock_plus	+ Estoque
+settle_cash	Receber em dinheiro
+settle_card	Receber no cartão
+items	Medicamentos
+nav_items	Medicamentos
+items_help	Toque em um item para editá-lo. Novo item limpa o formulário. Pesquise por nome ou código curto, defina um preço (0 está bom) e adicione. As vendas já registradas mantêm o nome pelo qual foram cobradas.
+add_item	Adicionar item
+new_item	Novo item
+adding_item	Adicionando item
+editing_item	Editando
+save	Salvar
+remove	Remover
+removed_items	Itens removidos
+removed_help	Restaurar coloca o item de volta em Itens exatamente como estava: preço, foto e categoria.
+restore_item	Restaurar
+empty_catalog	Nenhum medicamento ainda.
+total	Total
+cash	Dinheiro
+upi	UPI
+card	Cartão
+credit	Partes
+clear	Limpar
+today_prefix	Hoje
+owed	em aberto
+back	Voltar
+sold_out	Esgotado
+restock	Repor
+not_tracked	Sem contagem
+in_stock	em estoque
+marked_sold_out	Marcado como esgotado
+qty	Qtd
+actual	Real
+applied	Aplicado
+note_ph	Observação (opcional)
+rounded	Arredondado
+split	Dividir
+bill_item_layout	Layout dos itens
+bill_item_layout_columns	Colunas
+bill_item_layout_stacked	Empilhado
+bill_item_header	Cabeçalhos
+bill_item_name	Nome do medicamento
+bill_item_qty	Qtd
+bill_item_price	Preço
+bill_item_amount	Valor
+bill_item_note	Rx/nota de venda
+bill_item_col_sep	Linhas divisórias
+slip_col_width	Largura (mm)
+paper_heading	Papel virtual
+paper_size	{w} × {h} mm
+paper_roll	rolo de {w} mm
+paper_not_set	papel ainda desconhecido
+na	N/D
+virtual_width_mm	Largura virtual (mm)
+virtual_length_mm	Comprimento virtual (mm)
+reported_width_mm	Largura informada (mm)
+reported_length_mm	Comprimento informado (mm)
+reported_paper	Informado: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Informado é o papel para o qual o driver desta impressora está configurado; o aplicativo apenas o lê, e N/D significa que não há driver para consultar. Virtual é o papel que você diz estar realmente na impressora, em mm; um comprimento vazio é um rolo. A impressora imprime no próprio papel; o papel virtual diz ao aplicativo quanto dele é papel real, para a visualização, o comprimento da página e a posição do recibo. Procurar impressoras preenche um papel virtual vazio e nunca altera um que você definiu.
+preview_help	Este recibo como será impresso na impressora escolhida abaixo, em tamanho real no papel virtual dela. Branco é onde ela imprime, o papel cinza fica fora do alcance da impressora e a tinta esmaecida é cortada. Os nove quadrados são o papel: toque onde o recibo deve ficar. Um recibo longo continua em mais páginas. Escolher uma impressora só altera a visualização.
+slip_col_start	Espaço inicial (px)
+slip_col_end	Espaço final (px)
+slip_columns	Colunas
+slip_col_header	Cabeçalho
+slip_columns_help	A largura de cada coluna inclui seu espaço inicial e final. O texto quebra dentro da própria coluna; o que passa da largura do conteúdo é cortado, no papel e na prévia.
+bill_total_qty_label	Rótulo qtd total
+bill_total_subtotal_label	Rótulo subtotal
+bill_total_grand_label	Rótulo total
+bill_total_paid_label	Rótulo pago
+bill_meta_pair	Compartilhar linha com
+bill_pair_alone	Sozinho
+bill_item_piece_on	Ligado
+bill_item_piece_off	Desligado
+bill_total_qty	Qtd total
+bill_total_subtotal	Subtotal
+bill_total_grand	Total
+bill_total_number_under	Número sob
+bill_total_caption_under	Rótulo sob
+bill_total_own_line	Linha própria
+bill_total_caption_with	Com o número
+bill_total_caption_none	Sem rótulo
+bill_total_place_help	Linha própria imprime este total sozinho. Sob uma coluna, seu número é impresso nessa coluna de itens, com o tamanho e o peso desta linha; os totais compartilham uma linha até uma coluna ser ocupada, e então começa uma nova linha. O rótulo vai com o número, sob outra coluna, ou é omitido. As linhas de imposto, serviço, arredondamento e pagamento seguem o Subtotal.
+kot_unassigned	Não atribuído
+settings_hub_help	Abra uma área de cada vez — menos rolagem, escolhas mais claras.
+settings_sec_language	Idioma e moeda
+settings_sec_country	País e impostos
+settings_sec_tills	Outros dispositivos
+settings_sec_brand	Sua marca
+settings_sec_units	Unidades e conversões
+settings_sec_pickers	Taxas de imposto
+settings_sec_printers	Impressoras
+settings_sec_bill	Formato de conta e comprovante
+settings_sec_selling	Promoções e vendas
+settings_sec_alerts	Avisos
+alerts_help	Quanto tempo as mensagens de status ficam na tela para você (este login).
+snack_secs_ph	Segundos (3–60, padrão 10)
+snack_secs_save	Salvar tempo dos avisos
+snack_secs_saved	Tempo dos avisos salvo — {n} segundos
+settings_sec_backup	Backup e restauração
+settings_sec_diag	Diagnóstico
+diag_privacy_help	Os logs permanecem neste dispositivo. Segredos (PIN, senhas) nunca são armazenados. O compartilhamento de um pacote fora do dispositivo requer sua aprovação explícita a cada vez — nunca é vendido nem entregue a terceiros.
+diag_level	Nível de detalhe
+diag_level_error	Erros
+diag_level_warn	Avisos
+diag_level_info	Informações
+diag_level_debug	Depuração
+diag_support_start	Iniciar sessão de suporte de 30 minutos
+diag_support_stop	Encerrar sessão de suporte
+diag_support_started	Sessão de suporte ativa — Detalhes de depuração por 30 minutos
+diag_support_ended	Sessão de suporte encerrada
+diag_export_local	Exportar cópia local
+diag_export_local_done	Diagnósticos locais prontos em {path} — escolha onde salvar uma cópia
+diag_approve_send	Aprovar compartilhamento fora deste dispositivo
+diag_send_help	A aprovação é para um pacote, depois expira. Temporária — usada apenas para corrigir ou melhorar o produto. Não compartilhada com terceiros. Funciona no Linux, Windows, macOS e Android.
+diag_send_approved	Compartilhamento aprovado para um pacote (expira em breve)
+diag_export_send	Criar pacote de compartilhamento (precisa de aprovação)
+diag_export_send_done	Pacote de compartilhamento pronto em {path} — escolha onde salvar e envie apenas ao suporte do Kumkaj
+diag_save_bundle	Salvar cópia de diagnóstico
+diag_bundle_saved	Cópia de diagnóstico salva em {path}
+diag_bundle_failed	Não foi possível salvar a cópia de diagnóstico — tente novamente
+diag_clear	Limpar logs de diagnóstico
+diag_cleared	Logs de diagnóstico limpos
+sidebar_settings	Barra lateral
+sidebar_settings_help	Os mesmos ícones da barra lateral. Use ↑ ↓ para reordenar. Ligue ou desligue a chave para mostrar ou ocultar. Configurações e Bloquear ficam sempre na barra.
+sidebar_always_on_short	Sempre ativo
+sidebar_menu_items	Itens
+sidebar_enable_all	Ativar todos
+sidebar_disable_all	Desativar todos
+sidebar_order_saved	Ordem da barra lateral salva
+sidebar_visibility_saved	Visibilidade da barra lateral salva
+sales	Vendas
+day_close	Fechamento do dia
+reports_expenses	Livro bancário e DRE
+nav_reports	Relatórios
+nav_settings	Configurações
+nav_lock	Bloquear
+all_items	Todos os itens
+frequent	Frequentes
+added_items	Adicionados
+added_items_empty	Nada nesta fatura ainda – adicione um item de Todos os itens ou uma categoria.
+frequent_config_help	Itens mais vendidos de contas concluídas. Defina quantos dias visualizar e quantos itens exibir.
+frequent_days_ph	Dias (1)
+frequent_limit_ph	Itens (24)
+frequent_apply	Aplicar
+frequent_saved	Frequentes: últimos {d} dia(s), top {n} — {c} itens
+frequent_empty	Nenhuma venda concluída neste período ainda — feche uma conta (₹0 se as Configurações permitirem) e elas aparecem aqui.
+zero_sales	Vendas de valor zero
+zero_sales_help	Permitir itens com preço de ₹ 0 e contas fechadas em ₹ 0 (cortesia / a critério do dono). Ativado por padrão, para que as vendas gratuitas ainda apareçam em Frequentes e nos livros do dia.
+zero_sales_on	Vendas zero: ligadas
+zero_sales_off	Vendas zero: desligadas
+zero_sales_saved_on	Vendas de valor zero permitidas
+zero_sales_saved_off	As vendas precisam ter preço acima de ₹0
+added	Adicionado
+owes_word	deve
+selected_word	Selecionado
+chip_clear_credit	zerado — dar crédito ou receber adiantamento
+chip_missing_customer	Cliente escolhido não encontrado — escolha de novo
+chip_no_customer	Nenhum cliente ainda — digite um nome e toque em Crédito
+credit_summary_fmt	{} clientes · crédito aberto {} · adiantamentos {}
+recent_label	Recente:
+inventory	Estoque
+branches	Filiais
+credit_customers	Partes (fiado e fornecedores)
+customer_name_ph	Nome do contato
+new_customer_ph	Nome do novo contato
+item_price_ph	Preço
+start_template	Produto
+team	Equipe
+team_pins	Equipe e PINs
+my_pin_settings	Meu PIN
+settings_hub_help_my_pin	Altere o PIN de desbloqueio de quem está conectado neste dispositivo.
+team_self_help	Um único acesso: um novo PIN, uma nova senha ou ambos. Deixe um campo em branco para manter o atual. Fale com o Dono se precisar de outras telas ou permissões.
+pick	Escolher
+advance	Adiantamento
+owner	Dono
+staff	Equipe
+photo	Foto
+ok	OK
+this_shop	Modo servidor
+extra_till	Modo cliente
+off	Desligado
+server	Servidor
+client	Cliente
+language_currency	Idioma e moeda
+language	Idioma
+language_setup_hint	Siga o idioma deste dispositivo ou escolha um você mesmo.
+lang_follow_platform	Usar o idioma do dispositivo
+lang_pick_user	Usar o idioma escolhido
+lang_platform_now	Idioma atual do dispositivo
+selected_language	Selecionado
+this_device	ESTE DISPOSITIVO
+device_use_q	Como este dispositivo será usado?
+choose_server	Escolher um servidor
+choose_server_hint	Abra um servidor existente ou crie um para outro negócio.
+create_new_server	Criar novo servidor
+open_server	Abrir
+new_server_name_ph	Nome do novo servidor (opcional)
+server_remove_pin_ph	PIN do dono para remover
+only_owner_remove_server	Só o dono pode remover um servidor
+owner_pin_remove_server	PIN do dono necessário para remover este servidor
+device_setup_help	Este dispositivo pode ser a loja (Servidor) ou um caixa extra (Cliente). Abrir um não apaga o outro. Um Cliente emparelhado lembra a loja — sem código de emparelhamento a cada reinício. Sem Servidor ainda, «Restaurar cópia» abre os livros a partir de um arquivo que você escolher (mesmas verificações da restauração nas Configurações).
+currency	Moeda
+backup	Cópia de segurança
+use	Usar
+dont_use	Não usar
+add_branch	Adicionar filial
+add_conversion	Adicionar conversão
+add_dishes_items	Adicionar itens
+add_item_plain	Adicionar item
+add_note	Adicionar nota
+add_opening_balance	Adicionar saldo inicial
+add_staff	Adicionar funcionário
+add_unit	Adicionar unidade
+add_use_name	Adicionar / usar este nome
+allow_extra_tills	Permitir caixas extras
+amend	Alterar
+apply_country_pack	Aplicar pacote do país
+datetime_appearance	Aparência da data e hora
+datetime_appearance_help	Internamente, os livros guardam as datas em RFC3339 (ano primeiro).\n\nEstas opções alteram apenas a aparência das datas e horas nas contas, nos relatórios e na tela.
+datetime_example	Exemplo agora: {ex}
+date_order	Ordem da data
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Relógio
+time_format_24h	24 horas
+time_format_12h	12 horas
+attach_bill_photo	Anexar foto da fatura
+attach_pdf	Anexar PDF
+attach_photo	Anexar foto
+attachments_last_expense	Anexos (última despesa)
+bank	Banco
+bank_in	Depósito no banco
+bank_out	Saque do banco
+bank_reconciliation	Conciliação bancária
+bank_to_till	Banco → caixa
+book_add_dish	Livro — adicionar item
+book_opening_credit	Livro — crédito inicial
+branch_name_sell_ph	Nome da filial de onde vender
+bring_my_book	Trazer meu livro
+business_tax_id_ph	Id fiscal da empresa
+caption_bank	BANCO
+caption_bills	FATURAS
+caption_outstanding	PENDENTE
+caption_payments_today	PAGAMENTOS DE HOJE
+caption_today	HOJE
+card_amount_ph	Valor no cartão
+cash_amount_ph	Valor em dinheiro
+cash_memo	Nota de caixa
+choose_icon	Escolher ícone
+choose_logo	Escolher logotipo
+clear_icon	Remover ícone
+clear_photo	Limpar foto
+copy_day_book_csv	Copiar CSV do livro do dia
+copy_day_close	Copiar fechamento do dia
+copy_items_csv	Copiar CSV de itens
+copy_outstanding_csv	Copiar CSV de pendentes
+copy_parties_csv	Copiar CSV de partes
+copy_party_ledger_csv	Copiar CSV do livro da parte
+copy_receipt	Copiar recibo
+share_whatsapp	Compartilhar no WhatsApp
+lan_pages_heading	Páginas de clientes em Wi‑Fi
+lan_pages_help	No Wi-Fi desta loja, as páginas dos clientes funcionam para o painel de exibição e o feedback. Quem usa dados móveis vai precisar da nuvem (em breve). Um terminal de cartão ou link de pagamento é opcional e nunca bloqueia o balcão.
+diag_send_heading	Compartilhar fora deste dispositivo
+crm_heading	Clientes e mensagens
+crm_help	Aniversário, fidelidade, clientes inativos e melhores clientes — coloque mensagens de SMS ou WhatsApp na fila. Use {name} e {points} na mensagem. O dono toca em enviar; nada é disparado sozinho.
+crm_queue_sms	Fila SMS
+crm_queue_wa	Fila WhatsApp
+crm_seg_bday_week	Aniv. semana
+crm_seg_bday_month	Aniv. mês
+crm_seg_phone	Com telefone
+crm_seg_loyalty	Fidelidade
+crm_seg_inactive	Inativos
+crm_seg_top	Maiores gastos
+birthday_ph	Aniversário (MM-DD ou YYYY-MM-DD)
+crm_message_ph	Feliz aniversário {name}! Você tem {points} pontos.
+till_apply_redeem	Aplicar na conta
+till_clear_redeem	Limpar resgate
+till_wallet_topup	Recarregar carteira
+till_issue_voucher	Emitir vale
+till_points_ph	Pontos a resgatar
+till_wallet_ph	Gasto da carteira
+till_voucher_code_ph	Código do vale
+till_voucher_amt_ph	Valor do vale (vazio = tudo)
+till_wallet_topup_ph	Recarga da carteira
+till_voucher_issue_amt_ph	Valor do novo vale
+till_voucher_issue_code_ph	Código do novo vale
+bulk_price_apply	Aplicar preço em massa
+copy_report	Copiar relatório
+counted_cash_ph	Dinheiro contado na gaveta
+country_tax	País e impostos
+create_backup	Criar cópia de segurança
+credit_limit_heading	Limite de crédito (parte selecionada / nomeada)
+delete_party	Excluir parte selecionada
+done_open_books	Pronto — abrir livros
+drawer_count	Contagem da gaveta (opcional)
+expense_heading	Despesa
+export_day	Exportar o dia
+extra_note_bill_ph	Nota extra nesta fatura / venda
+extra_tills_heading	Caixas extras
+other_devices_help_heading	Configurar outros dispositivos
+other_devices_help	Neste dispositivo (servidor): Outros dispositivos → Permitir caixas extras. Anote o código de emparelhamento e o endereço Wi-Fi. Toque em Permitir que outros dispositivos se conectem, se aparecer. Em um computador, toque em Iniciar com este computador. Em cada outro dispositivo: instale o aplicativo, escolha Modo Cliente, toque em Encontrar o servidor da loja (ou digite o endereço), insira o código de emparelhamento e toque em Emparelhar agora. Os pedidos aguardam no dispositivo se o Wi-Fi cair e são enviados quando o servidor responder novamente. Impressoras extras são configuradas no servidor (Configurações → Impressoras) — os caixas extras enviam as contas para lá.
+forget_shop	Esquecer esta loja
+goods_received	Mercadoria recebida
+import_day	Importar o dia
+import_items_csv_plain	Importar CSV de itens…
+import_parties_csv	Importar CSV de partes…
+item_name	Nome do item
+login_id_ph	Nome de usuário
+mark_cleared	Marcar compensado
+new_party_clear	Nova parte (limpar formulário)
+new_party_kind_supplier_ph	Tipo da nova parte (fornecedor)
+next_order	Próximo pedido (limpar balcão)
+note_gstin_ph	Nota / GSTIN / lembrete
+notes_attach_party	Notas e anexos (parte selecionada)
+notes_attach_sale	Notas e anexos (venda selecionada)
+on_account_ap	Em conta (AP)
+org_optional_ph	Organização (opcional)
+paid_by	Pago por
+paid_now	Pago agora
+pair_now	Emparelhar agora
+pairing_code_ph	Código de emparelhamento
+party_name_selected_ph	Nome da parte (ou use a selecionada)
+password_ph	Senha
+pay_ap_card	Pagar AP no cartão
+pay_ap_cash	Pagar AP em dinheiro
+pay_ap_heading	Pagar o que devemos a eles (AP)
+pay_ap_upi	Pagar AP por UPI
+pay_selected_heading	Pagar selecionado (quitar dívida / adiantamento)
+print_open	Imprimir / abrir
+reason_amend_ph	Motivo de alteração / anulação / reembolso
+reason_note_ph	Motivo / nota (perda, contagem, …)
+record_day_close	Registrar fechamento do dia
+business_day	Quando «Hoje» recomeça?
+business_day_help	Com «Até o fechamento do dia», o «Livro do dia» continua depois da meia-noite até você registrar o fechamento do dia. Com «Meia-noite do calendário», o dia é cortado às 00:00, hora local.
+biz_day_until_close	Até o fechamento do dia
+biz_day_midnight	Meia-noite do calendário
+business_day_saved	Dia de trabalho salvo
+report_day_lens	Ver «Hoje» por
+report_day_lens_help	Só muda a visualização: não altera quando o «Fechamento do dia» reinicia «Hoje». «Por fechamento do dia» segue o último fechamento do dia; «Por meia-noite» corta às 00:00, hora local.
+report_lens_day_close	Por fechamento do dia
+report_lens_midnight	Por meia-noite
+refresh_from_shop	Atualizar da loja
+refund	Reembolso
+remove_selected	Remover selecionado
+request_bill	Pedir a conta
+restaurant_name_ph	Nome da loja (opcional)
+restore_backup	Restaurar cópia
+role_both	Ambos
+role_admin	Administrador
+role_cashier	Caixa
+role_customer	Cliente
+role_manager	Gerente
+history_retention	Histórico comercial
+history_retention_help	Apaga automaticamente vendas e tickets antigos. Medicamentos, equipe e configurações ficam. Limpar agora apaga todas as linhas de movimento e mantém a configuração.
+history_off	Manter
+history_day_close	Ao fechar o dia
+history_after_hours	Após o horário
+history_hours_ph	Horas (1–168, padrão 4)
+history_hours_save	Salvar horas
+history_clear_now	Limpar histórico agora
+history_hours_saved	Horas do histórico salvas
+rollup	Consolidado
+save_brand	Salvar marca
+save_business_id	Salvar id fiscal e % de serviço
+save_features	Salvar
+save_features_named	Salvar {name}
+save_features_ok	Configuração salva para {name}
+save_names	Salvar nomes
+second_way	Segunda forma
+server_ip_ph	IP do servidor (ex. 192.168.1.10)
+set_credit_limit	Definir limite de crédito
+set_login_selected	Definir acesso do selecionado
+set_login_named	Aplicar acesso a {name}
+shop	Loja
+show	Mostrar
+spreadsheet_csv	Planilha (CSV)
+start_fresh	Começar do zero
+stop_extra_tills	Parar caixas extras
+backup_auto	Cópia automática todos os dias · última {when} · os últimos 14 dias ficam em {dir}.
+backup_auto_none	Cópia automática todos os dias — a primeira será feita em instantes.
+backup_copy_to	As cópias também vão para {dir}.
+backup_copy_btn	Copiar também as cópias para uma pasta…
+autostart_off	Iniciar com este computador
+autostart_on	Inicia com este computador ✓ — toque para parar
+autostart_done_on	Agora o app abre quando este computador é ligado — o servidor da loja volta depois de uma queda de energia.
+autostart_done_off	Este computador não abre mais o app ao ser ligado.
+device_forgotten	A loja esqueceu este dispositivo — emparelhe-o de novo com o código atual. Os pedidos em espera ficam guardados.
+lan_offline	Offline
+forget_device	Esquecer
+last_seen	visto
+copy_pair_code	Copiar código de emparelhamento
+new_pair_code	Novo código de emparelhamento
+pair_finishing	Concluindo o emparelhamento… aplicando os livros da loja
+pair_opening	Abrindo o caixa…
+lan_offline_waiting	Offline · {n} em espera
+lan_connecting	Conectando à loja…
+lan_live	Ao vivo
+lan_sending	{n} enviando
+lan_sign_in_to_send	Faça login de novo para enviar {n}
+lan_pair_again	Emparelhe este dispositivo de novo
+lan_update_app	Atualize o app — este aparelho e o servidor da loja têm versões diferentes
+allow_firewall	Permitir que outros dispositivos se conectem
+firewall_blocked	O firewall deste computador está bloqueando outros dispositivos — toque em “Permitir que outros dispositivos se conectem”.
+firewall_waiting	Aguardando a confirmação do administrador…
+lan_join_help	No outro dispositivo: Modo cliente → Encontrar o servidor da loja (ou digite {addr}) → código de pareamento {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Conecte este dispositivo ao Wi‑Fi para obter um endereço.
+lan_not_listening	Não está aceitando dispositivos (porta {port} ocupada). Reinicie o aplicativo.
+lan_tills_off	Os caixas extras estão desativados. Permita caixas extras para que outro dispositivo possa se conectar.
+paired_with	Pareado · {url}
+not_paired	Não pareado
+choose_device_use	Escolha Servidor ou Cliente.
+paired_note	Pareado. Desbloqueie para vender ou toque em Atualizar para obter os dados mais recentes.
+last_update_at	Última atualização da loja: {time}.
+pair_intro	Encontre o servidor ou digite o endereço e o código de pareamento.
+queue_waiting	Aguardando envio para a loja ({n}):
+queue_tries	{n} tentativas · última resposta: {e}
+save_backup_copy	Salvar uma cópia de segurança…
+backup_copy_saved	Cópia de segurança salva — guarde-a fora deste dispositivo (pen drive ou outro dispositivo)
+backup_copy_overdue	Nenhuma cópia de segurança saiu deste dispositivo nos últimos {n} dias — Configurações → Cópia de segurança
+backup_copy_failed	Não foi possível salvar a cópia nesse local — escolha outro lugar
+clock_off	O relógio deste dispositivo tem {min} min de diferença em relação ao servidor da loja — acerte a hora neste dispositivo
+printers_heading	Impressoras deste dispositivo
+printers_help	Procure impressoras, toque em uma para selecioná-la e imprima uma página de teste apenas nesse dispositivo. Impressoras de contas: Formato de conta e comprovante → Conta.
+printers_host_only	As impressoras são configuradas no dispositivo da loja (servidor). Este caixa envia faturas e tickets antigos para lá - Localizar / adicionar / atribuir ficam no servidor. A página de teste e o tamanho de impressão da fatura vão para o servidor.
+printers_find_heading	Procurar impressoras
+printers_find_tip	Procurar analisa este dispositivo e mantém a lista atualizada. Impressoras do sistema primeiro; a análise de rede pode continuar em segundo plano.
+printers_pool_empty	(nenhuma ainda — toque em Procurar)
+printer_assign_dd	Impressora real: {place}
+printer_assign_pick	Selecionar impressora real
+printer_profile_heading	Layout
+vp_delivery_heading	Entrega
+vp_delivery_help	Como esta impressora virtual envia trabalhos — documento do sistema operacional, bytes brutos ou ESC/POS. O conteúdo do comprovante (tamanho da letra, quebra de linha, margens) é definido pelo formato de conta / comprovante, não aqui.
+vp_delivery_spooler	Documento do SO (spooler do sistema)
+vp_delivery_escpos	Comandos térmicos ESC/POS
+virtual_printer_new	Nova impressora virtual
+virtual_printer_selected	Editando “{name}” — toque em outra na lista para trocar
+config_layout_portrait	Retrato
+config_layout_landscape	Paisagem
+config_send_os	Spooler do sistema
+config_send_escpos	ESC/POS
+virtual_printers_heading	Impressoras virtuais
+virtual_printers_empty	Ainda sem impressoras virtuais — defina os valores abaixo e toque em Salvar. Depois de ter algumas, toque em uma da lista para editar.
+virtual_printer_name_ph	Nome da impressora virtual (opcional)
+virtual_printer_create	Criar impressora virtual
+virtual_printer_save	Salvar impressora virtual
+virtual_printer_delete	Excluir impressora virtual
+virtual_printer_created	Impressora virtual “{name}” criada
+virtual_printer_deleted	Impressora virtual “{name}” excluída
+virtual_printer_updated	Impressora virtual atualizada
+virtual_printer_updated_named	Impressora virtual “{name}” atualizada
+virtual_draft_layout	Valores definidos para a próxima impressora virtual
+virtual_need_real	Selecione primeiro uma impressora real
+virtual_need_select	Selecione uma impressora virtual para excluir
+real_printer_selected	Impressora real: {name}
+route_editing	Editando: {name}
+route_cleared	Limpo {name}
+route_tap_selected	selecionado
+printer_target_ph	Nome da impressora ou host:9100
+printer_target_default	impressora padrão deste computador (endereço em branco)
+route_bill	Conta
+station_print_pick_first	Escolha uma seção de dispensário primeiro
+bill_printers_dd	Impressoras para a conta
+bill_printers_dd_n	{n} impressora(s) para a conta · toque para alterar
+printer_mode_first	A primeira que funciona
+printer_mode_all	Imprimir em todas
+station_vp_attached	Impressora anexada
+station_vp_detached	Impressora removida da estação
+print_test_page	Imprimir página de teste
+no_printer_assigned	Sem impressora
+test_page_pick_first	Escolha primeiro impressora(s) de teste — depois Imprimir página de teste
+test_printers_dd	Impressoras para página de teste
+test_printers_dd_n	{n} impressora(s) de teste · toque para alterar
+test_printer_picked	Testar em: {name}
+test_printer_cleared	Sem teste em: {name}
+test_page_sent_n	Página de teste enviada a {n} impressora(s)
+printers_saved	Impressoras salvas neste dispositivo
+test_page_sent_one	Página de teste enviada para {name} — veja essa impressora
+printers_found	Encontrado {n}: {list}
+printers_find_synced	{n} encontrados — {new} novos
+printer_already_added	já adicionado
+printer_already_saved	Já salvo: {name}
+find_printers	Procurar impressoras
+printers_looking	Procurando impressoras neste dispositivo e no Wi‑Fi…
+saving_printer	Adicionando impressora…
+cancelled	Cancelado
+press_back_again_exit	Pressione Voltar novamente para sair
+printers_tap_find	Toque em Procurar para listar as impressoras que este dispositivo pode usar.
+printers_none_found	Nenhuma impressora encontrada — digite um nome de impressora do sistema ou um IP (ex. 192.168.1.50).
+printer_from_find	Adicionado {name}
+queue_refused	Não aceitos pela loja ({n}) — verifique cada um no balcão:
+clear_not_accepted	Verificado — limpar esta lista
+device_name_ph	Nome deste dispositivo
+lan_last_update	última atualização {time}
+lan_not_accepted	{n} não aceitos
+connected_now	conectado agora
+backup_failed	A última cópia de segurança automática falhou: {e}
+backup_overdue	Sem cópia de segurança há {n} dias — mantenha o aplicativo aberto neste dispositivo para que ele possa fazê-la.
+disk_low	Só {mb} MB livres neste dispositivo — as cópias de segurança vão falhar em breve. Libere espaço.
+connection_to_shop	Conexão com a loja
+supplier_name_ph	Nome do fornecedor (ou parte)
+supplier_ph	Fornecedor
+switch_device	Trocar este dispositivo
+take_payment	Receber pagamento
+tax_added_till	{tax} não incluso
+tax_inside_price	{tax} incluso
+tax_invoice	Fatura fiscal
+till_to_bank	Caixa → banco
+units_heading	Unidades
+unlock_after_pairing	Digitar PIN
+unlock_with_login	Desbloquear com login
+unmark	Desmarcar
+update_my_password	Alterar minha senha
+update_my_pin	Alterar meu acesso
+duress_heading	PIN de desbloqueio de emergência (só dono)
+duress_help	Apenas Servidor/Cliente offline em LAN — não é recurso da nuvem. Desligado por padrão: o dono ativa uma vez ao salvar este PIN (Equipe, inclusive em um caixa Cliente). Se este PIN for digitado no desbloqueio em vez de um PIN real de funcionário, os lançamentos dos livros são apagados no Servidor e o caixa abre como Dono com aparência normal — medicamentos, preços, balcões, equipe e configurações ficam. O esquema e a configuração não são apagados. Nunca igual ao PIN de ninguém. Desligue com o botão limpar.
+duress_pin_ph	PIN de emergência (4–12 dígitos)
+duress_confirm_ph	Digite de novo para confirmar
+save_duress_pin	Salvar PIN de emergência
+clear_duress_pin	Desligar PIN de emergência
+duress_on	PIN de emergência ligado
+duress_off	PIN de emergência desligado
+duress_saved	PIN de emergência salvo
+duress_cleared	PIN de emergência desligado
+upi_amount_ph	Valor UPI
+void	Anular
+write_off_ap	Dar baixa em AP
+write_off_heading	Dar baixa (quitar sem pagamento)
+write_off_nil	Dar baixa / saldo zero
+your_brand	Sua marca (no aplicativo)
+your_categories	Suas categorias
+account_kind	Tipo de conta (toque em um)
+actual_total_cap	TOTAL REAL
+amend_help	Selecione uma venda para alterar, anular ou reembolsar. As alterações mantêm todo o histórico. O total arredondado começa igual ao aplicado — edite só para arredondar. Anular e reembolsar podem exigir o PIN do dono ou do gerente (digitado acima; registrado com seu nome).
+applied_total_cap	TOTAL APLICADO
+bank_balance	Saldo bancário
+bank_net_today	Líquido bancário de hoje
+branch_export_help	Exportar grava branch_snapshot_CODE_DATE.json na pasta de backups e o copia para a área de transferência. Para importar o dia de outra loja, salve o arquivo como import_branch_snapshot.json na mesma pasta e toque em Importar.
+brand_shown_help	Mostrado nas telas dentro do aplicativo. O nome e o ícone do aplicativo instalado neste dispositivo permanecem como na loja de aplicativos.
+app_icon	Ícone do aplicativo
+logo_help	Marca da loja opcional nas telas do aplicativo.
+onboard_layout	O que você recebe
+item_photo_help	Opcional. Sem foto, mostramos as iniciais do nome do item.
+stamp_heading	Carimbo
+stamp_image_help	Imagem de carimbo opcional nas faturas impressas e no display do cliente.
+payment_qr_heading	QR de pagamento
+payment_qr_image_help	QR estático nas faturas e display do cliente; caso contrário, o pagamento usa um UPI QR dinâmico do VPA acima.
+cash_in_hand	Dinheiro em mãos (caixa)
+change_my_pin_heading	Meu acesso
+connect_to_server	Conectar ao servidor
+counter_locked	Balcão 01 · Bloqueado
+country_pack_help	Um pacote de país define o nome e o cálculo do imposto, o meio de pagamento instantâneo e o ID da empresa impresso nas contas. A Kumkaj não declara impostos nem emite notas fiscais eletrônicas do governo em nenhum lugar.
+currency_use_help	Role e toque em Usar para qualquer moeda suportada.
+day_close_help	Registrar um fechamento do dia salva este resumo (e a diferença da gaveta, se contada) no registro de auditoria. Não interrompe as vendas.
+expenses_word	Despesas
+feature_access_help	O que a pessoa pode abrir — opcional; o cargo acima já define um padrão
+fresh_book_tabiyat	Começar do zero = catálogo vazio (adicione itens depois). Livro = digite abaixo o estoque inicial e quem deve a você.
+fresh_selected	Opção Começar do zero escolhida — o catálogo fica vazio. Toque em Concluído quando estiver pronto.
+gross_word	Bruto
+how_start	Como você quer começar?
+later_country_pack	Depois: Configurações → aplique o pacote do país para os nomes de imposto e de pagamento.
+local_badge	LOCAL
+mix_type_hint_tabiyat	Divida entre dinheiro / UPI / cartão / crédito se preciso. O crédito precisa de um cliente acima.
+money_in_sales	Entradas (vendas)
+net_word	Líquido
+offline_badge	OFFLINE
+optional_login_help	Login opcional (usuário + senha). O dono define uma vez; depois só o usuário pode alterar a senha.
+or_unlock_login	Ou desbloquear com login e senha
+or_unlock_shop_login	Ou desbloquear com login da loja
+shop_login_help	Opcional: desbloqueie com o usuário e a senha de um funcionário desta loja em vez do PIN (funciona offline).
+cloud_account_title	Conta Tabiyat
+cloud_account_help	Registre-se ou faça login com a mesma conta de tabiyat.shop/account. Isso cria seu ID na nuvem e o plano gratuito.
+cloud_name_ph	Nome (opcional)
+cloud_email_ph	E-mail
+cloud_password_ph	Senha
+cloud_continue	Continuar
+cloud_forgot	Esqueceu a senha?
+cloud_web_methods	Google e outros métodos no site
+cloud_signing_in	Entrando…
+cloud_sending_reset	Enviando link de redefinição…
+cloud_forgot_sent	Se esse e-mail tiver uma conta, um link de redefinição está a caminho.
+cloud_welcome	Conectado como {user} · {plan}
+cloud_created	Conta criada. Verifique o e-mail para confirmar quando puder.
+cloud_cancel	Cancelar
+permission_preset	Cargo
+product_only_tabiyat	Tabiyat é o sistema operacional de farmácia: venda de medicamentos, controle de lote/validade, crédito e livros — offline nos seus dispositivos. As marcações Schedule H / Rx são notas do dono, não conformidade regulatória.
+purchases_cogs	Compras (COGS)
+restore_help	Restaurar: escolha um backup. Os livros abrem como estavam naquele momento; os atuais são salvos antes, então é possível desfazer.
+wipe_data_heading	Excluir dados locais
+wipe_data_help	Somente o dono — mesmas opções da desinstalação no Windows. Registros comerciais apaga o histórico de movimento, mas mantém itens e configuração (como o PIN de desbloqueio de emergência). Configuração da loja remove o banco de dados dos livros. Preferências de tela limpa janela/idioma. Confirme com o PIN do dono. O PIN de desbloqueio de emergência em Equipe é separado (apagamento discreto no desbloqueio).
+wipe_trading	Registros comerciais
+wipe_schema	Configuração da loja
+wipe_ui	Preferências de tela
+wipe_owner_pin_ph	PIN do dono para excluir
+wipe_delete_selected	Excluir selecionados
+wipe_owner_only	Só o dono pode excluir dados locais.
+restore_owner_only	Só o dono pode restaurar um backup.
+wipe_owner_pin_needed	Digite o PIN do dono para excluir dados locais.
+wipe_nothing_selected	Escolha o que excluir primeiro.
+wipe_done	Dados locais selecionados excluídos.
+wipe_schema_done	Configuração da loja apagada — escolha Server ou Client para continuar.
+rounded_total	Total arredondado
+setup_app_tabiyat	Configurar Tabiyat
+shop_logo_optional	Logotipo da loja (opcional)
+stock_type_help	Digite o nome do item (parte dele basta), uma quantidade e depois ajuste. Itens ainda não contados precisam de Começar contagem uma vez.
+team_owner_help	Deixe a pessoa em branco para adicionar alguém: nome, cargo, usuário, PIN e uma senha opcional, depois toque em Adicionar. Escolha uma pessoa para editar o mesmo tipo de formulário — nome, usuário, senha, telas e direitos — e depois toque em Salvar. Seu próprio PIN e sua senha formam um único login, na parte inferior. O dono não altera o PIN de mais ninguém.
+staff_name_ph	Nome do funcionário
+staff_copy_hire_ph	Copiar configuração de (opcional)
+staff_copy_hire	Usar a configuração dessa pessoa
+staff_edit_name_ph	Nome de exibição
+staff_rename	Salvar nome
+staff_copy_edit_ph	Copiar configuração de outra pessoa
+staff_copy_edit	Copiar a configuração dessa pessoa para o selecionado
+staff_copy_edit_onto	Copiar a configuração dessa pessoa para {name}
+staff_deactivate_named	Remover {name}
+staff_renamed	Nome salvo
+staff_setup_copied_hire	Configuração copiada de {name} — defina um novo nome e PIN, em seguida, Adicionar funcionário
+staff_setup_copied_edit	Configuração de {from} copiada para {to}
+staff_copy_need_selected	Selecione quem editar primeiro
+staff_copy_same	Essa é a mesma pessoa — escolha outra pessoa
+staff_rename_need_selected	Selecione quem renomear primeiro
+team_pick_hint	Escolha quem editar – telas, direitos monetários e estações aparecem apenas para essa pessoa.
+team_features_changed	Telas alteradas — Salvar configuração para esta pessoa
+team_rights_changed	Permissões alteradas — Salvar configuração para esta pessoa
+they_owe_us	Eles nos devem
+unit_at_cap	Preço unit.
+units_help	Códigos para etiquetas de itens (kg, piece, bag). Cada unidade deve estar vinculada — diretamente ou por meio de outras unidades — a um padrão (kg · cm · ml · pc), ex.: 1 crate = 2 box e 1 box = 20 cm. Conversões: 1 from = factor to. Moedas nunca são unidades.
+units_picker_help	Toque em Ativar/Desativar para mostrar uma unidade nos seletores de Compras e Itens. Unidades desligadas ainda são convertidas.
+unit_picker_on	Ligado
+unit_picker_off	Desligado
+we_owe_them	Devemos a eles
+who_unlocking	Quem está desbloqueando?
+locked_word	Bloqueado
+set_owner_pin	DEFINIR PIN DO DONO
+enter_owner_passcode	DIGITAR PIN DO DONO
+enter_staff_passcode	DIGITAR PIN DO FUNCIONÁRIO
+pin_hint_choose	Escolha 4–12 dígitos · Enter ou Desbloquear para salvar
+pin_hint_new	Novo PIN do dono de 4–12 dígitos · Enter ou Desbloquear
+pin_hint_shop_code	Dispositivo da loja · código de pareamento {}
+pin_hint_books	Este dispositivo guarda os livros
+pin_hint_paired	Caixa extra pareado — desbloqueie para vender
+pin_hint_pair_first	Caixa extra — pareie primeiro com o dispositivo da loja
+unlock_to_continue	Desbloquear para continuar
+no_staff_yet	Ainda sem funcionários — desbloqueie como Dono, depois Equipe
+icon_new_selected	Ícone: novo arquivo selecionado — toque em Salvar marca
+icon_custom	Ícone: marca própria da loja
+icon_default	Ícone: marca Kumkaj (padrão) — escolha a sua
+logo_yours	Logotipo: o da sua loja — exibido nas telas e recibos
+logo_default	Logotipo: marca Kumkaj (padrão) — escolha o seu se tiver um
+setup_complete	Configuração concluída
+onboard_fresh_tmpl	Novo · {} — o catálogo começa vazio; adicione itens em Itens e depois toque em Concluir.
+onboard_book_tmpl	Livro · {} — adicione itens e crédito inicial, depois toque em Concluir.
+tmpl_blurb	Balcão de farmácia: medicamentos, lote/validade, khata, livros.
+reports_facet_title	Relatórios
+reports_facet_help	Livros diários, aging de clientes/fornecedores, lançamentos bancários e DRE do período.
+against_bill_ph	Referente à fatura nº (opcional)
+aliases_ph	Apelidos (outros nomes)
+amount_blank_full_ph	Valor (vazio = saldo total)
+amount_owed_ph	Valor devido
+amount_ph	Valor
+amount_received_ph	Valor recebido
+amount_we_pay_ph	Valor que pagamos
+business_name_ph	Nome da empresa
+code_bag_ph	Código (bag)
+conv_factor_ph	Fator (25 = 1 bag → 25 kg)
+country_code_ph	Código do país ex. IN, GB, US, AE, BR
+credit_khata_amount_ph	Valor a crédito / conta
+credit_limit_ph	Limite de crédito (0 = nenhum)
+from_code_ph	Código de (bag)
+login_id_opt_ph	Usuário (obrigatório, único)
+manager_pin_ph	PIN do gerente (se exigido)
+new_branch_name_ph	Nome da nova filial
+new_password_ph	Nova senha (opcional)
+new_pin_ph	Novo PIN (4–12 dígitos)
+note_bank_ph	Nota (depósito, saque, …)
+note_buy_expense_ph	Nota (combustível, aluguel, …)
+options_tabiyat_ph	Opções (Tamanho*: Pequeno=199, Grande=399…)
+phone_ph	Telefone
+place_name_ph	Nome deste local
+qty_example_ph	Quantidade (ex. 1,5 para kg)
+quantity_ph	Quantidade
+reason_required_ph	Motivo (obrigatório)
+service_pct_ph	Serviço % opcional 0/10/12
+short_code_ph	Código curto (MG02)
+starting_password_ph	Senha inicial (opcional)
+starting_pin_ph	PIN inicial (4–12 dígitos)
+tax_rate_ph	Taxa ou % (ex.: 5, 18)
+to_code_ph	Código para (kg)
+uncleared_no_ph	Nº não compensado acima
+unit_cost_ph	Custo unitário
+unit_name_bag_ph	Nome (Bag)
+unit_plate_ph	Unidade (vazio = cada)
+pay_credit	Crédito
+book_kind_today	Livro de hoje
+book_kind_month	Livro deste mês
+book_kind_aging	Pendente / débito-crédito
+book_kind_balance	Balanço patrimonial
+order_help	Toque em um item para adicioná-lo.
+categories_help	Toque em «Usar» para arquivar o item acima nessa categoria. A foto dá uma imagem à categoria; sem ela, mostra as iniciais.
+dish_search_ph	Nome do item
+sizes_as_items_ph	Tamanhos como itens separados (opcional) — Meia=120, Inteira=200
+dish_group_ph	Grupo de embalagem (opcional)
+discount	Desconto
+remove_discount	Remover desconto
+apply_discount	Aplicar desconto
+save_opening_cash	Salvar fundo de caixa
+close_shift_print	Fechar turno e imprimir
+discount_ph	10% ou 50
+discount_reason_ph	Motivo (cliente frequente, atraso…)
+opening_float_ph	Dinheiro inicial no caixa
+shift_counted_ph	Dinheiro contado na troca
+opening_float	Fundo de caixa
+shift_handover	Troca de turno
+shift_since	Turno desde
+expected_in_drawer	Esperado no caixa
+right_discount	Dar desconto
+new_category_row	Nova categoria — criada ao salvar o item
+your_category	Sua categoria
+suggested_category	Sugerido - de nossos itens
+category_search_ph	Categoria — procure a sua ou digite uma nova
+cancel_item_short	Cancelar
+return_to_customer	Devolver ao cliente
+short_by	Faltam
+tip_not_sale	Gorjeta (da equipe, não é venda)
+right_settle	Receber pagamento
+right_allowed	Permitido
+right_with_approval	Com aprovação
+right_denied	Não permitido
+editing_staff	Permissões de
+finding_server	Procurando o servidor da loja neste Wi‑Fi…
+no_server_found	Nenhum servidor encontrado. Verifique se o aparelho da loja está no mesmo Wi‑Fi com caixas extras permitidas, ou digite o IP.
+servers_found_pick	Toque na loja à qual deseja se conectar.
+server_host_selected	Usando {host} — digite o código de pareamento e toque em Parear agora.
+approval_pin_ph	PIN do gerente (só se pedido)
+menu_search_ph	Buscar item ou código curto
+customer_paid_ph	Cliente pagou
+tip_ph	Gorjeta
+find_server	Encontrar o servidor da loja
+bill_format	Formato da conta
+bill_header_ph	Endereço | telefone
+fssai_ph	Nº da licença de medicamentos (opcional — seu texto)
+bill_footer_ph	Rodapé (ex. Obrigado, volte sempre)
+kot_field_on	mostrar
+kot_field_off	ocultar
+kot_field_show	Mostrar
+kot_field_hide	Ocultar
+bill_line_shop	Loja
+bill_line_address	Endereço
+bill_line_fssai	FSSAI
+bill_line_title	Título
+bill_line_customer	Cliente
+bill_line_bill_no	Nº da conta
+bill_line_time	Hora
+bill_line_cashier	Caixa
+bill_line_items	Itens
+bill_line_total	Total
+bill_line_footer	Rodapé
+bill_line_upi	UPI
+kot_weight_light	Fina
+bill_kot_panel_help	Layout da fatura e largura do conteúdo. O caixa é quem emitiu ou pagou a conta – a história completa da venda permanece nos livros.
+std_size_ph	ex. 18, 20, 26…
+kot_weight_regular	Normal
+kot_weight_bold	Negrito
+kot_align_start	Iniciar
+kot_align_center	Centralizar
+kot_align_end	Final
+content_width_bill	Largura do conteúdo da conta (mm)
+content_width_ph	Largura do conteúdo, 40–210 mm
+content_width_bill_help	Largura de impressão da conta do cliente. Padrão 210 mm (página). 58 mm comprovante estreito, 80 mm comprovante largo, 112 mm 4 polegadas, 210 mm largura A4. Digite qualquer valor de 40 a 210. Os tickets têm largura própria na aba do comprovante.
+vp_paper_width	Largura do conteúdo (mm)
+vp_paper_width_ph	Largura do conteúdo, 40–210 mm
+vp_paper_width_help	A largura do conteúdo é definida em Formato de conta e comprovante — separadamente para a conta (padrão 210 mm) e o ticket (padrão 80 mm).
+std_size	Tamanho da fonte
+kot_copies	Cópias
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Testar conta
+test_bill_sent	Pré-visualização da conta enviada
+test_print_no_printer	Sem impressora para esse trabalho — escolha uma nesta tela
+std_print	Tamanho de impressão da fatura
+std_print_help	Tamanho da fonte para trabalhos de fatura padrão Retrato e Paisagem em impressoras de documentos/sistema operacional (inserir pontos — não Pequeno/Normal/Grande). Mesmo tamanho em ambas as orientações.
+save_std_print	Salvar tamanho de impressão
+std_print_saved	Tamanho de impressão salvo
+print_brand_kit	Kit de marca para impressão
+print_brand_kit_help	Imagens opcionais de carimbo e de QR de pagamento nas faturas e no display do cliente na LAN. O QR UPI dinâmico do VPA acima continua funcionando quando nenhuma imagem de QR de pagamento está definida.
+choose_stamp	Escolher carimbo
+clear_stamp	Remover carimbo
+stamp_set	Carimbo: em arquivo – mostrado no display do cliente e nomeado nas faturas impressas
+stamp_none	Carimbo: nenhum
+choose_payment_qr	Escolher QR de pagamento
+clear_payment_qr	Remover QR de pagamento
+payment_qr_set	QR de pagamento: em arquivo — mostrado no display do cliente (ali substitui o QR UPI com valor)
+payment_qr_none	QR de pagamento: nenhum — QR com o valor gerado pelo ID UPI ao pagar
+team_pick_ph	Funcionário para editar (nome ou usuário)
+select_staff	Escolher este funcionário
+rights_help	Ações financeiras para esta pessoa - toque para alternar: Permitido → Precisa do PIN do chefe → Não permitido. Imprimir fatura novamente é apenas faturas; seções são a lista de verificação abaixo.
+own_item_name	Usar como nome do seu item
+on_your_menu	Na lista de medicamentos
+edit	Editar
+schemes	Ofertas
+schemes_help	Compre um, leve outro grátis, desconto percentual e kits fixos. Exemplo: compre 2 paracetamol e ganhe 1 vitamina.
+scheme_bogo_ph	Compre 2 paracetamol, ganhe 1 vitamina
+add_scheme	Adicionar BOGO
+schedule_ph	Horário (ex.: seg-sex 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	Beneficiário UPI (opcional)
+show_upi_qr	Mostrar QR UPI
+close_upi_qr	Fechar
+upi_qr_help	O cliente escaneia e paga. Toque em Receber pagamento depois que ele pagar. Segunda tela: abra a URL do servidor /display na LAN.
+role_help_customer	Papel: Cliente — khata (ele nos deve). A mesma parte também pode fornecer estoque.
+role_help_both	Papéis: Cliente + Fornecedor — uma parte, livros de khata e de contas a pagar, saldo líquido em Relatórios.
+role_help_supplier	Papel: Fornecedor — devemos a ele pelas compras.
+price_ph	Preço
+price_ph_gst_inside	Preço ({tax} incluído)
+taxable_value	Valor tributável
+gst_inside_price_note	({tax} incluído)
+template_heading	Itens iniciais
+template_info	{c} categorias e {d} itens com fotos, prontos para adicionar. Os preços começam em ₹ 0 — defina os seus depois.
+template_import	Importar modelo completo
+template_confirm	Adicionar {d} itens com suas categorias? Os itens que você já tem ficam como estão.
+template_yes	Sim, importar
+template_importing	Importando medicamentos…
+template_import_progress	Importando… {d}/{t}
+template_done	Todos os itens do nosso modelo já estão nos seus itens.
+template_imported	{d} itens e {c} categorias adicionados — defina os preços nesta tela
+client_template_heading	Importar catálogo
+client_template_info	{title}: {c} categorias, {d} itens com preços, fotos e apelidos. Só os itens que faltam — os nomes que você já tem ficam.
+client_template_import	Importar estes medicamentos
+client_template_confirm	Adicionar {d} itens de {title}? Os itens que você já tem ficam como estão.
+client_template_importing	Importando {title}…
+client_template_done	Todos os itens de {title} já estão nos seus itens.
+client_template_imported	{d} itens e {c} categorias de {title} adicionados
+app_template_heading	Modelos de loja
+app_template_blurb	Escolha um catálogo inicial e as configurações de loja. «Ignorar por enquanto» deixa a prateleira vazia.
+app_template_skip	Pular por enquanto
+app_template_status	Servidor pronto — importe um modelo ou pule
+app_template_importing	Aplicando {title}…
+app_template_import_selected	Importar selecionado
+app_template_wipe_warn	Isso apaga os dados de movimento dos livros (vendas, contas correntes) e aplica as configurações de loja do modelo. Continuar?
+app_template_wipe_continue	Continuar
+app_template_wipe_cancel	Cancelar
+app_template_from_device	Importar deste dispositivo
+app_template_from_device_help	Escolha uma pasta que contenha template.json (e, se existir, shop_defaults.json).
+settings_app_tmpl_note	Pacotes completos de loja: catálogo e configurações de loja. Importar um pacote de novo apaga as vendas e as contas correntes e depois aplica as configurações de loja do pacote.
+app_tmpl_named	Modelo de loja {name}
+cancel	Cancelar
+removing	Removendo…
+removed	Removido
+updating_order	Atualizando…
+order_updated	Pedido atualizado
+opening_client	Abrindo cliente…
+preparing_desk	Preparando o balcão…
+opening_server	Abrindo servidor…
+creating_server	Criando servidor…
+setup_restoring	Restaurando backup…
+setup_restored	Restaurado — desbloqueie com o PIN do dono desse backup.
+add_dishes	Adicionar medicamentos
+order_so_far	Neste pedido: {n} · {total}
+no_dish_match	Nenhum item corresponde a “{q}”
+pick_done	Concluído
+dishes_n	{n} itens
+reorder_ph	Comprar mais em
+set_reorder	Definir nível de reposição
+low_stock_alert	Está acabando — compre logo: {items}
+unpriced_note	{n} dos seus itens ainda não têm preço — são cobrados a 0 até você definir um.
+show_unpriced	Mostrar apenas itens sem preço
+show_all_dishes	Mostrar todos os itens
+role_title_rest_ph	Cargo (ex. capitão)
+preset_help_rest	Caixa: vender. Gerente: vender + itens + anular/alterar.
+kind_resale	Medicamento comprado
+kind_dish	Não controlar estoque
+buy_unit_ph	Unidade (kg, litro, un)
+add_another_way	+ Outra forma
+parts_status	Lançado {a} de {b} · faltam {c}
+save_expense	Salvar despesa
+rest_ph	Resto
+low_badge	Baixo
+stock_empty	Nada em estoque ainda — o que você registrar em Comprar aparece aqui.
+recent_changes	Alterações recentes
+lane_declared_label	Fatura fiscal
+lane_owner_label	Nota de caixa
+money_lane_bill	Conta: {lane}
+sel_copy	Copiar
+sel_select_all	Selecionar tudo
+sel_copied	Copiado
+nav_loading	Carregando…
+bill_line_logo	Logotipo
+bill_logo_picture	Imagem
+bill_logo_help	Largura e altura em px. Em branco, segue a imagem: com um campo em branco, mantém a proporção; com os dois em branco, usa o tamanho original; com os dois preenchidos, a imagem cabe dentro, sem esticar. Sem imagem: um Logotipo exibido mantém sua altura como espaço em branco; Ocultar o remove.
+bill_logo_choose	Escolher imagem
+bill_logo_remove	Remover imagem
+bill_logo_none	Sem imagem
+bill_logo_unreadable	Não é uma imagem que o app consiga ler
+bill_logo_width	Largura (px)
+bill_logo_height	Altura (px)
+bill_logo_tones	Tons de cinza
+bill_logo_tones_help	Sólido: cada ponto preto ou branco, para logotipos nítidos. Sombreado: os tons de cinza viram padrões de pontos finos, para fotos e sombras suaves.
+bill_logo_solid	Sólido
+bill_logo_shaded	Sombreado
+print_head_dots	Largura da cabeça de impressão (pontos)
+print_head_dots_help	Pontos ao longo da cabeça térmica: 384 na maioria das impressoras de 58 mm, 576 na maioria das de 80 mm, 832 em algumas de 104 mm (consulte o manual). Apenas para ESC/POS. Um recibo mais largo é cortado na borda da cabeça em vez de passar para a linha seguinte. Vazio: enviado como desenhado.
+settings_sec_sms	SMS da loja
+sms_local_help	No telemóvel: abra o SMS Gateway, permita uma app nova e escreva o código de 6 dígitos. O mesmo Wi-Fi. Sem telemóvel, o SMS fica na fila e o balcão continua.
+sms_local_code_ph	Código de permissão de 6 dígitos
+sms_local_pair	Emparelhar telemóvel
+sms_local_forget	Esquecer telemóvel
+sms_local_unpaired	Nenhum telemóvel emparelhado — o SMS fica na fila
+sms_local_paired	Emparelhado: {url}
+sms_local_server_only	Emparelhe o telemóvel SMS no aparelho da loja
+sms_local_pairing	A procurar o telemóvel no Wi-Fi...
+sms_local_paired_ok	Telemóvel emparelhado. O SMS na fila será enviado.
+sms_local_forgotten	Telemóvel SMS esquecido. As mensagens ficam na fila.
+sms_local_bad_code	Escreva o código de 6 dígitos do SMS Gateway
+sms_local_busy	O telemóvel já está a ser procurado
+sms_local_not_allowed	Não pode alterar o emparelhamento SMS

@@ -1,0 +1,237 @@
+# Irish — Gaeilge (ga). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Sampla
+download_free	Íoslódáil saor in aisce
+whatsapp_for_a_demo	Taispeántas ar WhatsApp
+free_on_android_windows_and	Saor in aisce ar Android, Windows agus Linux.
+the_pharmacy_counter	cuntar na cógaslainne
+pharmacy_counter	Cuntar cógaslainne
+tabiyat_the_pharmacy_counter	TABIYAT · CUNTAR NA CÓGASLAINNE
+pharmacy_counter_offline_your_books	Cuntar cógaslainne. As líne. Do leabhair.
+medicines_barcode_and_salt_search	Cógais, cuardach barrachóid agus comhábhair ghníomhaigh, baisc agus dáta éaga do do leabhair féin — ar do ghléasanna. Marcanna an úinéara amháin; ní comhlíonadh bréige leis an Acht Drugaí é riamh.
+tap_the_bill_to_walk	Tapáil an bille chun dul trí dhíolachán cuntair
+cash_memo	Admháil airgid
+ready	Réidh
+total	Iomlán
+tap_to_add_the_first	Tapáil chun an chéad chógas a chur leis
+example_pharmacy_lines_not_a	Línte samplacha cógaslainne, ní til beo. Leanann Tabiyat an cosán céanna: díol → socrú → leabhar lae.
+n_2_counter_sell	2 · DÍOL AG AN GCUNTAR
+medicine_quantity_pay_three_taps	Cógas, cainníocht, íoc — trí thapáil.
+upi_qr_ready	QR UPI réidh
+example_bill	Bille samplach
+fast_counter_billing	Billeáil thapa ag an gcuntar
+add_the_line_set_the	Cuir an líne leis, socraigh an chainníocht, socraigh an bille — airgead tirim, UPI nó roinnte.
+gst_tax_invoice_or_cash	Sonrasc cánach GST nó admháil airgid
+the_bill_lane_you_need	An cineál bille a theastaíonn don díolachán.
+day_book_follows	Leanann an leabhar lae
+every_tender_lands_in_books	Tagann gach íocaíocht i Leabhair nuair a dhúnann tú an díolachán.
+n_3_barcode_salt	3 · BARRACHÓD AGUS COMHÁBHAR GNÍOMHACH
+scan_the_barcode_or_find	Scan an barrachód — nó aimsigh de réir comhábhair ghníomhaigh é.
+search	Cuardaigh
+composition_paracetamol_strip_of_10	Comhdhéanamh: Paraicéatamól · stiall de 10
+salt_amoxicillin	Comhábhar gníomhach: amocsaicillin
+ranks_barcode_name_and_composition	Rangaíonn sé barrachód, ainm agus comhdhéanamh le chéile.
+wedge_scanner_or_type_enter	Scanóir méarchláir nó brúigh Enter — tagann an líne ar an mbille.
+barcode_first	Barrachód ar dtús
+scan_or_paste_the_code	Scan nó greamaigh an cód; tagann an meaitseáil ón gcatalóg aníos.
+salt_composition	Comhábhar gníomhach / comhdhéanamh
+type_the_salt_when_the	Clóscríobh an comhábhar gníomhach nuair nach é an t-ainm branda a dúirt an custaiméir.
+owner_rx_schedule_h_flags	Marcanna an úinéara: oideas / Schedule H
+reminders_you_set_not_a	Meabhrúcháin a shocraíonn tú — ní clár reachtúil, ní comhairle leighis.
+n_4_batch_expiry	4 · BAISC AGUS DÁTA ÉAGA
+batch_and_expiry_on_your	Baisc agus dáta éaga i do leabhair — foláirimh don úinéir.
+buy_batch_a12	Ceannach · baisc A12
+expires_2027_03_alert_in	Éagann 2027-03 · foláireamh i gceann 7 lá
+ors_sachets_batch_b04	Saicíní ORS · baisc B04
+expires_2026_11_near_expiry	Éagann 2026-11 · stiall “gar d’éag” i Leabhair
+shop_bookkeeping_only_not_drugs	Coimeád leabhar siopa amháin — ní comhlíonadh an Achta Drugaí.
+batch_on_buy	Baisc ar cheannach
+record_batch_and_expiry_when	Taifead baisc agus dáta éaga nuair a thagann stoc isteach.
+near_expiry_alerts	Foláirimh gar d’éag
+books_and_sell_can_hint	Is féidir le Leabhair agus Díol leid a thabhairt sula dtéann an dáta thart.
+owner_practice	Cleachtas an úinéara
+fefo_hints_and_rx_notes	Is fútsa leideanna FEFO agus nótaí oidis a leanúint — taifeadann Tabiyat a gcuireann tú isteach.
+n_5_khata	5 · LEABHAR CAIRDE
+customer_credit_and_supplier_dues	Creidmheas custaiméirí agus fiacha soláthraithe i leabhar páirtithe amháin.
+mehta_clinic_customer	Clinic Mehta · Custaiméir
+due_from_earlier	Dlite ó roimhe
+today_s_sale_due	+ díolachán an lae inniu (ar cairde)
+balance	Iarmhéid
+settle_later_part_cash_part	Socraigh níos déanaí — cuid airgead tirim, cuid UPI. Roinneann creidiúnaithe soláthraithe an scáileán Páirtithe céanna.
+due_on_the_bill	Dlite ar an mbille
+leave_a_balance_on_khata	Fág iarmhéid ar an leabhar cairde gan aip mhórleabhair ar leith.
+supplier_buys_too	Ceannacháin ó sholáthraithe freisin
+who_you_owe_updates_when	Nuashonraítear an méid atá dlite agat nuair a thagann stoc.
+auditable	In-iniúchta
+who_when_and_how_much	Fanann cé, cathain agus cé mhéad sa leabhar lae.
+n_6_internet_down	6 · AN IDIRLÍON THÍOS?
+the_internet_drops_the_counter	Titeann an t-idirlíon. Leanann an cuntar ag díol.
+router_no_internet	Ródaire: gan idirlíon
+main_counter_selling_and_settling	Príomhchuntar: ag díol agus ag socrú
+second_till_joined_on_your	Dara til: ceangailte ar do Wi-Fi féin
+books_live_on_the_shop	Maireann na leabhair ar ghléasanna an tsiopa
+when_the_internet_drops_nothing	Nuair a thiteann an t-idirlíon, níl aon rud ag cuntar na cógaslainne ag fanacht leis.
+one_server_lan_clients	Freastalaí amháin, cliaint LAN
+extra_tills_share_the_same	Roinneann tilleanna breise na leabhair chéanna thar líonra an tsiopa.
+n_7_free_forever_locally	7 · SAOR IN AISCE GO DEO GO HÁITIÚIL
+free_forever_on_your_devices	Saor in aisce go deo ar do ghléasanna.
+no_per_bill_charge	Gan táille in aghaidh an bhille
+no_fee_per_sale_medicine	Gan táille in aghaidh díolacháin, cógais, tille ná PIN foirne ar an suiteáil áitiúil.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	An Tabiyat céanna ar an bhfón agus ar an til ríomhaire.
+optional_kumkaj_cloud	Kumkaj Cloud roghnach
+yearly_steady_6k_swift_12k	Steady ₹6k · Swift ₹14k · Priority ₹28k bliantúil gan cháin (nó luachan saincheaptha). Siopáil ag /shop.
+n_8_start	8 · TOSAIGH
+put_tabiyat_on_the_counter	Cuir Tabiyat ar an gcuntar.
+download_free_or_whatsapp_for	Íoslódáil saor in aisce, nó seol teachtaireacht WhatsApp le haghaidh taispeántais do do chógaslann agus do chathair.
+privacy	Príobháideacht
+terms	Téarmaí
+cancellation	Cealú
+cloud_shop	Siopa néil
+account	Cuntas
+chapter_counter_sell	Díol ag an gcuntar
+chapter_barcode_salt	Barrachód agus comhábhar gníomhach
+chapter_batch_expiry	Baisc agus dáta éaga
+chapter_khata	Leabhar cairde
+chapter_extra_till	Til breise
+chapter_offline	As líne
+chapter_start	Tús
+bill_selling	Ag díol
+bill_settle	Socraigh
+bill_paid	Íoctha
+bill_next_line	Tapáil chun an chéad líne eile a chur leis
+bill_settle_hint	Tapáil chun socrú — airgead tirim nó UPI
+bill_upi_paid	UPI ₹ 162 · íoctha
+bill_paid_line	Íoctha · leabhar lae nuashonraithe
+lan_eyebrow	6 · TIL BREISE
+lan_title	Til eile ar Wi-Fi an tsiopa.
+cta_installers_note	Cuirfear na suiteálaithe suas anseo a luaithe a éiríonn le gach ceann acu suiteáil ar mheaisín glan. Go dtí sin, iarr taispeántas ar WhatsApp.
+cta_whatsapp_soon	Osclóidh líne thaispeántais WhatsApp go luath. Seo a déarfaidh do theachtaireacht: “{message}”.
+acct_page_title	Cuntas — Tabiyat
+acct_lede	Cuntas amháin don suíomh agus do na haipeanna — an fhoirm chéanna cibé an bhfuil tú nua nó ag filleadh.
+acct_email	Ríomhphost
+acct_name_optional	Ainm (roghnach)
+acct_password	Pasfhocal
+acct_continue	Lean ar aghaidh
+acct_forgot	Pasfhocal dearmadta?
+acct_reset_hint	Seolfaimid nasc athshocraithe chugat ar ríomhphost. Úsáid an seoladh céanna lenar chláraigh tú.
+acct_send_reset	Seol nasc athshocraithe
+acct_cancel	Cealaigh
+acct_or_continue	nó lean ar aghaidh le
+acct_phone	Fón
+acct_mobile	Uimhir fóin póca
+acct_send_sms	Seol cód SMS
+acct_sms_code	Cód SMS
+acct_sms_expired	Tá seisiún SMS imithe in éag — iarr cód nua.
+acct_auth_timeout	Níorbh fhéidir teagmháil a dhéanamh leis na seirbhísí logála isteach. Seiceáil do nasc idirlín agus athnuaigh an leathanach.
+acct_confirm_code	Deimhnigh an cód
+acct_signed_in	Logáilte isteach
+acct_signed_in_as	Logáilte isteach mar
+acct_status	Stádas
+acct_sign_in_methods	Modhanna logála isteach
+acct_cloud_username	Ainm úsáideora néil
+acct_plan	Plean
+acct_resend_verify	Athsheol ríomhphost fíoraithe
+acct_sign_out	Logáil amach
+acct_current_password	Pasfhocal reatha
+acct_email_for_password	Ríomhphost le haghaidh logáil isteach le pasfhocal
+acct_new_password	Pasfhocal nua
+acct_confirm_new_password	Deimhnigh an pasfhocal nua
+acct_add_way	Cuir bealach eile le logáil isteach leis
+acct_link_hint	Nasc modhanna leis an gcuntas céanna ionas gur féidir leat rochtain a fháil ar ais má theipeann ar cheann acu.
+acct_link_google	Nasc Google
+acct_link_microsoft	Nasc Microsoft
+acct_link_github	Nasc GitHub
+acct_link_phone	Nasc fón
+acct_send_sms_link	Seol SMS le nascadh
+acct_confirm_link_phone	Deimhnigh agus nasc fón
+shop_page_title	Siopa — Tabiyat
+shop_lede	Pleananna néil bliantúla — cuirtear cáin leis ag an tseiceáil amach. Fanann aip iomlán Tabiyat ar do ghléasanna féin saor in aisce go deo, gan fógraí.
+shop_cart	Ciseán
+shop_cart_empty_hint	Tá do chiseán folamh. Cuir Steady, Swift nó Priority leis.
+shop_checkout	Seiceáil amach
+shop_clear	Glan
+shop_checkout_hint	Logálann an tseiceáil amach isteach thú ar leathanach do chuntais ar dtús, ansin tosaíonn an íocaíocht.
+acct_billing_hint	Pleananna bliantúla — cuireann an tairseach íocaíochta an cháin leis ag an tseiceáil amach. Fanann úsáid áitiúil saor in aisce go deo. Is luachan é an plean saincheaptha (d’fhéadfadh sé a bheith faoi Steady nó os cionn Priority).
+shop_cloud_plans	Pleananna néil
+acct_federated	Logáil isteach chónasctha
+acct_err_invalid_email	Cuir isteach seoladh ríomhphoist bailí.
+acct_err_weak_password	Úsáid pasfhocal ina bhfuil 6 charachtar ar a laghad.
+acct_err_wrong_password	Pasfhocal mícheart.
+acct_err_invalid_credential	Tá an ríomhphost nó an pasfhocal mícheart.
+acct_err_popup_closed	Dúnadh an fhuinneog logála isteach.
+acct_err_popup_cancelled	Cealaíodh an logáil isteach.
+acct_err_unauthorized_domain	Níl an fearann seo údaraithe le haghaidh Firebase Auth.
+acct_err_method_disabled	Níl an modh logála isteach sin cumasaithe fós.
+acct_err_too_many	An iomarca iarrachtaí. Bain triail eile as ar ball.
+acct_err_phone_format	Úsáid uimhir fóin iomlán le cód tíre (m.sh. +91…).
+acct_err_sms_code	Tá an cód SMS sin mícheart nó imithe in éag.
+acct_err_no_account	Níl aon chuntas leis an ríomhphost sin. Lean ar aghaidh chun ceann a chruthú, nó úsáid modh eile.
+acct_err_recent_login	Ar mhaithe le slándáil, logáil isteach arís, ansin bain triail eile as an athrú seo.
+acct_err_credential_in_use	Tá an modh logála isteach sin in úsáid ag cuntas eile cheana.
+acct_err_email_in_use	Tá an ríomhphost sin in úsáid ag cuntas eile cheana.
+acct_err_already_linked	Tá an modh sin nasctha leis an gcuntas seo cheana.
+acct_err_exists_other_method	Tá cuntas leis an ríomhphost seo ann cheana le modh logála isteach eile. Logáil isteach leis an modh sin ar dtús, ansin nasc an ceann seo ó leathanach do chuntais.
+acct_err_generic	Chuaigh rud éigin amú.
+acct_method_password	Ríomhphost agus pasfhocal
+acct_pw_hint_change	Athraigh do phasfhocal. Deimhneoidh tú leis an gceann reatha.
+acct_pw_hint_add	Cuir pasfhocal leis ionas gur féidir leat logáil isteach le ríomhphost freisin (úsáideach mura bhfuil soláthraí ar fáil).
+acct_pw_change	Athraigh pasfhocal
+acct_pw_add	Cuir pasfhocal leis
+acct_billing_off	Níl billeáil cumasaithe ar API an néil fós.
+price_quote	Luachan
+price_per_year	₹{amount}/bliain gan cháin
+acct_pay_received	Íocaíocht faighte — do phlean á athnuachan…
+acct_pay_declined	Diúltaíodh don íocaíocht nó theip uirthi
+acct_pay_failed_detail	{detail}. Níor athraíodh do phlean.
+acct_checkout_closed	Dúnadh an tseiceáil amach — níor críochnaíodh aon íocaíocht. Níl aon athrú ar do phlean.
+acct_checkout_failed	Theip ar an tseiceáil amach
+acct_pay_with	Íoc le {provider}
+acct_plan_until	{plan} · go dtí {date}
+acct_unavailable	Níl sé ar fáil
+acct_continue_hint	Lean ar aghaidh le ríomhphost, soláthraí nó fón.
+acct_signed_in_fallback	(logáilte isteach)
+acct_email_verified	Ríomhphost fíoraithe
+acct_email_unverified	Níl an ríomhphost fíoraithe fós — féach ar do bhosca isteach
+acct_signed_in_phone	Logáilte isteach le fón
+acct_none_listed	Níl aon cheann liostaithe fós
+acct_signed_in_status	Tá tú logáilte isteach.
+acct_created	Cuntas cruthaithe. Seiceáil do ríomhphost chun é a fhíorú nuair is féidir leat.
+acct_reset_sent	Má tá cuntas ann don ríomhphost sin, tá nasc athshocraithe ar a bhealach. Féach ar do bhosca isteach.
+acct_another_method	modh eile
+acct_exists_via	Tá cuntas do {email} ann cheana trí {method}. Logáil isteach ar an mbealach sin ar dtús, ansin nasc an soláthraí seo ó leathanach do chuntais.
+acct_enter_current_pw	Cuir isteach do phasfhocal reatha.
+acct_relogin_retry	Logáil amach agus isteach arís, ansin bain triail eile as.
+acct_pw_mismatch	Ní hionann an pasfhocal nua agus an deimhniú.
+acct_pw_updated	Pasfhocal nuashonraithe.
+acct_enter_email_pw	Cuir isteach ríomhphost le húsáid le logáil isteach le pasfhocal.
+acct_pw_added	Pasfhocal curtha leis. Is féidir leat logáil isteach le ríomhphost anois freisin.
+acct_method_linked	Modh logála isteach nasctha.
+acct_phone_linked	Fón nasctha leis an gcuntas seo.
+acct_verify_sent	Ríomhphost fíoraithe seolta — féach ar do bhosca isteach.
+shop_pricing_soon	Praghsanna ag teacht go luath
+shop_request_quote	Iarr luachan
+shop_add_to_cart	Cuir sa chiseán
+shop_notify_later	Cuir in iúl dom níos déanaí
+shop_included	San áireamh
+shop_in_cart	Tá {plan} i do chiseán.
+shop_remove	Bain
+shop_cart_is_empty	Tá an ciseán folamh.
+shop_prices_unpublished	Níl praghsanna féinseirbhíse foilsithe don táirge seo fós. Iarr luachan saincheaptha nó seiceáil arís níos déanaí.
+shop_cart_cleared	Ciseán glanta.
+plan_free_title	Saor in aisce go deo
+plan_free_blurb	An táirge áitiúil iomlán ar do ghléasanna. Gan táille néil.
+plan_steady_blurb	Néal beo · 10 GB · bandaleithead níos ísle
+plan_swift_blurb	Néal beo · 25 GB · bandaleithead meánach
+plan_priority_blurb	Néal beo · 50 GB · an bandaleithead caighdeánach is airde
+plan_custom_title	Saincheaptha
+plan_custom_blurb	Cuóta agus bandaleithead comhaontaithe. D’fhéadfadh an luachan a bheith faoi Steady nó os cionn Priority.
+boot_loading	Á lódáil…
+boot_starting	Á thosú…
+boot_reload	Athlódáil
+boot_slow	Má tá an nasc mall, d’fhéadfadh sé beagán níos faide a thógáil.
+boot_load_failed	Níorbh fhéidir an leathanach seo a lódáil. Seiceáil an nasc.
+boot_start_failed	Níorbh fhéidir an leathanach seo a thosú.
+boot_no_webgl	Teastaíonn WebGL ón leathanach seo, ach tá sé múchta sa bhrabhsálaí seo.
+lang_search_placeholder	Cuardaigh {n} teanga…
+lang_search_label	Cuardaigh teangacha
+lang_no_match	Níl aon mheaitseáil

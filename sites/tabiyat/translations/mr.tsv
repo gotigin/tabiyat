@@ -1,0 +1,237 @@
+# Marathi — मराठी (mr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	उदाहरण
+download_free	मोफत डाउनलोड करा
+whatsapp_for_a_demo	डेमोसाठी WhatsApp करा
+free_on_android_windows_and	Android, Windows आणि Linux वर मोफत.
+the_pharmacy_counter	फार्मसी काउंटर
+pharmacy_counter	फार्मसी काउंटर
+tabiyat_the_pharmacy_counter	TABIYAT · फार्मसी काउंटर
+pharmacy_counter_offline_your_books	फार्मसी काउंटर. ऑफलाइन. तुमच्या स्वतःच्या वह्या.
+medicines_barcode_and_salt_search	औषधे, बारकोड आणि सॉल्टने शोध, बॅच आणि मुदत — तुमच्या स्वतःच्या वह्यांसाठी, तुमच्या उपकरणांवर. खुणा फक्त मालकासाठी; ड्रग्स ॲक्ट पालनाचा आव कधीच नाही.
+tap_the_bill_to_walk	काउंटरवरील एक विक्री पाहण्यासाठी बिलावर टॅप करा
+cash_memo	कॅश मेमो
+ready	तयार
+total	एकूण
+tap_to_add_the_first	पहिले औषध जोडण्यासाठी टॅप करा
+example_pharmacy_lines_not_a	उदाहरण फार्मसी ओळी, खरा बिलिंग काउंटर नाही. Tabiyat ही याच मार्गाने जातो: विक्री → हिशेब → रोज बही.
+n_2_counter_sell	2 · काउंटर विक्री
+medicine_quantity_pay_three_taps	औषध, प्रमाण, पेमेंट — तीन टॅप.
+upi_qr_ready	UPI QR तयार
+example_bill	उदाहरण बिल
+fast_counter_billing	जलद काउंटर बिलिंग
+add_the_line_set_the	ओळ जोडा, प्रमाण भरा, हिशेब करा — रोख, UPI किंवा विभागून.
+gst_tax_invoice_or_cash	GST टॅक्स इनव्हॉइस किंवा कॅश मेमो
+the_bill_lane_you_need	विक्रीसाठी लागणारे बिल.
+day_book_follows	रोज बही सोबत चालते
+every_tender_lands_in_books	विक्री पूर्ण होताच प्रत्येक पेमेंट रोज बहीत नोंदले जाते.
+n_3_barcode_salt	3 · बारकोड आणि सॉल्ट
+scan_the_barcode_or_find	बारकोड स्कॅन करा — किंवा सॉल्टने शोधा.
+search	शोधा
+composition_paracetamol_strip_of_10	घटक: Paracetamol · 10 गोळ्यांची स्ट्रिप
+salt_amoxicillin	सॉल्ट: amoxicillin
+ranks_barcode_name_and_composition	बारकोड, नाव आणि घटक एकत्र क्रमाने लावतो.
+wedge_scanner_or_type_enter	वेज स्कॅनर किंवा Enter दाबा — ओळ बिलावर येते.
+barcode_first	आधी बारकोड
+scan_or_paste_the_code	कोड स्कॅन करा किंवा पेस्ट करा; कॅटलॉगमधील जुळणारे औषध समोर येते.
+salt_composition	सॉल्ट / घटक
+type_the_salt_when_the	ग्राहकाने ब्रँडचे नाव सांगितले नसेल तर सॉल्ट टाइप करा.
+owner_rx_schedule_h_flags	मालकाच्या Rx / Schedule H खुणा
+reminders_you_set_not_a	तुम्ही लावलेली स्मरणपत्रे — वैधानिक नोंदवही नाही, वैद्यकीय सल्ला नाही.
+n_4_batch_expiry	4 · बॅच आणि मुदत
+batch_and_expiry_on_your	तुमच्या वह्यांमध्ये बॅच आणि मुदत — मालकासाठी सूचना.
+buy_batch_a12	खरेदी · बॅच A12
+expires_2027_03_alert_in	मुदत 2027-03 · 7 दिवसांत सूचना
+ors_sachets_batch_b04	ORS पाकिटे · बॅच B04
+expires_2026_11_near_expiry	मुदत 2026-11 · रोज बहीवर मुदत जवळ आल्याची पट्टी
+shop_bookkeeping_only_not_drugs	फक्त दुकानाचा हिशेब — ड्रग्स ॲक्टचे पालन नाही.
+batch_on_buy	खरेदीवर बॅच
+record_batch_and_expiry_when	स्टॉक आल्यावर बॅच आणि मुदत नोंदवा.
+near_expiry_alerts	मुदत जवळ आल्याच्या सूचना
+books_and_sell_can_hint	तारीख उलटण्यापूर्वी रोज बही आणि विक्री स्क्रीन सूचना देऊ शकतात.
+owner_practice	मालकाची पद्धत
+fefo_hints_and_rx_notes	FEFO सूचना आणि Rx नोंदी पाळणे तुमच्या हाती — तुम्ही भरता तेच Tabiyat नोंदवतो.
+n_5_khata	5 · खाते
+customer_credit_and_supplier_dues	ग्राहकाची उधारी आणि पुरवठादाराचे देणे एकाच पार्टी वहीत.
+mehta_clinic_customer	मेहता क्लिनिक · ग्राहक
+due_from_earlier	आधीची बाकी
+today_s_sale_due	+ आजची विक्री (उधारी)
+balance	शिल्लक
+settle_later_part_cash_part	नंतर हिशेब करा — थोडे रोख, थोडे UPI. पुरवठादाराचे देणे (AP) त्याच पार्टी स्क्रीनवर.
+due_on_the_bill	बिलावर उधारी
+leave_a_balance_on_khata	वेगळ्या वहीच्या ॲपशिवाय खात्यावर शिल्लक ठेवा.
+supplier_buys_too	पुरवठादाराकडून खरेदीही
+who_you_owe_updates_when	स्टॉक येताच तुमचे देणे अपडेट होते.
+auditable	तपासता येणारे
+who_when_and_how_much	कोणी, कधी आणि किती — रोज बहीत राहते.
+n_6_internet_down	6 · इंटरनेट बंद?
+the_internet_drops_the_counter	इंटरनेट जाते. काउंटर विकत राहतो.
+router_no_internet	राउटर: इंटरनेट नाही
+main_counter_selling_and_settling	मुख्य काउंटर: विक्री आणि हिशेब सुरू
+second_till_joined_on_your	दुसरा बिलिंग काउंटर: तुमच्या स्वतःच्या Wi-Fi वर जोडलेला
+books_live_on_the_shop	वह्या दुकानातील उपकरणांवर राहतात
+when_the_internet_drops_nothing	इंटरनेट गेले तरी फार्मसी काउंटरवर काहीही त्याची वाट पाहत नाही.
+one_server_lan_clients	एक सर्व्हर, LAN क्लायंट
+extra_tills_share_the_same	जादा बिलिंग काउंटर दुकानाच्या नेटवर्कवर त्याच वह्या वापरतात.
+n_7_free_forever_locally	7 · लोकलवर कायम मोफत
+free_forever_on_your_devices	तुमच्या उपकरणांवर कायम मोफत.
+no_per_bill_charge	प्रति बिल शुल्क नाही
+no_fee_per_sale_medicine	लोकल इंस्टॉलवर विक्री, औषध, बिलिंग काउंटर किंवा कर्मचारी PIN मागे शुल्क नाही.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	फोनवर आणि डेस्कटॉप बिलिंग काउंटरवर तोच Tabiyat.
+optional_kumkaj_cloud	ऐच्छिक Kumkaj Cloud
+yearly_steady_6k_swift_12k	वार्षिक Steady ₹6k · Swift ₹14k · Priority ₹28k, कर वगळून (किंवा कस्टम कोटेशन). /shop वर खरेदी करा.
+n_8_start	8 · सुरू करा
+put_tabiyat_on_the_counter	Tabiyat काउंटरवर आणा.
+download_free_or_whatsapp_for	मोफत डाउनलोड करा, किंवा तुमची फार्मसी आणि शहर सांगून संपूर्ण डेमोसाठी WhatsApp करा.
+privacy	गोपनीयता
+terms	अटी
+cancellation	रद्दीकरण धोरण
+cloud_shop	क्लाउड शॉप
+account	खाते
+chapter_counter_sell	काउंटर विक्री
+chapter_barcode_salt	बारकोड आणि सॉल्ट
+chapter_batch_expiry	बॅच आणि मुदत
+chapter_khata	खाते
+chapter_extra_till	जादा बिलिंग काउंटर
+chapter_offline	ऑफलाइन
+chapter_start	सुरू करा
+bill_selling	विक्री सुरू
+bill_settle	पेमेंट
+bill_paid	पैसे दिले
+bill_next_line	पुढची ओळ जोडण्यासाठी टॅप करा
+bill_settle_hint	पेमेंटसाठी टॅप करा — रोख किंवा UPI
+bill_upi_paid	UPI ₹ 162 · पैसे दिले
+bill_paid_line	पैसे दिले · रोज बही अपडेट
+lan_eyebrow	6 · जादा बिलिंग काउंटर
+lan_title	दुकानाच्या Wi-Fi वर आणखी एक बिलिंग काउंटर.
+cta_installers_note	प्रत्येक इंस्टॉलर स्वच्छ मशीनवरील इंस्टॉल चाचणी पास होताच इथे येईल. तोपर्यंत WhatsApp वर डेमो मागा.
+cta_whatsapp_soon	WhatsApp डेमो लाइन लवकरच सुरू होईल. तुमचा मेसेज असा असेल: “{message}”.
+acct_page_title	खाते — Tabiyat
+acct_lede	साइट आणि ॲप्ससाठी एकच खाते — नवीन असा किंवा परत आलेले, फॉर्म तोच.
+acct_email	ईमेल
+acct_name_optional	नाव (ऐच्छिक)
+acct_password	पासवर्ड
+acct_continue	पुढे जा
+acct_forgot	पासवर्ड विसरलात?
+acct_reset_hint	आम्ही रीसेट लिंक ईमेल करू. ज्या पत्त्याने साइन अप केले तोच वापरा.
+acct_send_reset	रीसेट लिंक पाठवा
+acct_cancel	रद्द
+acct_or_continue	किंवा याने पुढे जा
+acct_phone	फोन
+acct_mobile	मोबाइल नंबर
+acct_send_sms	SMS कोड पाठवा
+acct_sms_code	SMS कोड
+acct_sms_expired	एसएमएस सत्र संपले — नवीन कोड मागवा.
+acct_auth_timeout	साइन-इन सेवांशी संपर्क होऊ शकला नाही. तुमचे इंटरनेट तपासा आणि पेज रिफ्रेश करा.
+acct_confirm_code	कोडची खात्री करा
+acct_signed_in	साइन इन आहे
+acct_signed_in_as	साइन इन केलेले खाते
+acct_status	स्थिती
+acct_sign_in_methods	साइन-इनच्या पद्धती
+acct_cloud_username	क्लाउड वापरकर्तानाव
+acct_plan	प्लॅन
+acct_resend_verify	पडताळणी ईमेल पुन्हा पाठवा
+acct_sign_out	साइन आउट
+acct_current_password	सध्याचा पासवर्ड
+acct_email_for_password	पासवर्ड साइन-इनसाठी ईमेल
+acct_new_password	नवीन पासवर्ड
+acct_confirm_new_password	नवीन पासवर्डची खात्री करा
+acct_add_way	साइन इनची आणखी एक पद्धत जोडा
+acct_link_hint	पद्धती एकाच खात्याशी जोडा, म्हणजे एखादी अयशस्वी झाली तरी प्रवेश परत मिळवता येईल.
+acct_link_google	Google जोडा
+acct_link_microsoft	Microsoft जोडा
+acct_link_github	GitHub जोडा
+acct_link_phone	फोन जोडा
+acct_send_sms_link	जोडण्यासाठी SMS पाठवा
+acct_confirm_link_phone	खात्री करून फोन जोडा
+shop_page_title	शॉप — Tabiyat
+shop_lede	वार्षिक क्लाउड प्लॅन — कर चेकआउटवेळी जोडला जातो. तुमच्या स्वतःच्या उपकरणांवर संपूर्ण Tabiyat ॲप कायम मोफत, जाहिरातींशिवाय.
+shop_cart	कार्ट
+shop_cart_empty_hint	तुमचे कार्ट रिकामे आहे. Steady, Swift किंवा Priority जोडा.
+shop_checkout	चेकआउट
+shop_clear	साफ करा
+shop_checkout_hint	चेकआउट तुम्हाला खात्यावर साइन इन करायला लावते, मग पेमेंट सुरू करते.
+acct_billing_hint	वार्षिक प्लॅन — कर चेकआउटवेळी गेटवे जोडतो. लोकल वापर कायम मोफत. कस्टमसाठी कोटेशन (Steady पेक्षा कमी किंवा Priority पेक्षा जास्त असू शकते).
+shop_cloud_plans	क्लाउड प्लॅन
+acct_federated	फेडरेटेड साइन-इन
+acct_err_invalid_email	वैध ईमेल पत्ता द्या.
+acct_err_weak_password	किमान 6 अक्षरांचा पासवर्ड वापरा.
+acct_err_wrong_password	पासवर्ड चुकीचा आहे.
+acct_err_invalid_credential	ईमेल किंवा पासवर्ड चुकीचा आहे.
+acct_err_popup_closed	साइन-इन विंडो बंद झाली.
+acct_err_popup_cancelled	साइन-इन रद्द झाले.
+acct_err_unauthorized_domain	हे डोमेन Firebase Auth साठी अधिकृत नाही.
+acct_err_method_disabled	ही साइन-इन पद्धत अजून सुरू केलेली नाही.
+acct_err_too_many	खूप प्रयत्न झाले. नंतर पुन्हा प्रयत्न करा.
+acct_err_phone_format	देश कोडसह संपूर्ण फोन नंबर द्या (उदा. +91…).
+acct_err_sms_code	तो SMS कोड चुकीचा आहे किंवा त्याची मुदत संपली आहे.
+acct_err_no_account	त्या ईमेलचे खाते नाही. नवीन बनवण्यासाठी पुढे जा, किंवा दुसरी पद्धत वापरा.
+acct_err_recent_login	सुरक्षेसाठी पुन्हा साइन इन करा, मग हा बदल पुन्हा करा.
+acct_err_credential_in_use	ती साइन-इन पद्धत आधीच दुसऱ्या खात्यात वापरली जात आहे.
+acct_err_email_in_use	तो ईमेल आधीच दुसऱ्या खात्यात वापरला जात आहे.
+acct_err_already_linked	ती पद्धत आधीच या खात्याशी जोडलेली आहे.
+acct_err_exists_other_method	या ईमेलने दुसऱ्या साइन-इन पद्धतीचे खाते आधीच अस्तित्वात आहे. आधी त्या पद्धतीने साइन इन करा, मग तुमच्या खाते पानावरून ही पद्धत जोडा.
+acct_err_generic	काहीतरी चुकले.
+acct_method_password	ईमेल आणि पासवर्ड
+acct_pw_hint_change	तुमचा पासवर्ड बदला. सध्याच्या पासवर्डने खात्री कराल.
+acct_pw_hint_add	पासवर्ड जोडा म्हणजे ईमेलनेही साइन इन करता येईल (एखादा प्रोव्हायडर उपलब्ध नसल्यास उपयोगी).
+acct_pw_change	पासवर्ड बदला
+acct_pw_add	पासवर्ड जोडा
+acct_billing_off	क्लाउड API वर बिलिंग अजून सुरू नाही.
+price_quote	कोटेशन
+price_per_year	₹{amount}/वर्ष, कर वगळून
+acct_pay_received	पेमेंट मिळाले — तुमचा प्लॅन ताजा होत आहे…
+acct_pay_declined	पेमेंट नाकारले गेले किंवा अयशस्वी झाले
+acct_pay_failed_detail	{detail}. तुमचा प्लॅन बदलला नाही.
+acct_checkout_closed	चेकआउट बंद झाले — कोणतेही पेमेंट पूर्ण झाले नाही. तुमचा प्लॅन तसाच आहे.
+acct_checkout_failed	चेकआउट अयशस्वी
+acct_pay_with	{provider} ने पैसे द्या
+acct_plan_until	{plan} · {date} पर्यंत
+acct_unavailable	उपलब्ध नाही
+acct_continue_hint	ईमेल, एखादा प्रोव्हायडर किंवा फोनने पुढे जा.
+acct_signed_in_fallback	(साइन इन आहे)
+acct_email_verified	ईमेलची पडताळणी झाली
+acct_email_unverified	ईमेलची पडताळणी अजून झाली नाही — तुमचा इनबॉक्स पाहा
+acct_signed_in_phone	फोनने साइन इन आहे
+acct_none_listed	अजून काहीही नाही
+acct_signed_in_status	तुम्ही साइन इन आहात.
+acct_created	खाते तयार झाले. वेळ मिळेल तेव्हा पडताळणीसाठी तुमचा ईमेल पाहा.
+acct_reset_sent	त्या ईमेलचे खाते असल्यास रीसेट लिंक पाठवली जात आहे. तुमचा इनबॉक्स पाहा.
+acct_another_method	दुसरी पद्धत
+acct_exists_via	{email} चे खाते आधीच {method} द्वारे आहे. आधी त्या पद्धतीने साइन इन करा, मग तुमच्या खाते पानावरून हा प्रोव्हायडर जोडा.
+acct_enter_current_pw	तुमचा सध्याचा पासवर्ड द्या.
+acct_relogin_retry	साइन आउट करून पुन्हा साइन इन करा, मग पुन्हा प्रयत्न करा.
+acct_pw_mismatch	नवीन पासवर्ड आणि खात्री जुळत नाहीत.
+acct_pw_updated	पासवर्ड बदलला.
+acct_enter_email_pw	पासवर्ड साइन-इनसाठी एक ईमेल द्या.
+acct_pw_added	पासवर्ड जोडला. आता तुम्ही ईमेलनेही साइन इन करू शकता.
+acct_method_linked	साइन-इन पद्धत जोडली.
+acct_phone_linked	फोन या खात्याशी जोडला.
+acct_verify_sent	पडताळणी ईमेल पाठवला — तुमचा इनबॉक्स पाहा.
+shop_pricing_soon	किंमती लवकरच
+shop_request_quote	कोटेशन मागा
+shop_add_to_cart	कार्टमध्ये जोडा
+shop_notify_later	नंतर कळवा
+shop_included	समाविष्ट
+shop_in_cart	{plan} तुमच्या कार्टमध्ये आहे.
+shop_remove	काढा
+shop_cart_is_empty	कार्ट रिकामे आहे.
+shop_prices_unpublished	या उत्पादनाच्या स्वयं-सेवा किंमती अजून प्रसिद्ध झालेल्या नाहीत. कस्टम कोटेशन मागा किंवा नंतर पाहा.
+shop_cart_cleared	कार्ट साफ केले.
+plan_free_title	कायम मोफत
+plan_free_blurb	तुमच्या उपकरणांवर संपूर्ण लोकल उत्पादन. क्लाउडचे शुल्क नाही.
+plan_steady_blurb	लाइव्ह क्लाउड · 10 GB · कमी बँडविड्थ
+plan_swift_blurb	लाइव्ह क्लाउड · 25 GB · मध्यम बँडविड्थ
+plan_priority_blurb	लाइव्ह क्लाउड · 50 GB · सर्वोच्च मानक बँडविड्थ
+plan_custom_title	कस्टम
+plan_custom_blurb	ठरलेला कोटा आणि बँडविड्थ. कोटेशन Steady पेक्षा कमी किंवा Priority पेक्षा जास्त असू शकते.
+boot_loading	लोड होत आहे…
+boot_starting	सुरू होत आहे…
+boot_reload	रीलोड करा
+boot_slow	धीम्या कनेक्शनवर थोडा जास्त वेळ लागू शकतो.
+boot_load_failed	हे पेज लोड होऊ शकले नाही. तुमचे कनेक्शन तपासा.
+boot_start_failed	हे पेज सुरू होऊ शकले नाही.
+boot_no_webgl	या पेजला WebGL आवश्यक आहे, पण या ब्राउझरमध्ये ते बंद केले आहे.
+lang_search_placeholder	{n} भाषांमध्ये शोधा…
+lang_search_label	भाषा शोधा
+lang_no_match	काहीही जुळत नाही

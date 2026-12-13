@@ -1,0 +1,237 @@
+# Norwegian — Norsk (no). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Eksempel
+download_free	Last ned gratis
+whatsapp_for_a_demo	Demo via WhatsApp
+free_on_android_windows_and	Gratis på Android, Windows og Linux.
+the_pharmacy_counter	apotekdisken
+pharmacy_counter	Apotekdisk
+tabiyat_the_pharmacy_counter	TABIYAT · APOTEKDISKEN
+pharmacy_counter_offline_your_books	Apotekdisk. Uten internett. Dine bøker.
+medicines_barcode_and_salt_search	Legemidler, søk på strekkode og virkestoff, parti og utløpsdato for dine egne bøker — på enhetene dine. Bare eierens markeringer; aldri falsk etterlevelse av legemiddelloven.
+tap_the_bill_to_walk	Trykk på kvitteringen for å følge et salg ved disken
+cash_memo	Kontantkvittering
+ready	Klar
+total	Totalt
+tap_to_add_the_first	Trykk for å legge til det første legemiddelet
+example_pharmacy_lines_not_a	Eksempellinjer fra et apotek, ikke en ekte kasse. Tabiyat følger samme vei: salg → oppgjør → dagbok.
+n_2_counter_sell	2 · SALG VED DISKEN
+medicine_quantity_pay_three_taps	Legemiddel, antall, betaling — tre trykk.
+upi_qr_ready	UPI-QR klar
+example_bill	Eksempelkvittering
+fast_counter_billing	Rask fakturering ved disken
+add_the_line_set_the	Legg til linjen, sett antallet, gjør opp — kontant, UPI eller delt.
+gst_tax_invoice_or_cash	GST-avgiftsfaktura eller kontantkvittering
+the_bill_lane_you_need	Den typen bilag du trenger for salget.
+day_book_follows	Dagboka følger med
+every_tender_lands_in_books	Hver betaling havner i Bøker når du lukker salget.
+n_3_barcode_salt	3 · STREKKODE OG VIRKESTOFF
+scan_the_barcode_or_find	Skann strekkoden — eller finn via virkestoff.
+search	Søk
+composition_paracetamol_strip_of_10	Sammensetning: Paracetamol · brett med 10
+salt_amoxicillin	Virkestoff: amoksicillin
+ranks_barcode_name_and_composition	Rangerer strekkode, navn og sammensetning samlet.
+wedge_scanner_or_type_enter	Tastaturskanner eller skriv og Enter — linjen havner på kvitteringen.
+barcode_first	Strekkode først
+scan_or_paste_the_code	Skann eller lim inn koden; treffet i katalogen kommer opp.
+salt_composition	Virkestoff / sammensetning
+type_the_salt_when_the	Skriv virkestoffet når merkenavnet ikke er det kunden sa.
+owner_rx_schedule_h_flags	Eierens markeringer: resept / Schedule H
+reminders_you_set_not_a	Påminnelser du setter selv — ikke et lovpålagt register, ikke medisinske råd.
+n_4_batch_expiry	4 · PARTI OG UTLØPSDATO
+batch_and_expiry_on_your	Parti og utløpsdato i bøkene dine — varsler til eieren.
+buy_batch_a12	Kjøp · parti A12
+expires_2027_03_alert_in	Utløper 2027-03 · varsel om 7 dager
+ors_sachets_batch_b04	ORS-poser · parti B04
+expires_2026_11_near_expiry	Utløper 2026-11 · linje «snart utløpt» i Bøker
+shop_bookkeeping_only_not_drugs	Bare butikkens bokføring — ikke etterlevelse av legemiddelloven.
+batch_on_buy	Parti ved kjøp
+record_batch_and_expiry_when	Registrer parti og utløpsdato når varene kommer inn.
+near_expiry_alerts	Varsler om snart utløp
+books_and_sell_can_hint	Bøker og Salg kan varsle før datoen passerer.
+owner_practice	Eierens praksis
+fefo_hints_and_rx_notes	FEFO-tips og reseptnotater følger du selv — Tabiyat registrerer det du legger inn.
+n_5_khata	5 · KREDITTBOK
+customer_credit_and_supplier_dues	Kundekreditt og leverandørgjeld i én partsbok.
+mehta_clinic_customer	Mehta-klinikken · Kunde
+due_from_earlier	Gjeld fra før
+today_s_sale_due	+ dagens salg (på kreditt)
+balance	Saldo
+settle_later_part_cash_part	Gjør opp senere — dels kontant, dels UPI. Leverandørgjeld deler samme Parter-skjerm.
+due_on_the_bill	Gjeld på kvitteringen
+leave_a_balance_on_khata	La en saldo stå i kredittboka uten en egen regnskapsapp.
+supplier_buys_too	Også kjøp hos leverandører
+who_you_owe_updates_when	Det du skylder oppdateres når varene kommer inn.
+auditable	Kan revideres
+who_when_and_how_much	Hvem, når og hvor mye blir i dagboka.
+n_6_internet_down	6 · ER NETTET NEDE?
+the_internet_drops_the_counter	Internett faller ut. Disken fortsetter å selge.
+router_no_internet	Ruter: ikke internett
+main_counter_selling_and_settling	Hoveddisk: selger og gjør opp
+second_till_joined_on_your	Andre kasse: koblet til ditt eget wifi
+books_live_on_the_shop	Bøkene ligger på butikkens enheter
+when_the_internet_drops_nothing	Når internett faller ut, venter ingenting ved apotekdisken på det.
+one_server_lan_clients	Én server, LAN-klienter
+extra_tills_share_the_same	Ekstra kasser deler de samme bøkene over butikkens nettverk.
+n_7_free_forever_locally	7 · GRATIS FOR ALLTID LOKALT
+free_forever_on_your_devices	Gratis for alltid på enhetene dine.
+no_per_bill_charge	Ingen avgift per kvittering
+no_fee_per_sale_medicine	Ingen avgift per salg, legemiddel, kasse eller ansatt-PIN ved lokal installasjon.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Samme Tabiyat på telefonen og på datakassen.
+optional_kumkaj_cloud	Valgfri Kumkaj Cloud
+yearly_steady_6k_swift_12k	Årlig Steady ₹6k · Swift ₹14k · Priority ₹28k eks. avgift (eller et tilpasset tilbud). Kjøp på /shop.
+n_8_start	8 · BEGYNN
+put_tabiyat_on_the_counter	Sett Tabiyat ved disken.
+download_free_or_whatsapp_for	Last ned gratis, eller skriv på WhatsApp for en gjennomgang med apoteket ditt og byen din.
+privacy	Personvern
+terms	Vilkår
+cancellation	Oppsigelse
+cloud_shop	Skybutikk
+account	Konto
+chapter_counter_sell	Salg ved disken
+chapter_barcode_salt	Strekkode og virkestoff
+chapter_batch_expiry	Parti og utløpsdato
+chapter_khata	Kredittbok
+chapter_extra_till	Ekstra kasse
+chapter_offline	Uten internett
+chapter_start	Begynn
+bill_selling	Salg pågår
+bill_settle	Gjør opp
+bill_paid	Betalt
+bill_next_line	Trykk for å legge til neste linje
+bill_settle_hint	Trykk for å gjøre opp — kontant eller UPI
+bill_upi_paid	UPI ₹ 162 · betalt
+bill_paid_line	Betalt · dagboka oppdatert
+lan_eyebrow	6 · EKSTRA KASSE
+lan_title	Enda en kasse på butikkens wifi.
+cta_installers_note	Installasjonsprogrammene legges ut her når hvert av dem har bestått en installasjon på en ren maskin. Inntil da kan du be om en demo på WhatsApp.
+cta_whatsapp_soon	WhatsApp-demolinjen åpner snart. Meldingen din blir: «{message}».
+acct_page_title	Konto — Tabiyat
+acct_lede	Én konto for nettstedet og appene — samme skjema enten du er ny eller kommer tilbake.
+acct_email	E-post
+acct_name_optional	Navn (valgfritt)
+acct_password	Passord
+acct_continue	Fortsett
+acct_forgot	Glemt passordet?
+acct_reset_hint	Vi sender en lenke for tilbakestilling på e-post. Bruk samme adresse som du registrerte deg med.
+acct_send_reset	Send lenke for tilbakestilling
+acct_cancel	Avbryt
+acct_or_continue	eller fortsett med
+acct_phone	Telefon
+acct_mobile	Mobilnummer
+acct_send_sms	Send SMS-kode
+acct_sms_code	SMS-kode
+acct_sms_expired	SMS-økten har utløpt — be om en ny kode.
+acct_auth_timeout	Kunne ikke nå innloggingstjenestene. Sjekk tilkoblingen din og last inn siden på nytt.
+acct_confirm_code	Bekreft kode
+acct_signed_in	Logget inn
+acct_signed_in_as	Logget inn som
+acct_status	Kontostatus
+acct_sign_in_methods	Innloggingsmetoder
+acct_cloud_username	Brukernavn i skyen
+acct_plan	Abonnement
+acct_resend_verify	Send bekreftelses-e-posten på nytt
+acct_sign_out	Logg ut
+acct_current_password	Nåværende passord
+acct_email_for_password	E-post for innlogging med passord
+acct_new_password	Nytt passord
+acct_confirm_new_password	Bekreft nytt passord
+acct_add_way	Legg til en annen måte å logge inn på
+acct_link_hint	Koble metoder til samme konto, så du kan få tilgang igjen hvis én svikter.
+acct_link_google	Koble til Google
+acct_link_microsoft	Koble til Microsoft
+acct_link_github	Koble til GitHub
+acct_link_phone	Koble til telefon
+acct_send_sms_link	Send SMS for å koble til
+acct_confirm_link_phone	Bekreft og koble til telefon
+shop_page_title	Butikk — Tabiyat
+shop_lede	Årlige skyabonnementer — avgift legges til i kassen. Hele Tabiyat-appen på dine egne enheter forblir gratis for alltid, uten reklame.
+shop_cart	Handlekurv
+shop_cart_empty_hint	Handlekurven er tom. Legg til Steady, Swift eller Priority.
+shop_checkout	Til kassen
+shop_clear	Tøm
+shop_checkout_hint	Kassen logger deg først inn på kontoen og starter så betalingen.
+acct_billing_hint	Årlige abonnementer — avgiften legges til av betalingstjenesten i kassen. Lokal bruk forblir gratis for alltid. Tilpasset er et tilbud (kan ligge under Steady eller over Priority).
+shop_cloud_plans	Skyabonnementer
+acct_federated	Føderert innlogging
+acct_err_invalid_email	Skriv inn en gyldig e-postadresse.
+acct_err_weak_password	Bruk et passord på minst 6 tegn.
+acct_err_wrong_password	Feil passord.
+acct_err_invalid_credential	Feil e-post eller passord.
+acct_err_popup_closed	Innloggingsvinduet ble lukket.
+acct_err_popup_cancelled	Innloggingen ble avbrutt.
+acct_err_unauthorized_domain	Dette domenet er ikke godkjent for Firebase Auth.
+acct_err_method_disabled	Den innloggingsmetoden er ikke slått på ennå.
+acct_err_too_many	For mange forsøk. Prøv igjen senere.
+acct_err_phone_format	Bruk et fullt telefonnummer med landskode (f.eks. +91…).
+acct_err_sms_code	Den SMS-koden er feil eller utløpt.
+acct_err_no_account	Ingen konto med den e-postadressen. Fortsett for å opprette en, eller bruk en annen metode.
+acct_err_recent_login	Av sikkerhetshensyn må du logge inn igjen og så gjenta endringen.
+acct_err_credential_in_use	Den innloggingsmetoden brukes allerede av en annen konto.
+acct_err_email_in_use	Den e-postadressen brukes allerede av en annen konto.
+acct_err_already_linked	Den metoden er allerede koblet til denne kontoen.
+acct_err_exists_other_method	Det finnes allerede en konto med denne e-postadressen som bruker en annen innloggingsmetode. Logg inn med den metoden først, og koble så til denne fra kontosiden din.
+acct_err_generic	Noe gikk galt.
+acct_method_password	E-post og passord
+acct_pw_hint_change	Bytt passord. Du bekrefter med det nåværende.
+acct_pw_hint_add	Legg til et passord så du også kan logge inn med e-post (nyttig hvis en leverandør ikke er tilgjengelig).
+acct_pw_change	Bytt passord
+acct_pw_add	Legg til passord
+acct_billing_off	Fakturering er ikke slått på i sky-API-et ennå.
+price_quote	Tilbud
+price_per_year	₹{amount}/år eks. avgift
+acct_pay_received	Betaling mottatt — abonnementet ditt oppdateres…
+acct_pay_declined	Betalingen ble avvist eller mislyktes
+acct_pay_failed_detail	{detail}. Abonnementet ditt ble ikke endret.
+acct_checkout_closed	Kassen ble lukket — ingen betaling fullført. Abonnementet ditt er uendret.
+acct_checkout_failed	Betalingen mislyktes
+acct_pay_with	Betal med {provider}
+acct_plan_until	{plan} · til {date}
+acct_unavailable	Ikke tilgjengelig
+acct_continue_hint	Fortsett med e-post, en leverandør eller telefon.
+acct_signed_in_fallback	(logget inn)
+acct_email_verified	E-post bekreftet
+acct_email_unverified	E-post ikke bekreftet ennå — sjekk innboksen
+acct_signed_in_phone	Logget inn med telefon
+acct_none_listed	Ingenting ennå
+acct_signed_in_status	Du er logget inn.
+acct_created	Kontoen er opprettet. Sjekk e-posten din for å bekrefte når du kan.
+acct_reset_sent	Hvis det finnes en konto for den e-postadressen, er en lenke for tilbakestilling på vei. Sjekk innboksen.
+acct_another_method	en annen metode
+acct_exists_via	Det finnes allerede en konto for {email} via {method}. Logg inn på den måten først, og koble så denne leverandøren til fra kontosiden din.
+acct_enter_current_pw	Skriv inn nåværende passord.
+acct_relogin_retry	Logg ut og inn igjen, og prøv så på nytt.
+acct_pw_mismatch	Nytt passord og bekreftelse stemmer ikke overens.
+acct_pw_updated	Passordet er oppdatert.
+acct_enter_email_pw	Skriv inn en e-postadresse for innlogging med passord.
+acct_pw_added	Passord lagt til. Nå kan du også logge inn med e-post.
+acct_method_linked	Innloggingsmetode koblet til.
+acct_phone_linked	Telefon koblet til denne kontoen.
+acct_verify_sent	Bekreftelses-e-post sendt — sjekk innboksen.
+shop_pricing_soon	Priser kommer snart
+shop_request_quote	Be om tilbud
+shop_add_to_cart	Legg i handlekurven
+shop_notify_later	Gi meg beskjed senere
+shop_included	Inkludert
+shop_in_cart	{plan} ligger i handlekurven.
+shop_remove	Fjern
+shop_cart_is_empty	Handlekurven er tom.
+shop_prices_unpublished	Selvbetjeningspriser for dette produktet er ikke publisert ennå. Be om et tilpasset tilbud, eller se innom senere.
+shop_cart_cleared	Handlekurven er tømt.
+plan_free_title	Gratis for alltid
+plan_free_blurb	Hele det lokale produktet på enhetene dine. Ingen skyavgift.
+plan_steady_blurb	Live-sky · 10 GB · lavere båndbredde
+plan_swift_blurb	Live-sky · 25 GB · middels båndbredde
+plan_priority_blurb	Live-sky · 50 GB · høyeste standardbåndbredde
+plan_custom_title	Tilpasset
+plan_custom_blurb	Avtalt kvote og båndbredde. Tilbudet kan ligge under Steady eller over Priority.
+boot_loading	Laster inn…
+boot_starting	Starter…
+boot_reload	Last inn på nytt
+boot_slow	Med en treg tilkobling kan det ta litt lengre tid.
+boot_load_failed	Kunne ikke laste inn denne siden. Sjekk tilkoblingen din.
+boot_start_failed	Kunne ikke starte denne siden.
+boot_no_webgl	Denne siden trenger WebGL, som er slått av i denne nettleseren.
+lang_search_placeholder	Søk blant {n} språk…
+lang_search_label	Søk etter språk
+lang_no_match	Ingen språk passer

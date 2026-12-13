@@ -1,0 +1,134 @@
+// Production Windows: GUI subsystem (no console). Dev keeps a console for logs.
+// `kumkaj_hide_console` is set by build.rs when KUMKAJ_ENV=production.
+#![cfg_attr(
+    all(target_os = "windows", kumkaj_hide_console),
+    windows_subsystem = "windows"
+)]
+
+pub use makepad_widgets;
+
+// Android compiles this file into the library (`crate`). Desktop binary
+// links the same package's library as `kumkaj_tabiyat`.
+#[cfg(target_os = "android")]
+use crate::{
+    books_op, business_day, cloud_api, cloud_auth, diag, domain, entity_template, fiscal, locale, local_servers,
+    lan_images, menu_images, menu_templates, net, notify, phone, os_paper, precise, print_share, receipt_raster, schemes,
+    sms_gateway, snack, startup, store, suggest, thumbs, upi_qr,
+};
+#[cfg(not(target_os = "android"))]
+use kumkaj_tabiyat::{
+    books_op, business_day, cloud_api, cloud_auth, diag, domain, entity_template, fiscal, locale, local_servers,
+    lan_images, menu_images, menu_templates, net, notify, phone, os_paper, precise, print_share, receipt_raster, schemes,
+    sms_gateway, snack, startup, store, suggest, thumbs, uninstall_wipe, upi_qr,
+};
+use snack::SnackKind;
+
+use domain::{
+    new_id, AttachmentEntity, Cart, Customer, Money, MoneyLane, MoneyMoveKind, PayMethod, Product,
+    Sale, SaleRevision, StaffFeatures, StaffMember, StaffRole,
+};
+use fiscal::{FiscalSettings, TaxPricing};
+use locale::{LanguageSource, LocaleSettings, CURRENCIES, LANGUAGES};
+use local_servers::LocalServerInfo;
+use books_op::BooksOp;
+use store::{default_backup_path, Store};
+use makepad_widgets::makepad_platform::event::finger::TouchState;
+use makepad_widgets::*;
+use std::path::PathBuf;
+use std::sync::OnceLock;
+
+/// The shell's `Mutex`: std's, except a lock is never reported poisoned.
+///
+/// A panic on any thread while it held a lock used to poison it, and every
+/// later `.lock().unwrap()` on the UI thread then panicked as well — one
+/// background failure froze the till for good, and on Android each of those
+/// panics was a crash (Play review "keeps crashing", 2026-11-10). The values
+/// behind these locks stay usable after a panic (whole fields rewritten, no
+/// half-built invariants), so the guard is handed back instead. Every file
+/// `include!`d below shares this type; library modules keep std's.
+struct Mutex<T: ?Sized>(std::sync::Mutex<T>);
+
+impl<T> Mutex<T> {
+    const fn new(value: T) -> Self {
+        Self(std::sync::Mutex::new(value))
+    }
+}
+
+impl<T: ?Sized> Mutex<T> {
+    fn lock(&self) -> std::sync::LockResult<std::sync::MutexGuard<'_, T>> {
+        Ok(self.0.lock().unwrap_or_else(std::sync::PoisonError::into_inner))
+    }
+
+    fn try_lock(&self) -> std::sync::TryLockResult<std::sync::MutexGuard<'_, T>> {
+        match self.0.try_lock() {
+            Err(std::sync::TryLockError::Poisoned(poisoned)) => Ok(poisoned.into_inner()),
+            other => other,
+        }
+    }
+}
+
+use std::time::{Duration, Instant};
+
+// Desktop: intercept `--uninstall-wipe …` before Makepad opens a window
+// (MSI / "Delete books data" call this while the exe is still installed).
+#[cfg(not(target_os = "android"))]
+fn main() {
+    if uninstall_wipe::try_run() {
+        return;
+    }
+    desktop_entry::app_main();
+}
+
+#[cfg(not(target_os = "android"))]
+mod desktop_entry {
+    use super::App;
+    use makepad_widgets::*;
+    app_main!(App);
+}
+
+#[cfg(target_os = "android")]
+app_main!(App);
+
+// Logical modules (runtime, app_state, widgets, …) — one scope via include!.
+include!("runtime.rs");
+include!("app_state.rs");
+include!("types.rs");
+include!("info_help.rs");
+include!("amount_visibility.rs");
+include!("app_state_impl.rs");
+include!("ui_script.rs");
+include!("helpers.rs");
+include!("popup.rs");
+include!("selection_menu.rs");
+include!("focus_chain.rs");
+include!("widgets/product_menu.rs");
+include!("widgets/report_sidebar.rs");
+include!("widgets/pick_lists.rs");
+include!("helpers_books.rs");
+include!("widgets/catalog_cart.rs");
+include!("widgets/sales_people.rs");
+include!("widgets/misc_lists.rs");
+include!("app/defs.rs");
+include!("app/impl_01.rs");
+include!("app/impl_02.rs");
+include!("app/impl_03.rs");
+include!("app/impl_04.rs");
+include!("app/impl_05.rs");
+include!("app/impl_06.rs");
+include!("app/app_template.rs");
+include!("app/impl_07.rs");
+include!("app/impl_08.rs");
+include!("app/sms_panel.rs");
+include!("helpers_image.rs");
+include!("app/chevrons.rs");
+include!("app/match_event.rs");
+include!("smoke_script.rs");
+include!("app/main_impl.rs");
+include!("shell_tests/nav_order_tests.rs");
+include!("shell_tests/order_desk_tests.rs");
+include!("shell_tests/ux_rules_tests.rs");
+include!("shell_tests/menu_window_tests.rs");
+include!("shell_tests/info_help_layout_tests.rs");
+include!("shell_tests/sheet_press_tests.rs");
+include!("shell_tests/popup_tests.rs");
+include!("shell_tests/lock_cloud_sign_in_tests.rs");

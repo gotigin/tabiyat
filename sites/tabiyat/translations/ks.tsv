@@ -1,0 +1,237 @@
+# Kashmiri — كٲشُر (ks). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مِثال
+download_free	مُفت ڈاؤن لوڈ کٔرِو
+whatsapp_for_a_demo	ڈیمو خٲطرٕ WhatsApp کٔرِو
+free_on_android_windows_and	Android، Windows تہٕ Linux پیٹھ مُفت۔
+the_pharmacy_counter	فارمیسی کاؤنٹر
+pharmacy_counter	فارمیسی کاؤنٹر
+tabiyat_the_pharmacy_counter	TABIYAT · فارمیسی کاؤنٹر
+pharmacy_counter_offline_your_books	فارمیسی کاؤنٹر۔ آف لائن۔ تُہٕنٛدۍ کھاتہٕ۔
+medicines_barcode_and_salt_search	دوائیہٕ، بارکوڈ تہٕ سالٹ ژھانڈ، پنٕنِس کھاتس خٲطرٕ بیچ تہٕ میعاد — تُہٕندِس ڈیوائسس پیٹھ۔ صِرف مالکُن نِشان؛ ڈرگز ایکٹ پابندی ہُند جعلی دعوا زانٛہہ نہٕ۔
+tap_the_bill_to_walk	کاؤنٹر فروخت وُچھنہٕ خٲطرٕ بِلس پیٹھ ٹیپ کٔرِو
+cash_memo	کیش میمو
+ready	تیار
+total	کُل
+tap_to_add_the_first	گۄڈنِچ دوا شٲمِل کرنہٕ خٲطرٕ ٹیپ کٔرِو
+example_pharmacy_lines_not_a	مِثالی فارمیسی لائن، اصلی کاؤنٹر نہٕ۔ Tabiyat چھُ سُے وَتھ پکان: فروخت ← حساب ← دۄہُک کھاتہ۔
+n_2_counter_sell	2 · کاؤنٹر فروخت
+medicine_quantity_pay_three_taps	دوا، مقدار، ادائیگی — ترٛے ٹیپ۔
+upi_qr_ready	UPI QR تیار
+example_bill	مِثالی بِل
+fast_counter_billing	تیز کاؤنٹر بِلنگ
+add_the_line_set_the	لائن شٲمِل کٔرِو، مقدار دِیِو، حساب کٔرِو — نَقَد، UPI یا بٲگرِتھ۔
+gst_tax_invoice_or_cash	GST ٹیکس انوائس یا کیش میمو
+the_bill_lane_you_need	فروختہِ خٲطرٕ یُس بِلُک قسم ضروری چھُ۔
+day_book_follows	دۄہُک کھاتہ چھُ سٟتۍ چلان
+every_tender_lands_in_books	ییلہِ توٚہۍ فروخت بند کٔرِو، پرٛتھ ادائیگی چھےٚ کھاتن منٛز واتان۔
+n_3_barcode_salt	3 · بارکوڈ تہٕ سالٹ
+scan_the_barcode_or_find	بارکوڈ سکین کٔرِو — یا سالٹہٕ سٟتۍ ژھارِو۔
+search	ژھارِو
+composition_paracetamol_strip_of_10	ترکیب: Paracetamol · 10 گولین ہٕنز پٹی
+salt_amoxicillin	سالٹ: amoxicillin
+ranks_barcode_name_and_composition	بارکوڈ، ناو تہٕ ترکیب چھُ اکٕٹھ ترتیب دِوان۔
+wedge_scanner_or_type_enter	ویج سکینر یا Enter دبٲوِو — لائن چھےٚ بِلس پیٹھ یِوان۔
+barcode_first	گۄڈٕ بارکوڈ
+scan_or_paste_the_code	کوڈ سکین یا پیسٹ کٔرِو؛ کیٹلاگس منٛز میلان دوا چھےٚ برونٹھ یِوان۔
+salt_composition	سالٹ / ترکیب
+type_the_salt_when_the	ییلہِ گاہَک برانڈُک ناو نہٕ ونِ، سالٹ لیٚکھِو۔
+owner_rx_schedule_h_flags	مالکُن Rx / Schedule H نِشان
+reminders_you_set_not_a	تُہٕنٛدۍ سیٹ کرنہٕ آمٕتۍ ریمائنڈر — نہٕ قانونی رجسٹر، نہٕ طبی مشورٕ۔
+n_4_batch_expiry	4 · بیچ تہٕ میعاد
+batch_and_expiry_on_your	تُہٕندِس کھاتس منٛز بیچ تہٕ میعاد — مالکس خٲطرٕ الرٹ۔
+buy_batch_a12	خٔریٖد · بیچ A12
+expires_2027_03_alert_in	میعاد ختم 2027-03 · 7 دۄہن منٛز الرٹ
+ors_sachets_batch_b04	ORS پیکٹ · بیچ B04
+expires_2026_11_near_expiry	میعاد ختم 2026-11 · کھاتن پیٹھ میعاد نزدیک پٹی
+shop_bookkeeping_only_not_drugs	صِرف دُکانُک حساب کتاب — ڈرگز ایکٹ پابندی نہٕ۔
+batch_on_buy	خٔریٖدس پیٹھ بیچ
+record_batch_and_expiry_when	ییلہِ سٹاک یِیہِ، بیچ تہٕ میعاد درج کٔرِو۔
+near_expiry_alerts	میعاد نزدیک ہٕنٛدۍ الرٹ
+books_and_sell_can_hint	تٲریخ گژھنہٕ برونٹھ ہیٚکن کھاتہٕ تہٕ فروخت اشارٕ دِتھ۔
+owner_practice	مالکُن طریقہٕ
+fefo_hints_and_rx_notes	FEFO اشارٕ تہٕ Rx نوٹ مانُن چھُ تُہٕنٛز کٲم — Tabiyat چھُ صِرف سُے درج کران یُس توٚہۍ لیٚکھِو۔
+n_5_khata	5 · کھاتہ
+customer_credit_and_supplier_dues	گاہکہٕ سُند اُدھار تہٕ سپلائرٕ سُند بقایا اَکِسٕے پارٹی کھاتس منٛز۔
+mehta_clinic_customer	Mehta Clinic · گاہَک
+due_from_earlier	برونٹھِم بقایا
+today_s_sale_due	+ اَزٕچ فروخت (بقایا)
+balance	باقی رقم
+settle_later_part_cash_part	پتہٕ حساب کٔرِو — کینٛہہ نَقَد، کینٛہہ UPI۔ سپلائرٕ سُند AP چھُ تَتھٕے پارٹی سکرینس پیٹھ روزان۔
+due_on_the_bill	بِلس پیٹھ بقایا
+leave_a_balance_on_khata	الگ لیجر ایپ ورٲے کھاتس پیٹھ بقایا ترٲوِو۔
+supplier_buys_too	سپلائرس نِش خٔریٖد تہِ
+who_you_owe_updates_when	سٹاک یِتھ چھُ اپ ڈیٹ گژھان کٔمِس دِنہٕ چھُ۔
+auditable	جانچ لایق
+who_when_and_how_much	کُس، کَر تہٕ کوتاہ — دۄہٕکِس کھاتس منٛز چھُ روزان۔
+n_6_internet_down	6 · انٹرنیٹ بند؟
+the_internet_drops_the_counter	انٹرنیٹ گژھِ۔ کاؤنٹر چھُ فروخت جاری تھاوان۔
+router_no_internet	راؤٹر: انٹرنیٹ چھُنہٕ
+main_counter_selling_and_settling	مین کاؤنٹر: فروخت تہٕ حساب جاری
+second_till_joined_on_your	دوٚیُم بِلنگ کاؤنٹر: تُہٕندِس پنٕنِس Wi-Fi پیٹھ جُڑِتھ
+books_live_on_the_shop	کھاتہٕ چھِ دُکانہِ ہٕندِس ڈیوائسس پیٹھ روزان
+when_the_internet_drops_nothing	ییلہِ انٹرنیٹ گژھِ، فارمیسی کاؤنٹرس پیٹھ چھُنہٕ کینٛہہ تہِ تٔمیُک انتظار کران۔
+one_server_lan_clients	اکھ سرور، LAN کلائنٹ
+extra_tills_share_the_same	اضافی بِلنگ کاؤنٹر چھِ دُکانہِ ہٕندِس نیٹ ورکس پیٹھ سُے کھاتہٕ شیئر کران۔
+n_7_free_forever_locally	7 · مُقٲمی طور ہمیشہ مُفت
+free_forever_on_your_devices	تُہٕندِس ڈیوائسس پیٹھ ہمیشہ مُفت۔
+no_per_bill_charge	پرٛتھ بِلس پیٹھ کانٛہہ چارج نہٕ
+no_fee_per_sale_medicine	مُقٲمی انسٹالس پیٹھ فروخت، دوا، بِلنگ کاؤنٹر یا سٹاف PIN پیٹھ کانٛہہ فیس نہٕ۔
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	فونس پیٹھ تہٕ ڈیسک ٹاپ بِلنگ کاؤنٹرس پیٹھ سُے Tabiyat۔
+optional_kumkaj_cloud	اختیاری Kumkaj Cloud
+yearly_steady_6k_swift_12k	سالانہ Steady ₹6k · Swift ₹14k · Priority ₹28k، ٹیکس ورٲے (یا کسٹم کوٹیشن)۔ /shop پیٹھ خرید کٔرِو۔
+n_8_start	8 · شروع کٔرِو
+put_tabiyat_on_the_counter	Tabiyat کاؤنٹرس پیٹھ لٲگِو۔
+download_free_or_whatsapp_for	مُفت ڈاؤن لوڈ کٔرِو، یا پنٕنۍ فارمیسی تہٕ شہر وَنِتھ ڈیمو خٲطرٕ WhatsApp کٔرِو۔
+privacy	رازداری
+terms	شرٲیط
+cancellation	منسوخی
+cloud_shop	کلاؤڈ دُکان
+account	اکاؤنٹ
+chapter_counter_sell	کاؤنٹر فروخت
+chapter_barcode_salt	بارکوڈ تہٕ سالٹ
+chapter_batch_expiry	بیچ تہٕ میعاد
+chapter_khata	کھاتہ
+chapter_extra_till	اضافی بِلنگ کاؤنٹر
+chapter_offline	آف لائن
+chapter_start	شروع کٔرِو
+bill_selling	فروخت جاری
+bill_settle	ادائیگی
+bill_paid	ادا
+bill_next_line	اگلۍ لائن شٲمِل کرنہٕ خٲطرٕ ٹیپ کٔرِو
+bill_settle_hint	ادائیگی خٲطرٕ ٹیپ کٔرِو — نَقَد یا UPI
+bill_upi_paid	UPI ₹ 162 · ادا
+bill_paid_line	ادا · دۄہُک کھاتہ اپ ڈیٹ
+lan_eyebrow	6 · اضافی بِلنگ کاؤنٹر
+lan_title	دُکانہِ ہٕندِس Wi-Fi پیٹھ بیٚیہِ اکھ بِلنگ کاؤنٹر۔
+cta_installers_note	پرٛتھ انسٹالر یِیہِ یَتہِ ییلہِ سُہ صاف مشینہِ پیٹھ انسٹال ٹیسٹ پاس کَرِ۔ تیلہِ تام WhatsApp پیٹھ ڈیمو مَنٛگِو۔
+cta_whatsapp_soon	WhatsApp ڈیمو لائن کھُلہِ جلدٕے۔ تُہُند میسج آسہِ: “{message}”۔
+acct_page_title	اکاؤنٹ — Tabiyat
+acct_lede	سایٹ تہٕ ایپن خٲطرٕ اکھ اکاؤنٹ — نوٚو آسِو یا واپس یِوان، سُے فارم۔
+acct_email	ای میل
+acct_name_optional	ناو (اختیاری)
+acct_password	پاس ورڈ
+acct_continue	جاری تھٲوِو
+acct_forgot	پاس ورڈ مَشِتھ گوو؟
+acct_reset_hint	ٲسۍ سوزَو ای میلہِ پیٹھ ری سیٹ لِنک۔ سُے پتہٕ استعمال کٔرِو یَتھ سٟتۍ تۄہہِ سائن اپ کوٚر۔
+acct_send_reset	ری سیٹ لِنک سوزِو
+acct_cancel	منسوخ
+acct_or_continue	یا اَتھ سٟتۍ جاری تھٲوِو
+acct_phone	فون
+acct_mobile	موبائل نمبر
+acct_send_sms	SMS کوڈ سوزِو
+acct_sms_code	SMS کوڈ
+acct_sms_expired	ایس ایم ایس سیشن ٹھپ — نو کوڈ منگو۔
+acct_auth_timeout	سائن اِن خدمات سٟتؠ رابطہٕ ہیوٚک نہٕ سپدِتھ۔ پنُن انٹرنیٹ وُچھِو تہٕ صفحہٕ تازٕ کٔرِو۔
+acct_confirm_code	کوڈ تصدیق کٔرِو
+acct_signed_in	سائن اِن گوو
+acct_signed_in_as	سائن اِن بطور
+acct_status	حالت
+acct_sign_in_methods	سائن اِن طریقہٕ
+acct_cloud_username	کلاؤڈ یوزر نیم
+acct_plan	پلان
+acct_resend_verify	تصدیقی ای میل دوبارٕ سوزِو
+acct_sign_out	سائن آؤٹ
+acct_current_password	موجودٕ پاس ورڈ
+acct_email_for_password	پاس ورڈ سائن اِن خٲطرٕ ای میل
+acct_new_password	نوٚو پاس ورڈ
+acct_confirm_new_password	نوٚو پاس ورڈ تصدیق کٔرِو
+acct_add_way	سائن اِن کرنُک بیٚیہِ اکھ طریقہٕ شٲمِل کٔرِو
+acct_link_hint	طریقہٕ اَکِس اکاؤنٹس سٟتۍ جوڑِو، تاکہ اگر اکھ ناکام گژھِ تہٕ رسائی ہیٚکِو واپس حٲصِل کٔرِتھ۔
+acct_link_google	Google جوڑِو
+acct_link_microsoft	Microsoft جوڑِو
+acct_link_github	GitHub جوڑِو
+acct_link_phone	فون جوڑِو
+acct_send_sms_link	جوڑنہٕ خٲطرٕ SMS سوزِو
+acct_confirm_link_phone	تصدیق کٔرِتھ فون جوڑِو
+shop_page_title	دُکان — Tabiyat
+shop_lede	سالانہ کلاؤڈ پلان — ٹیکس چھُ چیک آؤٹس پیٹھ شٲمِل گژھان۔ تُہٕندِس پنٕنِس ڈیوائسس پیٹھ پوٗرٕ Tabiyat ایپ چھُ ہمیشہ مُفت روزان، اشتہارو ورٲے۔
+shop_cart	کارٹ
+shop_cart_empty_hint	تُہُند کارٹ چھُ خٲلی۔ Steady، Swift یا Priority شٲمِل کٔرِو۔
+shop_checkout	چیک آؤٹ
+shop_clear	صاف کٔرِو
+shop_checkout_hint	چیک آؤٹ چھُ تۄہہِ اکاؤنٹس منٛز سائن اِن کران، پتہٕ ادائیگی شروع کران۔
+acct_billing_hint	سالانہ پلان — چیک آؤٹس پیٹھ چھُ گیٹ وے ٹیکس شٲمِل کران۔ مُقٲمی استعمال چھُ ہمیشہ مُفت روزان۔ کسٹم چھُ اکھ کوٹیشن (Steady کھوتہٕ کم یا Priority کھوتہٕ زیادٕ ہیٚکہِ آسِتھ)۔
+shop_cloud_plans	کلاؤڈ پلان
+acct_federated	فیڈریٹڈ سائن اِن
+acct_err_invalid_email	صحیح ای میل پتہٕ دِیِو۔
+acct_err_weak_password	کم از کم 6 حرفن ہُند پاس ورڈ استعمال کٔرِو۔
+acct_err_wrong_password	غلط پاس ورڈ۔
+acct_err_invalid_credential	ای میل یا پاس ورڈ چھُ غلط۔
+acct_err_popup_closed	سائن اِن وِنڈو گیہِ بند۔
+acct_err_popup_cancelled	سائن اِن گوو منسوخ۔
+acct_err_unauthorized_domain	یہِ ڈومین چھُنہٕ Firebase Auth خٲطرٕ مجاز۔
+acct_err_method_disabled	یہِ سائن اِن طریقہٕ چھُنہٕ وۄنہِ تام فعال۔
+acct_err_too_many	واریاہ کوشش۔ پتہٕ دوبارٕ کوشش کٔرِو۔
+acct_err_phone_format	مُلکہٕ کوڈ سٟتۍ پوٗرٕ فون نمبر استعمال کٔرِو (مثلاً +91…)۔
+acct_err_sms_code	یہِ SMS کوڈ چھُ غلط یا میعاد ختم۔
+acct_err_no_account	یَتھ ای میلہِ سٟتۍ چھُنہٕ کانٛہہ اکاؤنٹ۔ نوٚو بناونہٕ خٲطرٕ جاری تھٲوِو، یا بیٚیہِ طریقہٕ استعمال کٔرِو۔
+acct_err_recent_login	حفاظتہٕ خٲطرٕ دوبارٕ سائن اِن کٔرِو، پتہٕ یہِ تبدیلی دوبارٕ کٔرِو۔
+acct_err_credential_in_use	یہِ سائن اِن طریقہٕ چھُ برونٹھٕے بیٚیِس اکاؤنٹس منٛز استعمال گژھان۔
+acct_err_email_in_use	یہِ ای میل چھےٚ برونٹھٕے بیٚیِس اکاؤنٹس منٛز استعمال گژھان۔
+acct_err_already_linked	یہِ طریقہٕ چھُ برونٹھٕے یَتھ اکاؤنٹس سٟتۍ جُڑِتھ۔
+acct_err_exists_other_method	یَتھ ای میلہِ سٟتۍ چھُ برونٹھٕے بیٚیِس سائن اِن طریقس سٟتۍ اکھ اکاؤنٹ۔ گۄڈٕ کٔرِو تَتھ طریقس سٟتۍ سائن اِن، پتہٕ جوڑِو یہِ پنٕنِس اکاؤنٹ صفحس پیٹھٕ۔
+acct_err_generic	کینٛہہ گوو غلط۔
+acct_method_password	ای میل تہٕ پاس ورڈ
+acct_pw_hint_change	پنُن پاس ورڈ بدلٲوِو۔ تصدیق گژھِ موجودٕ پاس ورڈٕ سٟتۍ۔
+acct_pw_hint_add	اکھ پاس ورڈ شٲمِل کٔرِو تاکہ ای میلہِ سٟتۍ تہِ ہیٚکِو سائن اِن کٔرِتھ (اگر کانٛہہ پرووائیڈر دستیاب نہٕ آسِ تہٕ کارآمد)۔
+acct_pw_change	پاس ورڈ بدلٲوِو
+acct_pw_add	پاس ورڈ شٲمِل کٔرِو
+acct_billing_off	کلاؤڈ API پیٹھ چھُنہٕ بِلنگ وۄنہِ تام فعال۔
+price_quote	کوٹیشن
+price_per_year	₹{amount}/سال، ٹیکس ورٲے
+acct_pay_received	ادائیگی مِلیہِ — تُہُند پلان چھُ تازٕ گژھان…
+acct_pay_declined	ادائیگی گیہِ نامنظوٗر یا ناکام
+acct_pay_failed_detail	{detail}۔ تُہُند پلان آو نہٕ بدلاونہٕ۔
+acct_checkout_closed	چیک آؤٹ گوو بند — کانٛہہ ادائیگی گیہِ نہٕ مکمل۔ تُہُند پلان چھُ سُے۔
+acct_checkout_failed	چیک آؤٹ گوو ناکام
+acct_pay_with	{provider} سٟتۍ ادا کٔرِو
+acct_plan_until	{plan} · {date} تام
+acct_unavailable	دستیاب نہٕ
+acct_continue_hint	ای میل، پرووائیڈر یا فونس سٟتۍ جاری تھٲوِو۔
+acct_signed_in_fallback	(سائن اِن)
+acct_email_verified	ای میل تصدیق شُدہ
+acct_email_unverified	ای میل چھےٚ نہٕ وۄنہِ تام تصدیق شُدہ — پنُن اِن باکس وُچھِو
+acct_signed_in_phone	فونس سٟتۍ سائن اِن
+acct_none_listed	وۄنہِ تام کینٛہہ نہٕ لِسٹس منٛز
+acct_signed_in_status	توٚہۍ چھِو سائن اِن۔
+acct_created	اکاؤنٹ بنیوو۔ ییلہِ ہیٚکِو، تصدیق خٲطرٕ پنٕنۍ ای میل وُچھِو۔
+acct_reset_sent	اگر یَتھ ای میلہِ ہُند اکاؤنٹ چھُ، تیلہِ چھُ ری سیٹ لِنک وَتہِ پیٹھ۔ پنُن اِن باکس وُچھِو۔
+acct_another_method	بیٚیہِ طریقہٕ
+acct_exists_via	{email} خٲطرٕ چھُ برونٹھٕے {method} ذریعہٕ اکھ اکاؤنٹ۔ گۄڈٕ کٔرِو تِتھہٕ پٲٹھۍ سائن اِن، پتہٕ جوڑِو یہِ پرووائیڈر پنٕنِس اکاؤنٹ صفحس پیٹھٕ۔
+acct_enter_current_pw	پنُن موجودٕ پاس ورڈ دِیِو۔
+acct_relogin_retry	سائن آؤٹ کٔرِتھ دوبارٕ سائن اِن کٔرِو، پتہٕ دوبارٕ کوشش کٔرِو۔
+acct_pw_mismatch	نوٚو پاس ورڈ تہٕ تصدیق چھِ نہٕ میلان۔
+acct_pw_updated	پاس ورڈ گوو اپ ڈیٹ۔
+acct_enter_email_pw	پاس ورڈ سائن اِن خٲطرٕ اکھ ای میل دِیِو۔
+acct_pw_added	پاس ورڈ گوو شٲمِل۔ وۄنہٕ ہیٚکِو ای میلہِ سٟتۍ تہِ سائن اِن کٔرِتھ۔
+acct_method_linked	سائن اِن طریقہٕ گوو جُڑِتھ۔
+acct_phone_linked	فون گوو یَتھ اکاؤنٹس سٟتۍ جُڑِتھ۔
+acct_verify_sent	تصدیقی ای میل آیہِ سوزنہٕ — پنُن اِن باکس وُچھِو۔
+shop_pricing_soon	قیمت یِیہِ جلدٕے
+shop_request_quote	کوٹیشن مَنٛگِو
+shop_add_to_cart	کارٹس منٛز شٲمِل کٔرِو
+shop_notify_later	مےٚ دِیِو پتہٕ خبر
+shop_included	شٲمِل
+shop_in_cart	{plan} چھُ تُہٕندِس کارٹس منٛز۔
+shop_remove	ہٹٲوِو
+shop_cart_is_empty	کارٹ چھُ خٲلی۔
+shop_prices_unpublished	یَتھ پراڈکٹس خٲطرٕ چھےٚ نہٕ وۄنہِ تام سیلف سَرو قیمت شایع۔ کسٹم کوٹیشن مَنٛگِو یا پتہٕ دوبارٕ وُچھِو۔
+shop_cart_cleared	کارٹ گوو صاف۔
+plan_free_title	ہمیشہ مُفت
+plan_free_blurb	تُہٕندِس ڈیوائسس پیٹھ پوٗرٕ مُقٲمی پراڈکٹ۔ کلاؤڈ فیس چھےٚ نہٕ۔
+plan_steady_blurb	لائیو کلاؤڈ · 10 GB · کم بینڈ وِڈتھ
+plan_swift_blurb	لائیو کلاؤڈ · 25 GB · درمیانہٕ بینڈ وِڈتھ
+plan_priority_blurb	لائیو کلاؤڈ · 50 GB · سارِوٕے کھوتہٕ زیادٕ معیاری بینڈ وِڈتھ
+plan_custom_title	کسٹم
+plan_custom_blurb	طے شُدہ کوٹا تہٕ بینڈ وِڈتھ۔ کوٹیشن ہیٚکہِ Steady کھوتہٕ کم یا Priority کھوتہٕ زیادٕ آسِتھ۔
+boot_loading	لوڈ گژھان…
+boot_starting	شروع گژھان…
+boot_reload	دوبارٕ لوڈ کٔرِو
+boot_slow	سُست کنکشنس سٟتؠ ہیٚکہِ کینٛہہ زیادٕ وقت لٔگِتھ۔
+boot_load_failed	یہِ صفحہٕ ہیوٚک نہٕ لوڈ سپدِتھ۔ پنُن انٹرنیٹ کنکشن وُچھِو۔
+boot_start_failed	یہِ صفحہٕ ہیوٚک نہٕ شروع سپدِتھ۔
+boot_no_webgl	یَتھ صفحس چھُ WebGL ضروری، یُس یَتھ براوزرس منٛز بند کرنہٕ آمُت چھُ۔
+lang_search_placeholder	{n} زبانن منٛز ژھارِو…
+lang_search_label	زبانہٕ ژھارِو
+lang_no_match	کانٛہہ زبان چھےنہٕ میلان

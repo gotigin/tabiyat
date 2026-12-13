@@ -1,0 +1,237 @@
+# Portuguese — Português (pt). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Exemplo
+download_free	Baixe grátis
+whatsapp_for_a_demo	Demo pelo WhatsApp
+free_on_android_windows_and	Grátis no Android, Windows e Linux.
+the_pharmacy_counter	o caixa da farmácia
+pharmacy_counter	Caixa da farmácia
+tabiyat_the_pharmacy_counter	TABIYAT · O CAIXA DA FARMÁCIA
+pharmacy_counter_offline_your_books	Caixa da farmácia. Sem internet. Seus livros.
+medicines_barcode_and_salt_search	Medicamentos, busca por código de barras e princípio ativo, lote e validade para os seus livros — nos seus aparelhos. Só marcações do dono; nunca uma falsa conformidade com a lei de medicamentos.
+tap_the_bill_to_walk	Toque no cupom para acompanhar uma venda no balcão
+cash_memo	Cupom de venda
+ready	Pronta
+total	Total a pagar
+tap_to_add_the_first	Toque para adicionar o primeiro medicamento
+example_pharmacy_lines_not_a	Linhas de farmácia de exemplo, não um caixa real. O Tabiyat segue o mesmo caminho: venda → acerto → livro do dia.
+n_2_counter_sell	2 · VENDA NO BALCÃO
+medicine_quantity_pay_three_taps	Medicamento, quantidade, pagamento — três toques.
+upi_qr_ready	QR do UPI pronto
+example_bill	Cupom de exemplo
+fast_counter_billing	Cobrança rápida no balcão
+add_the_line_set_the	Adicione a linha, defina a quantidade, receba — dinheiro, UPI ou dividido.
+gst_tax_invoice_or_cash	Nota fiscal com GST ou cupom de venda
+the_bill_lane_you_need	O tipo de documento que você precisa para a venda.
+day_book_follows	O livro do dia acompanha
+every_tender_lands_in_books	Cada pagamento cai em Livros quando você fecha a venda.
+n_3_barcode_salt	3 · CÓDIGO DE BARRAS E PRINCÍPIO ATIVO
+scan_the_barcode_or_find	Escaneie o código de barras — ou encontre pelo princípio ativo.
+search	Buscar
+composition_paracetamol_strip_of_10	Composição: Paracetamol · cartela com 10
+salt_amoxicillin	Princípio ativo: amoxicilina
+ranks_barcode_name_and_composition	Ordena juntos código de barras, nome e composição.
+wedge_scanner_or_type_enter	Leitor tipo teclado ou digite e Enter — a linha cai no cupom.
+barcode_first	Primeiro o código de barras
+scan_or_paste_the_code	Escaneie ou cole o código; aparece a correspondência do catálogo.
+salt_composition	Princípio ativo / composição
+type_the_salt_when_the	Digite o princípio ativo quando o nome comercial não é o que o cliente disse.
+owner_rx_schedule_h_flags	Marcações do dono: receita / Schedule H
+reminders_you_set_not_a	Lembretes que você define — não é um registro oficial nem conselho médico.
+n_4_batch_expiry	4 · LOTE E VALIDADE
+batch_and_expiry_on_your	Lote e validade nos seus livros — alertas para o dono.
+buy_batch_a12	Compra · lote A12
+expires_2027_03_alert_in	Vence 2027-03 · alerta em 7 dias
+ors_sachets_batch_b04	Sachês de SRO · lote B04
+expires_2026_11_near_expiry	Vence 2026-11 · faixa de validade próxima em Livros
+shop_bookkeeping_only_not_drugs	Só a contabilidade da loja — não é conformidade com a lei de medicamentos.
+batch_on_buy	Lote na compra
+record_batch_and_expiry_when	Registre lote e validade quando o estoque chegar.
+near_expiry_alerts	Alertas de validade próxima
+books_and_sell_can_hint	Livros e Venda podem avisar antes de a data passar.
+owner_practice	Prática do dono
+fefo_hints_and_rx_notes	As dicas FEFO e as notas de receita cabe a você seguir — o Tabiyat registra o que você digita.
+n_5_khata	5 · FIADO
+customer_credit_and_supplier_dues	Crédito de clientes e dívidas com fornecedores num só livro de contatos.
+mehta_clinic_customer	Clínica Mehta · Cliente
+due_from_earlier	Fiado anterior
+today_s_sale_due	+ venda de hoje (fiado)
+balance	Saldo
+settle_later_part_cash_part	Acerte depois — parte em dinheiro, parte no UPI. As contas a pagar a fornecedores ficam na mesma tela de Contatos.
+due_on_the_bill	Fiado no cupom
+leave_a_balance_on_khata	Deixe um saldo na caderneta sem app de contabilidade separado.
+supplier_buys_too	Compras de fornecedores também
+who_you_owe_updates_when	O que você deve se atualiza quando o estoque chega.
+auditable	Auditável
+who_when_and_how_much	Quem, quando e quanto fica no livro do dia.
+n_6_internet_down	6 · A INTERNET CAIU?
+the_internet_drops_the_counter	A internet cai. O caixa continua vendendo.
+router_no_internet	Roteador: sem internet
+main_counter_selling_and_settling	Caixa principal: vendendo e recebendo
+second_till_joined_on_your	Segundo caixa: conectado ao seu próprio Wi-Fi
+books_live_on_the_shop	Os livros ficam nos aparelhos da loja
+when_the_internet_drops_nothing	Quando a internet cai, nada no caixa da farmácia fica esperando.
+one_server_lan_clients	Um servidor, clientes LAN
+extra_tills_share_the_same	Os caixas extras compartilham os mesmos livros pela rede da loja.
+n_7_free_forever_locally	7 · GRÁTIS PARA SEMPRE NO LOCAL
+free_forever_on_your_devices	Grátis para sempre nos seus aparelhos.
+no_per_bill_charge	Sem cobrança por cupom
+no_fee_per_sale_medicine	Sem taxa por venda, medicamento, caixa ou PIN de funcionário na instalação local.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	O mesmo Tabiyat no celular e no caixa de mesa.
+optional_kumkaj_cloud	Kumkaj Cloud opcional
+yearly_steady_6k_swift_12k	Anual Steady ₹6k · Swift ₹14k · Priority ₹28k sem impostos (ou orçamento personalizado). Compre em /shop.
+n_8_start	8 · COMECE
+put_tabiyat_on_the_counter	Coloque o Tabiyat no caixa.
+download_free_or_whatsapp_for	Baixe grátis ou fale com a gente no WhatsApp para uma demonstração com a sua farmácia e a sua cidade.
+privacy	Privacidade
+terms	Termos
+cancellation	Cancelamento
+cloud_shop	Loja na nuvem
+account	Minha conta
+chapter_counter_sell	Venda no balcão
+chapter_barcode_salt	Código de barras e princípio ativo
+chapter_batch_expiry	Lote e validade
+chapter_khata	Fiado
+chapter_extra_till	Caixa extra
+chapter_offline	Sem internet
+chapter_start	Início
+bill_selling	Vendendo
+bill_settle	Receber
+bill_paid	Pago
+bill_next_line	Toque para adicionar a próxima linha
+bill_settle_hint	Toque para receber — dinheiro ou UPI
+bill_upi_paid	UPI ₹ 162 · pago
+bill_paid_line	Pago · livro do dia atualizado
+lan_eyebrow	6 · CAIXA EXTRA
+lan_title	Outro caixa no Wi-Fi da loja.
+cta_installers_note	Os instaladores serão publicados aqui assim que cada um passar por uma instalação numa máquina limpa. Até lá, peça uma demo pelo WhatsApp.
+cta_whatsapp_soon	A linha de demo do WhatsApp abre em breve. Sua mensagem vai dizer: “{message}”.
+acct_page_title	Conta — Tabiyat
+acct_lede	Uma conta para o site e os apps — o mesmo formulário, seja você novo ou não.
+acct_email	E-mail
+acct_name_optional	Nome (opcional)
+acct_password	Senha
+acct_continue	Continuar
+acct_forgot	Esqueceu a senha?
+acct_reset_hint	Vamos enviar um link de redefinição por e-mail. Use o mesmo endereço com que você se cadastrou.
+acct_send_reset	Enviar link de redefinição
+acct_cancel	Cancelar
+acct_or_continue	ou continue com
+acct_phone	Telefone
+acct_mobile	Número de celular
+acct_send_sms	Enviar código SMS
+acct_sms_code	Código SMS
+acct_sms_expired	A sessão de SMS expirou — peça um novo código.
+acct_auth_timeout	Não foi possível acessar os serviços de login. Verifique sua conexão e atualize a página.
+acct_confirm_code	Confirmar código
+acct_signed_in	Conectado
+acct_signed_in_as	Conectado como
+acct_status	Situação
+acct_sign_in_methods	Formas de entrar
+acct_cloud_username	Usuário na nuvem
+acct_plan	Plano
+acct_resend_verify	Reenviar e-mail de verificação
+acct_sign_out	Sair
+acct_current_password	Senha atual
+acct_email_for_password	E-mail para entrar com senha
+acct_new_password	Nova senha
+acct_confirm_new_password	Confirme a nova senha
+acct_add_way	Adicionar outra forma de entrar
+acct_link_hint	Vincule formas de acesso à mesma conta para recuperar o acesso se uma falhar.
+acct_link_google	Vincular Google
+acct_link_microsoft	Vincular Microsoft
+acct_link_github	Vincular GitHub
+acct_link_phone	Vincular telefone
+acct_send_sms_link	Enviar SMS para vincular
+acct_confirm_link_phone	Confirmar e vincular telefone
+shop_page_title	Loja — Tabiyat
+shop_lede	Planos anuais na nuvem — impostos somados no pagamento. O app Tabiyat completo nos seus próprios aparelhos continua grátis para sempre, sem anúncios.
+shop_cart	Carrinho
+shop_cart_empty_hint	Seu carrinho está vazio. Adicione Steady, Swift ou Priority.
+shop_checkout	Finalizar compra
+shop_clear	Limpar
+shop_checkout_hint	Finalizar compra primeiro faz você entrar na Conta e depois inicia o pagamento.
+acct_billing_hint	Planos anuais — o gateway soma os impostos no pagamento. O uso local continua grátis para sempre. Personalizado é um orçamento (pode ficar abaixo do Steady ou acima do Priority).
+shop_cloud_plans	Planos na nuvem
+acct_federated	Login federado
+acct_err_invalid_email	Digite um e-mail válido.
+acct_err_weak_password	Use uma senha com pelo menos 6 caracteres.
+acct_err_wrong_password	Senha incorreta.
+acct_err_invalid_credential	E-mail ou senha incorretos.
+acct_err_popup_closed	A janela de login foi fechada.
+acct_err_popup_cancelled	O login foi cancelado.
+acct_err_unauthorized_domain	Este domínio não está autorizado no Firebase Auth.
+acct_err_method_disabled	Essa forma de entrar ainda não está ativada.
+acct_err_too_many	Muitas tentativas. Tente de novo mais tarde.
+acct_err_phone_format	Use o número completo com o código do país (ex.: +91…).
+acct_err_sms_code	Esse código SMS está errado ou expirou.
+acct_err_no_account	Nenhuma conta com esse e-mail. Continue para criar uma ou use outra forma.
+acct_err_recent_login	Por segurança, entre de novo e depois repita esta alteração.
+acct_err_credential_in_use	Essa forma de entrar já é usada por outra conta.
+acct_err_email_in_use	Esse e-mail já é usado por outra conta.
+acct_err_already_linked	Essa forma já está vinculada a esta conta.
+acct_err_exists_other_method	Já existe uma conta com este e-mail usando outra forma de entrar. Entre primeiro com essa forma e depois vincule esta na página da sua conta.
+acct_err_generic	Algo deu errado.
+acct_method_password	E-mail e senha
+acct_pw_hint_change	Altere sua senha. Você vai confirmar com a atual.
+acct_pw_hint_add	Adicione uma senha para também entrar com e-mail (útil se um provedor estiver indisponível).
+acct_pw_change	Alterar senha
+acct_pw_add	Adicionar senha
+acct_billing_off	A cobrança ainda não está ativada na API da nuvem.
+price_quote	Orçamento
+price_per_year	₹{amount}/ano sem impostos
+acct_pay_received	Pagamento recebido — atualizando seu plano…
+acct_pay_declined	O pagamento foi recusado ou falhou
+acct_pay_failed_detail	{detail}. Seu plano não foi alterado.
+acct_checkout_closed	Pagamento fechado — nenhum pagamento concluído. Seu plano não mudou.
+acct_checkout_failed	Falha no pagamento
+acct_pay_with	Pagar com {provider}
+acct_plan_until	{plan} · até {date}
+acct_unavailable	Indisponível
+acct_continue_hint	Continue com e-mail, um provedor ou telefone.
+acct_signed_in_fallback	(conectado)
+acct_email_verified	E-mail verificado
+acct_email_unverified	E-mail ainda não verificado — confira sua caixa de entrada
+acct_signed_in_phone	Conectado pelo telefone
+acct_none_listed	Nenhum por enquanto
+acct_signed_in_status	Você entrou.
+acct_created	Conta criada. Confira seu e-mail para verificar quando puder.
+acct_reset_sent	Se existir uma conta com esse e-mail, um link de redefinição está a caminho. Confira sua caixa de entrada.
+acct_another_method	outra forma
+acct_exists_via	Já existe uma conta para {email} via {method}. Entre primeiro por esse caminho e depois vincule este provedor na página da sua conta.
+acct_enter_current_pw	Digite sua senha atual.
+acct_relogin_retry	Saia e entre de novo; depois tente outra vez.
+acct_pw_mismatch	A nova senha e a confirmação não coincidem.
+acct_pw_updated	Senha atualizada.
+acct_enter_email_pw	Digite um e-mail para entrar com senha.
+acct_pw_added	Senha adicionada. Agora você também pode entrar com e-mail.
+acct_method_linked	Forma de entrar vinculada.
+acct_phone_linked	Telefone vinculado a esta conta.
+acct_verify_sent	E-mail de verificação enviado — confira sua caixa de entrada.
+shop_pricing_soon	Preços em breve
+shop_request_quote	Pedir orçamento
+shop_add_to_cart	Adicionar ao carrinho
+shop_notify_later	Avise-me depois
+shop_included	Incluído
+shop_in_cart	{plan} está no seu carrinho.
+shop_remove	Remover
+shop_cart_is_empty	O carrinho está vazio.
+shop_prices_unpublished	Os preços de autoatendimento ainda não foram publicados para este produto. Peça um orçamento personalizado ou volte mais tarde.
+shop_cart_cleared	Carrinho limpo.
+plan_free_title	Grátis para sempre
+plan_free_blurb	O produto local completo nos seus aparelhos. Sem taxa de nuvem.
+plan_steady_blurb	Nuvem ativa · 10 GB · banda menor
+plan_swift_blurb	Nuvem ativa · 25 GB · banda média
+plan_priority_blurb	Nuvem ativa · 50 GB · maior banda padrão
+plan_custom_title	Personalizado
+plan_custom_blurb	Cota e banda combinadas. O orçamento pode ficar abaixo do Steady ou acima do Priority.
+boot_loading	Carregando…
+boot_starting	Iniciando…
+boot_reload	Recarregar
+boot_slow	Com uma conexão lenta, pode demorar um pouco mais.
+boot_load_failed	Não foi possível carregar esta página. Verifique sua conexão.
+boot_start_failed	Não foi possível iniciar esta página.
+boot_no_webgl	Esta página precisa do WebGL, que está desativado neste navegador.
+lang_search_placeholder	Busque entre {n} idiomas…
+lang_search_label	Buscar idiomas
+lang_no_match	Nenhum idioma corresponde

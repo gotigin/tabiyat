@@ -1,0 +1,951 @@
+# Guarani — Avañe'ẽ (gn). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Código de barras / EAN rehegua
+composition_ph	Juky / composición (ojehekakuaa) .
+schedule_h_off	Horario H — oñembogue (ijára poyvi) .
+schedule_h_on	Horario H — ári (ijára poyvi) .
+rx_expected_off	Rx oñeha'arõva — off (propietario poyvi) .
+rx_expected_on	Rx oñeha'arõva — ári (mba'e jára poyvi) .
+rx_note_ph	Nota receta rehegua (opcional — nde ñe’ẽ) .
+batch_ph	Lote no.
+expiry_ph	Opa rire (YYYY-MM-DD) .
+expiry_alerts	Alerta de vencimiento (7 ára oúvape) .
+expiry_none	Ndaipóri lote ovenséva 7 ára oúvape.
+rx_nudge	Ijára omarkákuri Rx / Horario H — emoĩ peteĩ kuatiañe’ẽ oñeikotevẽramo.
+unlock	Eipe'a
+sell	Ñemu
+buy	Jogua
+books	Ára aranduka
+books_help	Ko árapegua posición. Ovende = pirapire oike.Ojogua = jogua & gasto. Ñemu irũ kuéra = cliente & proveedor crédito rehegua.
+buy_help	Vale gasto rehegua ha factura proveedor rehegua (pirapire osêva). Opytáva cuenta-pe libro mayor cliente térã proveedor-pe.
+sell_money_in	Ovende pohã
+buy_money_out	Gasto / factura proveedor rehegua
+record_purchase	Disco joguaha
+add_expense	Vale de gasto rehegua
+bank_book	Aranduka banco-pegua
+credit_help	Id cliente térã proveedor ha’e peteĩchagua (umi téra ikatu oje’e jey). Peteĩ Cliente omotenonde peteĩ libro mayor de crédito (odevéva ñandéve); peteĩ Proveedor ovende ñandéve stock (rodeve chupekuéra); mokõivéva oĩ porã. Umi libro mayor opyta separado; umi marandu ohechauka hembýva.
+party_kind_ph	Rols: Cliente, Proveedor, mokõivéva...
+reports_help	Aranduka ára rehegua, odevéva & acreedor-kuéra, aranduka bancario, vale gasto rehegua, ganancia & pérdida.
+reports_today	Aranduka ára (ko árape) .
+reports_month	Ganancia & pérdida (mes) rehegua .
+reports_aging	Pendiente / débito-crédito rehegua
+reports_balance_sheet	Ñembojoja kuatia
+reports	Aranduka banco rehegua & P&L
+undo	Deshacer
+stock_minus	− Ñembyaty
+stock_plus	+ Ñembyaty
+settle_cash	Omohenda efectivo
+settle_card	Tarjeta de arreglo rehegua
+items	Pohãnguéra
+nav_items	Pohãnguéra
+items_help	Epoko peteĩ mba’ére emohenda hag̃ua. Artículo pyahu omopotî formulario. Eheka téra térã código mbykymíre, emohenda peteĩ precio (0 oĩ porã), upéi Emoĩve. Umi venta ojeregistráma va’ekue omantene pe téra oñecargáva chupekuéra.
+add_item	Oñemoĩve mba’e
+new_item	Mba’e pyahu
+adding_item	Oñemoĩvo peteĩ mba’e pyahu
+editing_item	Edición rehegua
+save	Oñongatu
+remove	Ojepe’a
+removed_items	Umi mba’e ojeipe’áva
+removed_help	Restaurar omoĩ jey pe mba’e’oka Items-pe oĩ haguéichaite — precio, ta’ãngamýi ha categoría.
+restore_item	Oñemoĩjey
+empty_catalog	Ndaipóri gueteri pohã.
+total	Total rehegua
+cash	Efectivo rehegua
+upi	UPI
+card	Tarjeta
+credit	Ñemu irũnguéra
+clear	Hesakã porã
+today_prefix	Ko árape
+owed	ojehecharamovéva
+back	Ojevy jey
+sold_out	Ndojeguerekói
+restock	Restock rehegua
+not_tracked	Ndojejapói seguimiento
+in_stock	oĩva stock-pe
+marked_sold_out	Ojemarka ndojeguerekóiha
+qty	Pohy/Hetakue
+actual	Añetegua
+applied	Ojeaplikava’ekue
+note_ph	Ñe’ẽñemi (ojeporavóva) .
+rounded	REDODO ÑE’ẼTEKUAA
+split	Oñemboja’o
+bill_item_layout	Artículo ñemohenda
+bill_item_layout_columns	Umi columna rehegua
+bill_item_layout_stacked	Oñembohyru
+bill_item_header	Umi vore iñakãrapu’ãva
+bill_item_name	Pohã réra
+bill_item_qty	Hetakue
+bill_item_price	Precio
+bill_item_amount	Monto rehegua
+bill_item_note	Rx / nota de venta rehegua
+bill_item_col_sep	Umi regla columna rehegua
+slip_col_width	Pe (mm)
+paper_heading	Kuatia virtual
+paper_size	{w} × {h} mm
+paper_roll	{w} mm jere
+paper_not_set	kuatia ndojekuaái gueteri
+na	N/A
+virtual_width_mm	Pe virtual (mm)
+virtual_length_mm	Puku virtual (mm)
+reported_width_mm	Pe oñemombe'úva (mm)
+reported_length_mm	Puku oñemombe'úva (mm)
+reported_paper	Oñemombe'úva: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Oñemombe'úva ha'e pe kuatia ko impresora driver oñemboguapyhápe; app omoñe'ẽnte upéva, ha N/A he'ise ndaipóri driver oñeporandu hag̃ua. Virtual ha'e pe kuatia nde eréva oĩha añetehápe impresora-pe, mm-pe; puku nandi ha'e jere. Impresora oimprimi ikuatia teépe; kuatia virtual omombe'u app-pe mboýpa upévagui kuatia añetegua, vista previa, togue pukukue ha comprobante renda rehehápe. Eheka umi impresora omyenyhẽ kuatia virtual nandi ha araka'eve nomoambuéi pe nde remboguapy va'ekue.
+preview_help	Ko comprobante oñeimprimiháicha impresora oñeiporavóva yvy gotyo, tuichakue añetépe ikuatia virtual ári. Morotĩ ha'e oñeimprimihápe, kuatia hũngy impresora ndohupytýi, ha tinta hesakãva oñekytĩ. Umi nueve cuadro ha'e pe kuatia: epoko comprobante opyta vaerãhápe. Comprobante ipukúva oho hetave toguépe. Impresora jeporavo omoambue vista previa añoite.
+slip_col_start	Ñepyrũha pa’ũ (px)
+slip_col_end	Pahaha pa’ũ (px)
+slip_columns	Columna-kuéra
+slip_col_header	Iñakãrapu’ãva
+slip_columns_help	Peteĩteĩ columna pe oguereko ipype iñepyrũha ha ipahaha pa’ũ. Moñe’ẽrã oñembojere icolumna ryepýpe; contenido pe rehasáva oñeikytĩ kuatiápe ha jehechaukápe.
+bill_total_qty_label	Total qty etiqueta rehegua
+bill_total_subtotal_label	Sub etiqueta total rehegua
+bill_total_grand_label	Etiqueta gran total rehegua
+bill_total_paid_label	Etiqueta total ojepagáva
+bill_meta_pair	Okomparti línea ndive
+bill_pair_alone	Ha’eño
+bill_item_piece_on	Pe
+bill_item_piece_off	Oguehápe
+bill_total_qty	Hetakue total
+bill_total_subtotal	Sub total rehegua
+bill_total_grand	Gran total
+bill_total_number_under	Papapy iguýpe
+bill_total_caption_under	Etiqueta iguýpe
+bill_total_own_line	Línea ijeheguáva
+bill_total_caption_with	Papapy ndive
+bill_total_caption_none	Etiqueta'ỹre
+bill_total_place_help	Línea ijeheguáva oimprimi ko total ha'eño. Peteĩ columna guýpe, ipapapy oñeimprimi upe columna mba'e rehegua-pe, ko línea tuichakue ha ipoguasukuépe; umi total okomparti peteĩ fila peteĩ columna henyhẽ peve, upéi oñepyrũ fila pyahu. Etiqueta oho papapy ndive, ambue columna guýpe, térã noñemoĩri. Umi línea impuesto, servicio, redondeo ha pago rehegua ohapykuerereka Sub total rehegua.
+kot_unassigned	Noñeasignaiva’ekue
+settings_hub_help	Eipe’a peteĩ área peteĩ jeýpe — sa’ive desplazamiento, jeporavo hesakãvéva.
+settings_sec_language	Ñe’ẽ & viru rehegua
+settings_sec_country	Tetã & impuesto rehegua
+settings_sec_tills	Ambue tembipurukuéra
+settings_sec_brand	Nde marca
+settings_sec_units	Unidades & conversiones rehegua
+settings_sec_pickers	Tasa tributaria rehegua
+settings_sec_printers	Impresora-kuéra
+settings_sec_bill	Bill & Slip formato rehegua
+settings_sec_selling	Esquemas & ventas rehegua
+settings_sec_alerts	Alerta-kuéra rehegua
+alerts_help	Mboy tiémpopa opyta pantalla-pe ndéve g̃uarã umi marandu estado rehegua (ko jeike).
+snack_secs_ph	Segúndo (3–60, 10 por defecto) .
+snack_secs_save	Eñongatu tiempo de alerta
+snack_secs_saved	Tiempo de alerta oñeñongatúva — {n} segundos
+settings_sec_backup	Copia de seguridad & jegueru jey
+settings_sec_diag	Diagnóstico rehegua
+diag_privacy_help	Umi registro opyta ko tembipuru’ípe. Umi ñemigua (PIN, ñe’ẽñemi) araka’eve noñongatúi. Ekomparti peteĩ paquete dispositivo-gui oikotevẽ ne aprobación explícita cada vez — araka’eve noñevendéi térã noñeme’ẽi mbohapýha tapichápe.
+diag_level	Nivel de detalle rehegua
+diag_level_error	Umi jejavy
+diag_level_warn	Advertencia-kuéra rehegua
+diag_level_info	Info rehegua
+diag_level_debug	Ñembohovake
+diag_support_start	Eñepyrũ sesión de apoyo 30 min rehegua
+diag_support_stop	Omohu’ã sesión de apoyo
+diag_support_started	Sesión de apoyo on — Emboheko detalle 30 minuto aja
+diag_support_ended	Oñemohu’ã sesión de apoyo
+diag_export_local	Oguerahauka copia local
+diag_export_local_done	Diagnóstico local oĩmava {path}-pe — eiporavo moõpa eñongatu peteĩ copia
+diag_approve_send	Omonéĩ compartir ko tembipuru’ígui
+diag_send_help	Aprobación ha'e peteî paquete, upéi ovenséva. Sapy’agua — ojepuru oñemyatyrõ térã oñemyatyrõ hag̃uánte pe mba’e’oka. Noñembohasái mbohapýha tapicha ndive. Omba’apo Linux, Windows, macOS, ha Android rehe.
+diag_send_approved	Oñemonéîva acción peteî paquete-pe guarã (ovenséva pya'eterei)
+diag_export_send	Ojapo paquete compartido (oikotevẽ aprobación) .
+diag_export_send_done	Compartir paquete oĩmava {path}-pe — eiporavo moõpa eñongatu, upéi emondo Kumkaj pytyvõme añoite
+diag_save_bundle	Eñongatu umi diagnóstico copia
+diag_bundle_saved	Diagnóstico copia oñeñongatu {path} -pe.
+diag_bundle_failed	Ndaikatúi oñongatu pe diagnóstico rekopia — eñeha’ã jey
+diag_clear	Emopotĩ umi registro diagnóstico rehegua
+diag_cleared	Umi registro diagnóstico oñembogue
+sidebar_settings	Barra lateral rehegua
+sidebar_settings_help	Umi icono peteĩchagua pe riel lateral ndive. Emoinge peteĩ fila emohenda jey hag̃ua. Embojere pe interruptor ehechauka térã emokañy hag̃ua. Ñemboheko ha Bloqueo akóinte opyta barra-pe.
+sidebar_always_on_short	Akóinte ojepyso
+sidebar_menu_items	Mba’ekuéra
+sidebar_enable_all	Emboguata Opavave
+sidebar_disable_all	Embogue Opavave
+sidebar_order_saved	Orden de barra lateral oñeñongatu
+sidebar_visibility_saved	Ojeñongatu barra lateral jehechauka
+sales	Ñemuha rehegua
+day_close	Ára oñemboty
+reports_expenses	Aranduka banco rehegua & P&L
+nav_reports	Marandukuéra
+nav_settings	Ñemboheko
+nav_lock	Ñemboty
+all_items	Opaite mba’e
+frequent	Py’ỹi
+added_items	Umi mba’e oñembojoapýva
+added_items_empty	Mba’eve ko factura-pe gueteri — emoĩ peteĩ mba’e Opaite mba’e térã peteĩ categoría-gui.
+frequent_config_help	Hetave oñevende umi mba’e umi factura oñembotýmavagui. Emohenda mboy árapa ojesarekova’erã ha mboy mba’épa ojehechaukava’erã.
+frequent_days_ph	Ára (1) .
+frequent_limit_ph	Mba’e (24) .
+frequent_apply	Ejerure
+frequent_saved	Py’ỹi: {d} ára(kuéra) paha, {n} yvategua — {c} mba’e
+frequent_empty	Ndaipóri gueteri venta oñemohu’ãva ko periodo-pe — emohenda peteĩ factura (₹0 ojehejáva Configuración he’íramo upéicha) ha ohechauka hikuái ko’ápe.
+zero_sales	Umi venta orekóva valor cero
+zero_sales_help	Ojeheja umi mba'e ojehepyme'êva ₹0 ha umi factura ojehepyme'êva ₹0 (gratis / propietario oipotáva). On por defecto upéicha umi portada gratuita ojekuaa gueteri umi aranduka Py’ỹi ha ára rehegua.
+zero_sales_on	Ojeheja ₹0
+zero_sales_off	Ojerure precio
+zero_sales_saved_on	Ojeheja umi venta valor cero rehegua
+zero_sales_saved_off	Umi venta oguerekova’erã peteĩ precio ₹0 ári
+added	Oñembojoapy
+owes_word	odevéva
+selected_word	Ojeporavóva
+chip_clear_credit	hesakãva — Crédito térã ogueraha anticipado
+chip_missing_customer	Ojeporavóva cliente ofaltáva — eiporavo jey
+chip_no_customer	Ndaipóri gueteri cliente — ehai peteĩ téra, upéi epoko Crédito rehe
+credit_summary_fmt	{} cliente · crédito abierto {} · anticipo ojeguerekóva {}
+recent_label	Ipyahuvéva:
+inventory	Inventario rehegua
+branches	Ramakuéra
+credit_customers	Cliente ha proveedor-kuéra (cuenta de crédito) .
+customer_name_ph	Cliente térã proveedor réra
+new_customer_ph	Cliente térã proveedor pyahu réra
+item_price_ph	Precio
+start_template	Producto rehegua
+team	Equipo rehegua
+team_pins	Equipo & PINs rehegua
+my_pin_settings	Che PIN .
+settings_hub_help_my_pin	Emoambue desbloqueo PIN pe tapicha oikeva’ekue ko tembipuru’ípe.
+team_self_help	Peteĩ jeike: peteĩ PIN pyahu, peteĩ ñe’ẽñemi pyahu térã mokõivéva. Eheja peteĩ káha nandi reñongatu hag̃ua pe rerekóva. Eporandu Ijárape reikotevẽpa pantalla térã derecho iñambuéva.
+pick	Poravo
+advance	Anticipo
+owner	Ijára
+staff	Mba’apoharakuéra
+photo	Ta'anga
+ok	OK
+this_shop	Modo servidor rehegua
+extra_till	Modo cliente rehegua
+off	Oguehápe
+server	Modo servidor rehegua
+client	Modo cliente rehegua
+language_currency	Ñe’ẽ & viru rehegua
+language	Ñe’ẽ
+language_setup_hint	Esegui ko tembipuru ñe’ẽ, térã eiporavo ndete peteĩ.
+lang_follow_platform	Tembiporu ñe’ẽ
+lang_pick_user	Eiporavo ñe’ẽ
+lang_platform_now	Dispositivo ñe’ẽ ko’áĝa
+selected_language	Ojeporavóva
+this_device	KO DISPOSITIVO
+device_use_q	Mbaʼéichapa ojeporúta ko aparáto?
+choose_server	Eiporavo peteĩ servidor
+choose_server_hint	Eipe’a peteĩ servidor oĩmava, térã ejapo peteĩ ambue negocio-pe g̃uarã.
+create_new_server	Ejapo servidor pyahu
+open_server	Ojepe’a
+new_server_name_ph	Servidor réra pyahu (ojeporavóva) .
+server_remove_pin_ph	Ijára PIN oipeꞌa hag̃ua peteĩ servidor
+only_owner_remove_server	Pe Ijára añoite ikatu oipe’a peteĩ servidor
+owner_pin_remove_server	Ijára PIN oñeikotevẽ ojeipe’a hag̃ua ko servidor
+device_setup_help	Ko aparato ikatu ha’e tienda (Servidor) térã caja más (Cliente). Eike peteĩ ndoguenohẽi ambuépe. Cliente oñembojoajúva omandu’a tienda rehe — ndaikotevẽi código emparejar reinicio peteĩteĩme. Servidor gueteri ndaipóri ramo, «Emoĩjey jekopytyjoja» oipe’a libro-kuéra marandurendágui ereiporavóva (examen igual Restaurar Configuración-pe).
+currency	Viru rehegua
+backup	Copia de seguridad rehegua
+use	Eipuru
+dont_use	Ani reiporu
+add_branch	Oñemoĩve hakã
+add_conversion	Oñemoĩve conversión
+add_dishes_items	Oñemoĩve umi mba’e
+add_item_plain	Oñemoĩve mba’e
+add_note	Oñemoĩve nota
+add_opening_balance	Oñemoĩve saldo apertura rehegua
+add_staff	Oñemoĩve personal
+add_unit	Oñemoĩve unidad
+add_use_name	Emoĩ / eipuru ko téra
+allow_extra_tills	Ojeheja umi tills extra
+amend	Omoambue
+apply_country_pack	Ojeporu paquete tetãme
+datetime_appearance	Ára & aravo ojehechauka
+datetime_appearance_help	Umi aranduka oguereko peteĩha RFC3339 hyepýpe. Ko’ãva omoambue añoite mba’éichapa ojehecha umi fecha ha reloj umi factura, informe ha pantalla-pe.
+datetime_example	Tembiecharã ko’áĝa: {ex}
+date_order	Fecha orden rehegua
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Reloj rehegua
+time_format_24h	24 aravo jave
+time_format_12h	12 aravo’i
+attach_bill_photo	Oñembojoaju factura ta'anga
+attach_pdf	Oñembojoaju PDF .
+attach_photo	Oñembojoaju ta’anga
+attachments_last_expense	Umi adjunto (gasto paha) .
+bank	Banco
+bank_in	Banco en
+bank_out	Banco osẽva
+bank_reconciliation	Reconciliación bancaria
+bank_to_till	Banco → till
+book_add_dish	Aranduka — omoĩve mba’e
+book_opening_credit	Aranduka — crédito apertura rehegua
+branch_name_sell_ph	Sucursal réra oñevende haguã chugui
+bring_my_book	Pegueru che aranduka
+business_tax_id_ph	Impuesto empresarial rehegua id
+caption_bank	BANCO
+caption_bills	FICRO-KUÉRA REHEGUA
+caption_outstanding	DESPENDACIÓN rehegua
+caption_payments_today	PAGOS KO ÁRAPE
+caption_today	KO ÁRAPE
+card_amount_ph	Tarjeta monto
+cash_amount_ph	Monto efectivo rehegua
+cash_memo	Memo efectivo rehegua
+choose_icon	Eiporavo icono
+choose_logo	Eiporavo logotipo
+clear_icon	Icono hesakãva
+clear_photo	Ta'anga hesakãva
+copy_day_book_csv	Ára aranduka CSV
+copy_day_close	Kopia ára oñemboty
+copy_items_csv	Ojekopia umi mba'e CSV .
+copy_outstanding_csv	Copia pendiente CSV .
+copy_parties_csv	Kopia cliente ha proveedor-kuéra CSV .
+copy_party_ledger_csv	Ojekopia cliente libro mayor CSV .
+copy_receipt	Ojekopia recibo rehegua
+share_whatsapp	Omboja'o WhatsApp
+lan_pages_heading	Umi cliente página Wi‐Fi-pe
+lan_pages_help	Ko tenda Wi‐Fi-pe, umi cliente página omba’apo tablero de visualización ha retroalimentación-pe g̃uarã. Umi tapicha oĩva dato móvil-pe oikotevẽ Cloud upe rire. Peteî terminal de tarjeta térã enlace de pago ha'e opcional ha araka'eve ndojokói contador.
+diag_send_heading	Ekomparti ko tembipuru’i
+crm_heading	Cliente-kuéra & marandu
+crm_help	Kumpleáño, lealtad, inactivo ha invitado máximo — fila SMS térã WhatsApp intención. Eipuru {name} ha {points} marandu’ípe. Ijára grifo omondo; mba’eve ndopokói ijehegui.
+crm_queue_sms	Fila rehegua SMS .
+crm_queue_wa	Fila rehegua WhatsApp .
+crm_seg_bday_week	Kumpleáño arapokõindy
+crm_seg_bday_month	Kumpleáño jasy
+crm_seg_phone	Teléfono reheve
+crm_seg_loyalty	Lealtad rehegua
+crm_seg_inactive	Inactivo
+crm_seg_top	Umi gastador máximo
+birthday_ph	Kumpleáño (MM-DD térã YYYY-MM-DD) .
+crm_message_ph	Vy'apavê nde árape {name}! Nde reguereko {points} punto.
+till_apply_redeem	Ojejerure factura rehe
+till_clear_redeem	Hesakã redención
+till_wallet_topup	Recarga billetera rehegua
+till_issue_voucher	Emisión vale rehegua
+till_points_ph	Umi punto ojerredimi haguã
+till_wallet_ph	Montaje billetera ojegasta haguã
+till_voucher_code_ph	Código vale rehegua
+till_voucher_amt_ph	Vale monto (en blanco = opavave) .
+till_wallet_topup_ph	Pe monto billetera recarga rehegua
+till_voucher_issue_amt_ph	Emisión monto vale rehegua
+till_voucher_issue_code_ph	Código vale pyahu
+bulk_price_apply	Ojeporu precio a granel
+copy_report	Ekopia marandu
+counted_cash_ph	Ojeipapa efectivo oĩva cajón-pe
+country_tax	Tetã & impuesto rehegua
+create_backup	Ojapo peteĩ jekopytyjoja
+credit_limit_heading	Límite de crédito (cliente térã proveedor ojeporavóva) .
+delete_party	Ombogue cliente térã proveedor ojeporavóva
+done_open_books	Ojejapo — aranduka ojepe’áva
+drawer_count	Cajón jepapa (opcional) .
+expense_heading	Pirapire osẽva
+export_day	Exportación ára
+extra_note_bill_ph	Nota extra ko factura / venta rehe
+extra_tills_heading	Tills extra rehegua
+other_devices_help_heading	Emohenda ambue tembipuru
+other_devices_help	Ko tembipuru’ípe (Servidor): Ambue tembipuru → Eheja caja extra. Ñañamindu’u pe código de emparejamiento ha dirección Wi‐Fi rehe. Epoko Eheja ambue tembipurukuéra toñembojoaju ojehechaukáramo. Peteĩ komputadórape, epoko Eñepyrũ ko komputadóragui. Ambue tembipuru’ípe: emoĩ pe app, eiporavo Modo Cliente, Eheka pe tenda servidor (térã ehai dirección), emoinge pe código de emparejamiento, Embojoaju ko’áĝa. Umi pedido ohaꞌarõ tembipuru’ípe Wi‐Fi oguejy ramo ha oho Servidor ombohovái jeývo. Oñemohenda impresora extra Servidor-pe (Configuración → Impresora) — caja extra omondo factura upépe.
+forget_shop	Hesarái ko tendagui
+goods_received	Mba’erepy ohupytýva
+import_day	Importación ára
+import_items_csv_plain	Importación mba'e CSV...
+import_parties_csv	Importación cliente ha proveedor-kuéra CSV...
+item_name	Mba’e réra
+login_id_ph	Pojoapy puruhára réra
+mark_cleared	Marcos omopotĩ
+new_party_clear	Cliente térã proveedor pyahu (forma hesakãva) .
+new_party_kind_supplier_ph	Cliente pyahu térã proveedor tipo (Proveedor) .
+next_order	Pe pedido oúva (escritorio hesakãva) .
+note_gstin_ph	Nota / GSTIN / ñe’ẽme’ẽ mandu’arã
+notes_attach_party	Nota ha adjunto (cliente térã proveedor ojeporavóva) .
+notes_attach_sale	Notas & adjuntos (vende ojeporavóva) .
+on_account_ap	Kuatia rehegua (AP) .
+org_optional_ph	Organización (ojeporavóva) .
+paid_by	Ojepagáva
+paid_now	Ojepaga ko'ágã
+pair_now	Embojoaju ko’áĝa
+pairing_code_ph	Código de emparejamiento rehegua
+party_name_selected_ph	Cliente térã proveedor réra (térã jeporu ojeporavóva) .
+password_ph	Ñe’ẽñemi
+pay_ap_card	Paga tarjeta AP rehegua
+pay_ap_cash	Ojepaga AP-pe efectivo-pe
+pay_ap_heading	Japaga pe jadevéva chupekuéra (AP) .
+pay_ap_upi	Ojepaga AP UPI .
+pay_selected_heading	Ojepaga ojeporavóva (omohenda deuda / ogueraha anticipado) .
+print_open	Oñeimprimi / ojepe’a
+reason_amend_ph	Motivo oñemoambue haguã / anulado / devolución
+reason_note_ph	Motivo / nota (desperdicio, conteo, ...) .
+record_day_close	Record ára oñemboty
+business_day	Araka’épa «Ko árape» oñemohenda jey?
+business_day_help	«Ára oñemboty peve» omantene «Aranduka ára rehegua» oñani pyharepyte rire, rehai peve ára ñemboty. «Pyharepyte jave» oikytï 00:00 aravo jave hora local.
+biz_day_until_close	Ára oñemboty peve
+biz_day_midnight	Pyharepyte jave
+business_day_saved	Ára rembiaporã ñemboheko oñeñongatu
+report_day_lens	Ohechauka «Ko árape» ha'eháicha
+report_day_lens_help	Kóva omoambue jehechauka añoite — noñemoambuéi «Ára oñemboty» omohendajeývo «Ko árape». «He'iháicha Ára oñemboty» osegi ára paha oñembotývo; «Péicha he'i pyharepyte» oikytï 00:00 aravo jave hora local.
+report_lens_day_close	He'iháicha Ára oñemboty
+report_lens_midnight	Péicha he'i pyharepyte
+refresh_from_shop	Refrescar tenda guive
+refund	Reembolso rehegua
+remove_selected	Ojepe’a ojeporavóva
+request_bill	Ojerure factura rehegua
+restaurant_name_ph	Tenda réra (opcional) .
+restore_backup	Emoĩjey jekopytyjoja
+role_both	Mokõivéva
+role_admin	Admin
+role_cashier	Cajero rehegua
+role_customer	Cliente rehegua
+role_manager	Gerente
+history_retention	Tembiasakue ñemu rehegua
+history_retention_help	Auto-clear venta tuja ha boleto tuja. Umi pohã, personal ha escenario opyta. Clear ko'ágã ombogue opaite fila comercial ha omantene configuración.
+history_off	Eñongatu
+history_day_close	Ára oñembotývo
+history_after_hours	Aravo rire
+history_hours_ph	Aravo (1–168, por defecto 4) .
+history_hours_save	Oñongatu aravo
+history_clear_now	Tembiasa hesakãva ko'ágã
+history_hours_saved	Tembiasakue aravo oñeñongatu
+rollup	Rollo-pe ojejapóva
+save_brand	Oñongatu marca
+save_business_id	Oñongatu id negocio rehegua
+save_features	Oñongatu
+save_features_named	Oñongatu {name} .
+save_features_ok	Ñemohenda oñeñongatúva {name}-pe g̃uarã.
+save_names	Eñongatu téra
+second_way	Mokõiha tape
+server_ip_ph	IP servidor rehegua (techapyrã: 192.168.1.10) .
+set_credit_limit	Oaplika límite cliente térã proveedor-pe
+set_login_selected	Emoĩ jeike ojeporavóvape
+set_login_named	Emoĩ jeike {name} -pe.
+shop	Tenda
+show	Ohechauka
+spreadsheet_csv	Hoja de cálculo (CSV) rehegua .
+start_fresh	Eñepyrũ pyahu
+stop_extra_tills	Ojejoko umi tills extra
+backup_auto	Ojejapo copia de seguridad ijeheguiete ára ha ára · ipahaite {when} · umi 14 ára paha oñeñongatu {dir}-pe.
+backup_auto_none	Ojejapo copia de seguridad ijeheguiete ára ha ára — peteĩha oñemboguata peteĩ momento-pe.
+backup_copy_to	Umi kópia oho avei {dir}-pe.
+backup_copy_btn	Avei ekopia umi copia de seguridad peteĩ carpeta-pe...
+autostart_off	Eñepyrũ ko komputadóragui
+autostart_on	Oñepyrũ ko komputadóra rupive ✓ — epoko ejoko hag̃ua
+autostart_done_on	Ko komputadóra ko’áĝa oipe’a pe app oñepyrũvo — pe tenda servidor oĩ jey peteĩ corte de energía rire.
+autostart_done_off	Ko komputadóra ndoipe’avéima pe app oñepyrũvo.
+device_forgotten	Pe tenda hesarái ko tembipuru’ígui — embojoaju jey pe tenda código ko’áĝagua ndive. Oñeñongatu umi pedido oha'ãrõva hese.
+lan_offline	Servidor de tenda ndaikatúiva oñeguahẽ
+forget_device	Hesarái
+last_seen	ojehecha
+copy_pair_code	Ekopia código de emparejamiento rehegua
+new_pair_code	Código de emparejamiento pyahu
+pair_finishing	Par de acabado... oaplikávo umi aranduka tenda rehegua
+pair_opening	Oipe'ávo pe till...
+lan_offline_waiting	Servidor de tenda ndaikatúiva oñeguahẽ · {n} oha'arõva
+lan_connecting	Oñembojoajúvo tenda rehe...
+lan_live	Oikove
+lan_sending	{n} omondo haguã
+lan_sign_in_to_send	Eike jey emondo haguã {n}
+lan_pair_again	Embojoaju jey ko tembipuru
+lan_update_app	Embopyahu pe app — ko tembipuru ha tenda servidor oguereko iñambuéva versión
+allow_firewall	Eheja ambue tembipurukuéra toñembojoaju
+firewall_blocked	Ko komputadóra firewall ojoko hína ambue tembipuru — epoko Eheja ambue tembipuru oñembojoaju.
+firewall_waiting	Oha'arõvo pe admin ñe'ẽmondo...
+lan_join_help	Ambue tembipuru’ípe: Modo Cliente → Eheka pe tenda servidor (térã ehai {addr}) → código de emparejamiento {code}.
+lan_pair_status	Wi‑Fi {addr} Ñemby
+lan_join_help_no_addr	Embojoaju ko tembipuru Wi‑Fi rehe peteĩ dirección rehegua.
+lan_not_listening	Ndoaceptái umi tembipuru (puerto {port} hembiapo heta). Emoñepyrũ jey pe app.
+lan_tills_off	Tills extra oime apagado. Eheja chupekuéra toheja ambue tembipuru ojoaju.
+paired_with	Oñembojoaju · {url} .
+not_paired	Ndaha’éi oñembojoajúva
+choose_device_use	Eiporavo Servidor térã Cliente.
+paired_note	Oñembojoajúva. Emboguejy evende hag̃ua, térã Embopyahu ipyahuvévape g̃uarã.
+last_update_at	Ñembopyahu paha: {time}.
+pair_intro	Eheka pe servidor, térã ehai idirección ha código de emparejamiento.
+queue_waiting	Oha’arõvo oñeguahẽ tenda ({n}):
+queue_tries	Oñeha'ã {n} jey · ñembohovái paha: {e}
+save_backup_copy	Eñongatu peteĩ copia de seguridad...
+backup_copy_saved	Oñongatu copia de seguridad — eñongatu ko tembipuru’igui (peteĩ USB stick térã ambue tembipuru) .
+backup_copy_overdue	Ndaipóri copia de seguridad ndohejáiva ko tembipuru’i {n} ára pukukue — Ñemboheko → Jekopytyjoja
+backup_copy_failed	Pe copia de seguridad ndaikatúi oñeñongatu upépe — eiporavo ambue tenda
+clock_off	Ko tembipuru reloj oĩ {min} min tenda servidor-gui — emohenda aravo hekopete ko tembipuru’ípe
+printers_heading	Impresora-kuéra
+printers_help	Eheka impresorakuéra, epoko peteĩva rehe eiporavo hag̃ua, upéi Eimprimi peteĩ página prueba rehegua upe tembipuru’ípe añoite. Impresora factura rehegua: Formato Bill & Slip → Bill.
+printers_host_only	Umi impresora oñemohenda tembipuru’i tenda rehegua (Servidor). Kóva till omondo factura ha boleto tuja upépe — Eheka / emoĩ / asigna estancia Servidor-pe. Página de prueba ha impresión factura tuichakue oho Servidor-pe.
+printers_find_heading	Eheka umi impresora
+printers_find_tip	Find oescanea ko dispositivo ha omantene lista ára ha ára.
+printers_pool_empty	(ndaipóri gueteri — epoko Eheka)
+printer_assign_dd	Impresora añetegua: {place}
+printer_assign_pick	Eiporavo impresora añetegua
+printer_profile_heading	Diseño rehegua
+vp_delivery_heading	Ñeme’ẽ
+vp_delivery_help	Mbaꞌeichaitépa ko impresora virtual omondo tembiapo — kuatia SO rehegua, byte raw térã ESC/POS. Contenido deslizamiento (tipo tuichakue, envoltura, márgen) ojedesidi formato factura / Deslizamiento rupive, ndaha'éi ko'ápe.
+vp_delivery_spooler	Kuatia SO rehegua (sistema spooler) .
+vp_delivery_escpos	ESC/POS umi tembiapoukapy térmico rehegua
+virtual_printer_new	Impresora virtual pyahu
+virtual_printer_selected	Emohenda “{name}” — epoko ambuépe lista-pe eñemoambue hag̃ua
+config_layout_portrait	Retrato
+config_layout_landscape	Paisaje rehegua
+config_send_os	Sistema spooler rehegua
+config_send_escpos	ESC/POS
+virtual_printers_heading	Umi impresora virtual rehegua
+virtual_printers_empty	Ndaipóri gueteri impresora virtual — emohenda valor iguýpe, upéi Eñongatu. Reguereko rire michĩmi, epoko peteĩvape pe lista-pe emohenda hag̃ua.
+virtual_printer_name_ph	Impresora virtual réra (ojeporavóva) .
+virtual_printer_create	Ojapo impresora virtual
+virtual_printer_save	Oñongatu impresora virtual
+virtual_printer_delete	Ombogue impresora virtual
+virtual_printer_created	Impresora virtual “{name}” ojejapo
+virtual_printer_deleted	Impresora virtual oñembogueva’ekue “{name}” .
+virtual_printer_updated	Impresora virtual oñembopyahu
+virtual_printer_updated_named	Impresora virtual “{name}” oñembopyahu
+virtual_draft_layout	Umi mba’ekuaarã oñemohendava’ekue impresora virtual oúvape g̃uarã
+virtual_need_real	Eiporavo raẽ peteĩ impresora añetegua
+virtual_need_select	Eiporavo peteĩ impresora virtual embogue hag̃ua
+real_printer_selected	Ojeporavóva: {name}
+route_editing	Ñemboheko: {name}
+route_cleared	Oñemopotî {name} .
+route_tap_selected	ojeporavóva
+printer_target_ph	Sistema impresora réra térã karameg̃ua:9100
+printer_target_default	ko komputadóra impresora jepivegua (dirección en blanco) .
+route_bill	Factura
+station_print_pick_first	Eiporavo raẽ peteĩ sección dispensario rehegua
+bill_printers_dd	Impresora-kuéra pe factura-pe guarã
+bill_printers_dd_n	{n} impresorakuéra factura-pe g̃uarã · epoko emoambue hag̃ua
+printer_mode_first	Primero upéva osẽ porã
+printer_mode_all	Eimprimi opavave ári
+station_vp_attached	Impresora oñembojoajúva
+station_vp_detached	Impresora ojeipe'a estación-gui
+print_test_page	Eimprimi peteĩ página prueba rehegua
+no_printer_assigned	Ndaipóri impresora
+test_page_pick_first	Eiporavo raẽ impresora peteĩ página prueba-pe g̃uarã — upéi Eimprimi peteĩ página prueba rehegua
+test_printers_dd	Impresora peteĩ página prueba-pe g̃uarã
+test_printers_dd_n	{n} impresorakuéra peteĩ página prueba-pe g̃uarã · epoko emoambue hag̃ua
+test_printer_picked	Prueba rehegua: {name}
+test_printer_cleared	Noñeha'ãi ko'ã mba'ére: {name}
+test_page_sent_n	Página de prueba oñemondova’ekue impresora {n}-pe
+printers_saved	Oñongatu
+test_page_sent_one	Página de prueba oñemondova’ekue {name}-pe — ehecha upe impresora
+printers_found	Ojejuhu {n}: {list}
+printers_find_synced	Ojejuhu {n} — {new} pyahu
+printer_already_added	oñembojoapýma
+printer_already_saved	Oñongatuma: {name}
+find_printers	Eheka umi impresora
+printers_looking	Ojesarekóva...
+saving_printer	Oñemoĩvo impresora...
+cancelled	Oñembogue
+press_back_again_exit	Ejopy jey «Ojevy jey» resẽ hag̃ua
+printers_tap_find	Epoko Eheka emoĩ hag̃ua peteĩ lista impresora ikatúva oipuru ko tembipuru.
+printers_none_found	Ndaipóri ojejuhúva — ehai peteĩ impresora sistema réra térã peteĩ IP (e.g. 192.168.1.50).
+printer_from_find	Oñemoĩve {name}
+queue_refused	Ndoguerohorýi tenda ({n}) — ehecha peteĩteĩva mostrador-pe:
+clear_not_accepted	Ojehechákuri — emopotĩ ko lista
+device_name_ph	Ko tembipuru réra
+lan_last_update	ñembopyahu paha {time}
+lan_not_accepted	{n} ndojeguerohorýi
+connected_now	oñembojoajúva ko’áĝa
+backup_failed	Pe último copia de seguridad automática ndoikói: {e} .
+backup_overdue	Ndaipóri jekopytyjoja {n} ára pukukue — eñongatu pe app ojeipe’áva ko tembipuru’ípe ikatu hag̃uáicha ojapo peteĩ jekopytyjoja.
+disk_low	{mb} MB añoite isãsóva ko tembipuru’ípe — umi jekopytyjoja pya’e ndoikóta. Emosãso michĩmi espacio.
+connection_to_shop	Ñembojoaju tenda ndive
+supplier_name_ph	Proveedor réra (térã cliente) .
+supplier_ph	Proveedor rehegua
+switch_device	Embohasa ko tembipuru
+take_payment	Ogueraha pago
+tax_added_till	{tax} exclusivo rehegua
+tax_inside_price	{tax} oikehápe
+tax_invoice	Factura tributaria rehegua
+till_to_bank	Till → banco rehegua
+units_heading	Unidad-kuéra rehegua
+unlock_after_pairing	Oike PIN .
+unlock_with_login	Ojepe’a jeike rupive
+unmark	Desmarka
+update_my_password	Embopyahu che ñe’ẽñemi
+update_my_pin	Embopyahu che jeike
+duress_heading	Desbloqueo de emergencia PIN (Ijára añoite) .
+duress_help	Poravokuaa. Ko PIN ojehai ramo desbloqueo-pe nde rangue, opaite aranduka jeike oñembogue (venta, libro mayor, historia) ha pe caja ojeabri Propietario ojehechaháicha normal — pohã, precio, contador, personal ha configuración opyta. Esquema ha config ndojepe’ái. Eipuru ojeobligáramo añoite redesblokea hag̃ua. Eheja en blanco ha eñongatu oñembogue hagua. Araka'eve ndaha'éi peteĩcha avave PIN ndive.
+duress_pin_ph	Emergencia PIN (4–12 dígito) .
+duress_confirm_ph	Ehai jey emoañete hag̃ua
+save_duress_pin	Oñongatu emergencia PIN .
+clear_duress_pin	Ombogue emergencia PIN .
+duress_on	Desbloqueo de emergencia PIN oĩma
+duress_off	Desbloqueo de emergencia PIN oñembogue
+duress_saved	Desbloqueo de emergencia PIN oñeñongatu
+duress_cleared	Desbloqueo de emergencia PIN oñembogue
+upi_amount_ph	UPI monto rehegua
+void	Venta anulado rehegua
+write_off_ap	Ohai AP-gui
+write_off_heading	Ojehai (oñemopotî ojepaga'ÿre) .
+write_off_nil	Ohai / saldo nil
+your_brand	Nde marca (in-app) .
+your_categories	Nde categoría-kuéra
+account_kind	Cuenta tipo (epoko peteĩva rehe) .
+actual_total_cap	TOTAL ACTUAL rehegua
+amend_help	Eiporavo peteĩ ñemuha emoambue, emboyke térã embojevy hag̃ua. Umi enmienda omantene tembiasa pukukue. Redondeado Total oñepyrũ ojoja Aplicado ndive — emohenda redondeo-pe g̃uarãnte. Anulado ha reembolso ikatu oikotevẽ peteĩ Ijára térã Gerente PIN (ojehai yvate; ojehai nde réra reheve).
+applied_total_cap	TOTAL APLICADO rehegua
+bank_balance	Saldo bancario rehegua
+bank_net_today	Banco neto ko'ã árape
+branch_export_help	Exportación ohai branch_snapshot_CODE_DATE.json pe carpeta de copias de seguridad-pe ha okopia portapapeles-pe. Ojegueru hag̃ua ambue salida ára, eñongatu iñemohendaha import_branch_snapshot.json ramo peteĩchagua kundahárape, upéi epoko Import-pe.
+brand_shown_help	Ojehechauka umi pantalla oĩvape pe app ryepýpe. Pe app réra ha icono oñeinstaláva ko tembipuru’ípe opyta plataforma lista ramo.
+app_icon	App icono
+logo_help	Pe marca opcional tenda rehegua umi pantalla oĩvape pe app-pe.
+onboard_layout	Mba’épa rehupytýta
+item_photo_help	Opcional. Ta’ãngamýi’ỹre jahechauka ñepyrũrã pe mba’e réragui.
+stamp_heading	Sello
+stamp_image_help	Ta'anga sello opcional umi factura impresa ha exhibición cliente.
+payment_qr_heading	Pago rehegua QR
+payment_qr_image_help	QR estático umi factura ha cliente jehechauka rehe; ndaupéichairamo opaga oipuru peteĩ QR UPI dinámico VPA yvateguágui.
+cash_in_hand	Efectivo ipópe (till) .
+change_my_pin_heading	Che jeike
+connect_to_server	Embojoaju Servidor ndive
+counter_locked	Contador 01 · Oñemboty
+country_pack_help	Peteĩ paquete tetãmegua omoĩ pe impuesto réra ha matemática, pe ferrocarril de pago instantáneo ha pe id de negocio oñeimprimíva umi factura-pe. Kumkaj ndopresentái impuesto ni nome’ẽi factura electrónica gubernamental moõve.
+currency_use_help	Emoinge ha epoko Eipuru oimeraẽ viru oipytyvõvape g̃uarã.
+day_close_help	Ojehai peteĩ ára ñemboty oñongatu ko resumen (ha varianza cajón rehegua ojeipapa ramo) registro auditoría-pe. Ndopytái ovende.
+expenses_word	Pirapire osẽva
+feature_access_help	Mba’épa ikatu oipe’a hikuái — opcional; tembiapo yvategua omoĩma peteĩ mba’e’oka
+fresh_book_tabiyat	Pyahu = catálogo vacío (emoĩve umi mba’e upe rire). Aranduka = ehai stock ñepyrũ ha mávapa odevéva ndéve iguýpe.
+fresh_selected	Ojeporavo pyahu — catálogo opyta nandi. Epoko Hecho rehe oĩma jave preparádo.
+gross_word	Bruto rehegua
+how_start	Mbaʼéichapa reñepyrũse?
+later_country_pack	Upe rire: Ñemboheko → emoĩ nde paquete tetãmegua etiqueta impuesto ha pago rehegua.
+local_badge	LOCAL rehegua
+mix_type_hint_tabiyat	Oñemboja’o efectivo / UPI / tarjeta / crédito rupive oñeikotevẽramo. Crédito oikotevê peteî cliente yvate gotyo.
+money_in_sales	Viru en (venta) .
+net_word	Net rehegua
+offline_badge	Ñanduti’ỹre
+optional_login_help	Oike opcional (id + contraseña). Ijára omoĩ peteĩ jey; puruhára añoite ikatu omoambue ñe’ẽñemi upe rire.
+or_unlock_login	Térã ojedesblokea id de ingreso + contraseña reheve
+or_unlock_shop_login	Térã ojedesblokea tenda jeike rupive
+shop_login_help	Opcional: ojepe’a ko tenda mba’apoharakuéra réra ha ñe’ẽñemi reheve PIN rangue (omba’apo offline).
+cloud_account_title	Tabiyat mombe'upy
+cloud_account_help	Ejeregistra térã eike peteĩ cuenta reheve tabiyat.shop/account ndive. Ojapo nde id cloud ha plan gratuito.
+cloud_name_ph	Téra (ojeporavóva) .
+cloud_email_ph	Correo electrónico rehegua
+cloud_password_ph	Taiñomi
+cloud_continue	Mbojoapy
+cloud_forgot	¿Hesarái piko contraseña?
+cloud_web_methods	Google ha ambue método oĩva página web-pe
+cloud_signing_in	Oike jave...
+cloud_sending_reset	Omondo enlace reset...
+cloud_forgot_sent	Upe correo electrónico oguerekóramo peteĩ cuenta, peteĩ enlace reset oĩ tape rehe.
+cloud_welcome	Oike {user} · {plan} ramo
+cloud_created	Cuenta ojejapóva. Ehecháke ne correo electrónico ehechauka hag̃ua araka’épa ikatu.
+cloud_cancel	Eheja rei
+permission_preset	Tembiapo
+product_only_tabiyat	Tabiyat haꞌehína sistema operativo farmacia rehegua: pohã ñemuha, kuatiañeꞌepyre lote/vención rehegua, crédito ha aranduka — offline nde tembipurukuérape. Umi poyvi Horario H / Rx ha’e umi nota ijára rehegua, ndaha’éi cumplimiento.
+purchases_cogs	Ojejoguáva (COGS) .
+restore_help	Emoĩjey: eiporavo peteĩ jekopytyjoja. Umi aranduka ojeipe’a upérõ oĩ haguéicha; umi aranduka ko’áĝa oĩháicha oñeñongatu raẽ, upéicha ikatu ojedesatina kóva.
+wipe_data_heading	Ombogue umi dato local
+wipe_data_help	Ijára añoite — jeporavo peteĩchagua Windows desinstalación-icha. Umi registro empresarial omopotĩ tembiasakue comercial ha katu oñongatu umi mba’e ha configuración (PIN desbloqueo emergencia-icha). Tenda ñembosako’i oipe’a arandukakuéra base de datos. Pantalla jeporavopyre omopotĩ ventána/ñe’ẽ. Emoañete PIN Ijára rupive. Pe PIN desbloqueo emergencia rehegua Equipo-pe ha’e separado (tolla encubierta desbloqueo jave).
+wipe_trading	Umi registro empresarial rehegua
+wipe_schema	Tenda ñembosako’i
+wipe_ui	Pantalla jeporavopyre
+wipe_owner_pin_ph	Ijára PIN ombogue haguã
+wipe_delete_selected	Ombogue ojeporavóva
+wipe_owner_only	Pe Ijára añoite ikatu ombogue umi dato local.
+restore_owner_only	Pe Ijára añoite ikatu omoĩjey peteĩ jekopytyjoja.
+wipe_owner_pin_needed	Emoinge Ijára PIN embogue hag̃ua umi dato local.
+wipe_nothing_selected	Eiporavo mba’épa rembogue raẽta.
+wipe_done	Ojeporavóva dato local oñembogue.
+wipe_schema_done	Tenda ñembosako’i oñembogue — eiporavo Servidor térã Cliente eñepyrũ hag̃ua.
+rounded_total	Total Redondeado rehegua
+setup_app_tabiyat	Omohenda Tabiyat
+shop_logo_optional	Tenda logotipo (opcional) .
+stock_type_help	Ehai mba’e’oka réra (peteĩ parte ha’e suficiente), peteĩ cantidad, upéi emohenda. Umi mba’e ndojepapapáiva gueteri oikotevẽ Ñepyrũ seguimiento peteĩ jey.
+team_owner_help	Eheja pe tapichápe emoĩve hag̃ua peteĩ tapichápe: téra, tembiapo, puruhára réra, PIN, ha peteĩ ñe’ẽñemi ojeporavóva, upéi Emoĩve. Eiporavo peteĩ tapicha emohenda hag̃ua upeichagua formulario — téra, puruhára réra, ñe’ẽñemi, pantalla ha derecho — upéi Eñongatu. Nde PIN ha ñe’ẽñemi ha’e peteĩ jeike iguype. Ijára nomoambuéi ambue tapicha mba'e PIN.
+staff_name_ph	Mba’apoharakuéra réra
+staff_copy_hire_ph	Ekopia ñembosako’i (opcional) guive .
+staff_copy_hire	Eipuru ko tapicha ñembosako’i
+staff_edit_name_ph	Ohechauka téra
+staff_rename	Oñongatu téra
+staff_copy_edit_ph	Ekopia ñembosako’i ambue tapichágui
+staff_copy_edit	Ekopia iñemohenda ojeporavóva ári
+staff_copy_edit_onto	Ekopia iñemohenda {name} -pe.
+staff_deactivate_named	Ojepe'a {name} .
+staff_renamed	Téra oñeñongatu
+staff_setup_copied_hire	Ñemboheko ojekopia {name}-gui — emohenda peteĩ téra pyahu ha PIN, upéi Emoĩve mba’apoharakuéra
+staff_setup_copied_edit	Ojekopia {from} ñembosako'i {to} -pe.
+staff_copy_need_selected	Eiporavo mávapa remohenda raẽta
+staff_copy_same	Upéva ha’e peteĩ tapicha — eiporavo ambuépe
+staff_rename_need_selected	Eiporavo mávapa rembohéra raẽta
+team_pick_hint	Eiporavo mávapepa remohendava’erã — pantalla, pirapire derecho ha emisora ​​ojekuaa upe tapichápe g̃uarãnte.
+team_features_changed	Pantallakuéra oñemoambuéva — Eñongatu ñembosako’i ko tapichápe g̃uarã
+team_rights_changed	Derecho oñemoambue — Eñongatu ñembosako’i ko tapichápe g̃uarã
+they_owe_us	Haʼekuéra odeve ñandéve
+unit_at_cap	Unidad @ .
+units_help	Umi código etiqueta artículo rehegua (kg, pedazo, vosa). Opaite unidad ojoaju vaꞌerã — directamente térã ambue unidad rupive — peteĩ estándar rehe (kg · cm · ml · pc), p.e. 1 caja = 2 caja ha 1 caja = 20 cm. Umi ñembohasa: 1 guive = factor guive. Umi moneda araka’eve ndaha’éi unidad.
+units_picker_help	Epoko On/Off rehe ehechauka hag̃ua peteĩ unidad umi pickers Buy and Items-pe. Umi unidad apagado oñekonverti gueteri.
+unit_picker_on	Pe
+unit_picker_off	Oguehápe
+we_owe_them	Ñande jadeve chupekuéra
+who_unlocking	Mávapa odesblokea hína?
+locked_word	Oñemboty
+set_owner_pin	CONJUNTO JEJAPO PIN .
+enter_owner_passcode	OIKE CÓDIGO DE PASO JEJAPO rehegua
+enter_staff_passcode	Eike código de personal-pe
+pin_hint_choose	Eiporavo 4–12 dígito · Eike térã Emboguejy eñongatu hag̃ua
+pin_hint_new	Ipyahu 4–12 dígito Ijára PIN · Eike térã Emboguejy
+pin_hint_shop_code	Tenda tembipuru · código de emparejamiento {} .
+pin_hint_books	Ko aparato oguereko umi aranduka
+pin_hint_paired	Extra hasta emparejado — desbloqueo oñevende haguã
+pin_hint_pair_first	Extra till — embojoaju pe tembipuru tenda rehegua raẽ
+unlock_to_continue	Edesblokea eñepyrũ hag̃ua
+no_staff_yet	Ndaipóri gueteri personal — desbloqueo Propietario ramo, upéi Equipo
+icon_new_selected	Icono: archivo pyahu ojeporavóva — epoko Ñongatu marca rehe
+icon_custom	Icono: marca personalizada tenda rehegua
+icon_default	Icono: Kumkaj marca (por defecto) — eiporavo peteĩ jeporupyre
+logo_yours	Logotipo: nde tenda logotipo — ojehechaukáva pantalla ha recibo-kuérape
+logo_default	Logo: Kumkaj marca (por defecto) — eiporavo nde mba'e reguerekóramo
+setup_complete	Configuración oñembotýma
+onboard_fresh_tmpl	Ipyahu · {} — catálogo oñepyrũ nandi; emoĩ umi mbaꞌe oĩva Items-pe, upéi Ojejapo.
+onboard_book_tmpl	Aranduka · {} — emoĩ umi mba’e ha crédito de apertura, upéi Ojejapo.
+tmpl_blurb	Farmacia mostrador: pohã, lote/vención, khata, aranduka.
+reports_facet_title	Marandukuéra
+reports_facet_help	Aranduka ára rehegua, cliente térã proveedor envejecimiento, umi puesto bancario, ha periodo P&L.
+against_bill_ph	Contra factura # yvategua (opcional) .
+aliases_ph	Alias, téra mbyky — coma ojeipe’áva
+amount_blank_full_ph	Monto (blanco = saldo completo) rehegua .
+amount_owed_ph	Monto ojedevéva
+amount_ph	Monto rehegua
+amount_received_ph	Monto ohupytýva
+amount_we_pay_ph	Monto japagáva
+business_name_ph	Negocio réra
+code_bag_ph	Código (vosa) .
+conv_factor_ph	Factor (25 = 1 vosa → 25 kg) rehegua .
+country_code_ph	Tetã kódigo p.e. IN, GB, EE.UU., AE, BR
+credit_khata_amount_ph	Crédito / crédito libro mayor monto rehegua
+credit_limit_ph	Límite crédito rehegua (0 = ndaipóri) .
+from_code_ph	Código (bolsa) guive .
+login_id_opt_ph	Pojoapy réra (oñeikotevẽva, peteĩchagua) .
+manager_pin_ph	Gerente PIN omonéî haguã (ndaikatúiramo añoite rembogue) .
+new_branch_name_ph	Sucursal réra pyahu
+new_password_ph	Ñe’ẽñemi pyahu (ojeporavóva) .
+new_pin_ph	Ipyahu PIN (4–12 dígito) .
+note_bank_ph	Nota (depósito, retiro, ...) .
+note_buy_expense_ph	Nota (combustible, alquiler, ...) .
+options_tabiyat_ph	Opciones — Tuicha*: Michĩ=199, Tuicha=399…
+phone_ph	Teléfono rehegua
+place_name_ph	Ko tenda réra
+qty_example_ph	Cantidad (e.g. 1,5 kg-pe g̃uarã) .
+quantity_ph	Cantidad rehegua
+reason_required_ph	Motivo (oñeikotevẽva) .
+service_pct_ph	Servicio % opcional 0/10/12
+short_code_ph	Código mbykymi (MG02) .
+starting_password_ph	Ñe’ẽñemi ñepyrũrã (ojeporavóva) .
+starting_pin_ph	Oñepyrũvo PIN (4–12 dígito) .
+tax_rate_ph	Tasa tributaria réra térã % — Estándar, Oñemboguejy, 0, 5, 12, 18, 20
+to_code_ph	Ojecodifica haguã (kg) .
+uncleared_no_ph	Ndojekuaaporãi # yvate gotyo
+unit_cost_ph	Unidad repykue
+unit_name_bag_ph	Téra (Vósa) .
+unit_plate_ph	Unidad (vacío = cada uno)
+pay_credit	Pe cuenta rehe
+book_kind_today	Ko árape aranduka
+book_kind_month	Ko jasýpe aranduka
+book_kind_aging	Pendiente / débito-crédito rehegua
+book_kind_balance	Ñembojoja kuatia
+order_help	Epoko peteĩ mbaʼére remoĩ hag̃ua.
+categories_help	Eipoko «Eipuru» emoĩ hag̃ua pe mba’e yvate gotyo pe categoría-pe. Ta’ãnga ome’ẽ ta’ãnga categoría-pe; ndaipóriramo ohechauka inicial-kuéra.
+dish_search_ph	Eheka téra, juky térã código de barras...
+sizes_as_items_ph	Umi tuichakue mba’e’oka añónte ramo (ojeporavóva) — Media=120, Completo=200
+dish_group_ph	Mbarete / paquete aty (opcional) — p.e. 500mg tira rehegua
+discount	Descuento rehegua
+remove_discount	Oipe'a descuento
+apply_discount	Ojeaplika descuento
+save_opening_cash	Oñongatu efectivo apertura rehegua
+close_shift_print	Omboty turno ha oimprimi slip
+discount_ph	10% térã 50
+discount_reason_ph	Motivo (e.g. invitado regular, tembi’u tarde) .
+opening_float_ph	Efectivo omoîva cajón-pe ko pyharevépe
+shift_counted_ph	Efectivo ojeipapa entrega jave
+opening_float	Ojeabri efectivo (flotador) rehegua .
+shift_handover	Turno ñembohasa
+shift_since	Kóva cambio upe guive
+expected_in_drawer	Oñeha'ãrõ cajón-pe
+right_discount	Ome'ê peteî descuento
+new_category_row	Categoría pyahu — ojejapóva eñongatu jave pe mba’e
+your_category	Nde categoría
+suggested_category	Oñesugeríva — ore mba’ekuéragui
+category_search_ph	Categoría — eheka nde mba’éva térã ehai peteĩ pyahu
+cancel_item_short	Eheja rei
+return_to_customer	Ojevy cliente-pe
+short_by	Mbykymi
+tip_not_sale	Aguyje pirapire (personal mba'e, ndaha'éi peteĩ venta) .
+right_settle	Ogueraha pago
+right_allowed	Ojeheja
+right_with_approval	Aprobación reheve
+right_denied	Ndojehejái
+editing_staff	Edición rehegua
+finding_server	Ojehekávo pe tenda servidor ko Wi‑Fi...
+no_server_found	Ndaipóri ojejuhúva. Servidor-pe: Ñemboheko → Ambue tembipuru → Eheja tills extra (peteĩchagua Wi‑Fi). Térã ehai IP ojehechaukáva upépe.
+servers_found_pick	Epoko pe tenda reñembojoajuséva rehe.
+server_host_selected	Eipurúvo {host} — emoinge pe código de emparejamiento, upéi Embojoaju ko’áĝa.
+approval_pin_ph	Motenondehára PIN (oñeporandúramo añoite) .
+menu_search_ph	Eheka mba’e térã código mbykymi
+customer_paid_ph	Cliente opaga
+tip_ph	Aguyje pirapire
+find_server	Eheka pe tenda servidor
+bill_format	Formato de factura rehegua
+bill_header_ph	Dirección | teléfono rupive
+fssai_ph	Licencia de droga rehegua no. (opcional — nde ñe’ẽ)
+bill_footer_ph	Footer (e.g. Aguyje, evisita jey)
+kot_field_on	ohechauka
+kot_field_off	okañy
+kot_field_show	Ohechauka
+kot_field_hide	Oñomi
+bill_line_shop	Tenda
+bill_line_address	Dirección
+bill_line_fssai	FSSAI
+bill_line_title	Título
+bill_line_customer	Cliente rehegua
+bill_line_bill_no	Factura N.º
+bill_line_time	Aravo
+bill_line_cashier	Cajero rehegua
+bill_line_items	Mba’ekuéra
+bill_line_total	Total rehegua
+bill_line_footer	Footer
+bill_line_upi	UPI
+kot_weight_light	Tesapeha
+bill_kot_panel_help	Factura ñemohenda ha contenido ipekue. Cajero ha'e pe ome'êva térã omohendava'ekue factura — tembiasa venta completa opyta umi arandukápe.
+std_size_ph	p.e. 18, 20, 26 rehegua...
+kot_weight_regular	Mbohekojoja
+kot_weight_bold	Audaz
+kot_align_start	Eñepyrũ
+kot_align_center	Centro
+kot_align_end	Opa
+content_width_bill	Factura contenido ipekue (mm) .
+content_width_ph	Térã ehai peteĩ contenido ipekue, 40–210 mm
+content_width_bill_help	Mba’éichapa ipypuku pe factura cliente rehegua oimprimi. Por defecto 210 mm (página). 58 mm deslizamiento estrecho, 80 mm ipekue deslizamiento, 112 mm 4 pulgada, 210 mm A4 ipekue. Ehai oimeraẽva valor 40 guive 210 peve.Umi entrada oguereko ipukukue tee pe ficha deslizamiento-pe.
+vp_paper_width	Contenido ipekue (mm) .
+vp_paper_width_ph	Térã ehai peteĩ contenido ipekue, 40–210 mm
+vp_paper_width_help	Contenido ipekue oñemohenda formato Bill & Slip guýpe — peteĩteĩ factura-pe g̃uarã (210 mm por defecto) ha boleto (80 mm por defecto).
+std_size	Fuente tuichakue
+kot_copies	Umi kópia
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Factura de prueba rehegua
+test_bill_sent	Bill previsualización oñemondova’ekue
+test_print_no_printer	Ndaipóri impresora upe tembiaporãme g̃uarã — eiporavo peteĩ ko pantalla-pe
+std_print	Factura impresión tuichakue
+std_print_help	Fuente tuichakue umi tembiapo factura Retrato ha Paisaje Estándar-pe g̃uarã umi impresora SO / kuatia rehegua (emoinge punto — ndahaꞌei Michĩ/Normal/Tuicháva). Peteĩchagua tuichakue mokõive orientación-pe.
+save_std_print	Eñongatu factura impresión tuichakue
+std_print_saved	Factura impresión tuichakue oñeñongatu
+print_brand_kit	Kit marca de impresión rehegua
+print_brand_kit_help	Sello opcional ha pago QR ta'anga factura rova ​​ha cliente LAN jehechauka. QR UPI dinámico VPA yvateguágui omba’apo gueteri noñemoĩri jave ta’ãnga QR pago rehegua.
+choose_stamp	Eiporavo sello
+clear_stamp	Sello hesakãva
+stamp_set	Sello: archivo-pe — ojehechauka cliente jehechaukahápe ha oñembohéra umi factura impresa-pe
+stamp_none	Sello: ndaipóri
+choose_payment_qr	Eiporavo pago QR
+clear_payment_qr	Pago hesakãva QR
+payment_qr_set	QR de pago: archivo-pe — ojehechaukáva cliente jehechaukahápe (omyengovia monto UPI QR upépe)
+payment_qr_none	Pago QR: ndaipóri — monto QR guive UPI ID ojepagávo
+team_pick_ph	Mba’apoharakuéra oñemboheko hag̃ua — héra, puruhára réra térã oiporavova’erã
+select_staff	Eiporavo ko mba’apoharakuéra
+rights_help	Viru rembiapo ko tapichápe g̃uarã — epoko emongu’e hag̃ua: Ojeheja → Oikotevẽ PIN jefe → Ndojehejái. Impresión factura jey ha'e facturas añónte; umi sección ha’e pe lista de comprobación oĩva ko’ápe.
+own_item_name	Eipuru kóva nde mba’e réra ramo
+on_your_menu	Pe pohã lista-pe
+edit	Omohenda
+schemes	Esquemas / ofertas rehegua
+schemes_help	Jogua-peteĩ-ohupyty-peteĩ, porcentaje descuento ha paquete fijo. Techapyrã: Jajogua 2 paracetamol jahupyty 1 vitamina.
+scheme_bogo_ph	Jogua 2 paracetamol ohupyty 1 vitamina
+add_scheme	Oñemoĩve BOGO .
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI ojepagáva réra (opcional) .
+show_upi_qr	Ohechauka UPI QR
+close_upi_qr	Oñemboty
+upi_qr_help	Cliente oescanea ha opaga. Epoko Egueraha pago opaga rire hikuái. Mokõiha pantalla: eipe’a Servidor URL /jehechauka LAN-pe.
+role_help_customer	Papel: Cliente — libro mayor de crédito (ondeve hikuái oréve). Peteĩchagua cliente térã proveedor ikatu avei ome’ẽ stock.
+role_help_both	Rols: Cliente + Proveedor — peteĩ cliente térã proveedor, libro mayor de crédito ha libro mayor ojepagáva, neto Informe-kuérape.
+role_help_supplier	Rol: Proveedor — jadeve chupekuéra umi mba’e ojejoguáva rehe.
+price_ph	Precio
+price_ph_gst_inside	Precio ({tax} avei)
+taxable_value	Valor imponible rehegua
+gst_inside_price_note	({tax} oikehápe)
+template_heading	Umi mba’e oñepyrũva
+template_info	{c} categoría ha {d} mbaꞌe oguerekóva taꞌãngamýi, oĩmava oñembojoapy hag̃ua. Umi precio oñepyrũ ₹0 — emoĩ nde mba’éva upe rire.
+template_import	Importa plantilla completa rehegua
+template_confirm	¿Emoĩve umi mbaꞌe {d} rehegua icategoríakuéra ndive? Umi mba’e reguerekómava opyta oĩháicha.
+template_yes	Heẽ, importación
+template_importing	Pohã jegueru tetã ambuére...
+template_import_progress	Ojegueru... {d}/{t}
+template_done	Opaite mba’e ore plantilla-gui oĩ nde mba’e’oka ári.
+template_imported	Oñemoĩve {d} mbaꞌe ha {c} categoría — emohenda hepykue ko pantalla-pe
+client_template_heading	Catálogo importación rehegua
+client_template_info	{title}: {c} categoría-kuéra, {d} mbaꞌe oguerekóva hepykue, taꞌãngamýi ha alias. Umi mba’e ofaltáva añoite — téra reguerekómava opyta.
+client_template_import	Ogueru tetã ambuére ko'ã pohã
+client_template_confirm	¿Emoĩve umi mba’e {d} {title}-gui? Umi mba’e reguerekómava opyta oĩháicha.
+client_template_importing	Ojegueru {title}...
+client_template_done	Opaite mba’e {title}-gui oĩ nde mba’e’oka ári.
+client_template_imported	Oñemoĩve {d} mbaꞌe ha {c} categoría {title}-gui
+app_template_heading	Ñemuha ñemboguatarã
+app_template_blurb	Eiporavo peteĩ catálogo ñepyrũrã ha tenda ñemboheko. «Ojesalta ko’áĝa ĝuarã» oheja nandi pe lista producto rehegua.
+app_template_skip	Ojesalta ko’áĝa ĝuarã
+app_template_status	Servidor oĩma — egueru peteĩ ñemboguatarã, térã ehasa
+app_template_importing	Ojeporu {title}...
+app_template_import_selected	Egueru pe eiporavóva
+app_template_wipe_warn	Kóva omopotĩ umi dato comercial rehegua umi cuenta-pe (venta, libro mayor) ha omoĩ umi plantilla tenda ñemboheko. ¿Resegisépa?
+app_template_wipe_continue	Esegíkena
+app_template_wipe_cancel	Eheja rei
+app_template_from_device	Egueru ko tembipuru’ígui
+app_template_from_device_help	Eiporavo peteĩ kundaha oguerekóva template.json (ha, ikatuháicha, shop_defaults.json).
+settings_app_tmpl_note	Plantilla tenda rehegua hekopete: catálogo ha tenda ñemboheko. Ojegueru jeývo peteĩ omopotĩ venta ha libro mayor, upéi ojeporu plantilla tenda ñemboheko.
+app_tmpl_named	{name} tenda rehegua plantilla
+cancel	Eheja rei
+removing	Oñembogue hína…
+removed	Oñembogue
+updating_order	Oñembopyahu hína…
+order_updated	Jerure oñembopyahúma
+opening_client	Oipe'ávo cliente...
+preparing_desk	Oñembosako'ívo escritorio...
+opening_server	Oipe'ávo servidor...
+creating_server	Omoheñóivo servidor...
+setup_restoring	Oñemoĩjeyhína backup…
+setup_restored	Oñemoĩjey — eike PIN Dueño pe backup-gui.
+add_dishes	Oñemoĩ pype pohã
+order_so_far	Ko tembiapoukapy rehe: {n} · {total}
+no_dish_match	Ndaipóri mba’e ojoajúva “{q}” rehe.
+pick_done	Ojejapo
+dishes_n	{n} mba’e
+reorder_ph	Ejogua hetave ko’ápe
+set_reorder	Oñemohenda nivel de reordenamiento
+low_stock_alert	Oguejy ohóvo — ojogua pya'e: {items}
+unpriced_note	Umi mba’e {n} nde mba’e’oka rehegua ndorekói gueteri hepykue — ofactura hikuái 0-pe remohenda peve peteĩ.
+show_unpriced	Ehechauka umi mba’e ndojehepyme’ẽiva añoite
+show_all_dishes	Ohechauka opaite mba’e
+role_title_rest_ph	Rol título (e.g. Capitán, Cocinero akã) .
+preset_help_rest	Cajero: ovende. Moakãhára: ovende + mba’e + omboyke/omoambue.
+kind_resale	Ojogua pohã
+kind_dish	Ani reipapa umi stock
+buy_unit_ph	Unidad (kg, litro, pcs) rehegua .
+add_another_way	+ Emoĩve ambue tape
+parts_status	Oike {a} de {b} · {c} ijasu gotyo
+save_expense	Oñongatu gasto
+rest_ph	Opytu’u
+low_badge	Ijyvate
+stock_empty	Ndaipóri gueteri mba’eve en stock — pe regravava’ekue Buy-pe ojehechauka ko’ápe.
+recent_changes	Umi ñemoambue nda’aréi ojejapóva
+lane_declared_label	Factura tributaria rehegua
+lane_owner_label	Memo efectivo rehegua
+money_lane_bill	Factura: {lane} .
+sel_copy	Ekopia
+sel_select_all	Eiporavo opavave
+sel_copied	Okopiáma
+nav_loading	Henyhẽhína…
+bill_line_logo	Logo
+bill_logo_picture	Ta'anga
+bill_logo_help	Pe'a ha yvatekue px‑pe. Nandi ohasa ta'anga rehe: peteĩ nandi oñongatu iñemohenda, mokõive nandi oipuru itamaño; mokõive oñemoĩramo oike ipype, ndojepysói araka'eve. Ta'anga'ỹre: logo ojehechaukáva oñongatu iyvatekue tenda nandi ramo; Mokañy oipe'a.
+bill_logo_choose	Eiporavo ta'anga
+bill_logo_remove	Embogue ta'anga
+bill_logo_none	Ndaipóri ta'anga
+bill_logo_unreadable	Ndaha'éi ta'anga ko app ikatúva omoñe'ẽ
+bill_logo_width	Pe'a (px)
+bill_logo_height	Yvatekue (px)
+bill_logo_tones	Hovyũ‑morotĩ
+bill_logo_tones_help	Hatã: opa kyta hũ térã morotĩ, logo hesakãvape g̃uarã. Kuarahy'ãme: hovyũ‑morotĩ oiko kyta michĩ ra'angáramo, ta'anga ha kuarahy'ã sua'ípe g̃uarã.
+bill_logo_solid	Hatã
+bill_logo_shaded	Kuarahy'ãme
+print_head_dots	Impresión akã pe (punto)
+print_head_dots_help	Punto akã térmico pe — 384 hetave 58 mm impresora-pe, 576 hetave 80 mm-pe, 832 ambue 104 mm-pe (ehecha manual). ESC/POS rehegua añoite. Papel pe ipe'aguive oñekorta akã rembe'ýpe, ndojeruréi hendápe pe línea oúva rehe. Nandi: ojeheja ojejapo haguáicha.
+settings_sec_sms	SMS tetãme
+sms_local_help	Pumbyryrépe: embojuruja SMS Gateway, emoneĩ app pyahu, ehai código 6 papapy. Wi-Fi peteĩnte. Pumbyrỹre ndojuajúiramo SMS opyta tapykuépe ha mostrador oku'e.
+sms_local_code_ph	Código moneĩ 6 papapy
+sms_local_pair	Embojuaju pumbyry
+sms_local_forget	Tesarái pumbyrýgui
+sms_local_unpaired	Ndaipóri pumbyry juajúva — SMS opyta tapykuépe
+sms_local_paired	Ojuaju: {url}
+sms_local_server_only	Embojuaju pumbyry SMS tembipuru ñemuháme
+sms_local_pairing	Oheka pumbyry Wi-Fi-pe...
+sms_local_paired_ok	Pumbyry ojuaju. SMS tapykuépe ohóta.
+sms_local_forgotten	Pumbyry SMS tesaráipe. Marandu opyta tapykuépe.
+sms_local_bad_code	Ehai código 6 papapy SMS Gateway-gui
+sms_local_busy	Ohekáma pumbyry
+sms_local_not_allowed	Ndaikatúi emoambue juaju SMS

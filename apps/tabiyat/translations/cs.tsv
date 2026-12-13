@@ -1,0 +1,951 @@
+# Czech — Čeština (cs). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Čárový kód / EAN
+composition_ph	Sůl / složení (lze vyhledávat)
+schedule_h_off	Plán H – vypnuto (vlajka vlastníka)
+schedule_h_on	Plán H – zapnuto (vlajka vlastníka)
+rx_expected_off	Očekávaný příjem – vypnuto (příznak vlastníka)
+rx_expected_on	Očekávaný příjem – zapnuto (příznak vlastníka)
+rx_note_ph	Poznámka k předpisu (volitelné – vaše znění)
+batch_ph	č. šarže
+expiry_ph	Vypršení platnosti (RRRR-MM-DD)
+expiry_alerts	Upozornění na vypršení platnosti (příštích 7 dní)
+expiry_none	Žádné šarže nevyprší v následujících 7 dnech.
+rx_nudge	Vlastník označený Rx / Plán H – v případě potřeby přidejte poznámku.
+unlock	Odemknout
+sell	Prodat
+buy	Koupit
+books	Denní kniha
+books_help	Dnešní pozice. Prodej = peníze. Koupit = nákupy a výdaje. Strany = úvěroví zákazníci a dodavatelé.
+buy_help	Výdajové poukázky a dodavatelské účty (výdaje). On-account zůstává v knize zákazníka nebo dodavatele.
+sell_money_in	Prodávejte léky
+buy_money_out	Výdajový / dodavatelský účet
+record_purchase	Rekordní nákup
+add_expense	Výdajový poukaz
+bank_book	Bankovní knížka
+credit_help	ID zákazníka nebo dodavatele je jedinečné (jména se mohou opakovat). Zákazník vede úvěrovou knihu (dluží nám); dodavatel nám prodává akcie (my jim dlužíme); obojí je v pohodě. Hlavní knihy zůstávají oddělené; zprávy ukazují net.
+party_kind_ph	Role: zákazník, dodavatel, oba…
+reports_help	Denní kniha, dlužníci a věřitelé, bankovní kniha, výdajové poukázky, zisk a ztráta.
+reports_today	Denní kniha (dnes)
+reports_month	Zisk a ztráta (měsíc)
+reports_aging	Nesplacený / debetní kredit
+reports_balance_sheet	Rozvaha
+reports	Bankovní knížka a výsledovky
+undo	Vrátit zpět
+stock_minus	− Zásoba
+stock_plus	+ Sklad
+settle_cash	Vyrovnat hotovost
+settle_card	Vyrovnat kartu
+items	Léky
+nav_items	Léky
+items_help	Klepnutím na položku ji upravíte. Nová položka vymaže formulář. Hledejte podle názvu nebo krátkého kódu, nastavte cenu (0 je v pořádku) a poté Přidat. Již zaznamenané tržby si ponechají jméno, které jim bylo účtováno.
+add_item	Přidat položku
+new_item	Nová položka
+adding_item	Přidávání nové položky
+editing_item	Editace
+save	Uložit
+remove	Odebrat
+removed_items	Odebrané položky
+removed_help	Obnovit vrátí položku zpět do položek přesně tak, jak byla – cenu, fotografii a kategorii.
+restore_item	Obnovit
+empty_catalog	Zatím žádné léky.
+total	Celkem
+cash	Hotovost
+upi	UPI
+card	Karta
+credit	Strany
+clear	Jasný
+today_prefix	dnes
+owed	vynikající
+back	Zpět
+sold_out	Není k dispozici
+restock	Doplnění zásob
+not_tracked	Nesledováno
+in_stock	na skladě
+marked_sold_out	Označeno jako nedostupné
+qty	Hmot./mno
+actual	Skutečné
+applied	Aplikováno
+note_ph	Poznámka (volitelné)
+rounded	ZAOKROUHLÉ
+split	Rozdělit
+bill_item_layout	Rozložení položky
+bill_item_layout_columns	Sloupce
+bill_item_layout_stacked	Skládaný
+bill_item_header	Záhlaví sloupců
+bill_item_name	Název medicíny
+bill_item_qty	množství
+bill_item_price	Cena
+bill_item_amount	Částka
+bill_item_note	Rx / poznámka k prodeji
+bill_item_col_sep	Pravidla sloupců
+slip_col_width	Šířka (mm)
+paper_heading	Virtuální papír
+paper_size	{w} × {h} mm
+paper_roll	role {w} mm
+paper_not_set	papír zatím není známý
+na	N/A
+virtual_width_mm	Virtuální šířka (mm)
+virtual_length_mm	Virtuální délka (mm)
+reported_width_mm	Hlášená šířka (mm)
+reported_length_mm	Hlášená délka (mm)
+reported_paper	Hlášeno: {paper}
+virtual_paper	Virtuální: {paper}
+printer_paper_help	Hlášený je papír, na který je nastaven ovladač této tiskárny; aplikace jej pouze čte a N/A znamená, že není žádný ovladač, kterého by se dalo zeptat. Virtuální je papír, o kterém říkáte, že je v tiskárně doopravdy, v mm; prázdná délka znamená roli. Tiskárna tiskne na svůj vlastní papír; virtuální papír říká aplikaci, kolik z něj je skutečný papír, pro náhled, délku stránky a umístění účtenky. Najděte tiskárny doplní prázdný virtuální papír a nikdy nezmění ten, který jste nastavili.
+preview_help	Tato účtenka tak, jak se vytiskne na tiskárně vybrané níže, ve skutečné velikosti na jejím virtuálním papíru. Bílá je místo, kde se tiskne, šedý papír je mimo dosah tiskárny a vybledlý tisk se ořízne. Devět čtverců je papír: klepněte tam, kde má účtenka být. Dlouhá účtenka pokračuje na dalších stránkách. Výběr tiskárny mění jen náhled.
+slip_col_start	Mezera na začátku (px)
+slip_col_end	Mezera na konci (px)
+slip_columns	Sloupce
+slip_col_header	Záhlaví
+slip_columns_help	Šířka každého sloupce zahrnuje jeho mezeru na začátku a na konci. Text se zalamuje uvnitř svého sloupce; co přesahuje šířku obsahu, se ořízne – na papíře i v náhledu.
+bill_total_qty_label	Štítek s celkovým množstvím
+bill_total_subtotal_label	Mezisoučet štítku
+bill_total_grand_label	Celkový štítek
+bill_total_paid_label	Zaplacený celkový štítek
+bill_meta_pair	Sdílet linku s
+bill_pair_alone	Sám
+bill_item_piece_on	Zapnuto
+bill_item_piece_off	Vypnuto
+bill_total_qty	Celkové množství
+bill_total_subtotal	Mezisoučet
+bill_total_grand	Celkový součet
+bill_total_number_under	Číslo pod
+bill_total_caption_under	Štítek pod
+bill_total_own_line	Vlastní řádek
+bill_total_caption_with	U čísla
+bill_total_caption_none	Bez štítku
+bill_total_place_help	Vlastní řádek tiskne tento součet samostatně. Pod sloupcem se jeho číslo tiskne v daném sloupci položek, ve velikosti a tloušťce tohoto řádku; součty sdílejí jeden řádek, dokud není některý sloupec obsazen, pak začne nový řádek. Štítek je u čísla, pod jiným sloupcem, nebo se vynechá. Řádky daně, obsluhy, zaokrouhlení a platby se řídí položkou Mezisoučet.
+kot_unassigned	Nepřiřazeno
+settings_hub_help	Otevřete jednu oblast po druhé – méně posouvání, jasnější volby.
+settings_sec_language	Jazyk a měna
+settings_sec_country	Země a daně
+settings_sec_tills	Jiná zařízení
+settings_sec_brand	Vaše značka
+settings_sec_units	Jednotky a převody
+settings_sec_pickers	Daňové sazby
+settings_sec_printers	Tiskárny
+settings_sec_bill	Formát účtenky
+settings_sec_selling	Schémata a prodej
+settings_sec_alerts	Upozornění
+alerts_help	Jak dlouho zůstávají stavové zprávy na obrazovce (toto přihlášení).
+snack_secs_ph	Sekundy (3–60, výchozí 10)
+snack_secs_save	Ušetřete čas upozornění
+snack_secs_saved	Uložený čas upozornění — {n} sekund
+settings_sec_backup	Zálohování a obnovení
+settings_sec_diag	Diagnostika
+diag_privacy_help	Protokoly zůstávají na tomto zařízení. Tajemství (PIN, hesla) se nikdy neukládají. Sdílení balíčku mimo zařízení vyžaduje pokaždé váš výslovný souhlas – nikdy se neprodává ani nedává třetím stranám.
+diag_level	Úroveň detailů
+diag_level_error	Chyby
+diag_level_warn	Varování
+diag_level_info	Info
+diag_level_debug	Ladit
+diag_support_start	Zahajte 30minutovou relaci podpory
+diag_support_stop	Ukončete relaci podpory
+diag_support_started	Relace podpory zapnuta — Podrobnosti ladění po dobu 30 minut
+diag_support_ended	Relace podpory skončila
+diag_export_local	Exportovat místní kopii
+diag_export_local_done	Místní diagnostika připravena v {path} – vyberte, kam chcete uložit kopii
+diag_approve_send	Schválit sdílení mimo toto zařízení
+diag_send_help	Schválení je jedno balení, poté vyprší. Dočasné – používá se pouze k opravě nebo vylepšení produktu. Nesdíleno s třetími stranami. Funguje na Linux, Windows, macOS a Android.
+diag_send_approved	Sdílení schváleno pro jeden balíček (platnost brzy vyprší)
+diag_export_send	Vytvořit sdílený balíček (vyžaduje schválení)
+diag_export_send_done	Sdílejte balíček připravený v {path} – vyberte, kam uložit, a poté odešlete pouze na podporu Kumkaj
+diag_save_bundle	Uložit kopii diagnostiky
+diag_bundle_saved	Diagnostická kopie byla uložena do {path}
+diag_bundle_failed	Diagnostickou kopii nelze uložit – zkuste to znovu
+diag_clear	Vymazat diagnostické protokoly
+diag_cleared	Diagnostické protokoly byly vymazány
+sidebar_settings	Postranní panel
+sidebar_settings_help	Stejné ikony jako postranní zábradlí. Přetažením řádku změníte pořadí. Přepnutím přepínače zobrazíte nebo skryjete. Nastavení a zámek vždy zůstanou na liště.
+sidebar_always_on_short	Vždy zapnuto
+sidebar_menu_items	Položky
+sidebar_enable_all	Povolit vše
+sidebar_disable_all	Zakázat vše
+sidebar_order_saved	Pořadí postranního panelu bylo uloženo
+sidebar_visibility_saved	Viditelnost postranního panelu uložena
+sales	Prodej
+day_close	Uzávěrka dne
+reports_expenses	Bankovní knížka a výsledovky
+nav_reports	Zprávy
+nav_settings	Nastavení
+nav_lock	Zámek
+all_items	Všechny položky
+frequent	Časté
+added_items	Přidané položky
+added_items_empty	Na tomto účtu zatím není nic – přidejte položku ze všech položek nebo kategorie.
+frequent_config_help	Většina prodaných položek z dokončených účtů. Nastavte, kolik dní se má zobrazit a kolik položek se má zobrazit.
+frequent_days_ph	Dny (1)
+frequent_limit_ph	Položky (24)
+frequent_apply	Použít
+frequent_saved	Časté: posledních {d} dnů, nejlepší {n} — {c} položky
+frequent_empty	V tomto období ještě nebyly dokončeny žádné prodeje – vyrovnejte účet (povoleno 0 ₹, když to říká Nastavení) a zobrazí se zde.
+zero_sales	Prodeje s nulovou hodnotou
+zero_sales_help	Povolit položky s cenou 0 ₹ a účty za 0 ₹ (zdarma / přání majitele). Ve výchozím nastavení zapnuto, takže bezplatné obálky se stále zobrazují v knihách Časté a denní.
+zero_sales_on	Povolit 0 ₹
+zero_sales_off	Vyžadovat cenu
+zero_sales_saved_on	Prodej s nulovou hodnotou povolen
+zero_sales_saved_off	Prodej musí mít cenu vyšší než 0 ₹
+added	Přidáno
+owes_word	dluží
+selected_word	Vybráno
+chip_clear_credit	clear — Úvěr nebo záloha
+chip_missing_customer	Chybí vybraný zákazník – vyberte jej znovu
+chip_no_customer	Zatím žádný zákazník – zadejte jméno a klepněte na Kredit
+credit_summary_fmt	{} zákazníků · otevřený úvěr {} · držené zálohy {}
+recent_label	Nedávné:
+inventory	Inventář
+branches	Větve
+credit_customers	Zákazníci a dodavatelé (úvěrové účty)
+customer_name_ph	Jméno zákazníka nebo dodavatele
+new_customer_ph	Jméno nového zákazníka nebo dodavatele
+item_price_ph	Cena
+start_template	Produkt
+team	Tým
+team_pins	Tým & PINs
+my_pin_settings	Moje PIN
+settings_hub_help_my_pin	Změňte odemknutí PIN pro osobu přihlášenou na tomto zařízení.
+team_self_help	Jedno přihlášení: nové PIN, nové heslo nebo obojí. Nechte pole prázdné, abyste zachovali to, co máte. Zeptejte se vlastníka, zda potřebujete jiné obrazovky nebo práva.
+pick	Vybrat
+advance	Záloha
+owner	vlastník
+staff	Zaměstnanci
+photo	Foto
+ok	OK
+this_shop	Režim serveru
+extra_till	Klientský režim
+off	Vypnuto
+server	Režim serveru
+client	Klientský režim
+language_currency	Jazyk a měna
+language	Jazyk
+language_setup_hint	Postupujte podle jazyka tohoto zařízení nebo si jej vyberte sami.
+lang_follow_platform	Jazyk zařízení
+lang_pick_user	Vyberte jazyk
+lang_platform_now	Jazyk zařízení nyní
+selected_language	Vybráno
+this_device	TOTO ZAŘÍZENÍ
+device_use_q	Jak bude toto zařízení používáno?
+choose_server	Vyberte server
+choose_server_hint	Otevřete existující server nebo jej vytvořte pro jinou firmu.
+create_new_server	Vytvořit nový server
+open_server	Otevřít
+new_server_name_ph	Nový název serveru (volitelné)
+server_remove_pin_ph	Vlastník PIN pro odebrání serveru
+only_owner_remove_server	Odebrat server může pouze vlastník
+owner_pin_remove_server	K odstranění tohoto serveru je vyžadován vlastník PIN
+device_setup_help	Toto zařízení může být obchod (Server) nebo další pokladna (Klient). Otevření jednoho nevymaže druhé. Spárovaný Klient si obchod pamatuje — při každém restartu není potřeba párovací kód. Bez Serveru zatím «Obnovit zálohu» otevře knihy z vybraného souboru (stejné kontroly jako Obnovit v Nastavení).
+currency	Měna
+backup	Zálohování
+use	Použijte
+dont_use	Nepoužívat
+add_branch	Přidat větev
+add_conversion	Přidat konverzi
+add_dishes_items	Přidat položky
+add_item_plain	Přidat položku
+add_note	Přidat poznámku
+add_opening_balance	Přidejte počáteční zůstatek
+add_staff	Přidejte zaměstnance
+add_unit	Přidat jednotku
+add_use_name	Přidejte / použijte tento název
+allow_extra_tills	Povolit další pokladny
+amend	Změnit
+apply_country_pack	Použít country pack
+datetime_appearance	Vzhled data a času
+datetime_appearance_help	Knihy uvnitř uchovávají první rok RFC3339. Ty pouze mění vzhled dat a hodin na účtech, sestavách a na obrazovce.
+datetime_example	Příklad nyní: {ex}
+date_order	Datum pořadí
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Hodiny
+time_format_24h	24 hodin
+time_format_12h	12 hodin
+attach_bill_photo	Přiložte fotografii účtu
+attach_pdf	Připojit PDF
+attach_photo	Přiložit fotografii
+attachments_last_expense	Přílohy (poslední výdaj)
+bank	Banka
+bank_in	Do banky
+bank_out	Z banky
+bank_reconciliation	Bankovní odsouhlasení
+bank_to_till	Banka → do
+book_add_dish	Kniha — přidat položku
+book_opening_credit	Kniha — otevírací zápočet
+branch_name_sell_ph	Název pobočky k prodeji
+bring_my_book	Přines mou knihu
+business_tax_id_ph	Obchodní daňové identifikační číslo
+caption_bank	BANKA
+caption_bills	ÚČTY
+caption_outstanding	VYNIKAJÍCÍ
+caption_payments_today	PLATBY DNES
+caption_today	DNES
+card_amount_ph	Částka karty
+cash_amount_ph	Částka v hotovosti
+cash_memo	Oznámení o hotovosti
+choose_icon	Vyberte ikonu
+choose_logo	Vyberte logo
+clear_icon	Vymazat ikonu
+clear_photo	Jasná fotka
+copy_day_book_csv	Kopírovat denní knihu CSV
+copy_day_close	Kopírovat den zavřít
+copy_items_csv	Kopírovat položky CSV
+copy_outstanding_csv	Zbývající kopie CSV
+copy_parties_csv	Kopírovat zákazníky a dodavatele CSV
+copy_party_ledger_csv	Kopírovat knihu zákazníků CSV
+copy_receipt	Zkopírujte účtenku
+share_whatsapp	Sdílet WhatsApp
+lan_pages_heading	Zákaznické stránky na Wi-Fi
+lan_pages_help	Na Wi-Fi tohoto obchodu fungují zákaznické stránky pro zobrazovací panel a zpětnou vazbu. Lidé s mobilními daty potřebují cloud později. Kartový terminál nebo platební odkaz jsou volitelné a nikdy neblokují přepážku.
+diag_send_heading	Sdílejte mimo toto zařízení
+crm_heading	Zákazníci a zprávy
+crm_help	Narozeniny, věrnost, neaktivní a nejlepší hosté — fronta SMS nebo WhatsApp záměry. Ve zprávě použijte {name} a {points}. Vlastník kohoutky odeslat; nic nevybuchne samo od sebe.
+crm_queue_sms	Fronta SMS
+crm_queue_wa	Fronta WhatsApp
+crm_seg_bday_week	Narozeninový týden
+crm_seg_bday_month	Narozeninový měsíc
+crm_seg_phone	S telefonem
+crm_seg_loyalty	Loajalita
+crm_seg_inactive	Neaktivní
+crm_seg_top	Nejdražší
+birthday_ph	Narozeniny (MM-DD nebo RRRR-MM-DD)
+crm_message_ph	Všechno nejlepší k narozeninám {name}! Máte {points} bodů.
+till_apply_redeem	Použít na účet
+till_clear_redeem	Jasné uplatnění
+till_wallet_topup	Doplňte peněženku
+till_issue_voucher	Vystavit voucher
+till_points_ph	Body k uplatnění
+till_wallet_ph	Částka peněženky k útratě
+till_voucher_code_ph	Kód voucheru
+till_voucher_amt_ph	Částka voucheru (prázdné = vše)
+till_wallet_topup_ph	Dobitá částka v peněžence
+till_voucher_issue_amt_ph	Vystavit částku voucheru
+till_voucher_issue_code_ph	Nový kód voucheru
+bulk_price_apply	Použít hromadnou cenu
+copy_report	Zkopírujte zprávu
+counted_cash_ph	Spočítaná hotovost v zásuvce
+country_tax	Země a daně
+create_backup	Vytvořte zálohu
+credit_limit_heading	Kreditní limit (vybraný zákazník nebo dodavatel)
+delete_party	Smazat vybraného zákazníka nebo dodavatele
+done_open_books	Hotovo — otevřené knihy
+drawer_count	Počet zásuvek (volitelné)
+expense_heading	Výdaj
+export_day	Exportní den
+extra_note_bill_ph	Zvláštní poznámka k tomuto účtu / prodeji
+extra_tills_heading	Extra pokladny
+other_devices_help_heading	Nastavte další zařízení
+other_devices_help	Na tomto zařízení (serveru): Ostatní zařízení → Povolit extra pokladny. Poznamenejte si párovací kód a adresu Wi-Fi. Klepněte na možnost Povolit připojení dalších zařízení, pokud se zobrazí. Na počítači klepněte na Začít s tímto počítačem. Na každém druhém zařízení: nainstalujte aplikaci, vyberte režim klienta, najděte server obchodu (nebo zadejte adresu), zadejte párovací kód, spárujte nyní. Objednávky čekají na zařízení, pokud Wi-Fi klesne, a odejdou, když server znovu odpoví. Extra tiskárny se nastavují na Serveru (Nastavení → Tiskárny) — extra pokladny tam posílají účty.
+forget_shop	Zapomeňte na tento obchod
+goods_received	Zboží přijaté
+import_day	Den importu
+import_items_csv_plain	Importovat položky CSV…
+import_parties_csv	Importujte zákazníky a dodavatele CSV…
+item_name	Název položky
+login_id_ph	Uživatelské jméno
+mark_cleared	Mark vymazán
+new_party_clear	Nový zákazník nebo dodavatel (jasný formulář)
+new_party_kind_supplier_ph	Nový druh zákazníka nebo dodavatele (dodavatel)
+next_order	Další objednávka (čistý stůl)
+note_gstin_ph	Poznámka / GSTIN / připomenutí dohody
+notes_attach_party	Poznámky a přílohy (vybraný zákazník nebo dodavatel)
+notes_attach_sale	Poznámky a přílohy (vybraný prodej)
+on_account_ap	Na účet (AP)
+org_optional_ph	Organizace (volitelné)
+paid_by	Zaplaceno
+paid_now	Nyní zaplaceno
+pair_now	Spárujte nyní
+pairing_code_ph	Párovací kód
+party_name_selected_ph	Jméno zákazníka nebo dodavatele (nebo vybrané použití)
+password_ph	Heslo
+pay_ap_card	Platit kartou AP
+pay_ap_cash	Zaplaťte AP v hotovosti
+pay_ap_heading	Zaplaťte, co jim dlužíme (AP)
+pay_ap_upi	Zaplaťte AP UPI
+pay_selected_heading	Vybraná platba (vyrovnat dluh / vzít zálohu)
+print_open	Vytisknout / otevřít
+reason_amend_ph	Důvod změny / neplatné / vrácení peněz
+reason_note_ph	Důvod / poznámka (plýtvání, počet, …)
+record_day_close	Uzavření rekordního dne
+business_day	Kdy začíná «dnes» znovu?
+business_day_help	Při volbě «Do uzávěrky dne» pokračuje «Denní kniha» i po půlnoci, dokud nezaznamenáte uzávěrku dne. Při volbě «Kalendářní půlnoc» den končí v 00:00 místního času.
+biz_day_until_close	Do uzávěrky dne
+biz_day_midnight	Kalendářní půlnoc
+business_day_saved	Obchodní den uložen
+report_day_lens	Zobrazit «dnes» jako
+report_day_lens_help	Jen zobrazení — nemění, kdy «Uzávěrka dne» začne «dnes» znovu. «Podle uzávěrky dne» se řídí poslední uzávěrkou dne; «Podle půlnoci» končí den v 00:00 místního času.
+report_lens_day_close	Podle uzávěrky dne
+report_lens_midnight	Podle půlnoci
+refresh_from_shop	Obnovit z obchodu
+refund	Vrácení peněz
+remove_selected	Odebrat vybrané
+request_bill	Vyžádejte si účet
+restaurant_name_ph	Název obchodu (volitelné)
+restore_backup	Obnovit zálohu
+role_both	Obojí
+role_admin	Admin
+role_cashier	Pokladník
+role_customer	Zákazník
+role_manager	manažer
+history_retention	Historie obchodování
+history_retention_help	Automaticky vymazat staré prodeje a staré vstupenky. Léky, personál a prostředí zůstávají. Clear nyní vymaže všechny obchodní řádky a zachová nastavení.
+history_off	Nechat
+history_day_close	V den zavřít
+history_after_hours	Po hodinách
+history_hours_ph	Hodiny (1–168, výchozí 4)
+history_hours_save	Ušetřete hodiny
+history_clear_now	Vymazat historii nyní
+history_hours_saved	Hodiny historie uloženy
+rollup	Souhrn
+save_brand	Uložit značku
+save_business_id	Uložit ID firmy
+save_features	Uložit
+save_features_named	Ušetřete {name}
+save_features_ok	Uloženo nastavení pro {name}
+save_names	Uložte jména
+second_way	Druhý způsob
+server_ip_ph	IP serveru (např. 192.168.1.10)
+set_credit_limit	Aplikujte limit na zákazníka nebo dodavatele
+set_login_selected	Použít přihlášení na vybrané
+set_login_named	Použít přihlášení na {name}
+shop	Obchod
+show	Zobrazit
+spreadsheet_csv	Tabulka (CSV)
+start_fresh	Začněte znovu
+stop_extra_tills	Zastavte další pokladny
+backup_auto	Automaticky zálohováno každý den · posledních {when} · posledních 14 dní je uloženo v {dir}.
+backup_auto_none	Automaticky zálohováno každý den – první se spustí během okamžiku.
+backup_copy_to	Kopie také jdou do {dir}.
+backup_copy_btn	Také zkopírovat zálohy do složky…
+autostart_off	Začněte s tímto počítačem
+autostart_on	Spustí se s tímto počítačem ✓ – klepnutím zastavíte
+autostart_done_on	Tento počítač nyní otevře aplikaci při svém spuštění – server obchodu je po výpadku proudu zpět.
+autostart_done_off	Tento počítač již při spuštění aplikaci neotevře.
+device_forgotten	Obchod toto zařízení zapomněl — spárujte jej znovu s aktuálním kódem obchodu. Objednávky, které na něj čekají, jsou zachovány.
+lan_offline	Server obchodu je nedostupný
+forget_device	Zapomeňte
+last_seen	viděl
+copy_pair_code	Zkopírujte párovací kód
+new_pair_code	Nový párovací kód
+pair_finishing	Dokončení páru... použití knih obchodu
+pair_opening	Otevírání pokladny…
+lan_offline_waiting	Server obchodu nedostupný · {n} čeká
+lan_connecting	Připojování k obchodu…
+lan_live	Živě
+lan_sending	{n} odeslání
+lan_sign_in_to_send	Chcete-li odeslat {n}, přihlaste se znovu
+lan_pair_again	Znovu toto zařízení spárujte
+lan_update_app	Aktualizujte aplikaci – toto zařízení a server obchodu mají různé verze
+allow_firewall	Povolit připojení dalších zařízení
+firewall_blocked	Brána firewall tohoto počítače blokuje ostatní zařízení – klepněte na Povolit připojení dalších zařízení.
+firewall_waiting	Čekání na výzvu správce…
+lan_join_help	Na druhém zařízení: Režim klienta → Najděte server obchodu (nebo zadejte {addr}) → párovací kód {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Připojte toto zařízení k Wi‑Fi pro adresu.
+lan_not_listening	Nepřijímá zařízení (port {port} obsazený). Restartujte aplikaci.
+lan_tills_off	Extra pokladny jsou vypnuté. Umožněte jim, aby se připojilo jiné zařízení.
+paired_with	Spárováno · {url}
+not_paired	Nespárováno
+choose_device_use	Vyberte Server nebo Klient.
+paired_note	Spárováno. Chcete-li prodat, odemkněte nebo aktualizujte nejnovější.
+last_update_at	Poslední aktualizace: {time}.
+pair_intro	Najděte server nebo zadejte jeho adresu a párovací kód.
+queue_waiting	Čekání na příchod do obchodu ({n}):
+queue_tries	Vyzkoušeno {n} krát · poslední odpověď: {e}
+save_backup_copy	Uložit záložní kopii…
+backup_copy_saved	Záložní kopie uložena – ponechat ji mimo toto zařízení (zařízení USB nebo jiné zařízení)
+backup_copy_overdue	Po dobu {n} dní neopustila toto zařízení žádná záložní kopie — Nastavení → Záloha
+backup_copy_failed	Záložní kopii tam nelze uložit – vyberte jiné místo
+clock_off	Hodiny tohoto zařízení jsou {min} min mimo server obchodu — nastavte na tomto zařízení správný čas
+printers_heading	Tiskárny
+printers_help	Najděte tiskárny, klepnutím na jednu ji vyberte a poté vytiskněte zkušební stránku pouze na tomto zařízení. Tiskárny účtenek: Formát účtenky → Účet.
+printers_host_only	Tiskárny jsou nastaveny na zařízení prodejny (Server). Tato pokladna tam posílá účty a staré vstupenky — Najít / přidat / přiřadit zůstává na serveru. Zkušební stránka a velikost tisku faktury přejdou na server.
+printers_find_heading	Najděte tiskárny
+printers_find_tip	Najít prohledá toto zařízení a udržuje seznam aktuální.
+printers_pool_empty	(zatím žádné – klepněte na Najít)
+printer_assign_dd	Skutečná tiskárna: {place}
+printer_assign_pick	Vyberte skutečnou tiskárnu
+printer_profile_heading	Rozložení
+vp_delivery_heading	Doručení
+vp_delivery_help	Jak tato virtuální tiskárna odesílá úlohy — dokument OS, nezpracované bajty nebo ESC/POS. O obsahu složenky (velikost písma, obtékání, okraje) rozhoduje faktura / formát složenky, nikoliv zde.
+vp_delivery_spooler	Dokument OS (systémový spooler)
+vp_delivery_escpos	ESC/POS tepelné příkazy
+virtual_printer_new	Nová virtuální tiskárna
+virtual_printer_selected	Úprava „{name}“ – klepnutím na jinou položku v seznamu přepnete
+config_layout_portrait	Portrét
+config_layout_landscape	Krajina
+config_send_os	Zařazování systému
+config_send_escpos	ESC/POS
+virtual_printers_heading	Virtuální tiskárny
+virtual_printers_empty	Zatím žádné virtuální tiskárny – níže nastavte hodnoty a poté Uložit. Až nějaké budete mít, klepněte na některou v seznamu a upravte ji.
+virtual_printer_name_ph	Název virtuální tiskárny (volitelné)
+virtual_printer_create	Vytvořte virtuální tiskárnu
+virtual_printer_save	Uložit virtuální tiskárnu
+virtual_printer_delete	Smazat virtuální tiskárnu
+virtual_printer_created	Virtuální tiskárna „{name}“ byla vytvořena
+virtual_printer_deleted	Smazána virtuální tiskárna „{name}“
+virtual_printer_updated	Virtuální tiskárna aktualizována
+virtual_printer_updated_named	Virtuální tiskárna „{name}“ aktualizována
+virtual_draft_layout	Hodnoty nastavené pro další virtuální tiskárnu
+virtual_need_real	Nejprve vyberte skutečnou tiskárnu
+virtual_need_select	Vyberte virtuální tiskárnu, kterou chcete odstranit
+real_printer_selected	Vybráno: {name}
+route_editing	Editace: {name}
+route_cleared	Vymazáno {name}
+route_tap_selected	vybrané
+printer_target_ph	Název systémové tiskárny nebo hostitel:9100
+printer_target_default	obvyklá tiskárna tohoto počítače (prázdná adresa)
+route_bill	Účet
+station_print_pick_first	Nejprve si vyberte ošetřovací část
+bill_printers_dd	Tiskárny na účet
+bill_printers_dd_n	{n} tiskáren na účet · klepnutím změňte
+printer_mode_first	Nejprve to funguje
+printer_mode_all	Tisk na všechny
+station_vp_attached	Připojena tiskárna
+station_vp_detached	Tiskárna odstraněna ze stanice
+print_test_page	Vytiskněte zkušební stránku
+no_printer_assigned	Žádná tiskárna
+test_page_pick_first	Nejprve vyberte tiskárny pro zkušební stránku – poté vytiskněte zkušební stránku
+test_printers_dd	Tiskárny pro zkušební stránku
+test_printers_dd_n	{n} tiskáren pro zkušební stránku · klepněte pro změnu
+test_printer_picked	Test na: {name}
+test_printer_cleared	Netestuje se na: {name}
+test_page_sent_n	Zkušební stránka odeslána na {n} tiskáren
+printers_saved	Uloženo
+test_page_sent_one	Zkušební stránka odeslána na {name} – zkontrolujte tuto tiskárnu
+printers_found	Nalezeno {n}: {list}
+printers_find_synced	Nalezeno {n} — {new} nových
+printer_already_added	již přidáno
+printer_already_saved	Již uloženo: {name}
+find_printers	Najděte tiskárny
+printers_looking	Při pohledu…
+saving_printer	Přidávání tiskárny…
+cancelled	Zrušeno
+press_back_again_exit	Pro ukončení stiskněte znovu tlačítko Zpět
+printers_tap_find	Klepnutím na Najít zobrazíte seznam tiskáren, které toto zařízení může používat.
+printers_none_found	Nebylo nalezeno – zadejte název systémové tiskárny nebo IP (např. 192.168.1.50).
+printer_from_find	Přidáno {name}
+queue_refused	Neakceptováno obchodem ({n}) – zkontrolujte každý u přepážky:
+clear_not_accepted	Zaškrtnuto – vymažte tento seznam
+device_name_ph	Název tohoto zařízení
+lan_last_update	poslední aktualizace {time}
+lan_not_accepted	{n} nepřijato
+connected_now	nyní připojeno
+backup_failed	Poslední automatické zálohování se nezdařilo: {e}
+backup_overdue	Žádná záloha po dobu {n} dní – nechte aplikaci otevřenou na tomto zařízení, aby mohla zálohovat.
+disk_low	Pouze {mb} MB volného místa na tomto zařízení — zálohování brzy selže. Uvolněte místo.
+connection_to_shop	Spojení s obchodem
+supplier_name_ph	Jméno dodavatele (nebo zákazníka)
+supplier_ph	Dodavatel
+switch_device	Přepněte toto zařízení
+take_payment	Přijměte platbu
+tax_added_till	{tax} exkluzivní
+tax_inside_price	{tax} včetně
+tax_invoice	Daňový doklad
+till_to_bank	Do → banka
+units_heading	Jednotky
+unlock_after_pairing	Zadejte PIN
+unlock_with_login	Odemkněte přihlášením
+unmark	Zrušit označení
+update_my_password	Aktualizujte mé heslo
+update_my_pin	Aktualizujte mé přihlášení
+duress_heading	Nouzové odemknutí PIN (pouze vlastník)
+duress_help	Volitelný. Pokud tento PIN zadáte při odemykání místo vašeho, budou vymazány všechny položky knih (prodeje, účetní knihy, historie) a pokladna se otevře, protože vlastník vypadá normálně – léky, ceny, přepážky, personál a nastavení zůstanou. Schéma a konfigurace nebudou odstraněny. Používejte pouze v případě, že jste nuceni odemknout. Ponechte prázdné a uložte pro vypnutí. Nikdy není stejný jako něčí PIN.
+duress_pin_ph	Nouzové PIN (4–12 číslic)
+duress_confirm_ph	Zadejte znovu pro potvrzení
+save_duress_pin	Uložit nouzové PIN
+clear_duress_pin	Vypnout nouzové PIN
+duress_on	Nouzové odemknutí PIN je zapnuto
+duress_off	Nouzové odemykání PIN je vypnuté
+duress_saved	Nouzové odemknutí PIN uloženo
+duress_cleared	Nouzové odemykání PIN je vypnuto
+upi_amount_ph	částka UPI
+void	Neplatný prodej
+write_off_ap	Odepsat AP
+write_off_heading	Odepsat (vymazat bez platby)
+write_off_nil	Odepsat / nulový zůstatek
+your_brand	Vaše značka (v aplikaci)
+your_categories	Vaše kategorie
+account_kind	Druh účtu (klepněte na jeden)
+actual_total_cap	SKUTEČNÝ CELKEM
+amend_help	Vyberte prodej, který chcete upravit, zrušit nebo vrátit peníze. Změny uchovávají úplnou historii. Zaokrouhlený součet začíná stejnou jako Použito — upravte pouze na zaokrouhlení. Zrušení a vrácení peněz může vyžadovat vlastníka nebo manažera PIN (zapsáno výše; zaznamenáno s vaším jménem).
+applied_total_cap	UPLATNĚNO CELKEM
+bank_balance	Bankovní zůstatek
+bank_net_today	Bankovní síť dnes
+branch_export_help	Export zapíše branch_snapshot_CODE_DATE.json do složky záloh a zkopíruje jej do schránky. Chcete-li importovat den jiné prodejny, uložte její soubor jako import_branch_snapshot.json do stejné složky a klepněte na Importovat.
+brand_shown_help	Zobrazuje se na obrazovkách uvnitř aplikace. Název a ikona nainstalované aplikace na tomto zařízení zůstanou jako výpis platformy.
+app_icon	Ikona aplikace
+logo_help	Volitelná značka obchodu na obrazovkách v aplikaci.
+onboard_layout	Co získáte
+item_photo_help	Volitelné. Bez fotografie zobrazujeme iniciály z názvu položky.
+stamp_heading	Razítko
+stamp_image_help	Volitelný obrázek razítka na vytištěných účtenkách a zákaznickém displeji.
+payment_qr_heading	Platba QR
+payment_qr_image_help	Statické QR na účtech a zákaznickém displeji; jinak platící používá dynamický UPI QR z VPA výše.
+cash_in_hand	Peníze na ruku (do)
+change_my_pin_heading	Moje přihlášení
+connect_to_server	Připojte se k serveru
+counter_locked	Počítadlo 01 · Uzamčeno
+country_pack_help	Balíček země nastavuje název daně a matematiku, okamžitou platbu a identifikační číslo firmy vytištěné na účtech. Kumkaj nikde nepodává daně ani nevystavuje vládní elektronické faktury.
+currency_use_help	Přejděte a klepněte na Použít pro jakoukoli podporovanou měnu.
+day_close_help	Záznam uzavření dne uloží tento souhrn (a odchylku v zásuvce, pokud se počítá) do protokolu auditu. Nepřestává se prodávat.
+expenses_word	Výdaje
+feature_access_help	Co mohou otevřít – volitelné; výše uvedená úloha již nastavuje výchozí hodnotu
+fresh_book_tabiyat	Čerstvé = prázdný katalog (položky přidejte později). Kniha = níže zadejte otevírací sklad a kdo vám dluží.
+fresh_selected	Čerstvě vybráno — katalog zůstane prázdný. Až budete připraveni, klepněte na Hotovo.
+gross_word	Hrubý
+how_start	Jak chcete začít?
+later_country_pack	Později: Nastavení → použijte svůj balíček země pro daňové a platební štítky.
+local_badge	MÍSTNÍ
+mix_type_hint_tabiyat	V případě potřeby rozdělit na hotovost / UPI / kartu / kredit. Kredit potřebuje zákazníka výše.
+money_in_sales	Peníze v (prodej)
+net_word	Síť
+offline_badge	OFFLINE
+optional_login_help	Volitelné přihlášení (id + heslo). Vlastník nastaví jednou; heslo může později změnit pouze uživatel.
+or_unlock_login	Nebo odemkněte pomocí přihlašovacího jména + hesla
+or_unlock_shop_login	Nebo odemkněte přihlášením do obchodu
+shop_login_help	Volitelné: místo PIN odemkněte pomocí uživatelského jména a hesla zaměstnanců tohoto obchodu (funguje offline).
+cloud_account_title	Účet Tabiyat
+cloud_account_help	Zaregistrujte se nebo se přihlaste pomocí stejného účtu jako tabiyat.shop/account. Vytvoří vaše cloudové ID a bezplatný plán.
+cloud_name_ph	Jméno (volitelné)
+cloud_email_ph	E-mail
+cloud_password_ph	Heslo
+cloud_continue	Pokračovat
+cloud_forgot	Zapomněli jste heslo?
+cloud_web_methods	Google a další metody na webu
+cloud_signing_in	Přihlašování…
+cloud_sending_reset	Odesílání odkazu pro resetování…
+cloud_forgot_sent	Pokud má tento e-mail účet, je na cestě odkaz pro obnovení.
+cloud_welcome	Jste přihlášeni jako {user} · {plan}
+cloud_created	Účet vytvořen. Zkontrolujte svůj e-mail a ověřte, kdy můžete.
+cloud_cancel	Zrušit
+permission_preset	Job
+product_only_tabiyat	Tabiyat je operační systém lékáren: prodej léků, vedení šarží/exspirace, úvěry a knihy – offline na vašich zařízeních. Příznaky H/Rx plánu jsou poznámky vlastníka, nikoli soulad.
+purchases_cogs	Nákupy (COGS)
+restore_help	Obnovit: vyberte zálohu. Knihy se otevírají tak, jak byly tehdy; knihy tak, jak jsou nyní, jsou uloženy jako první, takže to lze vrátit zpět.
+wipe_data_heading	Smazat místní data
+wipe_data_help	Pouze vlastník – stejné možnosti jako odinstalace systému Windows. Obchodní záznamy vymažou historii obchodování, ale zachovají položky a nastavení (jako je PIN pro nouzové odemknutí). Nastavení obchodu odstraní databázi knih. Předvolby obrazovky vymaže okno/jazyk. Potvrďte pomocí PIN vlastníka. Kód PIN pro nouzové odemknutí na Teamu je samostatný (skryté vymazání při odemknutí).
+wipe_trading	Obchodní záznamy
+wipe_schema	Nastavení obchodu
+wipe_ui	Předvolby obrazovky
+wipe_owner_pin_ph	Vlastník PIN ke smazání
+wipe_delete_selected	Smazat vybrané
+wipe_owner_only	Místní data může odstranit pouze vlastník.
+restore_owner_only	Zálohu může obnovit pouze vlastník.
+wipe_owner_pin_needed	Chcete-li odstranit místní data, zadejte vlastníka PIN.
+wipe_nothing_selected	Vyberte, co chcete smazat jako první.
+wipe_done	Vybraná místní data byla smazána.
+wipe_schema_done	Nastavení obchodu bylo vymazáno – pokračujte výběrem Server nebo Klient.
+rounded_total	Zaokrouhlený součet
+setup_app_tabiyat	Nastavte Tabiyat
+shop_logo_optional	Logo obchodu (volitelné)
+stock_type_help	Zadejte název položky (stačí část), množství a poté upravte. Položky, které ještě nejsou započítány, je třeba Spustit jednou sledování.
+team_owner_help	Chcete-li někoho přidat, nechte osobu prázdnou: jméno, úlohu, uživatelské jméno, PIN a volitelné heslo a poté Přidat. Vyberte osobu, která bude upravovat stejný druh formuláře – jméno, uživatelské jméno, heslo, obrazovky a práva – a poté Uložit. Vaše vlastní PIN a heslo jsou jedním přihlášením ve spodní části. Vlastník nemění PIN nikoho jiného.
+staff_name_ph	Jméno personálu
+staff_copy_hire_ph	Kopírovat nastavení z (volitelné)
+staff_copy_hire	Použijte nastavení této osoby
+staff_edit_name_ph	Zobrazovaný název
+staff_rename	Uložit jméno
+staff_copy_edit_ph	Zkopírujte nastavení od jiné osoby
+staff_copy_edit	Zkopírujte jejich nastavení na vybrané
+staff_copy_edit_onto	Zkopírujte jejich nastavení do {name}
+staff_deactivate_named	Odebrat {name}
+staff_renamed	Jméno bylo uloženo
+staff_setup_copied_hire	Nastavení zkopírováno z {name} — nastavte nový název a PIN, poté Přidat zaměstnance
+staff_setup_copied_edit	Nastavení {from} zkopírováno do {to}
+staff_copy_need_selected	Vyberte, koho chcete upravit jako první
+staff_copy_same	To je stejná osoba – vyberte si někoho jiného
+staff_rename_need_selected	Vyberte, koho chcete přejmenovat jako prvního
+team_pick_hint	Vyberte, koho chcete upravit – obrazovky, práva na peníze a stanice se zobrazí pouze této osobě.
+team_features_changed	Obrazovky změněny — Uložte nastavení pro tuto osobu
+team_rights_changed	Práva změněna — Uložit nastavení pro tuto osobu
+they_owe_us	Dluží nám
+unit_at_cap	jednotka @
+units_help	Kódy pro štítky položek (kg, kus, pytel). Každá jednotka musí být napojena — přímo nebo prostřednictvím jiných jednotek — na normu (kg · cm · ml · ks), např. 1 přepravka = 2 krabice a 1 krabice = 20 cm. Převody: 1 od = faktor do. Měny nejsou nikdy jednotky.
+units_picker_help	Klepnutím na Zapnuto/Vypnuto zobrazíte jednotku v nástroji pro nákup a výběr položek. Vypnuté jednotky stále převádějí.
+unit_picker_on	Zapnuto
+unit_picker_off	Vypnuto
+we_owe_them	Dlužíme jim
+who_unlocking	Kdo odemyká?
+locked_word	Zamčeno
+set_owner_pin	NASTAVIT VLASTNÍKA PIN
+enter_owner_passcode	ZADEJTE HESLO VLASTNÍKA
+enter_staff_passcode	ZADEJTE PERSONÁLNÍ HESLO
+pin_hint_choose	Vyberte 4–12 číslic · Enter nebo Unlock pro uložení
+pin_hint_new	Nový 4–12místný vlastník PIN · Enter nebo Unlock
+pin_hint_shop_code	Zařízení obchodu · párovací kód {}
+pin_hint_books	Toto zařízení drží knihy
+pin_hint_paired	Extra do spárování – odemknutí před prodejem
+pin_hint_pair_first	Extra till — nejprve spárujte se zařízením obchodu
+unlock_to_continue	Chcete-li pokračovat, odemkněte
+no_staff_yet	Zatím žádní zaměstnanci – odemkněte jako vlastník, poté tým
+icon_new_selected	Ikona: vybrán nový soubor – klepněte na Uložit značku
+icon_custom	Ikona: vlastní značka místa konání
+icon_default	Ikona: Značka Kumkaj (výchozí) — vyberte si vlastní
+logo_yours	Logo: logo vašeho obchodu – zobrazené na obrazovkách a účtenkách
+logo_default	Logo: značka Kumkaj (výchozí) — vyberte si vlastní, pokud nějaké máte
+setup_complete	Nastavení dokončeno
+onboard_fresh_tmpl	Nové · {} — katalog začíná prázdný; přidat položky do položky Položky a poté Hotovo.
+onboard_book_tmpl	Rezervovat · {} — přidejte položky a úvodní kredit a poté Hotovo.
+tmpl_blurb	Pult lékárny: léky, šarže/expirace, kata, knihy.
+reports_facet_title	Zprávy
+reports_facet_help	Denní knihy, stárnutí zákazníků nebo dodavatelů, bankovní pošty a dobové zisky a ztráty.
+against_bill_ph	Proti účtu č. výše (volitelné)
+aliases_ph	Aliasy, krátká jména — oddělené čárkou
+amount_blank_full_ph	Částka (prázdné = úplný zůstatek)
+amount_owed_ph	Dlužná částka
+amount_ph	Částka
+amount_received_ph	Přijatá částka
+amount_we_pay_ph	Částka, kterou platíme
+business_name_ph	Obchodní název
+code_bag_ph	Kód (pytel)
+conv_factor_ph	Faktor (25 = 1 pytel → 25 kg)
+country_code_ph	Kód země např. IN, GB, US, AE, BR
+credit_khata_amount_ph	Částka kreditu / kreditní knihy
+credit_limit_ph	Kreditní limit (0 = žádný)
+from_code_ph	Z kódu (sáčku)
+login_id_opt_ph	Uživatelské jméno (povinné, jedinečné)
+manager_pin_ph	Manažer PIN ke schválení (pouze pokud nemůžete zrušit)
+new_branch_name_ph	Nový název pobočky
+new_password_ph	Nové heslo (volitelné)
+new_pin_ph	Nové PIN (4–12 číslic)
+note_bank_ph	Poznámka (vklad, výběr, …)
+note_buy_expense_ph	Poznámka (palivo, nájem, …)
+options_tabiyat_ph	Možnosti — Velikost*: Malá=199, Velká=399…
+phone_ph	Telefon
+place_name_ph	Název tohoto místa
+qty_example_ph	Množství (např. 1,5 za kg)
+quantity_ph	množství
+reason_required_ph	Důvod (vyžadováno)
+service_pct_ph	Služba % volitelné 0/10/12
+short_code_ph	Krátký kód (MG02)
+starting_password_ph	Počáteční heslo (volitelné)
+starting_pin_ph	Počínaje PIN (4–12 číslic)
+tax_rate_ph	Název daňové sazby nebo % — Standardní, Snížená, 0, 5, 12, 18, 20
+to_code_ph	Do kódu (kg)
+uncleared_no_ph	Nevymazáno # výše
+unit_cost_ph	Jednotková cena
+unit_name_bag_ph	Jméno (Taška)
+unit_plate_ph	Jednotka (prázdné = každá)
+pay_credit	Na účet
+book_kind_today	Dnes knihy
+book_kind_month	Knihy tohoto měsíce
+book_kind_aging	Nesplacený / debetní kredit
+book_kind_balance	Rozvaha
+order_help	Klepnutím na položku ji přidáte.
+categories_help	Klepněte na «Použít», abyste položku výše zařadili do této kategorie. Fotka dá kategorii obrázek; bez ní ukazuje iniciály.
+dish_search_ph	Vyhledejte jméno, sůl nebo čárový kód…
+sizes_as_items_ph	Velikosti jako samostatné položky (volitelné) — Half=120, Full=200
+dish_group_ph	Síla / skupina balení (volitelné) — např. 500 mg proužek
+discount	Sleva
+remove_discount	Odebrat slevu
+apply_discount	Uplatnit slevu
+save_opening_cash	Ušetřete počáteční hotovost
+close_shift_print	Zavřete směnu a vytiskněte lístek
+discount_ph	10% nebo 50
+discount_reason_ph	Důvod (např. pravidelný host, pozdní jídlo)
+opening_float_ph	Dnes ráno hotovost do šuplíku
+shift_counted_ph	Hotovost započítána při předání
+opening_float	Otevření hotovosti (float)
+shift_handover	Předání směny
+shift_since	Tento posun od r
+expected_in_drawer	Očekává se v zásuvce
+right_discount	Dejte slevu
+new_category_row	Nová kategorie – vytvořena při uložení položky
+your_category	Vaše kategorie
+suggested_category	Doporučeno – z našich položek
+category_search_ph	Kategorie — vyhledejte svou nebo zadejte novou
+cancel_item_short	Zrušit
+return_to_customer	Návrat k zákazníkovi
+short_by	Zkrátka
+tip_not_sale	Spropitné (pro zaměstnance, nikoli prodej)
+right_settle	Přijměte platbu
+right_allowed	Povoleno
+right_with_approval	Se souhlasem
+right_denied	Není povoleno
+editing_staff	Editace
+finding_server	Hledáte server obchodu na tomto Wi‑Fi…
+no_server_found	Nebyl nalezen žádný. Na serveru: Nastavení → Ostatní zařízení → Povolit extra pokladny (stejné Wi‑Fi). Nebo zadejte IP uvedenou tam.
+servers_found_pick	Klepněte na obchod, ke kterému se chcete připojit.
+server_host_selected	Pomocí {host} — zadejte párovací kód a poté Spárovat nyní.
+approval_pin_ph	Manažer PIN (pouze na požádání)
+menu_search_ph	Vyhledejte položku nebo krátký kód
+customer_paid_ph	Zákazník zaplatil
+tip_ph	Spropitné
+find_server	Najděte server obchodu
+bill_format	Formát faktury
+bill_header_ph	Adresa | telefon
+fssai_ph	Drogová licence č. (nepovinné – vaše znění)
+bill_footer_ph	Zápatí (např. Děkuji, navštivte znovu)
+kot_field_on	zobrazit
+kot_field_off	schovat se
+kot_field_show	Zobrazit
+kot_field_hide	Skrýt
+bill_line_shop	Obchod
+bill_line_address	Adresa
+bill_line_fssai	FSSAI
+bill_line_title	Název
+bill_line_customer	Zákazník
+bill_line_bill_no	Č. účtu
+bill_line_time	Čas
+bill_line_cashier	Pokladník
+bill_line_items	Položky
+bill_line_total	Celkem
+bill_line_footer	Zápatí
+bill_line_upi	UPI
+kot_weight_light	Světlo
+bill_kot_panel_help	Rozložení účtu a šířka obsahu. Pokladník je ten, kdo vystavil nebo uhradil účet – celý příběh o prodeji zůstává v knihách.
+std_size_ph	např. 18, 20, 26…
+kot_weight_regular	Pravidelné
+kot_weight_bold	Tučné
+kot_align_start	Začněte
+kot_align_center	Střed
+kot_align_end	Konec
+content_width_bill	Šířka obsahu faktury (mm)
+content_width_ph	Nebo zadejte šířku obsahu 40–210 mm
+content_width_bill_help	Jak široký se tiskne zákaznický účet. Výchozí 210 mm (strana). 58 mm úzká lišta, 80 mm široká lišta, 112 mm 4 palce, 210 mm šířka A4. Zadejte libovolnou hodnotu od 40 do 210. Vstupenky mají svou vlastní šířku na záložce skluzu.
+vp_paper_width	Šířka obsahu (mm)
+vp_paper_width_ph	Nebo zadejte šířku obsahu 40–210 mm
+vp_paper_width_help	Šířka obsahu se nastavuje ve formátu Bill & Slip — zvlášť pro účtenku (výchozí 210 mm) a lístek (výchozí 80 mm).
+std_size	Velikost písma
+kot_copies	kopie
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Testovací účet
+test_bill_sent	Náhled faktury odeslán
+test_print_no_printer	Pro tuto úlohu není žádná tiskárna – na této obrazovce jednu vyberte
+std_print	Velikost tisku účtu
+std_print_help	Velikost písma pro standardní fakturační úlohy na výšku a na šířku na tiskárnách OS/dokumentů (zadejte body – ne Malé/Normální/Velké). Stejná velikost na obou orientacích.
+save_std_print	Uložte velikost tisku účtu
+std_print_saved	Velikost tisku účtu byla uložena
+print_brand_kit	Sada tiskových značek
+print_brand_kit_help	Volitelné razítko a platební QR obrázky na fakturách a zákaznickém displeji LAN. Dynamický UPI QR z VPA výše stále funguje, když není nastaven žádný platební QR obrázek.
+choose_stamp	Vyberte razítko
+clear_stamp	Jasné razítko
+stamp_set	Razítko: v evidenci – zobrazeno na zákaznickém displeji a pojmenováno na vytištěných účtenkách
+stamp_none	Razítko: žádné
+choose_payment_qr	Vyberte platební QR
+clear_payment_qr	Jasné platební QR
+payment_qr_set	Platba QR: v evidenci – zobrazeno na zákaznickém displeji (nahrazuje tam částku UPI QR)
+payment_qr_none	Platba QR: žádná — částka QR z UPI ID při platbě
+team_pick_ph	Personál, který chcete upravit – jméno, uživatelské jméno nebo výběr
+select_staff	Vyberte tento personál
+rights_help	Peněžní akce pro tuto osobu – klepnutím cyklujte: Povoleno → Vyžaduje PIN šéfa → Nepovoleno. Tisknout účet je opět pouze účty; sekce jsou kontrolní seznam níže.
+own_item_name	Použijte toto jako svůj vlastní název položky
+on_your_menu	V seznamu léků
+edit	Upravit
+schemes	Schémata / nabídky
+schemes_help	Kupte jeden a dostanete jeden, procentuální slevu a pevné balíčky. Příklad: Kupte si 2 paracetamol a získáte 1 vitamín.
+scheme_bogo_ph	Kupte si 2 paracetamol a získejte 1 vitamín
+add_scheme	Přidat BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI jméno příjemce platby (volitelné)
+show_upi_qr	Zobrazit UPI QR
+close_upi_qr	Zavřít
+upi_qr_help	Zákazník naskenuje a zaplatí. Po zaplacení klepněte na Převzít platbu. Druhá obrazovka: otevřete URL serveru /zobrazte v síti LAN.
+role_help_customer	Role: Zákazník – účetní kniha (dluží nám). Stejný zákazník nebo dodavatel může také dodávat zásoby.
+role_help_both	Role: Zákazník + Dodavatel — jeden zákazník nebo dodavatel, kniha kreditů a závazků, netto v sestavách.
+role_help_supplier	Role: Dodavatel – dlužíme jim za nákupy.
+price_ph	Cena
+price_ph_gst_inside	Cena ({tax} včetně)
+taxable_value	Zdanitelná hodnota
+gst_inside_price_note	({tax} včetně)
+template_heading	Startovací položky
+template_info	Kategorie {c} a položky {d} s fotografiemi, připravené k přidání. Ceny začínají na 0 ₹ – nastavte si své poté.
+template_import	Importujte kompletní šablonu
+template_confirm	Přidat položky {d} s jejich kategoriemi? Položky, které již máte, zůstanou tak, jak jsou.
+template_yes	Ano, import
+template_importing	Dovoz léků…
+template_import_progress	Import… {d}/{t}
+template_done	Každá položka z naší šablony je na vašich položkách.
+template_imported	Přidané položky {d} a kategorie {c} — na této obrazovce nastavte jejich ceny
+client_template_heading	Import katalogu
+client_template_info	{title}: Kategorie {c}, položky {d} s cenami, fotografiemi a aliasy. Pouze chybějící položky – jména, která již máte, zůstávají.
+client_template_import	Importujte tyto léky
+client_template_confirm	Přidat položky {d} z {title}? Položky, které již máte, zůstanou tak, jak jsou.
+client_template_importing	Import {title}…
+client_template_done	Každá položka z {title} je na vašich položkách.
+client_template_imported	Přidány položky {d} a kategorie {c} z {title}
+app_template_heading	Šablony obchodu
+app_template_blurb	Vyberte výchozí katalog a nastavení obchodu. «Zatím přeskočte» ponechá regál prázdný.
+app_template_skip	Zatím přeskočte
+app_template_status	Server připraven — importujte šablonu, nebo přeskočte
+app_template_importing	Použití {title}…
+app_template_import_selected	Importovat vybrané
+app_template_wipe_warn	Tím se vymažou obchodní data v knihách (prodeje, účty) a použije se nastavení obchodu ze šablony. Pokračovat?
+app_template_wipe_continue	Pokračovat
+app_template_wipe_cancel	Zrušit
+app_template_from_device	Importovat z tohoto zařízení
+app_template_from_device_help	Vyberte složku, která obsahuje template.json (a případně shop_defaults.json).
+settings_app_tmpl_note	Úplné balíčky obchodu: katalog a nastavení obchodu. Opakovaný import balíčku vymaže prodeje a účty a pak použije nastavení obchodu z balíčku.
+app_tmpl_named	Šablona obchodu {name}
+cancel	Zrušit
+removing	Odebírání…
+removed	Odebráno
+updating_order	Aktualizace…
+order_updated	Objednávka aktualizována
+opening_client	Otevírání klienta…
+preparing_desk	Příprava stolu…
+opening_server	Otevírání serveru…
+creating_server	Vytváření serveru…
+setup_restoring	Obnovování zálohy…
+setup_restored	Obnoveno — odemkněte PIN vlastníka z této zálohy.
+add_dishes	Přidejte léky
+order_so_far	V tomto pořadí: {n} · {total}
+no_dish_match	Žádná položka neodpovídá „{q}“
+pick_done	Hotovo
+dishes_n	Položky {n}
+reorder_ph	Koupit více na
+set_reorder	Nastavte úroveň změny pořadí
+low_stock_alert	Dochází – kupte brzy: {items}
+unpriced_note	Položky {n} na vašich položkách zatím nemají žádnou cenu – účtují se za 0, dokud ji nenastavíte.
+show_unpriced	Zobrazit pouze položky bez ceny
+show_all_dishes	Zobrazit všechny položky
+role_title_rest_ph	Název role (např. kapitán, hlavní kuchař)
+preset_help_rest	Pokladník: prodám. Manažer: prodat + položky + neplatné/upravit.
+kind_resale	Koupil léky
+kind_dish	Zásoby nepočítejte
+buy_unit_ph	Jednotka (kg, litr, ks)
+add_another_way	+ Přidat další způsob
+parts_status	Zadáno {a} z {b} · Zbývá {c}
+save_expense	Ušetřete náklady
+rest_ph	Odpočívej
+low_badge	Nízká
+stock_empty	Zatím není nic na skladě – zde se zobrazí to, co nahrajete na Koupit.
+recent_changes	Nedávné změny
+lane_declared_label	Daňový doklad
+lane_owner_label	Oznámení o hotovosti
+money_lane_bill	Účet: {lane}
+sel_copy	Kopírovat
+sel_select_all	Vybrat vše
+sel_copied	Zkopírováno
+nav_loading	Načítání…
+bill_line_logo	Logo
+bill_logo_picture	Obrázek
+bill_logo_help	Šířka a výška v px. Prázdné se řídí obrázkem: jedno prázdné zachová tvar, obě prázdná použijí jeho velikost; obě zadaná jej vloží dovnitř, nikdy roztažený. Bez obrázku: zobrazené logo ponechá svou výšku jako prázdné místo; Skrýt jej odstraní.
+bill_logo_choose	Vybrat obrázek
+bill_logo_remove	Odebrat obrázek
+bill_logo_none	Žádný obrázek
+bill_logo_unreadable	Není to obrázek, který aplikace umí přečíst
+bill_logo_width	Šířka (px)
+bill_logo_height	Výška (px)
+bill_logo_tones	Šedé tóny
+bill_logo_tones_help	Plné: každá tečka černá nebo bílá, pro ostrá loga. Stínované: šedé tóny se změní v jemný vzor teček, pro fotky a jemné stíny.
+bill_logo_solid	Plné
+bill_logo_shaded	Stínované
+print_head_dots	Šířka tiskové hlavy (body)
+print_head_dots_help	Počet bodů napříč termální hlavou — 384 u většiny tiskáren 58 mm, 576 u většiny 80 mm, 832 u některých 104 mm (viz návod). Jen pro ESC/POS. Širší účtenka se odřízne na okraji hlavy a nezalomí se na další řádek. Prázdné: odešle se tak, jak je nakreslena.
+settings_sec_sms	Místní SMS
+sms_local_help	V telefonu: otevřete SMS Gateway, povolte novou aplikaci a zadejte 6místný kód. Stejná Wi-Fi. Bez telefonu zůstane SMS ve frontě a pult jede dál.
+sms_local_code_ph	6místný kód povolení
+sms_local_pair	Spárovat telefon
+sms_local_forget	Zapomenout telefon
+sms_local_unpaired	Žádný telefon není spárován — SMS zůstává ve frontě
+sms_local_paired	Spárováno: {url}
+sms_local_server_only	Spárujte SMS telefon na zařízení prodejny
+sms_local_pairing	Hledám telefon ve Wi-Fi...
+sms_local_paired_ok	Telefon je spárován. SMS z fronty odejde.
+sms_local_forgotten	SMS telefon je zapomenut. Zprávy zůstanou ve frontě.
+sms_local_bad_code	Zadejte 6místný kód z SMS Gateway
+sms_local_busy	Telefon se už hledá
+sms_local_not_allowed	SMS párování nesmíte měnit

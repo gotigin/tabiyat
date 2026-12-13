@@ -1,0 +1,237 @@
+# Uzbek — Oʻzbekcha (uz). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Namuna
+download_free	Bepul yuklab olish
+whatsapp_for_a_demo	Namoyish uchun WhatsApp’ga yozing
+free_on_android_windows_and	Android, Windows va Linux’da bepul.
+the_pharmacy_counter	dorixona kassasi
+pharmacy_counter	Dorixona kassasi
+tabiyat_the_pharmacy_counter	TABIYAT · DORIXONA KASSASI
+pharmacy_counter_offline_your_books	Dorixona kassasi. Oflayn. Daftarlaringiz.
+medicines_barcode_and_salt_search	Dorilar, shtrix-kod va taʼsir etuvchi modda boʻyicha qidiruv, oʻz daftarlaringiz uchun partiya va yaroqlilik muddati — qurilmalaringizda. Faqat egasining belgilari; dori vositalari qonuniga soxta muvofiqlik hech qachon yoʻq.
+tap_the_bill_to_walk	Kassa savdosini kuzatish uchun chekka teging
+cash_memo	Naqd chek
+ready	Tayyor
+total	Jami
+tap_to_add_the_first	Birinchi dorini qoʻshish uchun teging
+example_pharmacy_lines_not_a	Dorixona qatorlari namunasi, haqiqiy kassa emas. Tabiyat oʻsha yoʻldan boradi: sotish → hisob-kitob → kunlik daftar.
+n_2_counter_sell	2 · KASSADA SOTISH
+medicine_quantity_pay_three_taps	Dori, miqdor, toʻlov — uchta teginish.
+upi_qr_ready	UPI QR tayyor
+example_bill	Namuna chek
+fast_counter_billing	Kassada tezkor hisob
+add_the_line_set_the	Qator qoʻshing, miqdorni belgilang, hisob-kitob qiling — naqd, UPI yoki boʻlib.
+gst_tax_invoice_or_cash	GST soliq hisob-fakturasi yoki naqd chek
+the_bill_lane_you_need	Savdo uchun kerakli hisob turi.
+day_book_follows	Kunlik daftar ortidan
+every_tender_lands_in_books	Savdoni yopganingizda har bir toʻlov Daftarlarga tushadi.
+n_3_barcode_salt	3 · SHTRIX-KOD VA TAʼSIR ETUVCHI MODDA
+scan_the_barcode_or_find	Shtrix-kodni skanerlang — yoki taʼsir etuvchi modda boʻyicha toping.
+search	Qidirish
+composition_paracetamol_strip_of_10	Tarkibi: Paratsetamol · 10 talik blister
+salt_amoxicillin	Taʼsir etuvchi modda: amoksitsillin
+ranks_barcode_name_and_composition	Shtrix-kod, nom va tarkibni birga saralaydi.
+wedge_scanner_or_type_enter	Skaner yoki yozib Enter — qator chekka tushadi.
+barcode_first	Avval shtrix-kod
+scan_or_paste_the_code	Kodni skanerlang yoki joylang; katalogdagi moslik chiqadi.
+salt_composition	Taʼsir etuvchi modda / tarkib
+type_the_salt_when_the	Mijoz aytgan nom brend nomi boʻlmasa, taʼsir etuvchi moddani yozing.
+owner_rx_schedule_h_flags	Egasining retsept / Schedule H belgilari
+reminders_you_set_not_a	Oʻzingiz qoʻygan eslatmalar — qonuniy reyestr emas, tibbiy maslahat emas.
+n_4_batch_expiry	4 · PARTIYA VA YAROQLILIK MUDDATI
+batch_and_expiry_on_your	Daftarlaringizda partiya va yaroqlilik muddati — egasi uchun ogohlantirishlar.
+buy_batch_a12	Xarid · partiya A12
+expires_2027_03_alert_in	Muddati 2027-03 · 7 kundan keyin ogohlantirish
+ors_sachets_batch_b04	ORS paketlari · partiya B04
+expires_2026_11_near_expiry	Muddati 2026-11 · Daftarlarda muddati yaqinlashgan chiziq
+shop_bookkeeping_only_not_drugs	Faqat doʻkon hisobi — dori vositalari qonuniga muvofiqlik emas.
+batch_on_buy	Xaridda partiya
+record_batch_and_expiry_when	Zaxira kelganda partiya va yaroqlilik muddatini yozing.
+near_expiry_alerts	Muddati yaqinlashish ogohlantirishlari
+books_and_sell_can_hint	Daftarlar va Sotish sana oʻtmasdan oldin eslatishi mumkin.
+owner_practice	Egasining amaliyoti
+fefo_hints_and_rx_notes	FEFO maslahatlari va retsept izohlariga amal qilish sizga bogʻliq — Tabiyat kiritganingizni yozib boradi.
+n_5_khata	5 · QARZ DAFTARI
+customer_credit_and_supplier_dues	Mijoz nasiyasi va yetkazib beruvchi qarzi bitta kontragent daftarida.
+mehta_clinic_customer	Mehta klinikasi · Mijoz
+due_from_earlier	Avvalgi qarz
+today_s_sale_due	+ bugungi savdo (qarz)
+balance	Qoldiq
+settle_later_part_cash_part	Keyin uzing — bir qismi naqd, bir qismi UPI. Yetkazib beruvchi qarzlari ham oʻsha Kontragentlar ekranida.
+due_on_the_bill	Chekdagi qarz
+leave_a_balance_on_khata	Alohida buxgalteriya ilovasisiz qarz daftarida qoldiq qoldiring.
+supplier_buys_too	Yetkazib beruvchidan xaridlar ham
+who_you_owe_updates_when	Zaxira kelganda kimga qarzdorligingiz yangilanadi.
+auditable	Tekshirib boʻladigan
+who_when_and_how_much	Kim, qachon va qancha — kunlik daftarda qoladi.
+n_6_internet_down	6 · INTERNET UZILDIMI?
+the_internet_drops_the_counter	Internet uziladi. Kassa sotishda davom etadi.
+router_no_internet	Router: internet yoʻq
+main_counter_selling_and_settling	Asosiy kassa: sotmoqda va hisob-kitob qilmoqda
+second_till_joined_on_your	Ikkinchi kassa: oʻz Wi-Fi tarmogʻingizga ulangan
+books_live_on_the_shop	Daftarlar doʻkon qurilmalarida
+when_the_internet_drops_nothing	Internet uzilganda dorixona kassasida hech narsa uni kutmaydi.
+one_server_lan_clients	Bitta server, LAN mijozlari
+extra_tills_share_the_same	Qoʻshimcha kassalar doʻkon tarmogʻi orqali bir xil daftarlarni baham koʻradi.
+n_7_free_forever_locally	7 · MAHALLIY ABADIY BEPUL
+free_forever_on_your_devices	Qurilmalaringizda abadiy bepul.
+no_per_bill_charge	Chek uchun toʻlov yoʻq
+no_fee_per_sale_medicine	Mahalliy oʻrnatishda savdo, dori, kassa yoki xodim PIN’i uchun toʻlov yoʻq.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Telefonda ham, stol kassasida ham oʻsha Tabiyat.
+optional_kumkaj_cloud	Ixtiyoriy Kumkaj Cloud
+yearly_steady_6k_swift_12k	Yillik Steady ₹6k · Swift ₹14k · Priority ₹28k, soliqsiz (yoki maxsus taklif). /shop’dan xarid qiling.
+n_8_start	8 · BOSHLANG
+put_tabiyat_on_the_counter	Tabiyat’ni kassaga qoʻying.
+download_free_or_whatsapp_for	Bepul yuklab oling yoki dorixonangiz va shahringiz bilan tanishtirish uchun WhatsApp’ga yozing.
+privacy	Maxfiylik
+terms	Shartlar
+cancellation	Bekor qilish
+cloud_shop	Bulut doʻkoni
+account	Hisob
+chapter_counter_sell	Kassada sotish
+chapter_barcode_salt	Shtrix-kod va taʼsir etuvchi modda
+chapter_batch_expiry	Partiya va yaroqlilik muddati
+chapter_khata	Qarz daftari
+chapter_extra_till	Qoʻshimcha kassa
+chapter_offline	Oflayn
+chapter_start	Boshlash
+bill_selling	Sotilmoqda
+bill_settle	Hisob-kitob
+bill_paid	Toʻlangan
+bill_next_line	Keyingi qatorni qoʻshish uchun teging
+bill_settle_hint	Hisob-kitob uchun teging — naqd yoki UPI
+bill_upi_paid	UPI ₹ 162 · toʻlandi
+bill_paid_line	Toʻlandi · kunlik daftar yangilandi
+lan_eyebrow	6 · QOʻSHIMCHA KASSA
+lan_title	Doʻkon Wi-Fi tarmogʻida yana bir kassa.
+cta_installers_note	Oʻrnatuvchilar har biri toza kompyuterda oʻrnatish sinovidan oʻtgach, shu yerga joylanadi. Ungacha WhatsApp’da namoyish soʻrang.
+cta_whatsapp_soon	WhatsApp namoyish liniyasi tez orada ochiladi. Xabaringiz shunday boʻladi: «{message}».
+acct_page_title	Hisob — Tabiyat
+acct_lede	Sayt va ilovalar uchun bitta hisob — yangi boʻlsangiz ham, qaytgan boʻlsangiz ham bir xil shakl.
+acct_email	Elektron pochta
+acct_name_optional	Ism (ixtiyoriy)
+acct_password	Parol
+acct_continue	Davom etish
+acct_forgot	Parolni unutdingizmi?
+acct_reset_hint	Tiklash havolasini elektron pochtaga yuboramiz. Roʻyxatdan oʻtgan manzilingizdan foydalaning.
+acct_send_reset	Tiklash havolasini yuborish
+acct_cancel	Bekor qilish
+acct_or_continue	yoki shu bilan davom eting
+acct_phone	Telefon
+acct_mobile	Mobil raqam
+acct_send_sms	SMS kodni yuborish
+acct_sms_code	SMS kod
+acct_sms_expired	SMS seansi muddati tugadi — yangi kod so'rang.
+acct_auth_timeout	Kirish xizmatlariga ulanib boʻlmadi. Internet aloqasini tekshiring va sahifani yangilang.
+acct_confirm_code	Kodni tasdiqlash
+acct_signed_in	Kirildi
+acct_signed_in_as	Kirgan hisob
+acct_status	Holat
+acct_sign_in_methods	Kirish usullari
+acct_cloud_username	Bulutdagi foydalanuvchi nomi
+acct_plan	Tarif
+acct_resend_verify	Tasdiqlash xatini qayta yuborish
+acct_sign_out	Chiqish
+acct_current_password	Joriy parol
+acct_email_for_password	Parol bilan kirish uchun pochta
+acct_new_password	Yangi parol
+acct_confirm_new_password	Yangi parolni tasdiqlang
+acct_add_way	Boshqa kirish usulini qoʻshish
+acct_link_hint	Biri ishlamay qolsa, kirishni tiklash uchun usullarni bitta hisobga bogʻlang.
+acct_link_google	Google’ni bogʻlash
+acct_link_microsoft	Microsoft’ni bogʻlash
+acct_link_github	GitHub’ni bogʻlash
+acct_link_phone	Telefonni bogʻlash
+acct_send_sms_link	Bogʻlash uchun SMS yuborish
+acct_confirm_link_phone	Tasdiqlab, telefonni bogʻlash
+shop_page_title	Doʻkon — Tabiyat
+shop_lede	Yillik bulut tariflari — soliq toʻlovda qoʻshiladi. Oʻz qurilmalaringizdagi toʻliq Tabiyat ilovasi abadiy bepul va reklamasiz.
+shop_cart	Savat
+shop_cart_empty_hint	Savatingiz boʻsh. Steady, Swift yoki Priority qoʻshing.
+shop_checkout	Toʻlov
+shop_clear	Tozalash
+shop_checkout_hint	Toʻlov avval sizni Hisob boʻlimiga kiritadi, soʻng toʻlovni boshlaydi.
+acct_billing_hint	Yillik tariflar — soliqni toʻlovda toʻlov shlyuzi qoʻshadi. Mahalliy foydalanish abadiy bepul. Maxsus tarif — narx taklifi (Steady’dan past yoki Priority’dan yuqori boʻlishi mumkin).
+shop_cloud_plans	Bulut tariflari
+acct_federated	Birlashgan kirish
+acct_err_invalid_email	Toʻgʻri elektron pochta manzilini kiriting.
+acct_err_weak_password	Kamida 6 belgili parol ishlating.
+acct_err_wrong_password	Parol notoʻgʻri.
+acct_err_invalid_credential	Elektron pochta yoki parol notoʻgʻri.
+acct_err_popup_closed	Kirish oynasi yopildi.
+acct_err_popup_cancelled	Kirish bekor qilindi.
+acct_err_unauthorized_domain	Bu domenga Firebase Auth ruxsat bermagan.
+acct_err_method_disabled	Bu kirish usuli hali yoqilmagan.
+acct_err_too_many	Urinishlar juda koʻp. Keyinroq qayta urinib koʻring.
+acct_err_phone_format	Davlat kodi bilan toʻliq telefon raqamini ishlating (masalan, +91…).
+acct_err_sms_code	Bu SMS kod notoʻgʻri yoki muddati oʻtgan.
+acct_err_no_account	Bu pochta bilan hisob yoʻq. Yaratish uchun davom eting yoki boshqa usuldan foydalaning.
+acct_err_recent_login	Xavfsizlik uchun qayta kiring, soʻng bu oʻzgarishni takrorlang.
+acct_err_credential_in_use	Bu kirish usuli allaqachon boshqa hisobda ishlatilmoqda.
+acct_err_email_in_use	Bu elektron pochta allaqachon boshqa hisobda ishlatilmoqda.
+acct_err_already_linked	Bu usul allaqachon shu hisobga bogʻlangan.
+acct_err_exists_other_method	Bu pochta bilan boshqa kirish usulidan foydalanadigan hisob allaqachon mavjud. Avval oʻsha usul bilan kiring, soʻng buni hisob sahifangizdan bogʻlang.
+acct_err_generic	Nimadir xato ketdi.
+acct_method_password	Elektron pochta va parol
+acct_pw_hint_change	Parolingizni oʻzgartiring. Joriy parol bilan tasdiqlaysiz.
+acct_pw_hint_add	Elektron pochta bilan ham kira olish uchun parol qoʻshing (provayder mavjud boʻlmaganda foydali).
+acct_pw_change	Parolni oʻzgartirish
+acct_pw_add	Parol qoʻshish
+acct_billing_off	Bulut API’da toʻlov tizimi hali yoqilmagan.
+price_quote	Narx taklifi
+price_per_year	₹{amount}/yil, soliqsiz
+acct_pay_received	Toʻlov qabul qilindi — tarifingiz yangilanmoqda…
+acct_pay_declined	Toʻlov rad etildi yoki amalga oshmadi
+acct_pay_failed_detail	{detail}. Tarifingiz oʻzgarmadi.
+acct_checkout_closed	Toʻlov oynasi yopildi — toʻlov yakunlanmadi. Tarifingiz oʻzgarmagan.
+acct_checkout_failed	Toʻlov amalga oshmadi
+acct_pay_with	{provider} orqali toʻlash
+acct_plan_until	{plan} · {date} gacha
+acct_unavailable	Mavjud emas
+acct_continue_hint	Elektron pochta, provayder yoki telefon bilan davom eting.
+acct_signed_in_fallback	(kirildi)
+acct_email_verified	Pochta tasdiqlangan
+acct_email_unverified	Pochta hali tasdiqlanmagan — kiruvchi qutini tekshiring
+acct_signed_in_phone	Telefon bilan kirildi
+acct_none_listed	Hozircha hech narsa yoʻq
+acct_signed_in_status	Siz kirdingiz.
+acct_created	Hisob yaratildi. Imkoningiz boʻlganda tasdiqlash uchun pochtangizni tekshiring.
+acct_reset_sent	Bu pochta uchun hisob boʻlsa, tiklash havolasi yoʻlda. Kiruvchi qutini tekshiring.
+acct_another_method	boshqa usul
+acct_exists_via	{email} uchun hisob allaqachon {method} orqali mavjud. Avval oʻsha yoʻl bilan kiring, soʻng bu provayderni hisob sahifangizdan bogʻlang.
+acct_enter_current_pw	Joriy parolingizni kiriting.
+acct_relogin_retry	Chiqib, qayta kiring, soʻng yana urinib koʻring.
+acct_pw_mismatch	Yangi parol va tasdiq mos kelmaydi.
+acct_pw_updated	Parol yangilandi.
+acct_enter_email_pw	Parol bilan kirishda ishlatiladigan pochtani kiriting.
+acct_pw_added	Parol qoʻshildi. Endi pochta bilan ham kira olasiz.
+acct_method_linked	Kirish usuli bogʻlandi.
+acct_phone_linked	Telefon shu hisobga bogʻlandi.
+acct_verify_sent	Tasdiqlash xati yuborildi — kiruvchi qutini tekshiring.
+shop_pricing_soon	Narxlar tez orada
+shop_request_quote	Narx taklifini soʻrash
+shop_add_to_cart	Savatga qoʻshish
+shop_notify_later	Keyinroq xabar bering
+shop_included	Kiritilgan
+shop_in_cart	{plan} savatingizda.
+shop_remove	Olib tashlash
+shop_cart_is_empty	Savat boʻsh.
+shop_prices_unpublished	Bu mahsulot uchun oʻz-oʻziga xizmat narxlari hali eʼlon qilinmagan. Maxsus narx taklifini soʻrang yoki keyinroq qayta qarang.
+shop_cart_cleared	Savat tozalandi.
+plan_free_title	Abadiy bepul
+plan_free_blurb	Qurilmalaringizda toʻliq mahalliy mahsulot. Bulut toʻlovi yoʻq.
+plan_steady_blurb	Jonli bulut · 10 GB · past oʻtkazuvchanlik
+plan_swift_blurb	Jonli bulut · 25 GB · oʻrtacha oʻtkazuvchanlik
+plan_priority_blurb	Jonli bulut · 50 GB · eng yuqori standart oʻtkazuvchanlik
+plan_custom_title	Maxsus
+plan_custom_blurb	Kelishilgan kvota va oʻtkazuvchanlik. Taklif Steady’dan past yoki Priority’dan yuqori boʻlishi mumkin.
+boot_loading	Yuklanmoqda…
+boot_starting	Ishga tushmoqda…
+boot_reload	Qayta yuklash
+boot_slow	Aloqa sekin boʻlsa, biroz koʻproq vaqt ketishi mumkin.
+boot_load_failed	Bu sahifani yuklab boʻlmadi. Aloqani tekshiring.
+boot_start_failed	Bu sahifani ishga tushirib boʻlmadi.
+boot_no_webgl	Bu sahifa uchun WebGL kerak, lekin u ushbu brauzerda oʻchirilgan.
+lang_search_placeholder	{n} til orasidan qidirish…
+lang_search_label	Tillarni qidirish
+lang_no_match	Mos natija yoʻq

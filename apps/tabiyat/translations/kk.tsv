@@ -1,0 +1,951 @@
+# Kazakh — Қазақша (kk). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Штрих-код / ​​EAN
+composition_ph	Тұз / құрамы (іздеуге болады)
+schedule_h_off	H кестесі — өшірулі (иенің жалаушасы)
+schedule_h_on	H кестесі — қосулы (иенің жалаушасы)
+rx_expected_off	Rx күтілетін — өшірулі (иенің жалаушасы)
+rx_expected_on	Rx күтілуде — қосулы (иенің жалаушасы)
+rx_note_ph	Рецепт ескертпесі (міндетті емес — сіздің тұжырымыңыз)
+batch_ph	Топтама №.
+expiry_ph	Мерзімі (ЖЖЖЖ-АА-КК)
+expiry_alerts	Жарамдылық мерзімі туралы ескертулер (келесі 7 күн)
+expiry_none	Келесі 7 күнде жарамдылық мерзімі бітпейді.
+rx_nudge	Ие Rx / Schedule H деп белгіленеді — қажет болса ескертпе қосыңыз.
+unlock	Құлыпты ашу
+sell	Сату
+buy	Сатып алу
+books	Күнделік кітап
+books_help	Бүгінгі ұстаным. Сату = ақша. Сатып алу = сатып алу және шығындар. Тараптар = несиелік тұтынушылар мен жеткізушілер.
+buy_help	Шығын ордерлері мен жеткізуші шоттары (ақша шығуы). Есепке алынғаны контрагенттің кітабында қалады.
+sell_money_in	Дәрілерді сату
+buy_money_out	Шығын / жеткізуші шоты
+record_purchase	Сатып алуды жазу
+add_expense	Шығын ордері
+bank_book	Банк кітабы
+credit_help	Контрагент идентификаторы бірегей (аттар қайталануы мүмкін). Клиент кредит шотын жүргізеді (бізге қарыз); Жеткізуші бізге тауар сатады (біз қарызбыз); екеуі де болады. Кітаптар бөлек қалады; есептер тазаны көрсетеді.
+party_kind_ph	Рөлдер: Клиент, Жеткізуші, екеуі де…
+reports_help	Күнделік кітап, дебиторлар мен кредиторлар, банк кітабы, шығын ордерлері, пайда мен залал.
+reports_today	Күнделік кітап (бүгін)
+reports_month	Пайда мен залал (ай)
+reports_aging	Төленбеген / Дт-Кт
+reports_balance_sheet	Баланс
+reports	Банк кітабы және П&З
+undo	Болдырмау
+stock_minus	− Қор
+stock_plus	+ Қор
+settle_cash	Қолма-қолды жабу
+settle_card	Картамен жабу
+items	Дәрілер
+nav_items	Дәрілер
+items_help	Өңдеу үшін элементті түртіңіз. Жаңа элемент пішінді тазартады. Аты немесе қысқа код бойынша іздеңіз, бағаны орнатыңыз (0 жақсы), содан кейін Қосу. Қазірдің өзінде жазылған сатулар өздеріне жүктелген атауды сақтайды.
+add_item	Тауар қосу
+new_item	Жаңа тауар
+adding_item	Жаңа тауар қосылуда
+editing_item	Өңдеу
+save	Сақтау
+remove	Алып тастау
+removed_items	Алынған тауарлар
+removed_help	Қалпына келтіру элементті бұрынғы қалпында Элементтерге қайтарады — бағасы, фотосуреті және санат.
+restore_item	Қалпына келтіру
+empty_catalog	Әлі дәрілер жоқ.
+total	Барлығы
+cash	Қолма-қол
+upi	UPI
+card	Карта
+credit	Контрагенттер
+clear	Тазалау
+today_prefix	Бүгін
+owed	төленбеген
+back	Артқа
+sold_out	Жоқ
+restock	Қайта толтыру
+not_tracked	Бақыланбайды
+in_stock	қоймада
+marked_sold_out	Жоқ деп белгіленді
+qty	Салмақ/Сан
+actual	Нақты
+applied	Қолданылды
+note_ph	Ескертпе (міндетті емес)
+rounded	ДӨҢГЕЛЕКТЕЛГЕН
+split	Бөлу
+bill_item_layout	Тауар орналасуы
+bill_item_layout_columns	Бағандар
+bill_item_layout_stacked	Жолдармен
+bill_item_header	Баған тақырыптары
+bill_item_name	Медицина атауы
+bill_item_qty	Сан
+bill_item_price	Баға
+bill_item_amount	Сома
+bill_item_note	Rx / сату туралы ескерту
+bill_item_col_sep	Баған сызықтары
+slip_col_width	Ені (mm)
+paper_heading	Виртуалды қағаз
+paper_size	{w} × {h} mm
+paper_roll	{w} мм орам
+paper_not_set	қағаз әлі белгісіз
+na	жоқ
+virtual_width_mm	Виртуалды ені (mm)
+virtual_length_mm	Виртуалды ұзындығы (mm)
+reported_width_mm	Хабарланған ені (mm)
+reported_length_mm	Хабарланған ұзындығы (mm)
+reported_paper	Хабарланған: {paper}
+virtual_paper	Виртуалды: {paper}
+printer_paper_help	Хабарланған — осы принтердің драйвері орнатылған қағаз; қолданба оны тек оқиды, ал «жоқ» сұрайтын драйвер жоқ дегенді білдіреді. Виртуалды — принтерде шынымен жатыр деп сіз айтатын қағаз, mm-мен; бос ұзындық орам дегенді білдіреді. Принтер өз қағазына басады; виртуалды қағаз қолданбаға оның қанша бөлігі нақты қағаз екенін айтады: алдын ала қарау, бет ұзындығы және чектің орны үшін. Принтерлерді табу бос виртуалды қағазды толтырады және сіз орнатқанды ешқашан өзгертпейді.
+preview_help	Бұл чек төменде таңдалған принтерде қалай басылса, солай, оның виртуалды қағазында нақты өлшемде. Ақ — басылатын жер, сұр қағазға принтер жетпейді, ал солғын сия кесіледі. Тоғыз шаршы — қағаз: чек тұруы керек жерді түртіңіз. Ұзын чек келесі беттерге өтеді. Принтерді таңдау тек алдын ала қарауды өзгертеді.
+slip_col_start	Бастапқы аралық (px)
+slip_col_end	Соңғы аралық (px)
+slip_columns	Бағандар
+slip_col_header	Тақырып
+slip_columns_help	Әр бағанның ені оның бастапқы және соңғы аралығын қамтиды. Мәтін өз бағанының ішінде тасымалданады; мазмұн енінен шығып кеткен бөлігі қағазда да, алдын ала қарауда да кесіледі.
+bill_total_qty_label	Жалпы сан белгісі
+bill_total_subtotal_label	Аралық сома белгісі
+bill_total_grand_label	Жалпы сома белгісі
+bill_total_paid_label	Төленген белгісі
+bill_meta_pair	Жолды бөлісу
+bill_pair_alone	Жеке
+bill_item_piece_on	Қосулы
+bill_item_piece_off	Өшірулі
+bill_total_qty	Жалпы сан
+bill_total_subtotal	Аралық сома
+bill_total_grand	Жалпы сома
+bill_total_number_under	Сан мынаның астында
+bill_total_caption_under	Белгі мынаның астында
+bill_total_own_line	Өз жолы
+bill_total_caption_with	Санмен бірге
+bill_total_caption_none	Белгісіз
+bill_total_place_help	«Өз жолы» бұл жиынды жеке басады. Бағанның астында оның саны сол тауар бағанында, осы жолдың өлшемі мен қалыңдығымен басылады; бір баған толғанша жиындар бір қатарды бөліседі, содан кейін жаңа қатар басталады. Белгі санмен бірге, басқа бағанның астында тұрады немесе қалдырылады. Салық, қызмет, дөңгелектеу және төлем жолдары «Аралық сома» орнына ереді.
+kot_unassigned	Тағайындалмаған
+settings_hub_help	Бір уақытта бір аймақты ашыңыз — аз айналдыру, анық таңдау.
+settings_sec_language	Тіл және валюта
+settings_sec_country	Ел және салық
+settings_sec_tills	Басқа құрылғылар
+settings_sec_brand	Сіздің брендіңіз
+settings_sec_units	Өлшем бірліктері мен түрлендіру
+settings_sec_pickers	Салық мөлшерлемелері
+settings_sec_printers	Принтерлер
+settings_sec_bill	Шот және слип пішімі
+settings_sec_selling	Схемалар мен сатылым
+settings_sec_alerts	Ескертулер
+alerts_help	Күй хабарлары сіз үшін экранда қанша тұрады (осы кіру).
+snack_secs_ph	Секунд (3–60, әдепкі 10)
+snack_secs_save	Ескерту уақытын сақтау
+snack_secs_saved	Ескерту уақыты сақталды — {n} секунд
+settings_sec_backup	Сақтық көшірме және қалпына келтіру
+settings_sec_diag	Диагностика
+diag_privacy_help	Журналдар осы құрылғыда қалады. Құпиялар (PIN, құпиясөздер) ешқашан сақталмайды. Құрылғыдан тыс пакет бөлісу әр жолы сіздің анық рұқсатыңызды керек етеді — ешқашан сатылмайды және үшінші жаққа берілмейді.
+diag_level	Егжей-тегжей деңгейі
+diag_level_error	Қателер
+diag_level_warn	Ескертулер
+diag_level_info	Ақпарат
+diag_level_debug	Жөндеу
+diag_support_start	30 мин қолдау сеансын бастау
+diag_support_stop	Қолдау сеансын аяқтау
+diag_support_started	Қолдау сеансы қосулы — 30 минут Жөндеу егжейі
+diag_support_ended	Қолдау сеансы аяқталды
+diag_export_local	Жергілікті көшірмені экспорттау
+diag_export_local_done	Жергілікті диагностика дайын: {path} — көшірмені қайда сақтауды таңдаңыз
+diag_approve_send	Құрылғыдан тыс бөлісуді мақұлдау
+diag_send_help	Мақұлдау бір пакетке, содан мерзімі бітеді. Уақытша — тек өнімді жөндеу немесе жақсарту үшін. Үшінші жаққа берілмейді. Linux, Windows, macOS және Android-та жұмыс істейді.
+diag_send_approved	Бөлісу бір пакетке мақұлданды (жақында бітеді)
+diag_export_send	Бөлісу пакетін жасау (мақұлдау керек)
+diag_export_send_done	Бөлісу пакеті дайын: {path} — қайда сақтауды таңдаңыз, содан тек Kumkaj қолдауына жіберіңіз
+diag_save_bundle	Диагностика көшірмесін сақтау
+diag_bundle_saved	Диагностика көшірмесі сақталды: {path}
+diag_bundle_failed	Диагностика көшірмесі ол жерде сақталмады — қайта көріңіз
+diag_clear	Диагностика журналдарын тазалау
+diag_cleared	Диагностика журналдары тазаланды
+sidebar_settings	Бүйір тақта
+sidebar_settings_help	Бүйір рельстегідей белгішелер. Ретін өзгерту үшін жолды сүйреңіз. Көрсету не жасыру үшін қосқышты ауыстырыңыз. Параметрлер мен Құлып әрқашан тақтада қалады.
+sidebar_always_on_short	Әрқашан қосулы
+sidebar_menu_items	Тауарлар
+sidebar_enable_all	Барлығын қосу
+sidebar_disable_all	Барлығын өшіру
+sidebar_order_saved	Бүйір тақта реті сақталды
+sidebar_visibility_saved	Бүйір тақта көрінісі сақталды
+sales	Сатылым
+day_close	Күнді жабу
+reports_expenses	Банк кітабы және П&З
+nav_reports	Есептер
+nav_settings	Параметрлер
+nav_lock	Құлыптау
+all_items	Барлық тауар
+frequent	Жиі
+added_items	Қосылған тауар(лар)
+added_items_empty	Бұл шот бойынша әлі ештеңе жоқ — Барлық элементтерден немесе санаттан элемент қосыңыз.
+frequent_config_help	Аяқталған шоттардан ең көп сатылған заттар. Қанша күн қарау керектігін және қанша элементті көрсету керектігін белгілеңіз.
+frequent_days_ph	Күндер (1)
+frequent_limit_ph	Тауарлар (24)
+frequent_apply	Қолдану
+frequent_saved	Жиі: соңғы {d} күн(дер), жоғарғы {n} — {c} элементтері
+frequent_empty	Бұл кезеңде әлі аяқталған сатылым жоқ — шотты жабыңыз (Параметрлер рұқсат етсе ₹0 болады) және осында шығады.
+zero_sales	Нөлдік сатылым
+zero_sales_help	Бағасы ₹0 болатын заттарға және ₹0 есептелген шоттарға рұқсат етіңіз (тегін / иесінің қалауы). Әдепкі бойынша қосулы, сондықтан жиі және күнделікті кітаптарда тегін мұқабалар әлі де пайда болады.
+zero_sales_on	₹0 рұқсат
+zero_sales_off	Баға талап ету
+zero_sales_saved_on	Нөлдік сатылымға рұқсат
+zero_sales_saved_off	Сатылым бағасы ₹0-ден жоғары болуы керек
+added	Қосылды
+owes_word	қарыз
+selected_word	Таңдалған
+chip_clear_credit	тазалау — Несие немесе аванс алу
+chip_missing_customer	Таңдалған клиент жоқ — қайта таңдаңыз
+chip_no_customer	Әлі клиент жоқ — ат жазып, Несиені түртіңіз
+credit_summary_fmt	{} клиент · ашық несие {} · ұсталған аванс {}
+recent_label	Жақындағы:
+inventory	Қойма
+branches	Филиалдар
+credit_customers	Контрагенттер (несие және жеткізушілер)
+customer_name_ph	Контрагент аты
+new_customer_ph	Жаңа контрагент аты
+item_price_ph	Баға
+start_template	Өнім
+team	Топ
+team_pins	Топ және PIN
+my_pin_settings	Менің PIN-ім
+settings_hub_help_my_pin	Осы құрылғыда кірген адамның құлып ашу PIN-ін өзгертіңіз.
+team_self_help	Бір кіру: жаңа PIN, жаңа құпиясөз немесе екеуі де. Барды сақтау үшін ұяшықты бос қалдырыңыз. Басқа экран не құқық керек болса, Иесінен сұраңыз.
+pick	Таңдау
+advance	Аванс
+owner	Иесі
+staff	Қызметкерлер
+photo	Фото
+ok	OK
+this_shop	Сервер
+extra_till	Клиент
+off	Өшірулі
+server	Сервер
+client	Клиент
+language_currency	Тіл және валюта
+language	Тіл
+language_setup_hint	Осы құрылғының тілін ұстаныңыз немесе өзіңіз таңдаңыз.
+lang_follow_platform	Құрылғы тілі
+lang_pick_user	Тіл таңдау
+lang_platform_now	Қазір құрылғы тілі
+selected_language	Таңдалған
+this_device	ОСЫ ҚҰРЫЛҒЫ
+device_use_q	Бұл құрылғы қалай қолданылады?
+choose_server	Сервер таңдаңыз
+choose_server_hint	Бар серверді ашыңыз немесе басқа бизнеске жаңасын жасаңыз.
+create_new_server	Жаңа сервер жасау
+open_server	Ашу
+new_server_name_ph	Жаңа сервер аты (міндетті емес)
+server_remove_pin_ph	Серверді алып тастауға иенің PIN-і
+only_owner_remove_server	Серверді тек Иесі алып тастай алады
+owner_pin_remove_server	Бұл серверді алып тастауға иенің PIN-і керек
+device_setup_help	Бұл құрылғы дүкен (Сервер) немесе қосымша касса (Клиент) бола алады. Біреуін ашу екіншісін өшірмейді. Жұпталған Клиент дүкенді еске сақтайды — әр қайта іске қосқанда жұптау коды керек емес. Сервер әлі жоқ болса, «Сақтық көшірмеден қалпына келтіру» таңдаған файлдан кітаптарды ашады (Параметрлердегі Қалпына келтірумен бірдей тексерулер).
+currency	Валюта
+backup	Сақтық көшірме
+use	Қолдану
+dont_use	Қолданбау
+add_branch	Филиал қосу
+add_conversion	Түрлендіру қосу
+add_dishes_items	Элементтерді қосыңыз
+add_item_plain	Тауар қосу
+add_note	Ескертпе қосу
+add_opening_balance	Бастапқы қалдық қосу
+add_staff	Қызметкер қосу
+add_unit	Өлшем бірлік қосу
+add_use_name	Осы атты қосу / қолдану
+allow_extra_tills	Қосымша кассаларға рұқсат
+amend	Түзету
+apply_country_pack	Ел бумасын қолдану
+datetime_appearance	Күн мен уақыт көрінісі
+datetime_appearance_help	Кітаптар жылы RFC3339-ны ішінде сақтайды. Бұл күндер мен сағаттардың шоттардағы, есептердегі және экрандағы көрінісін ғана өзгертеді.
+datetime_example	Қазір мысал: {ex}
+date_order	Күн реті
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Сағат
+time_format_24h	24 сағат
+time_format_12h	12 сағат
+attach_bill_photo	Шот фотосын тіркеу
+attach_pdf	PDF тіркеу
+attach_photo	Фото тіркеу
+attachments_last_expense	Тіркемелер (соңғы шығын)
+bank	Банк
+bank_in	Банкке кіріс
+bank_out	Банктен шығыс
+bank_reconciliation	Банк салыстыруы
+bank_to_till	Банк → касса
+book_add_dish	Кітап — элемент қосу
+book_opening_credit	Кітап — бастапқы несие
+branch_name_sell_ph	Сату филиалының аты
+bring_my_book	Кітабымды әкелу
+business_tax_id_ph	Бизнестің салық нөмірі
+caption_bank	БАНК
+caption_bills	ШОТТАР
+caption_outstanding	ТӨЛЕНБЕГЕН
+caption_payments_today	ТӨЛЕМДЕР БҮГІН
+caption_today	БҮГІН
+card_amount_ph	Карта сомасы
+cash_amount_ph	Қолма-қол сома
+cash_memo	Кассалық жазба
+choose_icon	Белгіше таңдау
+choose_logo	Логотип таңдау
+clear_icon	Белгішені тазалау
+clear_photo	Фотоны тазалау
+copy_day_book_csv	Күнделік кітапты CSV көшіру
+copy_day_close	Күнді жабуды көшіру
+copy_items_csv	Тауарларды CSV көшіру
+copy_outstanding_csv	Төленбегенді CSV көшіру
+copy_parties_csv	Контрагенттерді CSV көшіру
+copy_party_ledger_csv	Контрагент кітабын CSV көшіру
+copy_receipt	Түбіртекті көшіру
+share_whatsapp	WhatsApp бөлісу
+lan_pages_heading	Wi‑Fi желісіндегі тұтынушы беттері
+lan_pages_help	Бұл дүкеннің Wi‑Fi желісінде тұтынушы беттері дисплей тақтасы мен кері байланыс үшін жұмыс істейді. Мобильді деректердегі адамдарға бұлт кейінірек қажет. Карта терминалы немесе төлем сілтемесі міндетті емес және есептегішті ешқашан блоктамайды.
+diag_send_heading	Құрылғыдан тыс бөлісу
+crm_heading	Тұтынушылар және хабарламалар
+crm_help	Туған күн, адалдық, белсенді емес және үздік қонақтар — SMS немесе WhatsApp кезегі. Хабарда {name} және {points} қолданыңыз. Иесі жіберуді басады; ештеңе өзі жіберілмейді.
+crm_queue_sms	SMS кезегіне қою
+crm_queue_wa	WhatsApp кезегіне қою
+crm_seg_bday_week	Туған күн аптасы
+crm_seg_bday_month	Туған күн айы
+crm_seg_phone	Телефоны бар
+crm_seg_loyalty	Адалдық
+crm_seg_inactive	Белсенді емес
+crm_seg_top	Ең көп жұмсаушылар
+birthday_ph	Туған күн (MM-DD немесе YYYY-MM-DD)
+crm_message_ph	Туған күніңіз құтты болсын, {name}! Сізде {points} ұпай бар.
+till_apply_redeem	Шотқа қолдану
+till_clear_redeem	Өтеуді тазалау
+till_wallet_topup	Әмиянды толтыру
+till_issue_voucher	Ваучер беру
+till_points_ph	Өтеу ұпайлары
+till_wallet_ph	Жұмсауға әмиян сомасы
+till_voucher_code_ph	Ваучер коды
+till_voucher_amt_ph	Ваучер сомасы (бос = бәрі)
+till_wallet_topup_ph	Әмиян толтыру сомасы
+till_voucher_issue_amt_ph	Берілетін ваучер сомасы
+till_voucher_issue_code_ph	Жаңа ваучер коды
+bulk_price_apply	Жаппай баға қолдану
+copy_report	Есепті көшіру
+counted_cash_ph	Жәшіктегі санаған қолма-қол
+country_tax	Ел және салық
+create_backup	Сақтық көшірме жасау
+credit_limit_heading	Несие шегі (таңдалған / аталған контрагент)
+delete_party	Таңдалған контрагентті жою
+done_open_books	Дайын — кітаптарды ашу
+drawer_count	Жәшік санауы (міндетті емес)
+expense_heading	Шығын
+export_day	Күнді экспорттау
+extra_note_bill_ph	Осы шотқа / сатылымға қосымша ескертпе
+extra_tills_heading	Қосымша кассалар
+other_devices_help_heading	Басқа құрылғыларды баптау
+other_devices_help	Осы құрылғыда (Сервер): Басқа құрылғылар → Қосымша ақы төлеуге рұқсат беру. Жұптау кодын және Wi‑Fi мекенжайын ескеріңіз. Пайда болса, Басқа құрылғылардың қосылуына рұқсат ету түймесін түртіңіз. Компьютерде Осы компьютерден бастау түймесін түртіңіз. Басқа құрылғыларда: қолданбаны орнатыңыз, Клиент режимін таңдаңыз, Дүкен серверін табыңыз (немесе мекенжайды теріңіз), жұптастыру кодын енгізіңіз, Қазір жұптаңыз. Wi‑Fi өшірілсе, тапсырыстар құрылғыда күтеді және Сервер қайта жауап бергенде кетеді. Серверде қосымша принтерлер орнатылған (Параметрлер → Принтерлер) — қосымша шоттарды сол жерге жібергенше.
+forget_shop	Осы дүкенді ұмыту
+goods_received	Алынған тауар
+import_day	Күнді импорттау
+import_items_csv_plain	Тауарларды CSV импорттау…
+import_parties_csv	Контрагенттерді CSV импорттау…
+item_name	Тауар аты
+login_id_ph	Пайдаланушы аты
+mark_cleared	Тазаланды деп белгілеу
+new_party_clear	Жаңа контрагент (пішінді тазалау)
+new_party_kind_supplier_ph	Жаңа контрагент түрі (Жеткізуші)
+next_order	Келесі тапсырыс (үстелді тазалау)
+note_gstin_ph	Ескертпе / GSTIN / келісім еске салуы
+notes_attach_party	Ескертпелер мен тіркемелер (таңдалған контрагент)
+notes_attach_sale	Ескертпелер мен тіркемелер (таңдалған сатылым)
+on_account_ap	Есепке (AP)
+org_optional_ph	Ұйым (міндетті емес)
+paid_by	Төлеген
+paid_now	Қазір төленді
+pair_now	Қазір жұптау
+pairing_code_ph	Жұптау коды
+party_name_selected_ph	Контрагент аты (немесе таңдалғанды қолдану)
+password_ph	Құпиясөз
+pay_ap_card	AP картамен төлеу
+pay_ap_cash	AP қолма-қол төлеу
+pay_ap_heading	Оларға қарызымызды төлеу (AP)
+pay_ap_upi	AP UPI-мен төлеу
+pay_selected_heading	Таңдалғанды төлеу (қарызды жабу / аванс алу)
+print_open	Басу / ашу
+reason_amend_ph	Түзету / жою / қайтару себебі
+reason_note_ph	Себеп / ескертпе (ысырап, санау, …)
+record_day_close	Күнді жабуды жазу
+business_day	«Бүгін» қашан жаңадан басталады?
+business_day_help	«Күнді жабуға дейін» таңдалса, күнді жабуды жазғаныңызша «Күнделік кітап» түн ортасынан кейін де жалғаса береді. «Күнтізбелік түн ортасы» таңдалса, күн жергілікті уақыт бойынша сағат 00:00-де аяқталады.
+biz_day_until_close	Күнді жабуға дейін
+biz_day_midnight	Күнтізбелік түн ортасы
+business_day_saved	Жұмыс күні параметрі сақталды
+report_day_lens	«Бүгін» ретінде көрсету
+report_day_lens_help	Тек көрініс — «Күнді жабу» әрекетінің «Бүгін» бөлімін қашан жаңадан бастайтынын өзгертпейді. «Күнді жабу бойынша» соңғы күнді жабудан бастап есептейді; «Түн ортасы бойынша» жергілікті уақыт бойынша сағат 00:00-де кеседі.
+report_lens_day_close	Күнді жабу бойынша
+report_lens_midnight	Түн ортасы бойынша
+refresh_from_shop	Дүкеннен жаңарту
+refund	Қайтару
+remove_selected	Таңдалғанды алып тастау
+request_bill	Шот сұрау
+restaurant_name_ph	Дүкен атауы (міндетті емес)
+restore_backup	Сақтық көшірмеден қалпына келтіру
+role_both	Екеуі де
+role_admin	Әкімші
+role_cashier	Кассир
+role_customer	Клиент
+role_manager	Менеджер
+history_retention	Сауда тарихы
+history_retention_help	Ескі сатылымдар мен ескі билеттерді автоматты түрде өшіріңіз. Дәрі-дәрмектер, қызметкерлер және қондырғылар қалады. Clear енді барлық сауда жолдарын өшіреді және орнатуды сақтайды.
+history_off	Сақтау
+history_day_close	Күнді жабуда
+history_after_hours	Сағаттан кейін
+history_hours_ph	Сағат (1–168, әдепкі 4)
+history_hours_save	Сағатты сақтау
+history_clear_now	Тарихты қазір тазалау
+history_hours_saved	Тарих сағаттары сақталды
+rollup	Жиынтық
+save_brand	Брендті сақтау
+save_business_id	Бизнес нөмірін сақтау
+save_features	Сақтау
+save_features_named	{name} сақтау
+save_features_ok	{name} баптауы сақталды
+save_names	Аттарды сақтау
+second_way	Екінші тәсіл
+server_ip_ph	Сервер IP (мыс. 192.168.1.10)
+set_credit_limit	Контрагентке шек қолдану
+set_login_selected	Кіруді таңдалғанға қолдану
+set_login_named	Кіруді {name} қолдану
+shop	Дүкен
+show	Көрсету
+spreadsheet_csv	Кесте (CSV)
+start_fresh	Таза бастау
+stop_extra_tills	Қосымша кассаларды тоқтату
+backup_auto	Күн сайын автоматты сақтық көшірме · соңғысы {when} · соңғы 14 күн {dir} ішінде сақталады.
+backup_auto_none	Күн сайын автоматты сақтық көшірме — біріншісі сәлден соң іске қосылады.
+backup_copy_to	Көшірме {dir} ішіне де барады.
+backup_copy_btn	Сақтық көшірмелерді қалтаға да көшіру…
+autostart_off	Осы компьютермен бастау
+autostart_on	Осы компьютермен басталады ✓ — тоқтату үшін түртіңіз
+autostart_done_on	Бұл компьютер енді іске қосылғанда қолданбаны ашады — ток өшкеннен кейін дүкен сервері оралады.
+autostart_done_off	Бұл компьютер енді іске қосылғанда қолданбаны ашпайды.
+device_forgotten	Дүкен бұл құрылғыны ұмытты — дүкеннің ағымдағы кодымен қайта жұптаңыз. Онда күткен тапсырыстар сақталады.
+lan_offline	Дүкен сервері қолжетімсіз
+forget_device	Ұмыту
+last_seen	көрілді
+copy_pair_code	Жұптау кодын көшіру
+new_pair_code	Жаңа жұптау коды
+pair_finishing	Жұптау аяқталуда… дүкен кітаптары қолданылуда
+pair_opening	Касса ашылуда…
+lan_offline_waiting	Сервер қолжетімсіз · {n} күтуде
+lan_connecting	Дүкенге қосылуда…
+lan_live	Тікелей
+lan_sending	{n} жіберілуде
+lan_sign_in_to_send	{n} жіберу үшін қайта кіріңіз
+lan_pair_again	Бұл құрылғыны қайта жұптаңыз
+lan_update_app	Қолданбаны жаңартыңыз — бұл құрылғы мен дүкен серверінің нұсқалары әртүрлі
+allow_firewall	Басқа құрылғыларға қосылуға рұқсат беру
+firewall_blocked	Бұл компьютердің желілік қалқаны басқа құрылғыларды бөгейді — Басқа құрылғыларға қосылуға рұқсат беруді түртіңіз.
+firewall_waiting	Әкімші сұрауын күтуде…
+lan_join_help	Басқа құрылғыда: Клиент режимі → Дүкен серверін табу (немесе {addr} жазу) → жұптау коды {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Мекенжай алу үшін осы құрылғыны Wi‑Fi-ға қосыңыз.
+lan_not_listening	Құрылғы қабылдамайды ({port} порт бос емес). Қолданбаны қайта іске қосыңыз.
+lan_tills_off	Қосымша кассалар өшірулі. Басқа құрылғы қосылуы үшін рұқсат беріңіз.
+paired_with	Жұпталған · {url}
+not_paired	Жұпталмаған
+choose_device_use	Сервер немесе Клиент таңдаңыз.
+paired_note	Жұпталған. Сату үшін құлыпты ашыңыз немесе соңғысын Жаңартыңыз.
+last_update_at	Соңғы жаңарту: {time}.
+pair_intro	Серверді табыңыз немесе мекенжай мен жұптау кодын жазыңыз.
+queue_waiting	Дүкенге жетуді күтуде ({n}):
+queue_tries	{n} рет қайталанды · соңғы жауап: {e}
+save_backup_copy	Сақтық көшірме сақтау…
+backup_copy_saved	Сақтық көшірме сақталды — оны осы құрылғыдан тыс ұстаңыз (USB немесе басқа құрылғы)
+backup_copy_overdue	{n} күн бойы сақтық көшірме бұл құрылғыдан шықпады — Параметрлер → Сақтық көшірме
+backup_copy_failed	Сақтық көшірме ол жерде сақталмады — басқа орын таңдаңыз
+clock_off	Бұл құрылғының сағаты дүкен серверінен {min} мин ауытқиды — дұрыс уақытты қойыңыз
+printers_heading	Принтерлер
+printers_help	Принтерлерді тауып, таңдау үшін біреуін түртіңіз, содан кейін сынақ бетін тек сол құрылғыда басып шығарыңыз. Шот принтерлері: Билл және Слип пішімі → Шот.
+printers_host_only	Принтерлер дүкен құрылғысында (Сервер) орнатылған. Бұл шоттарды және ескі билеттерді сол жерге жібермейінше — Серверде болуды табу / қосу / тағайындау. Сынақ беті мен шоттың басып шығару өлшемі Серверге өтеді.
+printers_find_heading	Принтерлерді табу
+printers_find_tip	Іздеу осы құрылғыны сканерлеп, тізімді жаңартып отырады.
+printers_pool_empty	(әлі жоқ — Іздеуді түртіңіз)
+printer_assign_dd	Нақты принтер: {place}
+printer_assign_pick	Нақты принтер таңдау
+printer_profile_heading	Орналасу
+vp_delivery_heading	Жеткізу
+vp_delivery_help	Бұл виртуалды принтер тапсырмаларды қалай жібереді — ОЖ құжаты, өңделмеген байттар немесе ESC/POS. Слип мазмұны (түр өлшемі, орау, шеттер) мұнда емес, шот/Слип пішімі бойынша анықталады.
+vp_delivery_spooler	ОЖ құжаты (жүйелік спулер)
+vp_delivery_escpos	ESC/POS термокомандалары
+virtual_printer_new	Жаңа виртуалды принтер
+virtual_printer_selected	«{name}» өңделуде — ауыстыру үшін тізімдегі басқасын түртіңіз
+config_layout_portrait	Тік
+config_layout_landscape	Көлденең
+config_send_os	Жүйелік спулер
+config_send_escpos	ESC/POS
+virtual_printers_heading	Виртуалды принтерлер
+virtual_printers_empty	Әлі виртуалды принтер жоқ — төменде мәндерді қойып, Сақтау. Болған соң тізімдегі біреуін түртіп өңдеңіз.
+virtual_printer_name_ph	Виртуалды принтер аты (міндетті емес)
+virtual_printer_create	Виртуалды принтер жасау
+virtual_printer_save	Виртуалды принтерді сақтау
+virtual_printer_delete	Виртуалды принтерді жою
+virtual_printer_created	«{name}» виртуалды принтері жасалды
+virtual_printer_deleted	«{name}» виртуалды принтері жойылды
+virtual_printer_updated	Виртуалды принтер жаңартылды
+virtual_printer_updated_named	«{name}» виртуалды принтері жаңартылды
+virtual_draft_layout	Келесі виртуалды принтерге мәндер қойылды
+virtual_need_real	Алдымен нақты принтер таңдаңыз
+virtual_need_select	Жою үшін виртуалды принтер таңдаңыз
+real_printer_selected	Таңдалды: {name}
+route_editing	Өңдеу: {name}
+route_cleared	{name} тазаланды
+route_tap_selected	таңдалды
+printer_target_ph	Жүйелік принтер аты немесе host:9100
+printer_target_default	осы компьютердің әдеттегі принтері (бос мекенжай)
+route_bill	Шот
+station_print_pick_first	Алдымен диспансерлік бөлімді таңдаңыз
+bill_printers_dd	Шот принтерлері
+bill_printers_dd_n	шотқа {n} принтер · өзгерту үшін түртіңіз
+printer_mode_first	Бірінші істегені
+printer_mode_all	Барлығына басу
+station_vp_attached	Принтер тіркелді
+station_vp_detached	Принтер станциядан алынды
+print_test_page	Сынақ бетін басу
+no_printer_assigned	Принтер жоқ
+test_page_pick_first	Алдымен сынақ бетіне принтер(лер) таңдаңыз — содан Сынақ бетін басу
+test_printers_dd	Сынақ бетінің принтерлері
+test_printers_dd_n	сынақ бетіне {n} принтер · өзгерту үшін түртіңіз
+test_printer_picked	Сынақ: {name}
+test_printer_cleared	Сынақ жоқ: {name}
+test_page_sent_n	Сынақ беті {n} принтерге жіберілді
+printers_saved	Сақталды
+test_page_sent_one	Сынақ беті {name} принтеріне жіберілді — сол принтерді тексеріңіз
+printers_found	Табылды {n}: {list}
+printers_find_synced	Табылды {n} — {new} жаңа
+printer_already_added	қосылған
+printer_already_saved	Сақталған: {name}
+find_printers	Принтерлерді табу
+printers_looking	Іздеуде…
+saving_printer	Принтер қосылуда…
+cancelled	Бас тартылды
+press_back_again_exit	Шығу үшін «Артқа» түймесін қайта басыңыз
+printers_tap_find	Осы құрылғы қолдана алатын принтерлер тізімі үшін Іздеуді түртіңіз.
+printers_none_found	Ештеңе табылмады — жүйелік принтер атын немесе IP жазыңыз (мыс. 192.168.1.50).
+printer_from_find	{name} қосылды
+queue_refused	Дүкен қабылдамады ({n}) — әрқайсысын кассада тексеріңіз:
+clear_not_accepted	Тексерілді — осы тізімді тазалаңыз
+device_name_ph	Осы құрылғының аты
+lan_last_update	соңғы жаңарту {time}
+lan_not_accepted	{n} қабылданбады
+connected_now	қазір қосылған
+backup_failed	Соңғы автоматты сақтық көшірме сәтсіз: {e}
+backup_overdue	{n} күн сақтық көшірме жоқ — көшіру үшін қолданбаны осы құрылғыда ашық ұстаңыз.
+disk_low	Бұл құрылғыда тек {mb} MB бос — сақтық көшірме жақында сәтсіз болады. Орын босатыңыз.
+connection_to_shop	Дүкенге қосылым
+supplier_name_ph	Жеткізуші аты (немесе контрагент)
+supplier_ph	Жеткізуші
+switch_device	Осы құрылғыны ауыстыру
+take_payment	Төлем қабылдау
+tax_added_till	{tax} сыртында
+tax_inside_price	{tax} ішінде
+tax_invoice	Салық шот-фактурасы
+till_to_bank	Касса → банк
+units_heading	Өлшем бірліктері
+unlock_after_pairing	PIN енгізіңіз
+unlock_with_login	Кірумен құлыпты ашу
+unmark	Белгіні алу
+update_my_password	Құпиясөзімді жаңарту
+update_my_pin	Кіруімді жаңарту
+duress_heading	Төтенше құлып ашу PIN (тек Иесі)
+duress_help	Қосымша. Егер бұл PIN код сіздікі емес, құлыпты ашу кезінде терілсе, кітаптардағы барлық жазбалар өшіріледі (сатылымдар, кітапшалар, тарих) және касса Иесі қалыпты болып ашылады — дәрі-дәрмектер, бағалар, есептегіштер, қызметкерлер мен параметрлер қалады. Схема мен конфигурация жойылмайды. Құлыпты ашуға мәжбүр болған жағдайда ғана пайдаланыңыз. Өшіру үшін бос қалдырыңыз және сақтаңыз. Ешқашан біреудің PIN коды сияқты емес.
+duress_pin_ph	Төтенше PIN (4–12 сан)
+duress_confirm_ph	Растау үшін қайта жазыңыз
+save_duress_pin	Төтенше PIN сақтау
+clear_duress_pin	Төтенше PIN өшіру
+duress_on	Төтенше құлып ашу PIN қосулы
+duress_off	Төтенше құлып ашу PIN өшірулі
+duress_saved	Төтенше құлып ашу PIN сақталды
+duress_cleared	Төтенше құлып ашу PIN өшірілді
+upi_amount_ph	UPI сомасы
+void	Күшін жою
+write_off_ap	AP есептен шығару
+write_off_heading	Есептен шығару (төлемсіз тазалау)
+write_off_nil	Есептен шығару / нөлдік қалдық
+your_brand	Сіздің бренд (қолданбада)
+your_categories	Сіздің санаттар
+account_kind	Шот түрі (біреуін түртіңіз)
+actual_total_cap	НАҚТЫ ЖИЫН
+amend_help	Түзету, күшін жою немесе қайтару үшін сатуды таңдаңыз. Түзетулер толық тарихты сақтайды. Дөңгелектелген Жиын Қолданылғанға тең басталады — тек дөңгелектеу үшін өңдеңіз. Күшін жою мен қайтару Иесі немесе Басқарушы PIN сұрауы мүмкін (жоғарыда енгізіледі; атыңызбен жазылады).
+applied_total_cap	ҚОЛДАНЫЛҒАН ЖИЫН
+bank_balance	Банк қалдығы
+bank_net_today	Бүгінгі банк таза
+branch_export_help	Экспорт branch_snapshot_CODE_DATE.json файлын сақтық көшірме қалтасына жазып, алмасу буферіне көшіреді. Басқа нүктенің күнін импорттау үшін файлын сол қалтаға import_branch_snapshot.json деп сақтап, Импортты түртіңіз.
+brand_shown_help	Қолданба ішіндегі экрандарда көрсетіледі. Осы құрылғыдағы орнатылған қолданба аты мен белгішесі платформа тізіміндегідей қалады.
+app_icon	Қолданба белгішесі
+logo_help	Қолданба экрандарындағы дүкен белгісі (міндетті емес).
+onboard_layout	Не аласыз
+item_photo_help	Міндетті емес. Фотосыз тауар атының бас әріптерін көрсетеміз.
+stamp_heading	Мөр
+stamp_image_help	Басып шығарылған шоттардағы және тұтынушы дисплейіндегі қосымша мөр суреті.
+payment_qr_heading	Төлем QR
+payment_qr_image_help	Шоттар мен тұтынушы дисплейіндегі статикалық QR; әйтпесе төлем жоғарыдағы VPA-дан динамикалық UPI QR пайдаланады.
+cash_in_hand	Кассадағы қолма-қол
+change_my_pin_heading	Менің кіруім
+connect_to_server	Серверге қосылу
+counter_locked	Касса 01 · Құлыптаулы
+country_pack_help	Ел бумасы салық атауы мен есебін, лездік төлем арнасын және шотта басылатын бизнес идентификаторын қояды. Kumkaj еш жерде салық тапсырмайды және мемлекеттік электрондық шот бермейді.
+currency_use_help	Қолдау көрсетілетін кез келген валюта үшін айналдырып Қолдануды түртіңіз.
+day_close_help	Күнді жабуды жазу осы қорытындыны (және санасаңыз жәшік айырмасын) аудит журналына сақтайды. Ол сатуды тоқтатпайды.
+expenses_word	Шығындар
+feature_access_help	Нені аша алатыны — міндетті емес; жоғарыдағы жұмыс әдепкіні қояды
+fresh_book_tabiyat	Жаңа = бос каталог (элементтерді кейінірек қосыңыз). Кітап = ашылатын қорды және төменде сізге кім қарыз екенін теріңіз.
+fresh_selected	Fresh таңдалды — каталог бос қалады. Дайын болғанда Дайынды түртіңіз.
+gross_word	Жалпы
+how_start	Қалай бастағыңыз келеді?
+later_country_pack	Кейін: Параметрлер → салық пен төлем белгілері үшін ел бумасын қолданыңыз.
+local_badge	ЖЕРГІЛІКТІ
+mix_type_hint_tabiyat	Қажет болса қолма-қол / UPI / карта / несиеге бөліңіз. Несиеге жоғарыда клиент керек.
+money_in_sales	Ақша кірісі (сату)
+net_word	Таза
+offline_badge	ОФЛАЙН
+optional_login_help	Міндетті емес кіру (id + құпиясөз). Иесі бір рет қояды; құпиясөзді кейін тек пайдаланушы өзгерте алады.
+or_unlock_login	Немесе кіру id + құпиясөзбен құлыпты ашыңыз
+or_unlock_shop_login	Немесе дүкенге кіру арқылы құлыпты ашыңыз
+shop_login_help	Қосымша: PIN кодының орнына осы дүкен қызметкерінің пайдаланушы аты мен құпия сөзі арқылы құлыпты ашыңыз (офлайн режимде жұмыс істейді).
+cloud_account_title	Tabiyat тіркелгісі
+cloud_account_help	tabiyat.shop/account-тегідей тіркелгімен тіркеліңіз немесе кіріңіз. Бұлттық id мен тегін жоспарыңызды жасайды.
+cloud_name_ph	Аты (міндетті емес)
+cloud_email_ph	Электрондық пошта
+cloud_password_ph	Құпия сөз
+cloud_continue	Жалғастыру
+cloud_forgot	Құпия сөзді ұмыттыңыз ба?
+cloud_web_methods	Google және веб-сайттағы басқа әдістер
+cloud_signing_in	Жүйеге кіру…
+cloud_sending_reset	Қалпына келтіру сілтемесі жіберілуде…
+cloud_forgot_sent	Бұл электрондық поштада тіркелгі болса, қалпына келтіру сілтемесі жолда.
+cloud_welcome	{user} · {plan} ретінде кірдіңіз
+cloud_created	Тіркелгі жасалды. Мүмкіндігінше растау үшін электрондық поштаңызды тексеріңіз.
+cloud_cancel	Болдырмау
+permission_preset	Жұмыс
+product_only_tabiyat	Табият - бұл дәріхана операциялық жүйесі: дәрі-дәрмекті сату, топтаманы/жарамдылық мерзімін есепке алу, несие және кітаптар — құрылғыларыңызда офлайн. H / Rx кестесінің жалаушалары сәйкестік емес, иесі ескертпесі болып табылады.
+purchases_cogs	Сатып алу (өзіндік құн)
+restore_help	Қалпына келтіру: сақтық көшірмені таңдаңыз. Кітаптар сол кездегідей ашылады; қазіргі кітаптар алдымен сақталады, сондықтан мұны болдырмауға болады.
+wipe_data_heading	Жергілікті деректерді жою
+wipe_data_help	Тек иесі — Windows жүйесін жою сияқты таңдаулар. Іскерлік жазбалар сауда тарихын тазартады, бірақ элементтер мен параметрлерді сақтайды (мысалы, төтенше жағдайда құлыпты ашу PIN коды). Дүкенді орнату кітаптар дерекқорын жояды. Экран теңшелімдері терезені/тілді тазартады. Иенің PIN коды арқылы растаңыз. Топтағы төтенше жағдайда құлыпты ашудың PIN коды бөлек (құлыпты ашу кезінде жасырын сүрту).
+wipe_trading	Бизнес жазбалары
+wipe_schema	Дүкен баптауы
+wipe_ui	Экран баптары
+wipe_owner_pin_ph	Жою үшін Иесінің PIN
+wipe_delete_selected	Таңдалғанды жою
+wipe_owner_only	Жергілікті деректерді тек Иесі жоя алады.
+restore_owner_only	Сақтық көшірмені тек Иесі қалпына келтіре алады.
+wipe_owner_pin_needed	Жергілікті деректерді жою үшін Иесінің PIN енгізіңіз.
+wipe_nothing_selected	Алдымен нені жою керектігін таңдаңыз.
+wipe_done	Таңдалған жергілікті деректер жойылды.
+wipe_schema_done	Дүкен баптауы өшірілді — жалғастыру үшін Сервер немесе Клиент таңдаңыз.
+rounded_total	Дөңгелектелген жиын
+setup_app_tabiyat	Табиятты орнатыңыз
+shop_logo_optional	Дүкен логотипі (міндетті емес)
+stock_type_help	Тауар атын жазыңыз (бір бөлігі жеткілікті), мөлшер, содан түзетіңіз. Әлі саналмайтын тауарларға бір рет Бақылауды бастау керек.
+team_owner_help	Біреуді қосу үшін адамды бос қалдырыңыз: аты, жұмыс, пайдаланушы аты, PIN және міндетті емес құпиясөз, содан Қосу. Адамды таңдап сол түрдегі пішінді өңдеңіз — аты, пайдаланушы аты, құпиясөз, экран және құқық — содан Сақтау. Өз PIN мен құпиясөзіңіз төменде бір кіру. Иесі басқа біреудің PIN өзгертпейді.
+staff_name_ph	Қызметкер аты
+staff_copy_hire_ph	Баптауды көшіру (міндетті емес)
+staff_copy_hire	Осы адамның баптауын қолдану
+staff_edit_name_ph	Көрсетілетін аты
+staff_rename	Атын сақтау
+staff_copy_edit_ph	Басқа адамнан баптауды көшіру
+staff_copy_edit	Олардың баптауын таңдалғанға көшіру
+staff_copy_edit_onto	Олардың баптауын {name} үстіне көшіру
+staff_deactivate_named	{name} алып тастау
+staff_renamed	Аты сақталды
+staff_setup_copied_hire	Баптау {name} ден көшірілді — жаңа аты мен PIN қойып, Қызметкер қосу
+staff_setup_copied_edit	{from} баптауы {to} үстіне көшірілді
+staff_copy_need_selected	Алдымен кімді өңдеу керектігін таңдаңыз
+staff_copy_same	Бұл сол адам — басқасын таңдаңыз
+staff_rename_need_selected	Алдымен кімнің атын өзгерту керектігін таңдаңыз
+team_pick_hint	Кімді өңдеу керектігін таңдаңыз — экрандар, ақша құқықтары және станциялар тек сол адамға ғана көрсетіледі.
+team_features_changed	Экрандар өзгерді — осы адамның баптауын Сақтау
+team_rights_changed	Құқықтар өзгерді — осы адамның баптауын Сақтау
+they_owe_us	Олар бізге қарыз
+unit_at_cap	Бірлік @
+units_help	Тауар белгілерінің кодтары (kg, дана, қап). Әр бірлік стандартқа байланысуы керек — тікелей немесе басқа бірліктер арқылы — (kg · cm · ml · pc), мыс. 1 жәшік = 2 қорап және 1 қорап = 20 cm. Түрлендіру: 1 дан = коэффициент ға. Валюта ешқашан бірлік емес.
+units_picker_help	Сатып алу және Элементтер таңдаушыларында бірлікті көрсету үшін Қосу/Өшіру түймесін түртіңіз. Өшірулі бірліктер әлі де түрлендіреді.
+unit_picker_on	Қосулы
+unit_picker_off	Өшірулі
+we_owe_them	Біз оларға қарызбыз
+who_unlocking	Кім құлыпты ашып жатыр?
+locked_word	Құлыптаулы
+set_owner_pin	ИЕСІНІҢ PIN ҚОЮ
+enter_owner_passcode	ИЕСІНІҢ КОДЫН ЕНГІЗІҢІЗ
+enter_staff_passcode	ҚЫЗМЕТКЕР КОДЫН ЕНГІЗІҢІЗ
+pin_hint_choose	4–12 сан таңдаңыз · сақтау үшін Enter немесе Құлыпты ашу
+pin_hint_new	Жаңа 4–12 сандық Иесінің PIN · Enter немесе Құлыпты ашу
+pin_hint_shop_code	Дүкен құрылғысы · жұптау коды {}
+pin_hint_books	Бұл құрылғы кітаптарды ұстайды
+pin_hint_paired	Қосымша касса жұпталған — сату үшін құлыпты ашыңыз
+pin_hint_pair_first	Қосымша касса — алдымен дүкен құрылғысымен жұптаңыз
+unlock_to_continue	Жалғастыру үшін құлыпты ашыңыз
+no_staff_yet	Әлі қызметкер жоқ — Иесі болып құлыпты ашып, содан Топ
+icon_new_selected	Белгіше: жаңа файл таңдалды — Брендті сақтауды түртіңіз
+icon_custom	Белгіше: өз орнының белгісі
+icon_default	Белгіше: Kumkaj белгісі (әдепкі) — өзін таңдаңыз
+logo_yours	Лого: сіздің дүкен логотипі — экран мен түбіртекте көрсетіледі
+logo_default	Лого: Kumkaj белгісі (әдепкі) — болса өзіңіздікін таңдаңыз
+setup_complete	Баптау аяқталды
+onboard_fresh_tmpl	Жаңа · {} — каталог бос басталады; тауарды Тауарларға қосып, Дайын.
+onboard_book_tmpl	Кітап · {} — тауар мен бастапқы несие қосып, Дайын.
+tmpl_blurb	Дәріхана есептегіші: дәрі-дәрмек, топтама/жарамдылық мерзімі, хат, кітаптар.
+reports_facet_title	Есептер
+reports_facet_help	Күнделік кітаптар, контрагент ескіруі, банк жазбалары және кезең пайда-залалы.
+against_bill_ph	Жоғарыдағы шот № бойынша (міндетті емес)
+aliases_ph	Бүркеншік аттар, қысқа атаулар — үтірмен бөлінген
+amount_blank_full_ph	Сома (бос = толық қалдық)
+amount_owed_ph	Қарыз сомасы
+amount_ph	Сома
+amount_received_ph	Алынған сома
+amount_we_pay_ph	Біз төлейтін сома
+business_name_ph	Бизнес атауы
+code_bag_ph	Код (қап)
+conv_factor_ph	Коэффициент (25 = 1 қап → 25 kg)
+country_code_ph	Ел коды мыс. IN, GB, US, AE, BR
+credit_khata_amount_ph	Несие / есеп сомасы
+credit_limit_ph	Несие лимиті (0 = жоқ)
+from_code_ph	Қай кодтан (қап)
+login_id_opt_ph	Пайдаланушы аты (міндетті, бірегей)
+manager_pin_ph	Мақұлдау үшін басқарушы PIN (тек күшін жоя алмасаңыз)
+new_branch_name_ph	Жаңа филиал аты
+new_password_ph	Жаңа құпиясөз (міндетті емес)
+new_pin_ph	Жаңа PIN (4–12 сан)
+note_bank_ph	Ескертпе (салым, алу, …)
+note_buy_expense_ph	Ескертпе (жанармай, жалдау, …)
+options_tabiyat_ph	Опциялар — Өлшем*: Кіші=199, Үлкен=399…
+phone_ph	Телефон
+place_name_ph	Осы орынның аты
+qty_example_ph	Саны (мыс. kg үшін 1.5)
+quantity_ph	Мөлшер
+reason_required_ph	Себеп (міндетті)
+service_pct_ph	Қызмет % міндетті емес 0/10/12
+short_code_ph	Қысқа код (MG02)
+starting_password_ph	Бастапқы құпиясөз (міндетті емес)
+starting_pin_ph	Бастапқы PIN (4–12 сан)
+tax_rate_ph	Салық мөлшерлемесінің аты немесе % — Стандарт, Төмендетілген, 0, 5, 12, 18, 20
+to_code_ph	Қай кодқа (kg)
+uncleared_no_ph	Жоғарыдағы тазаланбаған №
+unit_cost_ph	Бірлік құны
+unit_name_bag_ph	Аты (Қап)
+unit_plate_ph	Бірлік (бос = әрқайсы)
+pay_credit	Несие
+book_kind_today	Бүгінгі кітаптар
+book_kind_month	Осы айдың кітаптары
+book_kind_aging	Төленбеген / дебет-кредит
+book_kind_balance	Баланс
+order_help	Қосу үшін тауарды түртіңіз.
+categories_help	Жоғарыдағы тауарды сол санатқа қою үшін «Қолдану» түймесін түртіңіз. Фото санатқа сурет береді; жоқ болса бас әріптерін көрсетеді.
+dish_search_ph	Атын, тұзды немесе штрих-кодты іздеу…
+sizes_as_items_ph	Өлшемдер жеке тауар ретінде (міндетті емес) — Жарты=120, Толық=200
+dish_group_ph	Күш / пакеттік топ (міндетті емес) — мысалы. 500 мг жолақ
+discount	Жеңілдік
+remove_discount	Жеңілдікті алу
+apply_discount	Жеңілдік қолдану
+save_opening_cash	Бастапқы кассаны сақтау
+close_shift_print	Ауысымды жауып, фиш басу
+discount_ph	10% немесе 50
+discount_reason_ph	Себеп (мыс. тұрақты қонақ, кеш тамақ)
+opening_float_ph	Бүгін таңертең жәшікке салынған ақша
+shift_counted_ph	Тапсыру кезінде саналған ақша
+opening_float	Бастапқы касса (аванс)
+shift_handover	Ауысым тапсыру
+shift_since	Бұл ауысым бері
+expected_in_drawer	Жәшікте күтілетіні
+right_discount	Жеңілдік беру
+new_category_row	Жаңа санат — тауарды сақтағанда жасалады
+your_category	Сіздің санатыңыз
+suggested_category	Ұсынылған — біздің элементтерден
+category_search_ph	Санат — өзіңіздікін іздеңіз немесе жаңасын жазыңыз
+cancel_item_short	Бас тарту
+return_to_customer	Клиентке қайтару
+short_by	Жетіспеу
+tip_not_sale	Шайоқ (қызметкердікі, сату емес)
+right_settle	Төлем қабылдау
+right_allowed	Рұқсат етілген
+right_with_approval	Мақұлдаумен
+right_denied	Рұқсат етілмеген
+editing_staff	Өңдеу
+finding_server	Осы Wi‑Fi-да дүкен серверін іздеу…
+no_server_found	Ештеңе табылмады. Серверде: Параметрлер → Басқа құрылғылар → Қосымша кассаға рұқсат (сол Wi‑Fi). Немесе онда көрсетілген IP жазыңыз.
+servers_found_pick	Қосылғыңыз келетін дүкенді түртіңіз.
+server_host_selected	{host} қолданылуда — жұптау кодын енгізіп, Қазір жұптау.
+approval_pin_ph	Басқарушы PIN (сұралса ғана)
+menu_search_ph	Тауар немесе қысқа код іздеу
+customer_paid_ph	Клиент төледі
+tip_ph	Шайоқ
+find_server	Дүкен серверін табу
+bill_format	Шот пішімі
+bill_header_ph	Мекенжай | телефон
+fssai_ph	Дәрілік затқа лицензия №. (міндетті емес - сіздің тұжырымыңыз)
+bill_footer_ph	Төменгі жазу (мыс. Рақмет, қайта келіңіз)
+kot_field_on	көрсету
+kot_field_off	жасыру
+kot_field_show	Көрсету
+kot_field_hide	Жасыру
+bill_line_shop	Дүкен
+bill_line_address	Мекенжай
+bill_line_fssai	FSSAI
+bill_line_title	Тақырып
+bill_line_customer	Клиент
+bill_line_bill_no	Шот №
+bill_line_time	Уақыт
+bill_line_cashier	Кассир
+bill_line_items	Тауарлар
+bill_line_total	Барлығы
+bill_line_footer	Төменгі жазу
+bill_line_upi	UPI
+kot_weight_light	Жіңішке
+bill_kot_panel_help	Шоттың орналасуы және мазмұн ені. Кассир – есепшотты шығарған немесе есептеген адам — сатудың толық тарихы кітаптарда қалады.
+std_size_ph	мыс. 18, 20, 26…
+kot_weight_regular	Қалыпты
+kot_weight_bold	Қалың
+kot_align_start	Бастау
+kot_align_center	Ортасы
+kot_align_end	Соңы
+content_width_bill	Шот мазмұнының ені (mm)
+content_width_ph	Немесе мазмұн енін жазыңыз, 40–210 mm
+content_width_bill_help	Тұтынушы шотының көлемі қаншалықты кең. Әдепкі 210 мм (бет). 58 мм тар сырғанау, ені 80 мм сырғанау, 112 мм 4 дюймдік, 210 мм A4 форматында. 40 пен 210 аралығындағы кез келген мәнді теріңіз. Билеттердің слип қойындысында өз ені бар.
+vp_paper_width	Мазмұн ені (mm)
+vp_paper_width_ph	Немесе мазмұн енін жазыңыз, 40–210 mm
+vp_paper_width_help	Мазмұн ені Билл және Слип пішімінде — шот (әдепкі 210 мм) және билет (әдепкі 80 мм) үшін бөлек орнатылады.
+std_size	Қаріп өлшемі
+kot_copies	Көшірмелер
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Сынақ шоты
+test_bill_sent	Шоттың алдын ала көрінісі жіберілді
+test_print_no_printer	Ол тапсырмаға принтер жоқ — осы экранда біреуін таңдаңыз
+std_print	Шот басу өлшемі
+std_print_help	ОЖ/құжат принтерлеріндегі стандартты портрет және ландшафт шот тапсырмалары үшін қаріп өлшемі (нүктелерді енгізіңіз — Кіші/Қалыпты/Үлкен емес). Екі бағытта бірдей өлшем.
+save_std_print	Шот басу өлшемін сақтау
+std_print_saved	Шот басу өлшемі сақталды
+print_brand_kit	Баспа бренд жинағы
+print_brand_kit_help	Шот беттеріндегі және LAN тұтынушы дисплейіндегі қосымша мөр және төлем QR кескіндері. Төлем QR кескіні орнатылмаған кезде жоғарыдағы VPA динамикалық UPI QR әлі де жұмыс істейді.
+choose_stamp	Мөр таңдау
+clear_stamp	Мөрді тазалау
+stamp_set	Мөр: файлда — тұтынушы дисплейінде көрсетіледі және басып шығарылған шоттарда аталған
+stamp_none	Мөр: жоқ
+choose_payment_qr	Төлем QR таңдау
+clear_payment_qr	Төлем QR тазалау
+payment_qr_set	Төлем QR: файлда — тұтынушы дисплейінде көрсетіледі (сондағы UPI QR сомасын ауыстырады)
+payment_qr_none	Төлем QR: жоқ — төлегенде UPI ID бойынша сома QR
+team_pick_ph	Өңдейтін қызметкер — аты, пайдаланушы аты немесе таңдау
+select_staff	Осы қызметкерді таңдау
+rights_help	Осы адамға арналған ақша әрекеттері — айналдыру үшін түртіңіз: Рұқсат етілген → Басшының PIN коды қажет → Рұқсат етілмейді. Есепшотты қайтадан басып шығару тек шоттар болып табылады; бөлімдер төмендегі бақылау тізімі болып табылады.
+own_item_name	Осыны өз тауар атыңыз ретінде қолдану
+on_your_menu	Дәрілер тізімінде
+edit	Өңдеу
+schemes	Схемалар / ұсыныстар
+schemes_help	Бірден сатып алу, пайыздық жеңілдіктер және тіркелген топтамалар. Мысалы: 2 парацетамол сатып алыңыз, 1 витамин алыңыз.
+scheme_bogo_ph	2 парацетамол сатып алыңыз, 1 витамин алыңыз
+add_scheme	BOGO қосу
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI идентификаторы (VPA)
+upi_payee_ph	UPI алушы аты (міндетті емес)
+show_upi_qr	UPI QR көрсету
+close_upi_qr	Жабу
+upi_qr_help	Тұтынушы сканерлейді және төлейді. Төлегеннен кейін төлем қабылдау түймесін түртіңіз. Екінші экран: сервердің URL мекенжайын ашыңыз / LAN желісінде көрсету.
+role_help_customer	Рөл: Клиент — есеп (олар бізге қарыз). Сол контрагент қор да жеткізе алады.
+role_help_both	Рөлдер: Клиент + Жеткізуші — бір контрагент, есеп пен төлем кітаптары, тазасы Есептерде.
+role_help_supplier	Рөл: Жеткізуші — сатып алу үшін оларға қарызбыз.
+price_ph	Баға
+price_ph_gst_inside	Баға ({tax} ішінде)
+taxable_value	Салық салынатын құн
+gst_inside_price_note	({tax} ішінде)
+template_heading	Бастапқы элементтер
+template_info	{c} санаттары және фотосуреттері бар {d} элементтері қосуға дайын. Бағалар ₹0-дан басталады — өзіңізді кейінірек орнатыңыз.
+template_import	Толық үлгіні импорттау
+template_confirm	{d} элементтерін санаттарымен қосасыз ба? Сізде бұрыннан бар заттар сол күйінде қалады.
+template_yes	Иә, импорттау
+template_importing	Дәрілерді импорттау…
+template_import_progress	Импорттау… {d}/{t}
+template_done	Біздің үлгідегі әрбір элемент сіздің заттарыңызда.
+template_imported	{d} элементтері мен {c} санаттары қосылды — олардың бағаларын осы экранда орнатыңыз
+client_template_heading	Импорттық каталог
+client_template_info	{title}: {c} санаттары, бағасы, фотосуреттері және бүркеншік аттары бар {d} элементтері. Тек жетіспейтін элементтер — бұрыннан бар атаулар қалады.
+client_template_import	Бұл дәрілерді импорттаңыз
+client_template_confirm	{title} ішінен {d} элементтерін қосу керек пе? Сізде бұрыннан бар заттар сол күйінде қалады.
+client_template_importing	{title} импортталуда…
+client_template_done	{title} әрбір элементі сіздің элементтеріңізде.
+client_template_imported	{title} ішінен {d} элементтері мен {c} санаттары қосылды
+app_template_heading	Дүкен үлгілері
+app_template_blurb	Бастапқы каталогты және дүкен параметрлерін таңдаңыз. «Әзірге өткізу» өнім тізімін бос қалдырады.
+app_template_skip	Әзірге өткізу
+app_template_status	Сервер дайын — үлгі импорттаңыз немесе өткізіп жіберіңіз
+app_template_importing	{title} қолданылуда…
+app_template_import_selected	Таңдалғанды импорттау
+app_template_wipe_warn	Бұл шоттардағы (сатылымдар, бухгалтерлік кітаптар) сауда деректерін тазартады және үлгінің дүкен параметрлерін қолданады. Жалғастырғыңыз келе ме?
+app_template_wipe_continue	Жалғастыру
+app_template_wipe_cancel	Бас тарту
+app_template_from_device	Осы құрылғыдан импорттау
+app_template_from_device_help	template.json бар қалтаны таңдаңыз (қаласаңыз, shop_defaults.json да).
+settings_app_tmpl_note	Толық дүкен үлгілері: каталог және дүкен параметрлері. Біреуін қайтадан импорттау сатылымдар мен бухгалтерлік кітаптарды тазартады, содан кейін үлгінің дүкен параметрлерін қолданады.
+app_tmpl_named	{name} дүкен үлгісі
+cancel	Бас тарту
+removing	Жойылуда…
+removed	Жойылды
+updating_order	Жаңартылуда…
+order_updated	Тапсырыс жаңартылды
+opening_client	Клиент ашылуда…
+preparing_desk	Касса дайындалуда…
+opening_server	Сервер ашылуда…
+creating_server	Сервер жасалуда…
+setup_restoring	Сақтық көшірме қалпына келтірілуде…
+setup_restored	Қалпына келтірілді — сол сақтық көшірмедегі Ие PIN-імен ашыңыз.
+add_dishes	Дәрілерді қосыңыз
+order_so_far	Осы тапсырыста: {n} · {total}
+no_dish_match	Ешбір элемент "{q}" сәйкес келмейді
+pick_done	Дайын
+dishes_n	{n} элемент
+reorder_ph	Тағы сатып алу
+set_reorder	Қайта тапсырыс деңгейін қою
+low_stock_alert	Таусылып барады — жақында сатып алыңыз: {items}
+unpriced_note	Элементтеріңіздегі {n} элементтерінің әлі бағасы жоқ — сіз оны орнатқанша олар 0-ден шот жасайды.
+show_unpriced	Тек бағасы жоқ элементтерді көрсету
+show_all_dishes	Барлық элементтерді көрсету
+role_title_rest_ph	Лауазым (мыс. Капитан, Бас аспаз)
+preset_help_rest	Кассир: сатады. Басқарушы: сату + тауар + күшін жою/түзету.
+kind_resale	Дәрі сатып алды
+kind_dish	Акцияны есептемеңіз
+buy_unit_ph	Бірлік (kg, литр, дана)
+add_another_way	+ Басқа тәсіл қосу
+parts_status	Енгізілді {a} / {b} · {c} қалды
+save_expense	Шығынды сақтау
+rest_ph	Қалдық
+low_badge	Төмен
+stock_empty	Әлі қор жоқ — Сатып алуда жазғаныңыз осында шығады.
+recent_changes	Соңғы өзгерістер
+lane_declared_label	Салық шот-фактурасы
+lane_owner_label	Кассалық жазба
+money_lane_bill	Шот: {lane}
+sel_copy	Көшіру
+sel_select_all	Барлығын таңдау
+sel_copied	Көшірілді
+nav_loading	Жүктелуде…
+bill_line_logo	Логотип
+bill_logo_picture	Сурет
+bill_logo_help	Ені мен биіктігі px-пен. Бос қалса суретке ереді: біреуі бос болса пішіні сақталады, екеуі де бос болса өз өлшемі; екеуі де берілсе ішіне сыйғызады, ешқашан созбайды. Сурет жоқ: көрсетілген логотип биіктігін бос орын ретінде сақтайды; Жасыру оны алып тастайды.
+bill_logo_choose	Сурет таңдау
+bill_logo_remove	Суретті жою
+bill_logo_none	Сурет жоқ
+bill_logo_unreadable	Бұл қолданба оқи алатын сурет емес
+bill_logo_width	Ені (px)
+bill_logo_height	Биіктігі (px)
+bill_logo_tones	Сұр реңктер
+bill_logo_tones_help	Тұтас: әр нүкте қара немесе ақ, анық логотиптер үшін. Көлеңкелі: сұр реңктер ұсақ нүкте өрнегіне айналады, фото және жұмсақ көлеңке үшін.
+bill_logo_solid	Тұтас
+bill_logo_shaded	Көлеңкелі
+print_head_dots	Басып шығару басының ені (нүкте)
+print_head_dots_help	Термобас бойындағы нүктелер саны — 58 мм принтерлердің көбінде 384, 80 мм-дің көбінде 576, кейбір 104 мм-де 832 (нұсқаулықты қараңыз). Тек ESC/POS үшін. Одан кеңірек чек бастың шетінде кесіледі, келесі жолға жылжымайды. Бос: сызылғандай жіберіледі.
+settings_sec_sms	Жергілікті SMS
+sms_local_help	Телефонда: SMS Gateway ашыңыз, жаңа қолданбаға рұқсат беріңіз, 6 таңбалы кодты жазыңыз. Сол Wi-Fi. Телефон қосылмаса SMS кезекте қалады, касса жұмысын жалғастырады.
+sms_local_code_ph	6 таңбалы рұқсат коды
+sms_local_pair	Телефонды қосу
+sms_local_forget	Телефонды ұмыту
+sms_local_unpaired	Телефон қосылмаған — SMS кезекте
+sms_local_paired	Қосылды: {url}
+sms_local_server_only	SMS телефонын дүкен құрылғысында қосыңыз
+sms_local_pairing	Телефон Wi-Fi-дан ізделуде...
+sms_local_paired_ok	Телефон қосылды. Кезектегі SMS кетеді.
+sms_local_forgotten	SMS телефоны ұмытылды. Хабарлар кезекте қалады.
+sms_local_bad_code	SMS Gateway-ден 6 таңбалы кодты жазыңыз
+sms_local_busy	Телефон ізделіп жатыр
+sms_local_not_allowed	SMS қосылымын өзгертуге болмайды

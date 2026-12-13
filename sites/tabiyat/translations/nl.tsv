@@ -1,0 +1,237 @@
+# Dutch — Nederlands (nl). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Voorbeeld
+download_free	Gratis downloaden
+whatsapp_for_a_demo	Demo via WhatsApp
+free_on_android_windows_and	Gratis op Android, Windows en Linux.
+the_pharmacy_counter	de apotheekbalie
+pharmacy_counter	Apotheekbalie
+tabiyat_the_pharmacy_counter	TABIYAT · DE APOTHEEKBALIE
+pharmacy_counter_offline_your_books	Apotheekbalie. Zonder internet. Jouw boeken.
+medicines_barcode_and_salt_search	Geneesmiddelen, zoeken op streepjescode en werkzame stof, partij en houdbaarheid voor je eigen boeken — op je apparaten. Alleen markeringen van de eigenaar; nooit nep-naleving van de geneesmiddelenwet.
+tap_the_bill_to_walk	Tik op de bon om een verkoop aan de balie te volgen
+cash_memo	Kassabon
+ready	Klaar
+total	Totaal
+tap_to_add_the_first	Tik om het eerste geneesmiddel toe te voegen
+example_pharmacy_lines_not_a	Voorbeeldregels van een apotheek, geen echte kassa. Tabiyat volgt hetzelfde pad: verkopen → afrekenen → dagboek.
+n_2_counter_sell	2 · VERKOPEN AAN DE BALIE
+medicine_quantity_pay_three_taps	Geneesmiddel, aantal, betalen — drie tikken.
+upi_qr_ready	UPI-QR klaar
+example_bill	Voorbeeldbon
+fast_counter_billing	Snel afrekenen aan de balie
+add_the_line_set_the	Voeg de regel toe, stel het aantal in, reken af — contant, UPI of gesplitst.
+gst_tax_invoice_or_cash	GST-belastingfactuur of kassabon
+the_bill_lane_you_need	Het soort bon dat je voor de verkoop nodig hebt.
+day_book_follows	Het dagboek volgt
+every_tender_lands_in_books	Elke betaling komt in Boeken terecht als je de verkoop afsluit.
+n_3_barcode_salt	3 · STREEPJESCODE & WERKZAME STOF
+scan_the_barcode_or_find	Scan de streepjescode — of vind het op werkzame stof.
+search	Zoeken
+composition_paracetamol_strip_of_10	Samenstelling: Paracetamol · strip van 10
+salt_amoxicillin	Werkzame stof: amoxicilline
+ranks_barcode_name_and_composition	Rangschikt streepjescode, naam en samenstelling samen.
+wedge_scanner_or_type_enter	Toetsenbordscanner of typen en Enter — de regel komt op de bon.
+barcode_first	Eerst de streepjescode
+scan_or_paste_the_code	Scan of plak de code; de match uit de catalogus verschijnt.
+salt_composition	Werkzame stof / samenstelling
+type_the_salt_when_the	Typ de werkzame stof als de merknaam niet is wat de klant zei.
+owner_rx_schedule_h_flags	Markeringen van de eigenaar: recept / Schedule H
+reminders_you_set_not_a	Herinneringen die je zelf instelt — geen wettelijk register, geen medisch advies.
+n_4_batch_expiry	4 · PARTIJ & HOUDBAARHEID
+batch_and_expiry_on_your	Partij en houdbaarheid in je boeken — meldingen voor de eigenaar.
+buy_batch_a12	Inkoop · partij A12
+expires_2027_03_alert_in	Vervalt 2027-03 · melding over 7 dagen
+ors_sachets_batch_b04	ORS-zakjes · partij B04
+expires_2026_11_near_expiry	Vervalt 2026-11 · balk ‘bijna over datum’ in Boeken
+shop_bookkeeping_only_not_drugs	Alleen de boekhouding van de winkel — geen naleving van de geneesmiddelenwet.
+batch_on_buy	Partij bij inkoop
+record_batch_and_expiry_when	Leg partij en houdbaarheid vast als de voorraad binnenkomt.
+near_expiry_alerts	Meldingen bij bijna verlopen
+books_and_sell_can_hint	Boeken en Verkopen kunnen waarschuwen voordat de datum verstrijkt.
+owner_practice	Werkwijze van de eigenaar
+fefo_hints_and_rx_notes	FEFO-tips en receptnotities volg je zelf — Tabiyat legt vast wat je invoert.
+n_5_khata	5 · KREDIETBOEKJE
+customer_credit_and_supplier_dues	Klantkrediet en schulden aan leveranciers in één relatieboek.
+mehta_clinic_customer	Mehta Kliniek · Klant
+due_from_earlier	Openstaand van eerder
+today_s_sale_due	+ verkoop van vandaag (openstaand)
+balance	Saldo
+settle_later_part_cash_part	Later voldoen — deels contant, deels UPI. Crediteuren delen hetzelfde scherm Relaties.
+due_on_the_bill	Openstaand op de bon
+leave_a_balance_on_khata	Laat een saldo in het kredietboekje staan zonder aparte boekhoudapp.
+supplier_buys_too	Ook inkoop bij leveranciers
+who_you_owe_updates_when	Wat je verschuldigd bent wordt bijgewerkt als de voorraad binnenkomt.
+auditable	Controleerbaar
+who_when_and_how_much	Wie, wanneer en hoeveel blijft in het dagboek.
+n_6_internet_down	6 · INTERNET PLAT?
+the_internet_drops_the_counter	Het internet valt weg. De balie blijft verkopen.
+router_no_internet	Router: geen internet
+main_counter_selling_and_settling	Hoofdbalie: verkoopt en rekent af
+second_till_joined_on_your	Tweede kassa: verbonden via je eigen wifi
+books_live_on_the_shop	De boeken staan op de apparaten van de winkel
+when_the_internet_drops_nothing	Valt het internet weg, dan wacht er aan de apotheekbalie niets op.
+one_server_lan_clients	Eén server, LAN-clients
+extra_tills_share_the_same	Extra kassa's delen dezelfde boeken via het winkelnetwerk.
+n_7_free_forever_locally	7 · LOKAAL VOOR ALTIJD GRATIS
+free_forever_on_your_devices	Voor altijd gratis op je apparaten.
+no_per_bill_charge	Geen kosten per bon
+no_fee_per_sale_medicine	Geen kosten per verkoop, geneesmiddel, kassa of pincode van een medewerker bij de lokale installatie.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Dezelfde Tabiyat op de telefoon en op de desktopkassa.
+optional_kumkaj_cloud	Optionele Kumkaj Cloud
+yearly_steady_6k_swift_12k	Jaarlijks Steady ₹6k · Swift ₹14k · Priority ₹28k excl. belasting (of een offerte op maat). Kopen via /shop.
+n_8_start	8 · BEGIN
+put_tabiyat_on_the_counter	Zet Tabiyat op de balie.
+download_free_or_whatsapp_for	Download gratis, of stuur een WhatsApp voor een rondleiding met jouw apotheek en stad.
+privacy	Privacybeleid
+terms	Voorwaarden
+cancellation	Opzegging
+cloud_shop	Cloudwinkel
+account	Mijn account
+chapter_counter_sell	Verkopen aan de balie
+chapter_barcode_salt	Streepjescode & werkzame stof
+chapter_batch_expiry	Partij & houdbaarheid
+chapter_khata	Kredietboekje
+chapter_extra_till	Extra kassa
+chapter_offline	Zonder internet
+chapter_start	Beginnen
+bill_selling	Verkoop loopt
+bill_settle	Afrekenen
+bill_paid	Betaald
+bill_next_line	Tik om de volgende regel toe te voegen
+bill_settle_hint	Tik om af te rekenen — contant of UPI
+bill_upi_paid	UPI ₹ 162 · betaald
+bill_paid_line	Betaald · dagboek bijgewerkt
+lan_eyebrow	6 · EXTRA KASSA
+lan_title	Nog een kassa op de wifi van de winkel.
+cta_installers_note	Installatieprogramma's komen hier zodra elk een installatie op een schone machine heeft doorstaan. Vraag tot die tijd een demo aan via WhatsApp.
+cta_whatsapp_soon	De WhatsApp-demolijn gaat binnenkort open. Je bericht luidt: ‘{message}’.
+acct_page_title	Mijn account — Tabiyat
+acct_lede	Eén account voor de site en de apps — hetzelfde formulier, of je nu nieuw bent of terugkomt.
+acct_email	E-mail
+acct_name_optional	Naam (optioneel)
+acct_password	Wachtwoord
+acct_continue	Doorgaan
+acct_forgot	Wachtwoord vergeten?
+acct_reset_hint	We mailen je een resetlink. Gebruik hetzelfde adres waarmee je je hebt aangemeld.
+acct_send_reset	Resetlink versturen
+acct_cancel	Annuleren
+acct_or_continue	of ga verder met
+acct_phone	Telefoon
+acct_mobile	Mobiel nummer
+acct_send_sms	Sms-code versturen
+acct_sms_code	Sms-code
+acct_sms_expired	De sms-sessie is verlopen — vraag een nieuwe code aan.
+acct_auth_timeout	De inlogdiensten zijn niet bereikbaar. Controleer je verbinding en vernieuw de pagina.
+acct_confirm_code	Code bevestigen
+acct_signed_in	Ingelogd
+acct_signed_in_as	Ingelogd als
+acct_status	Accountstatus
+acct_sign_in_methods	Inlogmethoden
+acct_cloud_username	Cloudgebruikersnaam
+acct_plan	Abonnement
+acct_resend_verify	Verificatiemail opnieuw versturen
+acct_sign_out	Uitloggen
+acct_current_password	Huidig wachtwoord
+acct_email_for_password	E-mail voor inloggen met wachtwoord
+acct_new_password	Nieuw wachtwoord
+acct_confirm_new_password	Bevestig nieuw wachtwoord
+acct_add_way	Nog een manier om in te loggen toevoegen
+acct_link_hint	Koppel methoden aan hetzelfde account, zodat je weer toegang krijgt als er één faalt.
+acct_link_google	Google koppelen
+acct_link_microsoft	Microsoft koppelen
+acct_link_github	GitHub koppelen
+acct_link_phone	Telefoon koppelen
+acct_send_sms_link	Sms versturen om te koppelen
+acct_confirm_link_phone	Bevestigen en telefoon koppelen
+shop_page_title	Winkel — Tabiyat
+shop_lede	Jaarlijkse cloudabonnementen — belasting komt erbij bij het afrekenen. De volledige Tabiyat-app op je eigen apparaten blijft voor altijd gratis, zonder advertenties.
+shop_cart	Winkelwagen
+shop_cart_empty_hint	Je winkelwagen is leeg. Voeg Steady, Swift of Priority toe.
+shop_checkout	Afrekenen
+shop_clear	Leegmaken
+shop_checkout_hint	Afrekenen logt je eerst in bij je account en start dan de betaling.
+acct_billing_hint	Jaarlijkse abonnementen — de betaalprovider voegt de belasting toe bij het afrekenen. Lokaal gebruik blijft voor altijd gratis. Op maat is een offerte (kan onder Steady of boven Priority liggen).
+shop_cloud_plans	Cloudabonnementen
+acct_federated	Gefedereerd inloggen
+acct_err_invalid_email	Voer een geldig e-mailadres in.
+acct_err_weak_password	Gebruik een wachtwoord van minstens 6 tekens.
+acct_err_wrong_password	Verkeerd wachtwoord.
+acct_err_invalid_credential	E-mail of wachtwoord is onjuist.
+acct_err_popup_closed	Het inlogvenster is gesloten.
+acct_err_popup_cancelled	Inloggen is geannuleerd.
+acct_err_unauthorized_domain	Dit domein is niet geautoriseerd voor Firebase Auth.
+acct_err_method_disabled	Deze inlogmethode is nog niet ingeschakeld.
+acct_err_too_many	Te veel pogingen. Probeer het later opnieuw.
+acct_err_phone_format	Gebruik een volledig telefoonnummer met landcode (bv. +91…).
+acct_err_sms_code	Die sms-code is onjuist of verlopen.
+acct_err_no_account	Geen account met dat e-mailadres. Ga verder om er een aan te maken, of gebruik een andere methode.
+acct_err_recent_login	Log voor de veiligheid opnieuw in en probeer deze wijziging dan nog eens.
+acct_err_credential_in_use	Die inlogmethode wordt al door een ander account gebruikt.
+acct_err_email_in_use	Dat e-mailadres wordt al door een ander account gebruikt.
+acct_err_already_linked	Die methode is al aan dit account gekoppeld.
+acct_err_exists_other_method	Er bestaat al een account met dit e-mailadres met een andere inlogmethode. Log eerst in met die methode en koppel deze dan via je accountpagina.
+acct_err_generic	Er ging iets mis.
+acct_method_password	E-mail en wachtwoord
+acct_pw_hint_change	Wijzig je wachtwoord. Je bevestigt met het huidige.
+acct_pw_hint_add	Voeg een wachtwoord toe zodat je ook met e-mail kunt inloggen (handig als een provider niet beschikbaar is).
+acct_pw_change	Wachtwoord wijzigen
+acct_pw_add	Wachtwoord toevoegen
+acct_billing_off	Facturatie is nog niet ingeschakeld op de cloud-API.
+price_quote	Offerte
+price_per_year	₹{amount}/jaar excl. belasting
+acct_pay_received	Betaling ontvangen — je abonnement wordt bijgewerkt…
+acct_pay_declined	De betaling is geweigerd of mislukt
+acct_pay_failed_detail	{detail}. Je abonnement is niet gewijzigd.
+acct_checkout_closed	Afrekenen gesloten — er is niet betaald. Je abonnement is ongewijzigd.
+acct_checkout_failed	Afrekenen mislukt
+acct_pay_with	Betalen met {provider}
+acct_plan_until	{plan} · tot {date}
+acct_unavailable	Niet beschikbaar
+acct_continue_hint	Ga verder met e-mail, een provider of je telefoon.
+acct_signed_in_fallback	(ingelogd)
+acct_email_verified	E-mail geverifieerd
+acct_email_unverified	E-mail nog niet geverifieerd — kijk in je inbox
+acct_signed_in_phone	Ingelogd met telefoon
+acct_none_listed	Nog niets
+acct_signed_in_status	Je bent ingelogd.
+acct_created	Account aangemaakt. Kijk in je mail om het te verifiëren wanneer het je uitkomt.
+acct_reset_sent	Als er een account voor dat e-mailadres bestaat, is er een resetlink onderweg. Kijk in je inbox.
+acct_another_method	een andere methode
+acct_exists_via	Er bestaat al een account voor {email} via {method}. Log eerst op die manier in en koppel deze provider dan via je accountpagina.
+acct_enter_current_pw	Voer je huidige wachtwoord in.
+acct_relogin_retry	Log uit en weer in, en probeer het dan opnieuw.
+acct_pw_mismatch	Nieuw wachtwoord en bevestiging komen niet overeen.
+acct_pw_updated	Wachtwoord bijgewerkt.
+acct_enter_email_pw	Voer een e-mailadres in voor inloggen met wachtwoord.
+acct_pw_added	Wachtwoord toegevoegd. Je kunt nu ook met e-mail inloggen.
+acct_method_linked	Inlogmethode gekoppeld.
+acct_phone_linked	Telefoon aan dit account gekoppeld.
+acct_verify_sent	Verificatiemail verstuurd — kijk in je inbox.
+shop_pricing_soon	Prijzen volgen binnenkort
+shop_request_quote	Offerte aanvragen
+shop_add_to_cart	In winkelwagen
+shop_notify_later	Laat het me later weten
+shop_included	Inbegrepen
+shop_in_cart	{plan} zit in je winkelwagen.
+shop_remove	Verwijderen
+shop_cart_is_empty	Winkelwagen is leeg.
+shop_prices_unpublished	Er zijn nog geen selfserviceprijzen voor dit product gepubliceerd. Vraag een offerte op maat aan of kom later terug.
+shop_cart_cleared	Winkelwagen geleegd.
+plan_free_title	Voor altijd gratis
+plan_free_blurb	Het volledige lokale product op je apparaten. Geen cloudkosten.
+plan_steady_blurb	Live cloud · 10 GB · lagere bandbreedte
+plan_swift_blurb	Live cloud · 25 GB · gemiddelde bandbreedte
+plan_priority_blurb	Live cloud · 50 GB · hoogste standaardbandbreedte
+plan_custom_title	Op maat
+plan_custom_blurb	Afgesproken quotum en bandbreedte. De offerte kan onder Steady of boven Priority liggen.
+boot_loading	Laden…
+boot_starting	Starten…
+boot_reload	Opnieuw laden
+boot_slow	Met een trage verbinding kan het iets langer duren.
+boot_load_failed	Deze pagina kon niet worden geladen. Controleer je verbinding.
+boot_start_failed	Deze pagina kon niet worden gestart.
+boot_no_webgl	Deze pagina heeft WebGL nodig, maar dat is in deze browser uitgeschakeld.
+lang_search_placeholder	Zoek in {n} talen…
+lang_search_label	Talen zoeken
+lang_no_match	Geen passende taal

@@ -1,0 +1,237 @@
+# Serbian — Српски (sr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Пример
+download_free	Преузмите бесплатно
+whatsapp_for_a_demo	Демо преко WhatsApp-а
+free_on_android_windows_and	Бесплатно за Android, Windows и Linux.
+the_pharmacy_counter	апотекарска каса
+pharmacy_counter	Апотекарска каса
+tabiyat_the_pharmacy_counter	TABIYAT · АПОТЕКАРСКА КАСА
+pharmacy_counter_offline_your_books	Апотекарска каса. Без интернета. Ваше књиге.
+medicines_barcode_and_salt_search	Лекови, претрага по бар-коду и активној супстанци, серија и рок трајања за ваше сопствене књиге — на вашим уређајима. Само ознаке власника; никад лажна усклађеност са законом о лековима.
+tap_the_bill_to_walk	Додирните рачун и прођите продају на каси
+cash_memo	Готовински рачун
+ready	Спремно
+total	Укупно
+tap_to_add_the_first	Додирните за додавање првог лека
+example_pharmacy_lines_not_a	Пример ставки из апотеке, не права каса. Tabiyat иде истим путем: продаја → наплата → дневник.
+n_2_counter_sell	2 · ПРОДАЈА НА КАСИ
+medicine_quantity_pay_three_taps	Лек, количина, плаћање — три додира.
+upi_qr_ready	UPI QR спреман
+example_bill	Пример рачуна
+fast_counter_billing	Брза наплата на каси
+add_the_line_set_the	Додајте ред, поставите количину, наплатите — готовина, UPI или подељено.
+gst_tax_invoice_or_cash	GST порески рачун или готовински рачун
+the_bill_lane_you_need	Врста рачуна која вам треба за продају.
+day_book_follows	Дневник следи
+every_tender_lands_in_books	Свако плаћање иде у Књиге кад затворите продају.
+n_3_barcode_salt	3 · БАР-КОД И АКТИВНА СУПСТАНЦА
+scan_the_barcode_or_find	Скенирајте бар-код — или пронађите по активној супстанци.
+search	Тражи
+composition_paracetamol_strip_of_10	Састав: Парацетамол · блистер од 10
+salt_amoxicillin	Активна супстанца: амоксицилин
+ranks_barcode_name_and_composition	Рангира бар-код, назив и састав заједно.
+wedge_scanner_or_type_enter	Скенер као тастатура или упишите и Enter — ред иде на рачун.
+barcode_first	Прво бар-код
+scan_or_paste_the_code	Скенирајте или налепите код; појављује се подударање из каталога.
+salt_composition	Активна супстанца / састав
+type_the_salt_when_the	Упишите активну супстанцу кад заштићени назив није оно што је муштерија рекла.
+owner_rx_schedule_h_flags	Ознаке власника: рецепт / Schedule H
+reminders_you_set_not_a	Подсетници које сами поставите — није законска евиденција ни лекарски савет.
+n_4_batch_expiry	4 · СЕРИЈА И РОК ТРАЈАЊА
+batch_and_expiry_on_your	Серија и рок трајања у вашим књигама — упозорења за власника.
+buy_batch_a12	Набавка · серија A12
+expires_2027_03_alert_in	Истиче 2027-03 · упозорење за 7 дана
+ors_sachets_batch_b04	Кесице ORS · серија B04
+expires_2026_11_near_expiry	Истиче 2026-11 · трака „ускоро истиче“ у Књигама
+shop_bookkeeping_only_not_drugs	Само књиговодство продавнице — није усклађеност са законом о лековима.
+batch_on_buy	Серија при набавци
+record_batch_and_expiry_when	Забележите серију и рок трајања кад роба стигне.
+near_expiry_alerts	Упозорења о скором истеку
+books_and_sell_can_hint	Књиге и Продаја могу да упозоре пре него што датум прође.
+owner_practice	Пракса власника
+fefo_hints_and_rx_notes	FEFO савете и белешке уз рецепте следите сами — Tabiyat бележи оно што унесете.
+n_5_khata	5 · КЊИГА ДУЖНИКА
+customer_credit_and_supplier_dues	Кредит муштерија и дугови према добављачима у једној књизи страна.
+mehta_clinic_customer	Клиника Mehta · Муштерија
+due_from_earlier	Ранији дуг
+today_s_sale_due	+ данашња продаја (на дуг)
+balance	Салдо
+settle_later_part_cash_part	Измирите касније — део готовином, део преко UPI-ја. Обавезе према добављачима деле исти екран Стране.
+due_on_the_bill	Дуг на рачуну
+leave_a_balance_on_khata	Оставите салдо у књизи дужника без засебне књиговодствене апликације.
+supplier_buys_too	И набавка од добављача
+who_you_owe_updates_when	Оно што дугујете ажурира се кад роба стигне.
+auditable	Проверљиво
+who_when_and_how_much	Ко, када и колико — остаје у дневнику.
+n_6_internet_down	6 · НЕМА ИНТЕРНЕТА?
+the_internet_drops_the_counter	Интернет падне. Каса наставља да продаје.
+router_no_internet	Рутер: нема интернета
+main_counter_selling_and_settling	Главна каса: продаје и наплаћује
+second_till_joined_on_your	Друга каса: повезана на ваш сопствени Wi-Fi
+books_live_on_the_shop	Књиге су на уређајима продавнице
+when_the_internet_drops_nothing	Кад интернет падне, ништа на апотекарској каси не чека на њега.
+one_server_lan_clients	Један сервер, LAN клијенти
+extra_tills_share_the_same	Додатне касе деле исте књиге преко мреже продавнице.
+n_7_free_forever_locally	7 · ЛОКАЛНО ЗАУВЕК БЕСПЛАТНО
+free_forever_on_your_devices	Заувек бесплатно на вашим уређајима.
+no_per_bill_charge	Без накнаде по рачуну
+no_fee_per_sale_medicine	Без накнаде по продаји, леку, каси или PIN-у радника на локалној инсталацији.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Исти Tabiyat на телефону и на стоној каси.
+optional_kumkaj_cloud	Необавезни Kumkaj Cloud
+yearly_steady_6k_swift_12k	Годишње Steady ₹6k · Swift ₹14k · Priority ₹28k без пореза (или понуда по мери). Куповина на /shop.
+n_8_start	8 · ПОЧНИТЕ
+put_tabiyat_on_the_counter	Поставите Tabiyat на касу.
+download_free_or_whatsapp_for	Преузмите бесплатно или пишите на WhatsApp за презентацију према вашој апотеци и граду.
+privacy	Приватност
+terms	Услови
+cancellation	Отказивање
+cloud_shop	Продавница у облаку
+account	Мој налог
+chapter_counter_sell	Продаја на каси
+chapter_barcode_salt	Бар-код и активна супстанца
+chapter_batch_expiry	Серија и рок трајања
+chapter_khata	Књига дужника
+chapter_extra_till	Додатна каса
+chapter_offline	Без интернета
+chapter_start	Почетак
+bill_selling	Продаја у току
+bill_settle	Наплати
+bill_paid	Плаћено
+bill_next_line	Додирните за додавање следећег реда
+bill_settle_hint	Додирните за наплату — готовина или UPI
+bill_upi_paid	UPI ₹ 162 · плаћено
+bill_paid_line	Плаћено · дневник ажуриран
+lan_eyebrow	6 · ДОДАТНА КАСА
+lan_title	Још једна каса на Wi-Fi-ју продавнице.
+cta_installers_note	Инсталациони пакети појавиће се овде чим сваки прође инсталацију на чистом рачунару. До тада затражите демо на WhatsApp-у.
+cta_whatsapp_soon	Демо линија на WhatsApp-у ускоро се отвара. Ваша порука ће гласити: „{message}“.
+acct_page_title	Налог — Tabiyat
+acct_lede	Један налог за сајт и апликације — исти образац за нове и за оне који се враћају.
+acct_email	Е-пошта
+acct_name_optional	Име (необавезно)
+acct_password	Лозинка
+acct_continue	Настави
+acct_forgot	Заборавили сте лозинку?
+acct_reset_hint	Послаћемо вам линк за ресетовање. Употребите адресу са којом сте се регистровали.
+acct_send_reset	Пошаљи линк за ресетовање
+acct_cancel	Откажи
+acct_or_continue	или наставите преко
+acct_phone	Телефон
+acct_mobile	Број мобилног
+acct_send_sms	Пошаљи SMS код
+acct_sms_code	SMS код
+acct_sms_expired	SMS сесија је истекла — затражите нови код.
+acct_auth_timeout	Није могуће повезати се са услугама за пријаву. Проверите везу и освежите страницу.
+acct_confirm_code	Потврди код
+acct_signed_in	Пријављени сте
+acct_signed_in_as	Пријављени налог
+acct_status	Стање
+acct_sign_in_methods	Начини пријаве
+acct_cloud_username	Корисничко име у облаку
+acct_plan	Пакет
+acct_resend_verify	Поново пошаљи е-поруку за потврду
+acct_sign_out	Одјави се
+acct_current_password	Тренутна лозинка
+acct_email_for_password	Е-пошта за пријаву лозинком
+acct_new_password	Нова лозинка
+acct_confirm_new_password	Потврдите нову лозинку
+acct_add_way	Додајте други начин пријаве
+acct_link_hint	Повежите начине са истим налогом да бисте могли да вратите приступ ако један закаже.
+acct_link_google	Повежи Google
+acct_link_microsoft	Повежи Microsoft
+acct_link_github	Повежи GitHub
+acct_link_phone	Повежи телефон
+acct_send_sms_link	Пошаљи SMS за повезивање
+acct_confirm_link_phone	Потврди и повежи телефон
+shop_page_title	Продавница — Tabiyat
+shop_lede	Годишњи пакети у облаку — порез се додаје при плаћању. Цела апликација Tabiyat на вашим сопственим уређајима остаје заувек бесплатна и без реклама.
+shop_cart	Корпа
+shop_cart_empty_hint	Корпа је празна. Додајте Steady, Swift или Priority.
+shop_checkout	На касу
+shop_clear	Испразни
+shop_checkout_hint	Каса вас прво пријави на налог, а затим покреће плаћање.
+acct_billing_hint	Годишњи пакети — порез додаје платни пролаз при плаћању. Локална употреба остаје заувек бесплатна. По мери је понуда (може бити испод Steady-ја или изнад Priority-ја).
+shop_cloud_plans	Пакети у облаку
+acct_federated	Федерисана пријава
+acct_err_invalid_email	Унесите исправну адресу е-поште.
+acct_err_weak_password	Употребите лозинку од најмање 6 знакова.
+acct_err_wrong_password	Погрешна лозинка.
+acct_err_invalid_credential	Погрешна е-пошта или лозинка.
+acct_err_popup_closed	Прозор за пријаву је затворен.
+acct_err_popup_cancelled	Пријава је отказана.
+acct_err_unauthorized_domain	Овај домен није овлашћен за Firebase Auth.
+acct_err_method_disabled	Тај начин пријаве још није укључен.
+acct_err_too_many	Превише покушаја. Покушајте касније.
+acct_err_phone_format	Употребите цео број телефона са позивним бројем земље (нпр. +91…).
+acct_err_sms_code	Тај SMS код је погрешан или је истекао.
+acct_err_no_account	Нема налога са том е-поштом. Наставите да бисте га направили или употребите други начин.
+acct_err_recent_login	Због безбедности поново се пријавите, а затим поновите ову промену.
+acct_err_credential_in_use	Тај начин пријаве већ користи други налог.
+acct_err_email_in_use	Ту е-пошту већ користи други налог.
+acct_err_already_linked	Тај начин је већ повезан са овим налогом.
+acct_err_exists_other_method	Са овом е-поштом већ постоји налог са другим начином пријаве. Прво се пријавите тим начином, а затим повежите овај на страници налога.
+acct_err_generic	Нешто је пошло наопако.
+acct_method_password	Е-пошта и лозинка
+acct_pw_hint_change	Промените лозинку. Потврдићете је тренутном.
+acct_pw_hint_add	Додајте лозинку да бисте могли да се пријавите и е-поштом (корисно ако пружалац услуге није доступан).
+acct_pw_change	Промени лозинку
+acct_pw_add	Додај лозинку
+acct_billing_off	Наплата још није укључена у API-ју облака.
+price_quote	Понуда
+price_per_year	₹{amount}/год. без пореза
+acct_pay_received	Плаћање примљено — освежавамо ваш пакет…
+acct_pay_declined	Плаћање је одбијено или није успело
+acct_pay_failed_detail	{detail}. Ваш пакет није промењен.
+acct_checkout_closed	Каса затворена — плаћање није завршено. Ваш пакет је непромењен.
+acct_checkout_failed	Плаћање није успело
+acct_pay_with	Плати преко {provider}
+acct_plan_until	{plan} · до {date}
+acct_unavailable	Недоступно
+acct_continue_hint	Наставите е-поштом, преко пружаоца или телефоном.
+acct_signed_in_fallback	(пријављени)
+acct_email_verified	Е-пошта потврђена
+acct_email_unverified	Е-пошта још није потврђена — проверите пријемно сандуче
+acct_signed_in_phone	Пријављени телефоном
+acct_none_listed	Засад ништа
+acct_signed_in_status	Пријављени сте.
+acct_created	Налог је направљен. Кад стигнете, потврдите га преко е-поште.
+acct_reset_sent	Ако за ту е-пошту постоји налог, линк за ресетовање је на путу. Проверите пријемно сандуче.
+acct_another_method	други начин
+acct_exists_via	Налог за {email} већ постоји преко {method}. Прво се пријавите на тај начин, а затим повежите овог пружаоца на страници налога.
+acct_enter_current_pw	Унесите тренутну лозинку.
+acct_relogin_retry	Одјавите се и поново пријавите, а затим покушајте опет.
+acct_pw_mismatch	Нова лозинка и потврда се не подударају.
+acct_pw_updated	Лозинка је ажурирана.
+acct_enter_email_pw	Унесите е-пошту за пријаву лозинком.
+acct_pw_added	Лозинка је додата. Сада можете да се пријавите и е-поштом.
+acct_method_linked	Начин пријаве је повезан.
+acct_phone_linked	Телефон је повезан са овим налогом.
+acct_verify_sent	Е-порука за потврду послата — проверите пријемно сандуче.
+shop_pricing_soon	Цене ускоро
+shop_request_quote	Затражи понуду
+shop_add_to_cart	Додај у корпу
+shop_notify_later	Обавести ме касније
+shop_included	Укључено
+shop_in_cart	{plan} је у вашој корпи.
+shop_remove	Уклони
+shop_cart_is_empty	Корпа је празна.
+shop_prices_unpublished	Цене за самосталну куповину овог производа још нису објављене. Затражите понуду по мери или навратите касније.
+shop_cart_cleared	Корпа је испражњена.
+plan_free_title	Заувек бесплатно
+plan_free_blurb	Цео локални производ на вашим уређајима. Без накнаде за облак.
+plan_steady_blurb	Активни облак · 10 GB · нижа пропусност
+plan_swift_blurb	Активни облак · 25 GB · средња пропусност
+plan_priority_blurb	Активни облак · 50 GB · највиша стандардна пропусност
+plan_custom_title	По мери
+plan_custom_blurb	Договорена квота и пропусност. Понуда може бити испод Steady-ја или изнад Priority-ја.
+boot_loading	Учитавање…
+boot_starting	Покретање…
+boot_reload	Поново учитај
+boot_slow	Ако је веза спора, учитавање може потрајати мало дуже.
+boot_load_failed	Страница није могла да се учита. Проверите везу.
+boot_start_failed	Страница није могла да се покрене.
+boot_no_webgl	Овој страници је потребан WebGL, који је искључен у овом прегледачу.
+lang_search_placeholder	Претражите {n} језика…
+lang_search_label	Претрага језика
+lang_no_match	Нема подударања

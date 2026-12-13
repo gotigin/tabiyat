@@ -1,0 +1,237 @@
+# Icelandic — Íslenska (is). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Dæmi
+download_free	Sækja ókeypis
+whatsapp_for_a_demo	Kynning á WhatsApp
+free_on_android_windows_and	Ókeypis fyrir Android, Windows og Linux.
+the_pharmacy_counter	afgreiðsluborðið í apótekinu
+pharmacy_counter	Afgreiðsla apóteks
+tabiyat_the_pharmacy_counter	TABIYAT · AFGREIÐSLA APÓTEKSINS
+pharmacy_counter_offline_your_books	Afgreiðsla apóteks. Ótengt. Bókhaldið þitt.
+medicines_barcode_and_salt_search	Lyf, leit eftir strikamerki og virku efni, lota og fyrningardagur fyrir þitt eigið bókhald — á tækjunum þínum. Aðeins merkingar eigandans; aldrei sýndarfylgni við lyfjalög.
+tap_the_bill_to_walk	Ýttu á kvittunina til að fara í gegnum sölu við kassann
+cash_memo	Sölukvittun
+ready	Tilbúið
+total	Samtals
+tap_to_add_the_first	Ýttu til að bæta við fyrsta lyfinu
+example_pharmacy_lines_not_a	Dæmi um línur úr apóteki, ekki raunverulegur kassi. Tabiyat fer sömu leið: sala → uppgjör → dagbók.
+n_2_counter_sell	2 · SALA VIÐ KASSANN
+medicine_quantity_pay_three_taps	Lyf, magn, greiðsla — þrjár snertingar.
+upi_qr_ready	UPI-QR tilbúinn
+example_bill	Dæmi um kvittun
+fast_counter_billing	Hröð afgreiðsla við borðið
+add_the_line_set_the	Bættu við línu, stilltu magnið, gerðu upp — reiðufé, UPI eða skipt.
+gst_tax_invoice_or_cash	GST-skattreikningur eða sölukvittun
+the_bill_lane_you_need	Sú tegund reiknings sem salan þarfnast.
+day_book_follows	Dagbókin fylgir
+every_tender_lands_in_books	Hver greiðsla lendir í Bókhaldi þegar þú lokar sölunni.
+n_3_barcode_salt	3 · STRIKAMERKI OG VIRKT EFNI
+scan_the_barcode_or_find	Skannaðu strikamerkið — eða finndu eftir virku efni.
+search	Leit
+composition_paracetamol_strip_of_10	Samsetning: parasetamól · spjald með 10
+salt_amoxicillin	Virkt efni: amoxicillín
+ranks_barcode_name_and_composition	Raðar strikamerki, heiti og samsetningu saman.
+wedge_scanner_or_type_enter	Lyklaborðsskanni eða Enter — línan lendir á kvittuninni.
+barcode_first	Strikamerki fyrst
+scan_or_paste_the_code	Skannaðu eða límdu kóðann; samsvarandi vara í vörulistanum birtist.
+salt_composition	Virkt efni / samsetning
+type_the_salt_when_the	Sláðu inn virka efnið þegar viðskiptavinurinn nefndi ekki vöruheitið.
+owner_rx_schedule_h_flags	Merkingar eiganda: lyfseðill / Schedule H
+reminders_you_set_not_a	Áminningar sem þú stillir — ekki lögbundin skrá og ekki læknisráð.
+n_4_batch_expiry	4 · LOTA OG FYRNING
+batch_and_expiry_on_your	Lota og fyrningardagur í bókhaldinu þínu — viðvaranir fyrir eigandann.
+buy_batch_a12	Innkaup · lota A12
+expires_2027_03_alert_in	Fyrnist 2027-03 · viðvörun eftir 7 daga
+ors_sachets_batch_b04	ORS-bréf · lota B04
+expires_2026_11_near_expiry	Fyrnist 2026-11 · „fyrnist bráðum“-borði í Bókhaldi
+shop_bookkeeping_only_not_drugs	Aðeins bókhald verslunarinnar — ekki fylgni við lyfjalög.
+batch_on_buy	Lota við innkaup
+record_batch_and_expiry_when	Skráðu lotu og fyrningardag þegar vörur berast.
+near_expiry_alerts	Viðvaranir um yfirvofandi fyrningu
+books_and_sell_can_hint	Bókhald og Sala geta gefið vísbendingu áður en dagsetningin rennur út.
+owner_practice	Venjur eigandans
+fefo_hints_and_rx_notes	Það er þitt að fylgja FEFO-ábendingum og lyfseðlaathugasemdum — Tabiyat skráir það sem þú slærð inn.
+n_5_khata	5 · SKULDABÓK
+customer_credit_and_supplier_dues	Lánsviðskipti viðskiptavina og skuldir við birgja í einni aðilabók.
+mehta_clinic_customer	Mehta-læknastofan · Viðskiptavinur
+due_from_earlier	Fyrri skuld
+today_s_sale_due	+ sala dagsins (skuld)
+balance	Staða
+settle_later_part_cash_part	Gerðu upp síðar — hluti í reiðufé, hluti með UPI. Skuldir við birgja eru á sama Aðilar-skjánum.
+due_on_the_bill	Skuld á kvittun
+leave_a_balance_on_khata	Láttu stöðu standa í skuldabókinni án sérstaks bókhaldsapps.
+supplier_buys_too	Líka innkaup frá birgjum
+who_you_owe_updates_when	Það sem þú skuldar uppfærist þegar vörur berast.
+auditable	Endurskoðanlegt
+who_when_and_how_much	Hver, hvenær og hve mikið — helst í dagbókinni.
+n_6_internet_down	6 · NETIÐ DOTTIÐ ÚT?
+the_internet_drops_the_counter	Netið dettur út. Kassinn heldur áfram að selja.
+router_no_internet	Beinir: ekkert net
+main_counter_selling_and_settling	Aðalkassi: selur og gerir upp
+second_till_joined_on_your	Annar kassi: tengdur á þínu eigin Wi-Fi
+books_live_on_the_shop	Bókhaldið er á tækjum verslunarinnar
+when_the_internet_drops_nothing	Þegar netið dettur út bíður ekkert við afgreiðslu apóteksins eftir því.
+one_server_lan_clients	Einn þjónn, LAN-biðlarar
+extra_tills_share_the_same	Aukakassar deila sama bókhaldi yfir net verslunarinnar.
+n_7_free_forever_locally	7 · ÓKEYPIS AÐ EILÍFU Á STAÐNUM
+free_forever_on_your_devices	Ókeypis að eilífu á tækjunum þínum.
+no_per_bill_charge	Ekkert gjald á kvittun
+no_fee_per_sale_medicine	Ekkert gjald á sölu, lyf, kassa eða PIN starfsmanns í staðbundinni uppsetningu.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Sama Tabiyat í símanum og í borðtölvukassanum.
+optional_kumkaj_cloud	Valfrjálst Kumkaj Cloud
+yearly_steady_6k_swift_12k	Árlega Steady ₹6k · Swift ₹14k · Priority ₹28k án skatta (eða sérsniðið tilboð). Verslaðu á /shop.
+n_8_start	8 · BYRJAÐU
+put_tabiyat_on_the_counter	Settu Tabiyat á afgreiðsluborðið.
+download_free_or_whatsapp_for	Sæktu ókeypis, eða sendu okkur skilaboð á WhatsApp til að fá kynningu sem hentar apótekinu þínu og borg.
+privacy	Persónuvernd
+terms	Skilmálar
+cancellation	Afpöntun
+cloud_shop	Skýjaverslun
+account	Aðgangur
+chapter_counter_sell	Sala við kassann
+chapter_barcode_salt	Strikamerki og virkt efni
+chapter_batch_expiry	Lota og fyrning
+chapter_khata	Skuldabók
+chapter_extra_till	Aukakassi
+chapter_offline	Án tengingar
+chapter_start	Byrjun
+bill_selling	Sala í gangi
+bill_settle	Uppgjör
+bill_paid	Greitt
+bill_next_line	Ýttu til að bæta við næstu línu
+bill_settle_hint	Ýttu til að gera upp — reiðufé eða UPI
+bill_upi_paid	UPI ₹ 162 · greitt
+bill_paid_line	Greitt · dagbók uppfærð
+lan_eyebrow	6 · AUKAKASSI
+lan_title	Annar kassi á Wi-Fi verslunarinnar.
+cta_installers_note	Uppsetningarforrit birtast hér þegar hvert þeirra stenst uppsetningu á hreinni vél. Þangað til skaltu biðja um kynningu á WhatsApp.
+cta_whatsapp_soon	Kynningarlínan á WhatsApp opnar fljótlega. Skilaboðin þín verða: „{message}“.
+acct_page_title	Aðgangur — Tabiyat
+acct_lede	Einn aðgangur fyrir vefinn og öppin — sama eyðublað hvort sem þú ert nýr notandi eða kemur aftur.
+acct_email	Netfang
+acct_name_optional	Nafn (valfrjálst)
+acct_password	Lykilorð
+acct_continue	Halda áfram
+acct_forgot	Gleymt lykilorð?
+acct_reset_hint	Við sendum þér endurstillingartengil í tölvupósti. Notaðu sama netfang og þú skráðir þig með.
+acct_send_reset	Senda endurstillingartengil
+acct_cancel	Hætta við
+acct_or_continue	eða halda áfram með
+acct_phone	Sími
+acct_mobile	Farsímanúmer
+acct_send_sms	Senda SMS-kóða
+acct_sms_code	SMS-kóði
+acct_sms_expired	SMS-lotan rann út — biddu um nýjan kóða.
+acct_auth_timeout	Ekki náðist samband við innskráningarþjónustuna. Athugaðu nettenginguna og endurhladdu síðuna.
+acct_confirm_code	Staðfesta kóða
+acct_signed_in	Innskráð
+acct_signed_in_as	Innskráð sem
+acct_status	Staða
+acct_sign_in_methods	Innskráningarleiðir
+acct_cloud_username	Notandanafn í skýinu
+acct_plan	Áskrift
+acct_resend_verify	Senda staðfestingarpóst aftur
+acct_sign_out	Skrá út
+acct_current_password	Núverandi lykilorð
+acct_email_for_password	Netfang fyrir innskráningu með lykilorði
+acct_new_password	Nýtt lykilorð
+acct_confirm_new_password	Staðfestu nýja lykilorðið
+acct_add_way	Bæta við annarri innskráningarleið
+acct_link_hint	Tengdu fleiri leiðir við sama aðgang svo þú getir endurheimt aðganginn ef ein bregst.
+acct_link_google	Tengja Google
+acct_link_microsoft	Tengja Microsoft
+acct_link_github	Tengja GitHub
+acct_link_phone	Tengja síma
+acct_send_sms_link	Senda SMS til að tengja
+acct_confirm_link_phone	Staðfesta og tengja síma
+shop_page_title	Verslun — Tabiyat
+shop_lede	Árlegar skýjaáskriftir — skattur bætist við við greiðslu. Allt Tabiyat-appið á þínum eigin tækjum er ókeypis að eilífu, án auglýsinga.
+shop_cart	Karfa
+shop_cart_empty_hint	Karfan þín er tóm. Bættu við Steady, Swift eða Priority.
+shop_checkout	Ganga frá kaupum
+shop_clear	Hreinsa
+shop_checkout_hint	Við frágang kaupa skráirðu þig fyrst inn á aðgangssíðunni þinni og svo hefst greiðslan.
+acct_billing_hint	Árlegar áskriftir — greiðslugáttin bætir skattinum við við greiðslu. Staðbundin notkun er ókeypis að eilífu. Sérsniðin áskrift er eftir tilboði (getur verið undir Steady eða yfir Priority).
+shop_cloud_plans	Skýjaáskriftir
+acct_federated	Sambandsinnskráning
+acct_err_invalid_email	Sláðu inn gilt netfang.
+acct_err_weak_password	Notaðu lykilorð með minnst 6 stöfum.
+acct_err_wrong_password	Rangt lykilorð.
+acct_err_invalid_credential	Netfang eða lykilorð er rangt.
+acct_err_popup_closed	Innskráningarglugganum var lokað.
+acct_err_popup_cancelled	Hætt var við innskráningu.
+acct_err_unauthorized_domain	Þetta lén hefur ekki heimild fyrir Firebase Auth.
+acct_err_method_disabled	Þessi innskráningarleið er ekki virk enn.
+acct_err_too_many	Of margar tilraunir. Reyndu aftur síðar.
+acct_err_phone_format	Notaðu fullt símanúmer með landsnúmeri (t.d. +91…).
+acct_err_sms_code	Þessi SMS-kóði er rangur eða útrunninn.
+acct_err_no_account	Enginn aðgangur er með þessu netfangi. Haltu áfram til að stofna hann, eða notaðu aðra leið.
+acct_err_recent_login	Af öryggisástæðum skaltu skrá þig inn aftur og reyna svo þessa breytingu aftur.
+acct_err_credential_in_use	Þessi innskráningarleið er þegar notuð af öðrum aðgangi.
+acct_err_email_in_use	Þetta netfang er þegar notað af öðrum aðgangi.
+acct_err_already_linked	Þessi leið er þegar tengd þessum aðgangi.
+acct_err_exists_other_method	Aðgangur með þessu netfangi er þegar til, en með annarri innskráningarleið. Skráðu þig fyrst inn með þeirri leið og tengdu svo þessa á aðgangssíðunni þinni.
+acct_err_generic	Eitthvað fór úrskeiðis.
+acct_method_password	Netfang og lykilorð
+acct_pw_hint_change	Breyttu lykilorðinu þínu. Þú staðfestir með núverandi lykilorði.
+acct_pw_hint_add	Bættu við lykilorði svo þú getir líka skráð þig inn með netfangi (gagnlegt ef þjónustuaðili er ekki tiltækur).
+acct_pw_change	Breyta lykilorði
+acct_pw_add	Bæta við lykilorði
+acct_billing_off	Greiðslur eru ekki enn virkar í skýja-API-inu.
+price_quote	Tilboð
+price_per_year	₹{amount}/ár án skatta
+acct_pay_received	Greiðsla móttekin — uppfærum áskriftina þína…
+acct_pay_declined	Greiðslu var hafnað eða hún mistókst
+acct_pay_failed_detail	{detail}. Áskriftinni þinni var ekki breytt.
+acct_checkout_closed	Greiðslusíðu lokað — engin greiðsla kláruð. Áskriftin þín er óbreytt.
+acct_checkout_failed	Greiðsla mistókst
+acct_pay_with	Greiða með {provider}
+acct_plan_until	{plan} · til {date}
+acct_unavailable	Ekki tiltækt
+acct_continue_hint	Haltu áfram með netfangi, þjónustuaðila eða síma.
+acct_signed_in_fallback	(innskráð)
+acct_email_verified	Netfang staðfest
+acct_email_unverified	Netfang ekki staðfest enn — athugaðu pósthólfið
+acct_signed_in_phone	Innskráð með síma
+acct_none_listed	Ekkert skráð enn
+acct_signed_in_status	Innskráning tókst.
+acct_created	Aðgangur stofnaður. Athugaðu tölvupóstinn til að staðfesta þegar þú getur.
+acct_reset_sent	Ef aðgangur er til fyrir þetta netfang er endurstillingartengill á leiðinni. Athugaðu pósthólfið.
+acct_another_method	önnur leið
+acct_exists_via	Aðgangur fyrir {email} er þegar til með {method}. Skráðu þig fyrst inn á þann hátt og tengdu svo þennan þjónustuaðila á aðgangssíðunni þinni.
+acct_enter_current_pw	Sláðu inn núverandi lykilorð.
+acct_relogin_retry	Skráðu þig út og inn aftur og reyndu svo aftur.
+acct_pw_mismatch	Nýja lykilorðið og staðfestingin passa ekki saman.
+acct_pw_updated	Lykilorð uppfært.
+acct_enter_email_pw	Sláðu inn netfang fyrir innskráningu með lykilorði.
+acct_pw_added	Lykilorði bætt við. Nú geturðu líka skráð þig inn með netfangi.
+acct_method_linked	Innskráningarleið tengd.
+acct_phone_linked	Sími tengdur þessum aðgangi.
+acct_verify_sent	Staðfestingarpóstur sendur — athugaðu pósthólfið.
+shop_pricing_soon	Verð væntanlegt
+shop_request_quote	Biðja um tilboð
+shop_add_to_cart	Setja í körfu
+shop_notify_later	Láta mig vita síðar
+shop_included	Innifalið
+shop_in_cart	{plan} er í körfunni þinni.
+shop_remove	Fjarlægja
+shop_cart_is_empty	Karfan er tóm.
+shop_prices_unpublished	Sjálfsafgreiðsluverð hafa ekki verið birt fyrir þessa vöru enn. Biddu um sérsniðið tilboð eða kíktu aftur síðar.
+shop_cart_cleared	Karfan tæmd.
+plan_free_title	Ókeypis að eilífu
+plan_free_blurb	Öll staðbundna varan á tækjunum þínum. Ekkert skýjagjald.
+plan_steady_blurb	Virkt ský · 10 GB · minni bandbreidd
+plan_swift_blurb	Virkt ský · 25 GB · miðlungs bandbreidd
+plan_priority_blurb	Virkt ský · 50 GB · mesta staðlaða bandbreidd
+plan_custom_title	Sérsniðið
+plan_custom_blurb	Umsaminn kvóti og bandbreidd. Tilboðið getur verið undir Steady eða yfir Priority.
+boot_loading	Hleð inn…
+boot_starting	Ræsi…
+boot_reload	Endurhlaða
+boot_slow	Ef tengingin er hæg getur þetta tekið aðeins lengri tíma.
+boot_load_failed	Ekki tókst að hlaða þessari síðu. Athugaðu nettenginguna.
+boot_start_failed	Ekki tókst að ræsa þessa síðu.
+boot_no_webgl	Þessi síða þarf WebGL, sem er óvirkt í þessum vafra.
+lang_search_placeholder	Leita í {n} tungumálum…
+lang_search_label	Leita að tungumáli
+lang_no_match	Ekkert passar

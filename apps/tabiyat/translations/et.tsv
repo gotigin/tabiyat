@@ -1,0 +1,951 @@
+# Estonian — Eesti (et). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Vöötkood / EAN
+composition_ph	Sool / koostis (otsitav)
+schedule_h_off	Ajakava H – väljas (omaniku lipp)
+schedule_h_on	Ajakava H – sees (omaniku lipp)
+rx_expected_off	Oodatav Rx – väljas (omaniku lipp)
+rx_expected_on	Oodatav Rx – sees (omaniku lipp)
+rx_note_ph	Retseptimärkus (valikuline – teie sõnastus)
+batch_ph	Partii nr.
+expiry_ph	Aegumine (AAAA-KK-PP)
+expiry_alerts	Aegumishoiatused (järgmised 7 päeva)
+expiry_none	Järgmise 7 päeva jooksul ei aegu ükski partii.
+rx_nudge	Omanik märgistas Rx / Ajakava H – vajadusel lisage märge.
+unlock	Avage lukustus
+sell	Müük
+buy	Ost
+books	Päevaraamat
+books_help	Tänane seis. Müük = raha sisse. Ost = ostud ja kulud. Osapooled = krediidikliendid ja tarnijad.
+buy_help	Kulutšekid ja tarnijaarved (raha välja). Kontol jääb kliendi või tarnija pearaamatusse.
+sell_money_in	Müüa ravimeid
+buy_money_out	Kulu / tarnija arve
+record_purchase	Rekordost
+add_expense	Kulu vautšer
+bank_book	Pangaraamat
+credit_help	Kliendi või tarnija ID on kordumatu (nimed võivad korduda). Klient peab krediidiraamatut (võlgneb meile); tarnija müüb meile aktsiaid (me oleme neile võlgu); mõlemad on korras. Pearaamatud jäävad eraldi; aruanded näitavad net.
+party_kind_ph	Rollid: klient, tarnija, mõlemad…
+reports_help	Päevaraamat, võlgnikud ja võlausaldajad, pangaraamat, kulutšekid, kasum ja kahjum.
+reports_today	Päevaraamat (täna)
+reports_month	Kasum ja kahjum (kuu)
+reports_aging	Tasumata / deebetkrediit
+reports_balance_sheet	Bilanss
+reports	Pangaraamat ja P&L
+undo	Võta tagasi
+stock_minus	− Varud
+stock_plus	+ Laoseis
+settle_cash	Arvelda sularaha
+settle_card	Arvelda kaart
+items	Ravimid
+nav_items	Ravimid
+items_help	Puudutage üksust selle muutmiseks. Uus üksus tühjendab vormi. Otsige nime või lühikoodi järgi, määrake hind (0 sobib) ja seejärel Lisa. Juba registreeritud müük säilitab nime, mille eest neile esitati süüdistus.
+add_item	Lisa üksus
+new_item	Uus ese
+adding_item	Uue üksuse lisamine
+editing_item	Redigeerimine
+save	Salvesta
+remove	Eemalda
+removed_items	Eemaldatud üksused
+removed_help	Taastamine paneb üksuse tagasi jaotisesse Üksused täpselt sellisena, nagu see oli – hind, foto ja kategooria.
+restore_item	Taasta
+empty_catalog	Ravimeid veel pole.
+total	Kokku
+cash	Sularaha
+upi	UPI
+card	Kaart
+credit	Kliendid ja tarnijad
+clear	Selge
+today_prefix	Täna
+owed	silmapaistev
+back	Tagasi
+sold_out	Pole saadaval
+restock	Varude taastamine
+not_tracked	Ei jälgita
+in_stock	laos
+marked_sold_out	Märgitud kättesaamatuks
+qty	Wt/kv
+actual	Tegelik
+applied	Rakendatud
+note_ph	Märkus (valikuline)
+rounded	Ümardatud
+split	Lõhestatud
+bill_item_layout	Kauba paigutus
+bill_item_layout_columns	Veerud
+bill_item_layout_stacked	Virnastatud
+bill_item_header	Veergude päised
+bill_item_name	Ravimi nimi
+bill_item_qty	Kogus
+bill_item_price	Hind
+bill_item_amount	Summa
+bill_item_note	Rx / müügiteatis
+bill_item_col_sep	Veeru reeglid
+slip_col_width	Laius (mm)
+paper_heading	Virtuaalne paber
+paper_size	{w} × {h} mm
+paper_roll	{w} mm rull
+paper_not_set	paber pole veel teada
+na	Ei kehti
+virtual_width_mm	Virtuaalne laius (mm)
+virtual_length_mm	Virtuaalne pikkus (mm)
+reported_width_mm	Teatatud laius (mm)
+reported_length_mm	Teatatud pikkus (mm)
+reported_paper	Teatatud: {paper}
+virtual_paper	Virtuaalne: {paper}
+printer_paper_help	Teatatud on paber, millele selle printeri draiver on seadistatud; rakendus ainult loeb seda ja „Ei kehti“ tähendab, et pole draiverit, kellelt küsida. Virtuaalne on paber, mis teie sõnul on tegelikult printeris, millimeetrites; tühi pikkus tähendab rulli. Printer prindib oma paberile; virtuaalne paber ütleb rakendusele, kui suur osa sellest on päris paber – eelvaate, lehe pikkuse ja tšeki asukoha jaoks. „Otsige printereid“ täidab tühja virtuaalse paberi ega muuda kunagi teie määratut.
+preview_help	See tšekk nii, nagu see prinditakse allpool valitud printeris, tegelikus suuruses selle virtuaalsel paberil. Valge on koht, kuhu prinditakse, hall paber jääb printeri ulatusest välja ja tuhm tint lõigatakse ära. Üheksa ruutu on paber: puudutage kohta, kus tšekk peab asuma. Pikk tšekk jätkub järgmistel lehtedel. Printeri valimine muudab ainult eelvaadet.
+slip_col_start	Algusvahe (px)
+slip_col_end	Lõpuvahe (px)
+slip_columns	Veerud
+slip_col_header	Päis
+slip_columns_help	Iga veeru laius sisaldab selle algus- ja lõpuvahet. Tekst murdub oma veeru sees; mis jääb sisu laiusest välja, lõigatakse ära – paberil ja eelvaates.
+bill_total_qty_label	Kogukoguse silt
+bill_total_subtotal_label	Alasumma silt
+bill_total_grand_label	Totaalne etikett
+bill_total_paid_label	Tasuline silt kokku
+bill_meta_pair	Jaga joont
+bill_pair_alone	Üksinda
+bill_item_piece_on	Sees
+bill_item_piece_off	Väljas
+bill_total_qty	Kogus
+bill_total_subtotal	Vahesumma
+bill_total_grand	Kokkuvõttes
+bill_total_number_under	Arv veeru all
+bill_total_caption_under	Silt veeru all
+bill_total_own_line	Oma rida
+bill_total_caption_with	Koos arvuga
+bill_total_caption_none	Silti pole
+bill_total_place_help	Oma rida prindib selle kogusumma eraldi. Veeru all prinditakse selle arv sellesse kaubaveergu, selle rea suuruses ja paksuses; kogusummad jagavad üht rida, kuni mõni veerg on hõivatud, siis algab uus rida. Silt läheb koos arvuga, teise veeru alla või jäetakse ära. Maksu, teeninduse, ümardamise ja makse read järgivad kirjet Vahesumma.
+kot_unassigned	Määramata
+settings_hub_help	Avage üks ala korraga – vähem kerimist, selgemad valikud.
+settings_sec_language	Keel ja valuuta
+settings_sec_country	Riik ja maks
+settings_sec_tills	Muud seadmed
+settings_sec_brand	Teie kaubamärk
+settings_sec_units	Ühikud ja konversioonid
+settings_sec_pickers	Maksumäärad
+settings_sec_printers	Printerid
+settings_sec_bill	Bill & Slip formaat
+settings_sec_selling	Skeemid ja müük
+settings_sec_alerts	Märguanded
+alerts_help	Kui kaua olekuteated teie jaoks ekraanil püsivad (see sisselogimine).
+snack_secs_ph	Sekundid (3–60, vaikeväärtus 10)
+snack_secs_save	Säästke hoiatusaega
+snack_secs_saved	Hoiatuse aeg salvestatud — {n} sekundit
+settings_sec_backup	Varundamine ja taastamine
+settings_sec_diag	Diagnostika
+diag_privacy_help	Logid jäävad sellesse seadmesse. Saladusi (PIN, paroole) ei salvestata kunagi. Paketi jagamine seadmest väljas vajab iga kord teie selgesõnalist nõusolekut – seda ei müüda ega anta kolmandatele isikutele.
+diag_level	Detailide tase
+diag_level_error	Vead
+diag_level_warn	Hoiatused
+diag_level_info	Info
+diag_level_debug	Silumine
+diag_support_start	Alustage 30-minutist tugiseanssi
+diag_support_stop	Lõpetage tugiseanss
+diag_support_started	Tugiseanss sisse lülitatud – silumise üksikasjad 30 minutit
+diag_support_ended	Tugiseanss lõppes
+diag_export_local	Ekspordi kohalik koopia
+diag_export_local_done	Kohalik diagnostika on valmis {path} – valige, kuhu koopia salvestada
+diag_approve_send	Kinnitage selle seadme jagamine
+diag_send_help	Heakskiit on üks pakett, siis aegub. Ajutine – kasutatakse ainult toote parandamiseks või täiustamiseks. Ei jagata kolmandate osapooltega. Töötab numbritega Linux, Windows, macOS ja Android.
+diag_send_approved	Ühe paketi jagamine on heaks kiidetud (aegub peagi)
+diag_export_send	Loo jagamispakett (vajab kinnitust)
+diag_export_send_done	Jagage paketti valmis aadressil {path} — valige, kuhu salvestada, ja saatke siis ainult numbri Kumkaj toele
+diag_save_bundle	Salvestage diagnostikakoopia
+diag_bundle_saved	Diagnostika koopia salvestati asukohta {path}
+diag_bundle_failed	Diagnostikakoopiat ei saanud salvestada – proovige uuesti
+diag_clear	Tühjendage diagnostikalogid
+diag_cleared	Diagnostikalogid on kustutatud
+sidebar_settings	Külgriba
+sidebar_settings_help	Samad ikoonid mis külgsiinil. Järjestuse muutmiseks lohistage rida. Kuvamiseks või peitmiseks pöörake lülitit. Seaded ja Lukk jäävad alati ribale.
+sidebar_always_on_short	Alati sees
+sidebar_menu_items	Üksused
+sidebar_enable_all	Luba kõik
+sidebar_disable_all	Keela kõik
+sidebar_order_saved	Külgriba järjekord salvestatud
+sidebar_visibility_saved	Külgriba nähtavus on salvestatud
+sales	Müük
+day_close	Päeva sulgemine
+reports_expenses	Pangaraamat ja P&L
+nav_reports	Aruanded
+nav_settings	Seaded
+nav_lock	Lukk
+all_items	Kõik esemed
+frequent	Sagedane
+added_items	Lisatud üksused
+added_items_empty	Sellel arvel pole veel midagi – lisage üksus jaotisest Kõik kaubad või kategooriast.
+frequent_config_help	Enim müüdud esemeid täidetud arvetelt. Määrake, mitu päeva vaadata ja mitut üksust kuvada.
+frequent_days_ph	Päevad (1)
+frequent_limit_ph	Üksused (24)
+frequent_apply	Rakenda
+frequent_saved	Sage: viimased {d} päevad, kõige populaarsemad {n} – {c} kaubad
+frequent_empty	Sel perioodil pole veel müüke lõpetatud – tasuge arve (0 ₹ lubatud, kui seaded seda lubavad) ja need kuvatakse siin.
+zero_sales	Nullväärtusega müük
+zero_sales_help	Lubage kaupu hinnaga 0 ₹ ja arveid arveldada 0 ₹ (tasuta / omaniku soov). Vaikimisi sees, nii et tasuta kaaned ilmuvad endiselt sagedaste ja päevaraamatute hulgas.
+zero_sales_on	Lubage 0 ₹
+zero_sales_off	Nõua hinda
+zero_sales_saved_on	Nullväärtusega müük lubatud
+zero_sales_saved_off	Müügihind peab olema üle 0 ₹
+added	Lisatud
+owes_word	võlgu
+selected_word	Valitud
+chip_clear_credit	selge — krediit või avanss
+chip_missing_customer	Valitud klient puudub – vali uuesti
+chip_no_customer	Klienti veel pole – sisestage nimi ja puudutage seejärel Krediit
+credit_summary_fmt	{} kliendid · avatud krediit {} · hoitud ettemaksed {}
+recent_label	Viimased:
+inventory	Inventuur
+branches	Filiaalid
+credit_customers	Kliendid ja tarnijad (krediidikontod)
+customer_name_ph	Kliendi või tarnija nimi
+new_customer_ph	Uue kliendi või tarnija nimi
+item_price_ph	Hind
+start_template	Toode
+team	Meeskond
+team_pins	Meeskond ja PIN-d
+my_pin_settings	Minu PIN
+settings_hub_help_my_pin	Muutke sellesse seadmesse sisse logitud inimese avamisnumbrit PIN.
+team_self_help	Üks sisselogimine: uus PIN, uus parool või mõlemad. Jätke lahter tühjaks, et hoida seda, mis teil on. Küsige omanikult, kas vajate erinevaid ekraane või õigusi.
+pick	Vali
+advance	Ettemaks
+owner	Omanik
+staff	Personal
+photo	Foto
+ok	OK
+this_shop	Serveri režiim
+extra_till	Kliendi režiim
+off	Väljas
+server	Serveri režiim
+client	Kliendi režiim
+language_currency	Keel ja valuuta
+language	Keel
+language_setup_hint	Järgige selle seadme keelt või valige see ise.
+lang_follow_platform	Seadme keel
+lang_pick_user	Valige keel
+lang_platform_now	Seadme keel nüüd
+selected_language	Valitud
+this_device	SEE SEADE
+device_use_q	Kuidas seda seadet kasutatakse?
+choose_server	Valige server
+choose_server_hint	Avage olemasolev server või looge see teise ettevõtte jaoks.
+create_new_server	Loo uus server
+open_server	Avatud
+new_server_name_ph	Uus serveri nimi (valikuline)
+server_remove_pin_ph	Omanik PIN serveri eemaldamiseks
+only_owner_remove_server	Ainult omanik saab serveri eemaldada
+owner_pin_remove_server	Selle serveri eemaldamiseks on vaja omanikku PIN
+device_setup_help	See seade võib olla pood (Server) või lisakassa (Klient). Ühe avamine ei kustuta teist. Seotud Klient mäletab poodi — igal taaskäivitusel pole sidumiskoodi vaja. Kui Serverit veel pole, avab «Taasta varukoopia» raamatud valitud failist (samad kontrollid mis Taasta sätetes).
+currency	Valuuta
+backup	Varundamine
+use	Kasutage
+dont_use	Ärge kasutage
+add_branch	Lisa haru
+add_conversion	Lisa konversioon
+add_dishes_items	Lisa üksusi
+add_item_plain	Lisa üksus
+add_note	Lisa märkus
+add_opening_balance	Lisa algsaldo
+add_staff	Lisage töötajaid
+add_unit	Lisa üksus
+add_use_name	Lisa/kasuta seda nime
+allow_extra_tills	Lubage lisakasse
+amend	Muuda
+apply_country_pack	Rakenda riigipakett
+datetime_appearance	Kuupäeva ja kellaaja välimus
+datetime_appearance_help	Raamatud hoiavad aasta alguses RFC3339 sees. Need muudavad ainult seda, kuidas kuupäevad ja kellad arvetel, aruannetel ja ekraanil välja näevad.
+datetime_example	Näide praegu: {ex}
+date_order	Kuupäeva järjekord
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Kell
+time_format_24h	24-tunnine
+time_format_12h	12-tunnine
+attach_bill_photo	Lisa arve foto
+attach_pdf	Manusta PDF
+attach_photo	Lisa foto
+attachments_last_expense	Manused (viimane kulu)
+bank	pank
+bank_in	Pank sisse
+bank_out	Pank välja
+bank_reconciliation	Panga vastavusse viimine
+bank_to_till	Pank → kassa
+book_add_dish	Raamat — lisa üksus
+book_opening_credit	Raamat — algustiitrid
+branch_name_sell_ph	Filiaali nimi, millelt müüa
+bring_my_book	Too mu raamat
+business_tax_id_ph	Ettevõtlusmaksu id
+caption_bank	PANK
+caption_bills	ARVED
+caption_outstanding	SUUREPÄRANE
+caption_payments_today	MAKSED TÄNA
+caption_today	TÄNA
+card_amount_ph	Kaardi summa
+cash_amount_ph	Sularaha summa
+cash_memo	Sularaha memo
+choose_icon	Valige ikoon
+choose_logo	Valige logo
+clear_icon	Tühjenda ikoon
+clear_photo	Selge foto
+copy_day_book_csv	Kopeeri päevaraamat CSV
+copy_day_close	Kopeeri päev sulge
+copy_items_csv	Kopeeri üksused CSV
+copy_outstanding_csv	Kopeeri ootel CSV
+copy_parties_csv	Klientide ja tarnijate kopeerimine CSV
+copy_party_ledger_csv	Kliendi pearaamatu kopeerimine CSV
+copy_receipt	Kopeeri kviitung
+share_whatsapp	Jaga WhatsApp
+lan_pages_heading	Kliendi lehed WiFi-s
+lan_pages_help	Selle poe WiFi-s töötavad kliendilehed kuvalaua ja tagasiside jaoks. Mobiilse andmeside kasutajad vajavad pilve hiljem. Kaarditerminal või makselink on valikuline ega blokeeri loendurit kunagi.
+diag_send_heading	Jaga seda seadet välja
+crm_heading	Kliendid ja sõnumid
+crm_help	Sünnipäev, lojaalsus, passiivsed ja parimad külalised – järjekord SMS või WhatsApp kavatsused. Kasutage sõnumis märke {name} ja {points}. Omaniku kraanid saadavad; miski ei plahvata iseenesest.
+crm_queue_sms	Järjekord SMS
+crm_queue_wa	Järjekord WhatsApp
+crm_seg_bday_week	Sünnipäeva nädal
+crm_seg_bday_month	Sünnipäeva kuu
+crm_seg_phone	Telefoniga
+crm_seg_loyalty	Lojaalsus
+crm_seg_inactive	Mitteaktiivne
+crm_seg_top	Suurimad kulutajad
+birthday_ph	Sünnipäev (KK-PP või AAAA-KK-PP)
+crm_message_ph	Palju õnne sünnipäevaks {name}! Teil on {points} punkti.
+till_apply_redeem	Taotlege arvel
+till_clear_redeem	Tühjenda lunastamine
+till_wallet_topup	Täida rahakott
+till_issue_voucher	Väljasta vautšer
+till_points_ph	Lunastatavad punktid
+till_wallet_ph	Rahakoti kulutatav summa
+till_voucher_code_ph	Voucheri kood
+till_voucher_amt_ph	Voucheri summa (tühi = kõik)
+till_wallet_topup_ph	Täiendage rahakoti summat
+till_voucher_issue_amt_ph	Väljasta vautšeri summa
+till_voucher_issue_code_ph	Uus vautšeri kood
+bulk_price_apply	Rakenda hulgihind
+copy_report	Kopeeri aruanne
+counted_cash_ph	Loetud sularaha sahtlis
+country_tax	Riik ja maks
+create_backup	Loo varukoopia
+credit_limit_heading	Krediidilimiit (valitud klient või tarnija)
+delete_party	Kustutage valitud klient või tarnija
+done_open_books	Valmis — raamatud lahti
+drawer_count	Sahtlite arv (valikuline)
+expense_heading	Kulu
+export_day	Ekspordi päev
+extra_note_bill_ph	Lisamärkus selle arve/müügi kohta
+extra_tills_heading	Lisakassad
+other_devices_help_heading	Seadistage muud seadmed
+other_devices_help	Selles seadmes (serveris): muud seadmed → Luba lisakassad. Märkige üles sidumiskood ja WiFi-aadress. Puudutage valikut Luba teistel seadmetel ühenduda, kui see kuvatakse. Puudutage arvutis valikut Alusta selle arvutiga. Igas teises seadmes: installige rakendus, valige Kliendirežiim, Otsige üles poe server (või sisestage aadress), sisestage sidumiskood, Siduge kohe. Tellimused ootavad seadmes, kui WiFi katkeb, ja lähevad, kui server uuesti vastab. Lisaprinterid seadistatakse serveris (Seaded → Printerid) — lisakassad saadavad sinna arveid.
+forget_shop	Unustage see pood
+goods_received	Kaup kätte saadud
+import_day	Impordi päev
+import_items_csv_plain	Importige üksusi CSV…
+import_parties_csv	Impordi kliente ja tarnijaid CSV…
+item_name	Kauba nimi
+login_id_ph	Kasutajanimi
+mark_cleared	Mark kustutatud
+new_party_clear	Uus klient või tarnija (selge vorm)
+new_party_kind_supplier_ph	Uus klient või tarnija (tarnija)
+next_order	Järgmine tellimus (puhas laud)
+note_gstin_ph	Märkus / GSTIN / kokkuleppe meeldetuletus
+notes_attach_party	Märkused ja manused (valitud klient või tarnija)
+notes_attach_sale	Märkmed ja manused (valitud müük)
+on_account_ap	kontol (AP)
+org_optional_ph	Organisatsioon (valikuline)
+paid_by	Maksnud
+paid_now	Nüüd makstud
+pair_now	Siduge kohe
+pairing_code_ph	Sidumiskood
+party_name_selected_ph	Kliendi või tarnija nimi (või valitud kasutusviis)
+password_ph	Parool
+pay_ap_card	Maksa AP-kaart
+pay_ap_cash	Makske AP-le sularahas
+pay_ap_heading	Makske, mida me neile võlgneme (AP)
+pay_ap_upi	Maksa AP UPI
+pay_selected_heading	Maksmine valitud (võla tasumine / ettemakse võtmine)
+print_open	Prindi / ava
+reason_amend_ph	Muudatuse / tühine / raha tagastamise põhjus
+reason_note_ph	Põhjus/märkus (raiskamine, arv jne)
+record_day_close	Rekordipäev on lähedal
+business_day	Millal «Täna» algab uuesti?
+business_day_help	Valikuga «Kuni päeva sulgemiseni» jätkub «Päevaraamat» ka pärast keskööd, kuni registreerite päeva sulgemise. Valikuga «Kalendri kesköö» lõpeb päev kell 00:00 kohaliku aja järgi.
+biz_day_until_close	Kuni päeva sulgemiseni
+biz_day_midnight	Kalendri kesköö
+business_day_saved	Äripäev salvestatud
+report_day_lens	Kuva «Täna» kujul
+report_day_lens_help	Ainult vaade — ei muuda seda, millal «Päeva sulgemine» alustab «Täna» uuesti. «Päeva sulgemise järgi» arvestab viimasest päeva sulgemisest; «Kesköö järgi» lõikab kell 00:00 kohaliku aja järgi.
+report_lens_day_close	Päeva sulgemise järgi
+report_lens_midnight	Kesköö järgi
+refresh_from_shop	Värskenda poest
+refund	Tagasimakse
+remove_selected	Eemalda valitud
+request_bill	Küsi arvet
+restaurant_name_ph	Poe nimi (valikuline)
+restore_backup	Taasta varukoopia
+role_both	Mõlemad
+role_admin	Admin
+role_cashier	Kassapidaja
+role_customer	Klient
+role_manager	Juht
+history_retention	Kauplemise ajalugu
+history_retention_help	Vanade müükide ja vanade piletite automaatne tühjendamine. Ravimid, personal ja seaded jäävad. Tühjenda nüüd pühib kõik kauplemisread ja jätkab seadistust.
+history_off	Hoidke
+history_day_close	Sulgemispäeval
+history_after_hours	Pärast tunde
+history_hours_ph	Tunnid (1–168, vaikimisi 4)
+history_hours_save	Säästke tunde
+history_clear_now	Kustuta ajalugu
+history_hours_saved	Ajaloo tunnid salvestatud
+rollup	Koond
+save_brand	Salvestage kaubamärk
+save_business_id	Salvesta ettevõtte ID
+save_features	Salvesta
+save_features_named	Salvesta {name}
+save_features_ok	Salvestatud seadistus {name} jaoks
+save_names	Salvestage nimed
+second_way	Teine viis
+server_ip_ph	Serveri IP (nt 192.168.1.10)
+set_credit_limit	Rakendage limiiti kliendile või tarnijale
+set_login_selected	Rakenda valitud jaoks sisselogimine
+set_login_named	Rakenda sisselogimine numbrile {name}
+shop	Pood
+show	Näita
+spreadsheet_csv	Arvutustabel (CSV)
+start_fresh	Alusta värskelt
+stop_extra_tills	Lõpetage lisakassad
+backup_auto	Varundatakse automaatselt iga päev · viimane {when} · viimased 14 päeva hoitakse kaustas {dir}.
+backup_auto_none	Varundatakse automaatselt iga päev – esimene käivitatakse hetkega.
+backup_copy_to	Koopiad lähevad ka aadressile {dir}.
+backup_copy_btn	Kopeerige ka varukoopiad kausta…
+autostart_off	Alusta sellest arvutist
+autostart_on	Algab sellest arvutist ✓ – peatamiseks puudutage
+autostart_done_on	See arvuti avab nüüd rakenduse, kui see käivitub – poe server on pärast elektrikatkestust tagasi.
+autostart_done_off	See arvuti ei ava enam rakendust selle käivitamisel.
+device_forgotten	Pood unustas selle seadme – siduge see uuesti poe praeguse koodiga. Seda ootavad tellimused hoitakse alles.
+lan_offline	Poeserver pole kättesaamatu
+forget_device	Unusta
+last_seen	nähtud
+copy_pair_code	Kopeerige sidumiskood
+new_pair_code	Uus sidumiskood
+pair_finishing	Paari lõpetamine… poe raamatute rakendamine
+pair_opening	Kassa avamine…
+lan_offline_waiting	Poe server kättesaamatu · {n} ootab
+lan_connecting	Poega ühendamine…
+lan_live	Otse
+lan_sending	{n} saatmine
+lan_sign_in_to_send	{n} saatmiseks logige uuesti sisse
+lan_pair_again	Siduge seade uuesti
+lan_update_app	Värskendage rakendust – sellel seadmel ja poe serveril on erinevad versioonid
+allow_firewall	Lubage teistel seadmetel ühenduda
+firewall_blocked	Selle arvuti tulemüür blokeerib teisi seadmeid – puudutage valikut Luba teistel seadmetel ühenduda.
+firewall_waiting	Administraatori viipa ootamine…
+lan_join_help	Teises seadmes: kliendirežiim → otsige poe server (või sisestage {addr}) → sidumiskood {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Ühendage see seade aadressi saamiseks numbriga Wi‑Fi.
+lan_not_listening	Seadmeid ei aktsepteerita (port {port} hõivatud). Taaskäivitage rakendus.
+lan_tills_off	Lisakassad on välja lülitatud. Lubage neil lubada teisel seadmel liituda.
+paired_with	Seotud · {url}
+not_paired	Pole seotud
+choose_device_use	Valige Server või Klient.
+paired_note	Paaritud. Avage müümiseks või värskendage uusima teabe saamiseks.
+last_update_at	Viimane värskendus: {time}.
+pair_intro	Otsige üles server või tippige selle aadress ja sidumiskood.
+queue_waiting	Poodi jõudmise ootel ({n}):
+queue_tries	Proovitud {n} korda · viimane vastus: {e}
+save_backup_copy	Salvesta varukoopia…
+backup_copy_saved	Varukoopia salvestatud – hoidke seda sellest seadmest (USB-mälupulgal või muust seadmest) väljas.
+backup_copy_overdue	Sellest seadmest pole {n} päeva jooksul ühtegi varukoopiat lahkunud — Seaded → Varundamine
+backup_copy_failed	Varukoopiat ei saanud sinna salvestada – valige teine koht
+clock_off	Selle seadme kell on {min} min poe serverist maas – määrake selles seadmes õige aeg
+printers_heading	Printerid
+printers_help	Otsige üles printerid, puudutage seda selle valimiseks ja seejärel printige testleht ainult selles seadmes. Arveprinterid: Bill & Slip formaat → Arve.
+printers_host_only	Printerid seadistatakse kaupluse seadmes (serveris). See kassa saadab sinna arved ja vanad piletid — leidke / lisage / määrake serveris viibimine. Testleht ja arve trükisuurus lähevad serverisse.
+printers_find_heading	Otsige printereid
+printers_find_tip	Find skannib seda seadet ja hoiab loendi ajakohasena.
+printers_pool_empty	(veel mitte ühtegi – puudutage Otsi)
+printer_assign_dd	Päris printer: {place}
+printer_assign_pick	Valige tõeline printer
+printer_profile_heading	Paigutus
+vp_delivery_heading	Kohaletoimetamine
+vp_delivery_help	Kuidas see virtuaalne printer töid saadab – OS-i dokument, töötlemata baidid või ESC/POS. Sertifikaadi sisu (kirja suurus, ümbris, veerised) otsustab arve / sedeli vorming, mitte siin.
+vp_delivery_spooler	OS-i dokument (süsteemi spuuler)
+vp_delivery_escpos	ESC/POS termilised käsud
+virtual_printer_new	Uus virtuaalne printer
+virtual_printer_selected	Redigeerimine „{name}” – vahetamiseks puudutage loendis teist
+config_layout_portrait	Portree
+config_layout_landscape	Maastik
+config_send_os	Süsteemi spooler
+config_send_escpos	ESC/POS
+virtual_printers_heading	Virtuaalsed printerid
+virtual_printers_empty	Virtuaalseid printereid pole veel – määrake allpool väärtused ja seejärel Salvesta. Kui teil on mõned, puudutage seda muutmiseks loendis.
+virtual_printer_name_ph	Virtuaalse printeri nimi (valikuline)
+virtual_printer_create	Looge virtuaalne printer
+virtual_printer_save	Salvestage virtuaalne printer
+virtual_printer_delete	Kustutage virtuaalne printer
+virtual_printer_created	Loodi virtuaalne printer “{name}”.
+virtual_printer_deleted	Virtuaalne printer „{name}” on kustutatud
+virtual_printer_updated	Virtuaalne printer on värskendatud
+virtual_printer_updated_named	Virtuaalne printer “{name}” on värskendatud
+virtual_draft_layout	Järgmise virtuaalprinteri väärtused on määratud
+virtual_need_real	Valige esmalt tõeline printer
+virtual_need_select	Valige kustutamiseks virtuaalne printer
+real_printer_selected	Valitud: {name}
+route_editing	Redigeerimine: {name}
+route_cleared	Kustutatud {name}
+route_tap_selected	valitud
+printer_target_ph	Süsteemiprinteri nimi või host:9100
+printer_target_default	selle arvuti tavaline printer (tühi aadress)
+route_bill	Arve
+station_print_pick_first	Valige esmalt ambulatooriumi osa
+bill_printers_dd	Printerid arve jaoks
+bill_printers_dd_n	{n} printerid arve jaoks · puudutage muutmiseks
+printer_mode_first	Esiteks see töötab
+printer_mode_all	Trüki kõigile
+station_vp_attached	Printer lisatud
+station_vp_detached	Printer jaamast eemaldatud
+print_test_page	Printige testleht
+no_printer_assigned	Printerit pole
+test_page_pick_first	Valige esmalt testlehe printerid ja seejärel printige testleht
+test_printers_dd	Printerid testlehe jaoks
+test_printers_dd_n	{n} printerid testlehe jaoks · puudutage muutmiseks
+test_printer_picked	Test: {name}
+test_printer_cleared	Ei testita: {name}
+test_page_sent_n	Testleht saadeti {n} printeritele
+printers_saved	Salvestatud
+test_page_sent_one	Testleht saadeti aadressile {name} — kontrollige seda printerit
+printers_found	Leitud {n}: {list}
+printers_find_synced	Leiti {n} — {new} uut
+printer_already_added	juba lisatud
+printer_already_saved	Juba salvestatud: {name}
+find_printers	Otsige printereid
+printers_looking	Vaadates…
+saving_printer	Printeri lisamine…
+cancelled	Tühistatud
+press_back_again_exit	Väljumiseks vajutage uuesti nuppu Tagasi
+printers_tap_find	Puudutage Otsi, et loetleda printerid, mida see seade saab kasutada.
+printers_none_found	Ühtegi ei leitud – sisestage süsteemiprinteri nimi või IP (nt 192.168.1.50).
+printer_from_find	Lisatud {name}
+queue_refused	Pood ei aktsepteeri ({n}) – kontrollige neid igaüht letist:
+clear_not_accepted	Märgitud – tühjendage see loend
+device_name_ph	Selle seadme nimi
+lan_last_update	viimane värskendus {time}
+lan_not_accepted	{n} ei aktsepteerita
+connected_now	nüüd ühendatud
+backup_failed	Viimane automaatne varundamine ebaõnnestus: {e}
+backup_overdue	{n} päeva ei varundata – hoidke rakendus selles seadmes avatud, et see saaks varundada.
+disk_low	Selles seadmes on ainult {mb} MB vaba – varukoopiate tegemine nurjub peagi. Vabastage ruumi.
+connection_to_shop	Ühendus kauplusega
+supplier_name_ph	Tarnija (või kliendi) nimi
+supplier_ph	Tarnija
+switch_device	Vahetage seda seadet
+take_payment	Võtke makse
+tax_added_till	{tax} eksklusiivne
+tax_inside_price	{tax} kaasa arvatud
+tax_invoice	Maksuarve
+till_to_bank	Kuni → pank
+units_heading	Ühikud
+unlock_after_pairing	Sisesta PIN
+unlock_with_login	Avage sisselogimisega
+unmark	Tühista märgistus
+update_my_password	Uuenda mu parooli
+update_my_pin	Värskenda minu sisselogimist
+duress_heading	Hädaavamine PIN (ainult omanik)
+duress_help	Valikuline. Kui avamisel sisestatakse see PIN-kood teie oma asemel, kustutatakse kõik raamatute kirjed (müügid, pearaamatud, ajalugu) ja kassa avaneb omanikuna, mis näeb välja tavaline – ravimid, hinnad, letid, töötajad ja seaded jäävad alles. Skeemi ja konfiguratsiooni ei kustutata. Kasutage ainult siis, kui olete sunnitud lukust avama. Jätke tühjaks ja salvestage väljalülitamiseks. Mitte kunagi sama, mis kellegi PIN-kood.
+duress_pin_ph	Hädaabi PIN (4–12 numbrit)
+duress_confirm_ph	Kinnitamiseks tippige uuesti
+save_duress_pin	Salvesta hädaolukord PIN
+clear_duress_pin	Lülita hädaabi välja PIN
+duress_on	Hädaavamine PIN on sisse lülitatud
+duress_off	Hädaavamine PIN on välja lülitatud
+duress_saved	Hädaavamine PIN on salvestatud
+duress_cleared	Hädaavamine PIN on välja lülitatud
+upi_amount_ph	UPI summa
+void	Tühimüük
+write_off_ap	AP maha kanda
+write_off_heading	Kanna maha (tühjenda ilma makseta)
+write_off_nil	Mahakandmine / nulljääk
+your_brand	Teie bränd (rakendusesisene)
+your_categories	Teie kategooriad
+account_kind	Konto tüüp (puudutage ühte)
+actual_total_cap	TEGELIK KOKKU
+amend_help	Valige müük, mida soovite muuta, tühistada või raha tagastada. Muudatused säilitavad kogu ajaloo. Ümardatud kogusumma algab väärtusega Rakendatud – muutke ainult ümardamiseks. Tühistamiseks ja tagasimaksmiseks võib vaja minna omanikku või haldurit PIN (ülalpool trükitud; salvestatud teie nimega).
+applied_total_cap	RAKENDATUD KOKKU
+bank_balance	Panga saldo
+bank_net_today	Panga nett täna
+branch_export_help	Eksport kirjutab faili branch_snapshot_CODE_DATE.json varukoopiate kausta ja kopeerib selle lõikepuhvrisse. Teise müügikoha päeva importimiseks salvestage selle fail nimega import_branch_snapshot.json samasse kausta ja puudutage seejärel valikut Import.
+brand_shown_help	Kuvatakse rakenduse sees olevatel ekraanidel. Selle seadme installitud rakenduse nimi ja ikoon jäävad platvormi loendiks.
+app_icon	Rakenduse ikoon
+logo_help	Valikuline poemärk rakenduse ekraanidel.
+onboard_layout	Mida sa saad
+item_photo_help	Valikuline. Ilma fotota näitame kauba nimetuse initsiaale.
+stamp_heading	Tempel
+stamp_image_help	Valikuline templi kujutis trükitud arvetel ja kliendi väljapanekul.
+payment_qr_heading	Makse QR
+payment_qr_image_help	Staatiline QR arvetel ja kliendiekraanil; muul juhul kasutab maksmine ülaltoodud VPA dünaamilist UPI QR-d.
+cash_in_hand	Sularaha kassas (kuni)
+change_my_pin_heading	Minu sisselogimine
+connect_to_server	Ühendage serveriga
+counter_locked	Loendur 01 · Lukustatud
+country_pack_help	Riigi pakett määrab arvetele prinditava maksunime ja matemaatika, kiirmakse raudtee ja ettevõtte ID. Kumkaj ei esita kuskil makse ega väljasta riigi e-arveid.
+currency_use_help	Kerige ja toksake Kasuta mis tahes toetatud valuuta jaoks.
+day_close_help	Päeva sulgemise salvestamine salvestab selle kokkuvõtte (ja sahtli dispersiooni, kui see on arvestatud) auditi logisse. See ei lõpeta müüki.
+expenses_word	Kulud
+feature_access_help	Mida nad saavad avada – valikuline; ülaltoodud töö määrab juba vaikeväärtuse
+fresh_book_tabiyat	Värske = tühi kataloog (lisage üksusi hiljem). Raamat = tüüp avamisaktsia ja kes on teile võlgu allpool.
+fresh_selected	Värske valitud – kataloog jääb tühjaks. Kui olete valmis, puudutage valikut Valmis.
+gross_word	jäme
+how_start	Kuidas soovite alustada?
+later_country_pack	Hiljem: Seaded → rakendage maksu- ja tasusiltide jaoks oma riigipakett.
+local_badge	KOHALIK
+mix_type_hint_tabiyat	Vajadusel jagage sularaha / UPI / kaardi / krediidi vahel. Krediit vajab klienti eespool.
+money_in_sales	Raha sisse (müük)
+net_word	Neto
+offline_badge	OFFLINE
+optional_login_help	Valikuline sisselogimine (id + parool). Omanik komplekteerib üks kord; ainult kasutaja saab hiljem parooli muuta.
+or_unlock_login	Või avage sisselogimise ID + parool
+or_unlock_shop_login	Või avage poe sisselogimisega
+shop_login_help	Valikuline: avage lukust selle poe personali kasutajanime ja parooliga, mitte PIN-koodiga (töötab võrguühenduseta).
+cloud_account_title	Tabiyat konto
+cloud_account_help	Registreeruge või logige sisse sama kontoga nagu tabiyat.shop/account. Loob teie pilve ID ja tasuta plaani.
+cloud_name_ph	Nimi (valikuline)
+cloud_email_ph	Meil
+cloud_password_ph	Parool
+cloud_continue	Jätka
+cloud_forgot	Unustasid parooli?
+cloud_web_methods	Google ja muud veebisaidil olevad meetodid
+cloud_signing_in	Sisselogimine…
+cloud_sending_reset	Lähtestamislingi saatmine…
+cloud_forgot_sent	Kui sellel meilil on konto, on lähtestamise link teel.
+cloud_welcome	Sisse logitud kui {user} · {plan}
+cloud_created	Konto loodud. Kontrollige oma e-posti, et kinnitada, kui saate.
+cloud_cancel	Tühista
+permission_preset	Töö
+product_only_tabiyat	Tabiyat on apteegi operatsioonisüsteem: ravimite müük, partii/aegumise raamatupidamine, krediit ja raamatud – võrguühenduseta teie seadmetes. Ajakava H / Rx lipud on omaniku märkused, mitte vastavus.
+purchases_cogs	Ostud (COGS)
+restore_help	Taasta: vali varukoopia. Raamatud avanevad nagu siis; raamatud, nagu nad praegu on, salvestatakse esmalt, nii et selle saab tagasi võtta.
+wipe_data_heading	Kustutage kohalikud andmed
+wipe_data_help	Ainult omanik – samad valikud nagu Windowsi desinstallimine. Ärikirjed kustutavad kauplemisajaloo, kuid säilitavad üksused ja seadistuse (nt hädaolukorra avamise PIN-kood). Poe seadistamine eemaldab raamatute andmebaasi. Ekraani eelistused tühjendab akna/keele. Kinnitage omaniku PIN-koodiga. Meeskonna hädaabiluku PIN-kood on eraldi (varjatud pühkimine avamisel).
+wipe_trading	Äridokumendid
+wipe_schema	Poe seadistamine
+wipe_ui	Ekraani eelistused
+wipe_owner_pin_ph	Omanik PIN kustutamiseks
+wipe_delete_selected	Kustuta valitud
+wipe_owner_only	Kohalikke andmeid saab kustutada ainult omanik.
+restore_owner_only	Ainult omanik saab varukoopia taastada.
+wipe_owner_pin_needed	Kohalike andmete kustutamiseks sisestage omanik PIN.
+wipe_nothing_selected	Valige, mida kõigepealt kustutada.
+wipe_done	Valitud kohalikud andmed kustutati.
+wipe_schema_done	Poe seadistus on kustutatud – jätkamiseks valige Server või Klient.
+rounded_total	Ümardatud summa
+setup_app_tabiyat	Seadistage Tabiyat
+shop_logo_optional	Poe logo (valikuline)
+stock_type_help	Sisestage kauba nimi (piisab osast), kogus ja seejärel kohandage. Üksused, mida veel ei loeta, vajavad jälgimist üks kord.
+team_owner_help	Kellegi lisamiseks jätke inimene tühjaks: nimi, töökoht, kasutajanimi, PIN ja valikuline parool, seejärel käsk Lisa. Valige sama tüüpi vormi muutmiseks inimene – nimi, kasutajanimi, parool, ekraanid ja õigused – ja seejärel Salvesta. Teie enda PIN ja parool on üks sisselogimisvõimalus allosas. Omanik ei muuda kellegi teise PIN.
+staff_name_ph	Personali nimi
+staff_copy_hire_ph	Kopeeri seadistus asukohast (valikuline)
+staff_copy_hire	Kasutage selle inimese seadistust
+staff_edit_name_ph	Kuvatav nimi
+staff_rename	Salvesta nimi
+staff_copy_edit_ph	Kopeerige seadistus teiselt isikult
+staff_copy_edit	Kopeerige nende seadistus valitud kohta
+staff_copy_edit_onto	Kopeerige nende seadistus {name}
+staff_deactivate_named	Eemalda {name}
+staff_renamed	Nimi salvestatud
+staff_setup_copied_hire	Seadistamine kopeeritud asukohast {name} – määrake uus nimi ja PIN, seejärel lisage töötajaid
+staff_setup_copied_edit	{from} seadistus kopeeriti asukohta {to}
+staff_copy_need_selected	Valige, keda kõigepealt redigeerida
+staff_copy_same	See on sama inimene – vali keegi teine
+staff_rename_need_selected	Valige, keda kõigepealt ümber nimetada
+team_pick_hint	Valige, keda muuta – ekraanid, rahaõigused ja jaamad kuvatakse ainult selle inimese jaoks.
+team_features_changed	Ekraanid muudetud – salvestage selle inimese seadistus
+team_rights_changed	Õigused muudetud — selle isiku seadistuse salvestamine
+they_owe_us	Nad on meile võlgu
+unit_at_cap	Ühik @
+units_help	Kauba siltide koodid (kg, tükk, kott). Iga üksus peab lingima – otse või teiste ühikute kaudu – standardiga (kg · cm · ml · tk), nt. 1 kast = 2 kasti ja 1 kast = 20 cm. Teisendused: 1 = tegur kuni. Valuutad ei ole kunagi ühikud.
+units_picker_help	Puudutage valikut Sees/Väljas, et kuvada üksus ostude ja üksuste valijates. Väljalülitatud ühikud teisendatakse endiselt.
+unit_picker_on	Sees
+unit_picker_off	Väljas
+we_owe_them	Oleme neile võlgu
+who_unlocking	Kes avab?
+locked_word	Lukustatud
+set_owner_pin	MÄÄRA OMANIKU PIN
+enter_owner_passcode	SISESTAGE OMANIKU POOLKOOD
+enter_staff_passcode	SISESTAGE PERSONALI POOLKOOD
+pin_hint_choose	Valige 4–12 numbrit · Salvestamiseks sisestage või avage
+pin_hint_new	Uus 4–12-kohaline omanik PIN · Sisestage või avage
+pin_hint_shop_code	Ostke seadet · sidumiskood {}
+pin_hint_books	See seade hoiab raamatuid
+pin_hint_paired	Lisa kuni sidumiseni – müümiseks avage lukustus
+pin_hint_pair_first	Lisakass – esmalt siduge poeseadmega
+unlock_to_continue	Jätkamiseks avage lukustus
+no_staff_yet	Töötajaid pole veel – avage omanikuna ja seejärel meeskonnana
+icon_new_selected	Ikoon: uus fail on valitud – puudutage Salvesta bränd
+icon_custom	Ikoon: kohandatud koha märk
+icon_default	Ikoon: Kumkaj märk (vaikimisi) – valige kohandatud
+logo_yours	Logo: teie poe logo – kuvatakse ekraanidel ja kviitungitel
+logo_default	Logo: Kumkaj märk (vaikimisi) — valige oma, kui teil see on
+setup_complete	Seadistamine on lõpetatud
+onboard_fresh_tmpl	Värske · {} — kataloog algab tühjalt; lisage üksused jaotisesse Üksused ja seejärel Valmis.
+onboard_book_tmpl	Broneeri · {} — lisage üksused ja alguskrediit, seejärel valige Valmis.
+tmpl_blurb	Apteegi loendur: ravimid, partii / aegumiskuupäev, khata, raamatud.
+reports_facet_title	Aruanded
+reports_facet_help	Päevaraamatud, klientide või tarnijate vananemine, pangapostitused ja perioodi kasumiaruanded.
+against_bill_ph	Ülaltoodud arve # vastu (valikuline)
+aliases_ph	Pseudonüümid, lühinimed – eraldatakse komadega
+amount_blank_full_ph	Summa (tühi = täielik saldo)
+amount_owed_ph	Võlasumma
+amount_ph	Summa
+amount_received_ph	Saadud summa
+amount_we_pay_ph	Summa, mida maksame
+business_name_ph	Ärinimi
+code_bag_ph	Kood (kott)
+conv_factor_ph	Tegur (25 = 1 kott → 25 kg)
+country_code_ph	Riigikood nt. IN, GB, USA, AE, BR
+credit_khata_amount_ph	Krediidi / krediidi pearaamatu summa
+credit_limit_ph	Krediidilimiit (0 = puudub)
+from_code_ph	Koodist (kotist)
+login_id_opt_ph	Kasutajanimi (nõutav, kordumatu)
+manager_pin_ph	Haldur PIN kinnitamiseks (ainult siis, kui te ei saa tühistada)
+new_branch_name_ph	Uus filiaali nimi
+new_password_ph	Uus parool (valikuline)
+new_pin_ph	Uus PIN (4–12 numbrit)
+note_bank_ph	Märkus (deposiit, väljamakse, ...)
+note_buy_expense_ph	Märkus (kütus, rent, …)
+options_tabiyat_ph	Valikud — Suurus*: Väike=199, Suur=399…
+phone_ph	Telefon
+place_name_ph	Selle koha nimi
+qty_example_ph	Kogus (nt 1,5 kg kohta)
+quantity_ph	Kogus
+reason_required_ph	Põhjus (nõutav)
+service_pct_ph	Teenus % valikuline 0/10/12
+short_code_ph	Lühikood (MG02)
+starting_password_ph	Käivitusparool (valikuline)
+starting_pin_ph	Algus PIN (4–12 numbrit)
+tax_rate_ph	Maksumäära nimi või % – standardne, alandatud, 0, 5, 12, 18, 20
+to_code_ph	Kodeerida (kg)
+uncleared_no_ph	Selgitamata # ülal
+unit_cost_ph	Ühiku maksumus
+unit_name_bag_ph	Nimi (kott)
+unit_plate_ph	Ühik (tühi = iga)
+pay_credit	Arvel
+book_kind_today	Tänased raamatud
+book_kind_month	Selle kuu raamatud
+book_kind_aging	Tasumata / deebetkrediit
+book_kind_balance	Bilanss
+order_help	Üksuse lisamiseks puudutage seda.
+categories_help	Puudutage «Kasutage», et panna ülal olev toode sellesse kategooriasse. Foto annab kategooriale pildi; ilma selleta näitab initsiaale.
+dish_search_ph	Otsi nime, soola või vöötkoodi…
+sizes_as_items_ph	Suurused eraldi üksustena (valikuline) — pool=120, täis=200
+dish_group_ph	Tugevus / pakirühm (valikuline) — nt. 500 mg riba
+discount	Allahindlus
+remove_discount	Eemalda allahindlus
+apply_discount	Rakenda allahindlust
+save_opening_cash	Säästa avamise sularaha
+close_shift_print	Sulgege vahetus ja prindisedel
+discount_ph	10% või 50
+discount_reason_ph	Põhjus (nt tavaline külaline, hiline toit)
+opening_float_ph	Täna hommikul pandi sularaha sahtlisse
+shift_counted_ph	Sularaha loetakse üleandmisel
+opening_float	Avatud sularaha (ujuv)
+shift_handover	Vahetuste üleandmine
+shift_since	See nihe alates
+expected_in_drawer	Oodatud sahtlisse
+right_discount	Tee allahindlust
+new_category_row	Uus kategooria – luuakse üksuse salvestamisel
+your_category	Teie kategooria
+suggested_category	Soovitatav – meie kaupadest
+category_search_ph	Kategooria – otsige oma või sisestage uus
+cancel_item_short	Tühista
+return_to_customer	Tagasi kliendi juurde
+short_by	Lühike
+tip_not_sale	Jootraha (personali, mitte müük)
+right_settle	Võtke makse
+right_allowed	Lubatud
+right_with_approval	Heakskiiduga
+right_denied	Pole lubatud
+editing_staff	Redigeerimine
+finding_server	Poe serveri otsimine sellel Wi‑Fi…
+no_server_found	Ühtegi ei leitud. Serveris: Seaded → Muud seadmed → Luba lisakassad (sama Wi‑Fi). Või tippige seal näidatud IP.
+servers_found_pick	Puudutage poodi, millega soovite ühenduse luua.
+server_host_selected	Kasutades {host} — sisestage sidumiskood ja seejärel Siduge kohe.
+approval_pin_ph	Haldur PIN (ainult küsimisel)
+menu_search_ph	Otsige üksust või lühikoodi
+customer_paid_ph	Klient maksis
+tip_ph	Näpunäide
+find_server	Otsige üles poe server
+bill_format	Arve formaat
+bill_header_ph	Aadress | telefon
+fssai_ph	Ravimiluba nr. (valikuline – teie sõnastus)
+bill_footer_ph	Jalus (nt aitäh, külastage uuesti)
+kot_field_on	näidata
+kot_field_off	peita
+kot_field_show	Näita
+kot_field_hide	Peida
+bill_line_shop	Pood
+bill_line_address	Aadress
+bill_line_fssai	FSSAI
+bill_line_title	Pealkiri
+bill_line_customer	Klient
+bill_line_bill_no	Arve nr
+bill_line_time	Aeg
+bill_line_cashier	Kassapidaja
+bill_line_items	Üksused
+bill_line_total	Kokku
+bill_line_footer	Jalus
+bill_line_upi	UPI
+kot_weight_light	Valgus
+bill_kot_panel_help	Arve paigutus ja sisu laius. Kassa on see, kes arve väljastas või arveldas – müügilugu jääb raamatutesse alles.
+std_size_ph	nt. 18, 20, 26…
+kot_weight_regular	Regulaarne
+kot_weight_bold	Paks
+kot_align_start	Alusta
+kot_align_center	Keskus
+kot_align_end	Lõpp
+content_width_bill	Arve sisu laius (mm)
+content_width_ph	Või sisestage sisu laius 40–210 mm
+content_width_bill_help	Kui laiaks prinditakse kliendi arve. Vaikimisi 210 mm (lehekülg). 58 mm kitsas slip, 80 mm lai, 112 mm 4-tolline, 210 mm A4 laius. Sisestage mis tahes väärtus vahemikus 40 kuni 210. Piletitel on oma laius slipi vahekaardil.
+vp_paper_width	Sisu laius (mm)
+vp_paper_width_ph	Või sisestage sisu laius 40–210 mm
+vp_paper_width_help	Sisu laius määratakse Bill & Slip formaadi all — arvele (vaikimisi 210 mm) ja piletile (vaikimisi 80 mm) eraldi.
+std_size	Fondi suurus
+kot_copies	Koopiad
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Testarve
+test_bill_sent	Arve eelvaade saadetud
+test_print_no_printer	Selle töö jaoks pole printerit – valige sellel ekraanil üks printer
+std_print	Arve trükisuurus
+std_print_help	Fondi suurus standardsete püstpaigutus- ja rõhtpaigutustega arvete jaoks OS-i / dokumendiprinterites (sisestage punktid — mitte Väike/Tavaline/Suur). Mõlemal suunal sama suurus.
+save_std_print	Salvestage arve trükisuurus
+std_print_saved	Arve prindisuurus on salvestatud
+print_brand_kit	Prindibrändi komplekt
+print_brand_kit_help	Valikulised templi- ja makse QR-pildid arve esiküljel ja LAN-i kliendiekraanil. Ülaltoodud VPA dünaamiline UPI QR töötab ka siis, kui makse QR-pilti pole määratud.
+choose_stamp	Valige tempel
+clear_stamp	Selge tempel
+stamp_set	Tempel: failis – kuvatakse kliendi väljapanekul ja trükitud arvetel
+stamp_none	Tempel: puudub
+choose_payment_qr	Valige makse QR
+clear_payment_qr	Tühjenda makse QR
+payment_qr_set	Makse QR: failis – kuvatakse kliendi ekraanil (asendab seal oleva summa UPI QR)
+payment_qr_none	Makse QR: puudub — summa QR alates UPI ID maksmisel
+team_pick_ph	Töötajad, keda muuta – nimi, kasutajanimi või valik
+select_staff	Valige see personal
+rights_help	Selle inimese rahatoimingud — puudutage tsükli tegemiseks: Lubatud → Vajab ülemuse PIN-koodi → Pole lubatud. Prindi arve uuesti on ainult arved; jaotised on kontrollnimekiri allpool.
+own_item_name	Kasutage seda oma üksuse nimena
+on_your_menu	Ravimite nimekirjas
+edit	Muuda
+schemes	Skeemid/pakkumised
+schemes_help	Ostke üks-ühe, protsendiline allahindlus ja fikseeritud komplektid. Näide: Ostes 2 paratsetamooli, saad 1 vitamiini.
+scheme_bogo_ph	Ostes 2 paratsetamooli, saad 1 vitamiini
+add_scheme	Lisa BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI maksesaaja nimi (valikuline)
+show_upi_qr	Kuva UPI QR
+close_upi_qr	Sule
+upi_qr_help	Klient skannib ja maksab. Puudutage valikut Võta makse pärast maksmist. Teine ekraan: avage serveri URL / kuva LAN-is.
+role_help_customer	Roll: Klient – krediidireskontra (nad on meile võlgu). Sama klient või tarnija võib ka varusid tarnida.
+role_help_both	Rollid: Klient + Tarnija – üks klient või tarnija, krediidireskontra ja maksete pearaamatud, neto aruannetes.
+role_help_supplier	Roll: tarnija – oleme neile ostude eest võlgu.
+price_ph	Hind
+price_ph_gst_inside	Hind ({tax} kaasa arvatud)
+taxable_value	Maksustatav väärtus
+gst_inside_price_note	({tax} kaasa arvatud)
+template_heading	Algelemendid
+template_info	{c} kategooriad ja {d} üksused koos fotodega, lisamiseks valmis. Hinnad algavad 0 ₹ - määrake oma hind pärast seda.
+template_import	Impordi täielik mall
+template_confirm	Kas lisada {d} üksused koos nende kategooriatega? Asjad, mis teil juba on, jäävad samaks.
+template_yes	Jah, importida
+template_importing	Ravimite import…
+template_import_progress	Importimine… {d}/{t}
+template_done	Iga üksus meie mallist on teie üksustel.
+template_imported	Lisatud {d} üksused ja {c} kategooriad — määrake nende hinnad sellel ekraanil
+client_template_heading	Impordi kataloog
+client_template_info	{title}: {c} kategooriad, {d} üksused hindade, fotode ja varjunimedega. Puuduvad ainult üksused – jäävad nimed, mis teil juba on.
+client_template_import	Importige need ravimid
+client_template_confirm	Kas lisada {d} üksused saidilt {title}? Asjad, mis teil juba on, jäävad samaks.
+client_template_importing	{title} importimine…
+client_template_done	Kõik {title} üksused on teie kaupade peal.
+client_template_imported	Lisatud {d} üksused ja {c} kategooriad {title}-st
+app_template_heading	Poe mallid
+app_template_blurb	Valige algne kataloog ja poeseaded. «Jäta praegu vahele» jätab riiuli tühjaks.
+app_template_skip	Jäta praegu vahele
+app_template_status	Server valmis — impordi mall või jäta vahele
+app_template_importing	{title} rakendamine…
+app_template_import_selected	Impordi valitud
+app_template_wipe_warn	See tühjendab raamatupidamise kauplemisandmed (müük, kontod) ja rakendab malli poeseaded. Kas jätkata?
+app_template_wipe_continue	Jätka
+app_template_wipe_cancel	Tühista
+app_template_from_device	Impordi sellest seadmest
+app_template_from_device_help	Valige kaust, milles on template.json (ja soovi korral shop_defaults.json).
+settings_app_tmpl_note	Täielikud poepakid: kataloog ja poeseaded. Paki uuesti importimine tühjendab müügi ja kontod ning rakendab seejärel paki poeseaded.
+app_tmpl_named	Poemall {name}
+cancel	Tühista
+removing	Eemaldamine…
+removed	Eemaldatud
+updating_order	Uuendamine…
+order_updated	Tellimus uuendatud
+opening_client	Kliendi avamine…
+preparing_desk	Töölaua ettevalmistamine…
+opening_server	Serveri avamine…
+creating_server	Serveri loomine…
+setup_restoring	Varukoopia taastamine…
+setup_restored	Taastatud — avage selle varukoopia omaniku PIN-iga.
+add_dishes	Lisage ravimeid
+order_so_far	Sellel tellimusel: {n} · {total}
+no_dish_match	Ükski üksus ei vasta "{q}"
+pick_done	Valmis
+dishes_n	{n} üksused
+reorder_ph	Osta rohkem aadressilt
+set_reorder	Määrake ümbertellimuse tase
+low_stock_alert	otsas – ostke varsti: {items}
+unpriced_note	{n} üksustel teie üksustel pole veel hinda – nende arveldamine on 0, kuni selle määrate.
+show_unpriced	Kuva ainult üksused ilma hinnata
+show_all_dishes	Kuva kõik üksused
+role_title_rest_ph	Rolli nimetus (nt kapten)
+preset_help_rest	Kassapidaja: müüa. Haldaja: müüa + esemed + tühine/muuda.
+kind_resale	Ostis ravimeid
+kind_dish	Ärge arvestage aktsiaid
+buy_unit_ph	Ühik (kg, liiter, tk)
+add_another_way	+ Lisage teine viis
+parts_status	Sisestatud {a}/{b} · {c} jäänud
+save_expense	Säästke kulusid
+rest_ph	Puhka
+low_badge	Madal
+stock_empty	Midagi pole veel laos – siin kuvatakse see, mida salvestate jaotises Ost.
+recent_changes	Viimased muudatused
+lane_declared_label	Maksuarve
+lane_owner_label	Sularaha memo
+money_lane_bill	Arve: {lane}
+sel_copy	Kopeeri
+sel_select_all	Vali kõik
+sel_copied	Kopeeritud
+nav_loading	Laadimine…
+bill_line_logo	Logo
+bill_logo_picture	Pilt
+bill_logo_help	Laius ja kõrgus px-ides. Tühi järgib pilti: üks tühi hoiab kuju, mõlemad tühjad kasutavad pildi enda suurust; mõlemad määratud mahutavad selle sisse, ilma venitamata. Pilti pole: näidatud logo hoiab oma kõrgust tühja ruumina; Peida eemaldab selle.
+bill_logo_choose	Vali pilt
+bill_logo_remove	Eemalda pilt
+bill_logo_none	Pilti pole
+bill_logo_unreadable	Pole pilt, mida rakendus lugeda oskab
+bill_logo_width	Laius (px)
+bill_logo_height	Kõrgus (px)
+bill_logo_tones	Hallid toonid
+bill_logo_tones_help	Ühtlane: iga punkt must või valge, teravate logode jaoks. Varjutatud: hallid muutuvad peeneks punktimustriks, fotode ja pehme varjutuse jaoks.
+bill_logo_solid	Ühtlane
+bill_logo_shaded	Varjutatud
+print_head_dots	Prindipea laius (punkti)
+print_head_dots_help	Punkte termopea laiuses — 384 enamikul 58 mm printeritest, 576 enamikul 80 mm printeritest, 832 mõnel 104 mm printeril (vt juhendit). Ainult ESC/POS jaoks. Laiem tšekk lõigatakse pea servas, mitte ei murta järgmisele reale. Tühi: saadetakse nii, nagu joonistatud.
+settings_sec_sms	Kohalik SMS
+sms_local_help	Telefonis: avage SMS Gateway, lubage uus rakendus, sisestage 6-kohaline kood. Sama Wi-Fi. Ilma telefonita jääb SMS järjekorda ja lett töötab edasi.
+sms_local_code_ph	6-kohaline lubakood
+sms_local_pair	Seo telefon
+sms_local_forget	Unusta telefon
+sms_local_unpaired	Telefoni pole seotud — SMS jääb järjekorda
+sms_local_paired	Seotud: {url}
+sms_local_server_only	Siduge SMS-telefon poe seadmes
+sms_local_pairing	Otsin telefoni Wi-Fi võrgust...
+sms_local_paired_ok	Telefon on seotud. Järjekorras olev SMS saadetakse.
+sms_local_forgotten	SMS-telefon on unustatud. Sõnumid jäävad järjekorda.
+sms_local_bad_code	Sisestage SMS Gateway 6-kohaline kood
+sms_local_busy	Telefoni juba otsitakse
+sms_local_not_allowed	SMS-i sidumist ei tohi muuta

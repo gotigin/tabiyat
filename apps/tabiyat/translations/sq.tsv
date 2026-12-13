@@ -1,0 +1,951 @@
+# Albanian — Shqip (sq). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Barkodi / EAN
+composition_ph	Kripë / përbërje (e kërkueshme)
+schedule_h_off	Orari H — joaktiv (flamuri i pronarit)
+schedule_h_on	Orari H — aktiv (flamuri i pronarit)
+rx_expected_off	Rx pritet - joaktiv (flamuri i pronarit)
+rx_expected_on	Rx pritet — aktiv (flamuri i pronarit)
+rx_note_ph	Shënim i recetës (opsionale - formulimi juaj)
+batch_ph	Batch nr.
+expiry_ph	Skadimi (VVVV-MM-DD)
+expiry_alerts	Sinjalizimet e skadimit (7 ditët e ardhshme)
+expiry_none	Asnjë grup që skadon në 7 ditët e ardhshme.
+rx_nudge	Pronari i shënuar Rx / Orari H — shtoni një shënim nëse është e nevojshme.
+unlock	Zhblloko
+sell	Shitje
+buy	Blerje
+books	Libri i ditës
+books_help	Gjendja e sotme. Shitje = para që hyjnë. Blerje = blerje dhe shpenzime. Palët = klientë me kredi dhe furnitorë.
+buy_help	Fatura shpenzimesh dhe fatura furnitorësh (para jashtë). Ajo që mbetet në llogari qëndron në librin e palës.
+sell_money_in	Shitet ilaçe
+buy_money_out	Shpenzim / faturë furnitori
+record_purchase	Regjistro blerjen
+add_expense	Faturë shpenzimi
+bank_book	Libri i bankës
+credit_help	Id e palës është unike (emrat mund të përsëriten). Klienti mban një skedë khata (na ka borxh); furnitori na shet stok (ne i kemi borxh); të dyja lejohen. Librat qëndrojnë veç; raportet tregojnë neton.
+party_kind_ph	Rolet: klient, furnitor, të dyja…
+reports_help	Libri i ditës, debitorë dhe kreditorë, libri i bankës, fatura shpenzimesh, fitim dhe humbje.
+reports_today	Libri i ditës (sot)
+reports_month	Fitim dhe humbje (muaj)
+reports_aging	Të papaguara / debit-kredit
+reports_balance_sheet	Bilanci
+reports	Libri i bankës dhe fitimi
+undo	Zhbëj
+stock_minus	− Stoku
+stock_plus	+ Stoku
+settle_cash	Mbyll me para në dorë
+settle_card	Mbyll me kartë
+items	Barna
+nav_items	Barna
+items_help	Prekni një artikull për ta modifikuar. Artikulli i ri pastron formularin. Kërkoni sipas emrit ose kodit të shkurtër, vendosni një çmim (0 është mirë), më pas Shto. Shitjet e regjistruara tashmë mbajnë emrin me të cilin janë ngarkuar.
+add_item	Shto artikull
+new_item	Artikull i ri
+adding_item	Po shtohet artikull i ri
+editing_item	Po ndryshohet
+save	Ruaj
+remove	Hiq
+removed_items	Artikujt e hequr
+removed_help	Rivendosja e kthen artikullin në Artikuj saktësisht siç ishte - çmimi, fotografia dhe kategoria.
+restore_item	Rikthe
+empty_catalog	Nuk ka ende ilaçe.
+total	Totali
+cash	Para në dorë
+upi	UPI
+card	Kartë
+credit	Palët
+clear	Pastro
+today_prefix	Sot
+owed	e papaguar
+back	Prapa
+sold_out	Nuk ka
+restock	Rimbush
+not_tracked	Pa gjurmim
+in_stock	në stok
+marked_sold_out	Shënuar si i padisponueshëm
+qty	Pesha/sasia
+actual	Faktike
+applied	E zbatuar
+note_ph	Shënim (opsional)
+rounded	E RRUMBULLAKUAR
+split	Ndaj
+bill_item_layout	Paraqitja e artikujve
+bill_item_layout_columns	Kolona
+bill_item_layout_stacked	Të grumbulluara
+bill_item_header	Titujt e kolonave
+bill_item_name	Emri i ilaçit
+bill_item_qty	Sasia
+bill_item_price	Çmimi
+bill_item_amount	Shuma
+bill_item_note	Rx / shënim shitje
+bill_item_col_sep	Vijat e kolonave
+slip_col_width	Gjerësia (mm)
+paper_heading	Letër virtuale
+paper_size	{w} × {h} mm
+paper_roll	rrotull {w} mm
+paper_not_set	letra ende e panjohur
+na	Nuk ka
+virtual_width_mm	Gjerësia virtuale (mm)
+virtual_length_mm	Gjatësia virtuale (mm)
+reported_width_mm	Gjerësia e raportuar (mm)
+reported_length_mm	Gjatësia e raportuar (mm)
+reported_paper	E raportuar: {paper}
+virtual_paper	Virtuale: {paper}
+printer_paper_help	E raportuar është letra për të cilën është vendosur drajveri i këtij printeri; aplikacioni vetëm e lexon, dhe “Nuk ka” do të thotë se nuk ka drajver për ta pyetur. Virtuale është letra që ju thoni se ndodhet vërtet në printer, në mm; gjatësia bosh është rrotull. Printeri printon në letrën e vet; letra virtuale i tregon aplikacionit sa prej saj është letër e vërtetë, për pamjen paraprake, gjatësinë e faqes dhe vendin e faturës. Gjej printerët plotëson një letër virtuale bosh dhe kurrë nuk ndryshon një që e keni vendosur ju.
+preview_help	Kjo faturë siç printohet në printerin e zgjedhur më poshtë, në madhësi reale në letrën e tij virtuale. E bardha është aty ku printon, letra gri është jashtë shtrirjes së printerit, dhe boja e zbehtë pritet. Nëntë katrorët janë letra: prekni aty ku duhet të qëndrojë fatura. Një faturë e gjatë vazhdon në më shumë faqe. Zgjedhja e printerit ndryshon vetëm pamjen paraprake.
+slip_col_start	Hapësira në fillim (px)
+slip_col_end	Hapësira në fund (px)
+slip_columns	Kolonat
+slip_col_header	Titulli
+slip_columns_help	Gjerësia e çdo kolone përfshin hapësirën e saj në fillim dhe në fund. Teksti mbështillet brenda kolonës së tij; çfarë del përtej gjerësisë së përmbajtjes pritet, në letër dhe në pamjen paraprake.
+bill_total_qty_label	Etiketa e sasisë totale
+bill_total_subtotal_label	Etiketa e nëntotalit
+bill_total_grand_label	Etiketa e totalit të përgjithshëm
+bill_total_paid_label	Etiketa e totalit të paguar
+bill_meta_pair	Ndaj rreshtin me
+bill_pair_alone	Vetëm
+bill_item_piece_on	Ndezur
+bill_item_piece_off	Fikur
+bill_total_qty	Sasia totale
+bill_total_subtotal	Nëntotali
+bill_total_grand	Totali i përgjithshëm
+bill_total_number_under	Numri nën
+bill_total_caption_under	Etiketa nën
+bill_total_own_line	Rresht më vete
+bill_total_caption_with	Me numrin
+bill_total_caption_none	Pa etiketë
+bill_total_place_help	Rresht më vete e printon këtë total më vete. Nën një kolonë, numri i tij printohet në atë kolonë artikujsh, në madhësinë dhe trashësinë e këtij rreshti; totalet ndajnë një radhë derisa një kolonë të zihet, pastaj fillon një radhë e re. Etiketa shkon me numrin, nën një kolonë tjetër, ose lihet jashtë. Rreshtat e taksës, shërbimit, rrumbullakimit dhe pagesës ndjekin Nëntotali.
+kot_unassigned	E pacaktuar
+settings_hub_help	Hapni një zonë në herë — më pak rrëshqitje, zgjedhje më të qarta.
+settings_sec_language	Gjuha dhe monedha
+settings_sec_country	Vendi dhe tatimi
+settings_sec_tills	Pajisje të tjera
+settings_sec_brand	Marka juaj
+settings_sec_units	Njësitë dhe shndërrimet
+settings_sec_pickers	Normat e tatimit
+settings_sec_printers	Printerët
+settings_sec_bill	Formati Bill & Slip
+settings_sec_selling	Ofertat dhe shitjet
+settings_sec_alerts	Njoftimet
+alerts_help	Sa kohë qëndrojnë mesazhet e gjendjes në ekran për ju (kjo hyrje).
+snack_secs_ph	Sekonda (3–60, parazgjedhja 10)
+snack_secs_save	Ruaj kohën e njoftimit
+snack_secs_saved	Koha e njoftimit u ruajt — {n} sekonda
+settings_sec_backup	Kopje rezervë dhe rikthim
+settings_sec_diag	Diagnostika
+diag_privacy_help	Regjistrat qëndrojnë në këtë pajisje. Sekretet (PIN, fjalëkalimet) nuk ruhen kurrë. Ndarja e një pakete jashtë pajisjes kërkon miratimin tuaj të qartë çdo herë — nuk shiten dhe nuk u jepen palëve të treta.
+diag_level	Niveli i detajeve
+diag_level_error	Gabime
+diag_level_warn	Paralajmërime
+diag_level_info	Info
+diag_level_debug	Debug
+diag_support_start	Fillo seancën 30-minutëshe të mbështetjes
+diag_support_stop	Mbyll seancën e mbështetjes
+diag_support_started	Seanca e mbështetjes ndezur — detaje Debug për 30 minuta
+diag_support_ended	Seanca e mbështetjes mbaroi
+diag_export_local	Eksporto kopjen lokale
+diag_export_local_done	Diagnostika lokale gati te {path} — zgjidhni ku të ruani një kopje
+diag_approve_send	Mirato ndarjen jashtë kësaj pajisjeje
+diag_send_help	Miratimi është për një paketë, pastaj skadon. E përkohshme — përdoret vetëm për të rregulluar ose përmirësuar produktin. Nuk ndahet me palë të treta. Funksionon në Linux, Windows, macOS dhe Android.
+diag_send_approved	Ndarja u miratua për një paketë (skadon së shpejti)
+diag_export_send	Krijo paketën e ndarjes (duhet miratim)
+diag_export_send_done	Paketa e ndarjes gati te {path} — zgjidhni ku ta ruani, pastaj dërgojeni vetëm te mbështetja e Kumkaj
+diag_save_bundle	Ruaj kopjen e diagnostikës
+diag_bundle_saved	Kopja e diagnostikës u ruajt te {path}
+diag_bundle_failed	Kopja e diagnostikës nuk u ruajt — provoni përsëri
+diag_clear	Pastro regjistrat e diagnostikës
+diag_cleared	Regjistrat e diagnostikës u pastruan
+sidebar_settings	Shiriti anësor
+sidebar_settings_help	Të njëjtat ikona si shina anësore. Tërhiqni një rresht për ta rirenditur. Ktheni çelësin për ta shfaqur ose fshehur. Cilësimet dhe Kyçja qëndrojnë gjithmonë në shirit.
+sidebar_always_on_short	Gjithmonë ndezur
+sidebar_menu_items	Artikujt
+sidebar_enable_all	Aktivizo të gjitha
+sidebar_disable_all	Çaktivizo të gjitha
+sidebar_order_saved	Renditja e shiritit anësor u ruajt
+sidebar_visibility_saved	Dukshmëria e shiritit anësor u ruajt
+sales	Shitjet
+day_close	Mbyllja e ditës
+reports_expenses	Libri i bankës dhe fitimi
+nav_reports	Raportet
+nav_settings	Cilësimet
+nav_lock	Kyç
+all_items	Të gjithë artikujt
+frequent	Të shpeshtat
+added_items	Artikulli(t) e shtuar
+added_items_empty	Asgjë në këtë faturë ende - shtoni një artikull nga Të gjithë artikujt ose një kategori.
+frequent_config_help	Artikujt më të shitur nga faturat e përfunduara. Cakto sa ditë të shikosh dhe sa artikuj të shfaqen.
+frequent_days_ph	Ditë (1)
+frequent_limit_ph	Artikuj (24)
+frequent_apply	Zbato
+frequent_saved	Të shpeshta: {d} ditët e fundit, artikujt kryesorë {n} — {c}
+frequent_empty	Ende pa shitje të mbyllura në këtë periudhë — mbyllni një faturë (₹0 lejohet kur Cilësimet e thonë) dhe shfaqen këtu.
+zero_sales	Shitje me vlerë zero
+zero_sales_help	Lejo artikujt me çmim 0 ₹ dhe faturat e paguara me 0 ₹ (pa pagesë / dëshirë e pronarit). Aktiv si parazgjedhje, kështu që kopertinat falas shfaqen ende në librat e shpeshtë dhe të ditës.
+zero_sales_on	Lejo ₹0
+zero_sales_off	Kërko çmim
+zero_sales_saved_on	Shitjet me vlerë zero lejohen
+zero_sales_saved_off	Shitjet duhet të kenë çmim mbi ₹0
+added	U shtua
+owes_word	ka borxh
+selected_word	E zgjedhur
+chip_clear_credit	pastro — Kredi ose merr paradhënie
+chip_missing_customer	Klienti i zgjedhur mungon — zgjidheni përsëri
+chip_no_customer	Ende pa klient — shkruani një emër, pastaj prekni Kredi
+credit_summary_fmt	{} klientë · kredi e hapur {} · paradhënie të mbajtura {}
+recent_label	Të fundit:
+inventory	Inventari
+branches	Degët
+credit_customers	Palët (khata dhe furnitorët)
+customer_name_ph	Emri i palës
+new_customer_ph	Emri i palës së re
+item_price_ph	Çmimi
+start_template	Produkti
+team	Ekipi
+team_pins	Ekipi dhe PIN-et
+my_pin_settings	PIN-i im
+settings_hub_help_my_pin	Ndryshoni PIN-in e zhbllokimit për personin e futur në këtë pajisje.
+team_self_help	Një hyrje: PIN i ri, fjalëkalim i ri, ose të dyja. Lini një kuti bosh për të mbajtur atë që keni. Pyesni Pronarin nëse ju duhen ekrane ose të drejta të ndryshme.
+pick	Zgjidh
+advance	Avans
+owner	Pronari
+staff	Stafi
+photo	Foto
+ok	OK
+this_shop	Serveri
+extra_till	Terminali
+off	Fikur
+server	Serveri
+client	Terminali
+language_currency	Gjuha dhe monedha
+language	Gjuha
+language_setup_hint	Ndiqni gjuhën e kësaj pajisjeje, ose zgjidhni një vetë.
+lang_follow_platform	Gjuha e pajisjes
+lang_pick_user	Zgjidh gjuhën
+lang_platform_now	Gjuha e pajisjes tani
+selected_language	E zgjedhur
+this_device	KJO PAJISJE
+device_use_q	Si do të përdoret kjo pajisje?
+choose_server	Zgjidhni një server
+choose_server_hint	Hapni një server ekzistues, ose krijoni një për një biznes tjetër.
+create_new_server	Krijo server të ri
+open_server	Hap
+new_server_name_ph	Emri i serverit të ri (opsional)
+server_remove_pin_ph	PIN-i i pronarit për të hequr një server
+only_owner_remove_server	Vetëm Pronari mund të heqë një server
+owner_pin_remove_server	PIN-i i pronarit kërkohet për të hequr këtë server
+device_setup_help	Ky pajisje mund të jetë dyqani (Server) ose një arkë shtesë (Klient). Hapja e njërës nuk fshin tjetrën. Klienti i çiftuar mban mend dyqanin — pa kod çiftimi në çdo rinisje. Pa Server ende, «Rikthe kopjen rezervë» hap librat nga një skedar që zgjidhni (të njëjtat kontrolle si Rivendos te Cilësimet).
+currency	Monedha
+backup	Kopje rezervë
+use	Përdor
+dont_use	Mos e përdor
+add_branch	Shto degë
+add_conversion	Shto shndërrim
+add_dishes_items	Shto artikuj
+add_item_plain	Shto artikull
+add_note	Shto shënim
+add_opening_balance	Shto gjendjen fillestare
+add_staff	Shto staf
+add_unit	Shto njësi
+add_use_name	Shto / përdor këtë emër
+allow_extra_tills	Lejo kasa shtesë
+amend	Ndrysho
+apply_country_pack	Zbato paketën e vendit
+datetime_appearance	Pamja e datës dhe orës
+datetime_appearance_help	Librat mbajnë RFC3339 të vitit të parë brenda. Këto ndryshojnë vetëm mënyrën se si duken datat dhe orët në fatura, raporte dhe ekran.
+datetime_example	Shembull tani: {ex}
+date_order	Renditja e datës
+date_order_dmy	D/M/V
+date_order_mdy	M/D/V
+date_order_ymd	V-M-D
+time_format	Ora
+time_format_24h	24-orëshe
+time_format_12h	12-orëshe
+attach_bill_photo	Bashkëngjit foton e faturës
+attach_pdf	Bashkëngjit PDF
+attach_photo	Bashkëngjit foto
+attachments_last_expense	Bashkëngjitjet (shpenzimi i fundit)
+bank	Banka
+bank_in	Hyrje në bankë
+bank_out	Dalje nga banka
+bank_reconciliation	Barazimi i bankës
+bank_to_till	Banka → kasa
+book_add_dish	Libër — shtoni artikull
+book_opening_credit	Libri — kredi fillestare
+branch_name_sell_ph	Emri i degës nga e cila shitet
+bring_my_book	Sill librin tim
+business_tax_id_ph	Id e tatimit të biznesit
+caption_bank	BANKA
+caption_bills	FATURAT
+caption_outstanding	TË PAPAGUARA
+caption_payments_today	PAGESAT SOT
+caption_today	SOT
+card_amount_ph	Shuma me kartë
+cash_amount_ph	Shuma në para
+cash_memo	Dëftesë me para
+choose_icon	Zgjidh ikonën
+choose_logo	Zgjidh logon
+clear_icon	Pastro ikonën
+clear_photo	Pastro foton
+copy_day_book_csv	Kopjo CSV e librit të ditës
+copy_day_close	Kopjo mbylljen e ditës
+copy_items_csv	Kopjo CSV e artikujve
+copy_outstanding_csv	Kopjo CSV e të papaguarave
+copy_parties_csv	Kopjo CSV e palëve
+copy_party_ledger_csv	Kopjo CSV e librit të palës
+copy_receipt	Kopjo dëftesën
+share_whatsapp	Ndaj në WhatsApp
+lan_pages_heading	Faqet e klientëve në Wi‑Fi
+lan_pages_help	Në Wi‑Fi të këtij dyqani, faqet e klientëve punojnë për tabelën e ekranit dhe komentet. Personat me të dhëna celulare kanë nevojë për Cloud më vonë. Një terminal karte ose një lidhje pagese është opsionale dhe nuk e bllokon kurrë sportelin.
+diag_send_heading	Ndaj jashtë kësaj pajisjeje
+crm_heading	Klientë dhe mesazhe
+crm_help	Ditëlindja, besnikëria, mysafirët joaktivë dhe kryesorët — radhit SMS ose qëllime WhatsApp. Përdorni {name} dhe {points} në mesazh. Pronari prek dërgo; asgjë nuk dërgohet vetë.
+crm_queue_sms	Radhit SMS
+crm_queue_wa	Radhit WhatsApp
+crm_seg_bday_week	Java e ditëlindjes
+crm_seg_bday_month	Muaji i ditëlindjes
+crm_seg_phone	Me telefon
+crm_seg_loyalty	Besnikëria
+crm_seg_inactive	Joaktivë
+crm_seg_top	Shpenzuesit kryesorë
+birthday_ph	Ditëlindja (MM-DD ose YYYY-MM-DD)
+crm_message_ph	Gëzuar ditëlindjen {name}! Keni {points} pikë.
+till_apply_redeem	Zbato te fatura
+till_clear_redeem	Pastro shfrytëzimin
+till_wallet_topup	Mbush portofolin
+till_issue_voucher	Lësho kupon
+till_points_ph	Pikët për t’u shfrytëzuar
+till_wallet_ph	Shuma e portofolit për t’u shpenzuar
+till_voucher_code_ph	Kodi i kuponit
+till_voucher_amt_ph	Shuma e kuponit (bosh = e gjitha)
+till_wallet_topup_ph	Shuma e mbushjes së portofolit
+till_voucher_issue_amt_ph	Shuma e kuponit për lëshim
+till_voucher_issue_code_ph	Kodi i kuponit të ri
+bulk_price_apply	Zbato çmimin në masë
+copy_report	Kopjo raportin
+counted_cash_ph	Para të numëruara në sirtar
+country_tax	Vendi dhe tatimi
+create_backup	Krijo kopje rezervë
+credit_limit_heading	Kufiri i kredisë (pala e zgjedhur / e emërtuar)
+delete_party	Fshi palën e zgjedhur
+done_open_books	U krye — hap librat
+drawer_count	Numërimi i sirtarit (opsional)
+expense_heading	Shpenzim
+export_day	Eksporto ditën
+extra_note_bill_ph	Shënim shtesë në këtë faturë / shitje
+extra_tills_heading	Kasa shtesë
+other_devices_help_heading	Vendos pajisje të tjera
+other_devices_help	Në këtë pajisje (Server): Pajisje të tjera → Lejo pagesa shtesë. Vini re kodin e çiftimit dhe adresën Wi‑Fi. Prekni Lejo pajisje të tjera të lidhen nëse shfaqet. Në një kompjuter, trokitni lehtë mbi Filloni me këtë kompjuter. Në njëra pajisje tjetër: instaloni aplikacionin, zgjidhni "Modaliteti i klientit", Gjeni serverin e dyqanit (ose shkruani adresën), futni kodin e çiftimit, Çiftoni tani. Porositë presin në pajisje nëse Wi‑Fi bie dhe shkojnë kur Serveri të përgjigjet përsëri. Printerët shtesë vendosen në Server (Cilësimet → Printerat) - ekstra që dërgojnë faturat atje.
+forget_shop	Harro këtë dyqan
+goods_received	Mallrat e marra
+import_day	Importo ditën
+import_items_csv_plain	Importo CSV e artikujve…
+import_parties_csv	Importo CSV e palëve…
+item_name	Emri i artikullit
+login_id_ph	Emri i përdoruesit
+mark_cleared	Shëno të barazuar
+new_party_clear	Palë e re (pastro formularin)
+new_party_kind_supplier_ph	Lloji i palës së re (Furnitor)
+next_order	Porosia tjetër (pastro tavolinën)
+note_gstin_ph	Shënim / GSTIN / kujtesë marrëveshjeje
+notes_attach_party	Shënime dhe bashkëngjitje (pala e zgjedhur)
+notes_attach_sale	Shënime dhe bashkëngjitje (shitja e zgjedhur)
+on_account_ap	Në llogari (AP)
+org_optional_ph	Organizata (opsionale)
+paid_by	Paguar nga
+paid_now	Paguar tani
+pair_now	Çifto tani
+pairing_code_ph	Kodi i çiftimit
+party_name_selected_ph	Emri i palës (ose përdor të zgjedhurën)
+password_ph	Fjalëkalimi
+pay_ap_card	Paguaj AP me kartë
+pay_ap_cash	Paguaj AP me para
+pay_ap_heading	Paguaj atë që u kemi borxh (AP)
+pay_ap_upi	Paguaj AP me UPI
+pay_selected_heading	Paguaj të zgjedhurën (mbyll borxhin / merr paradhënie)
+print_open	Shtyp / hap
+reason_amend_ph	Arsyeja e ndryshimit / anulimit / rimbursimit
+reason_note_ph	Arsye / shënim (humbje, numërim, …)
+record_day_close	Regjistro mbylljen e ditës
+business_day	Kur fillon nga e para «Sot»?
+business_day_help	Me «Deri në mbylljen e ditës», «Libri i ditës» vazhdon edhe pas mesnatës derisa të regjistroni mbylljen e ditës. Me «Mesnata e kalendarit», dita pritet në orën 00:00 me orën lokale.
+biz_day_until_close	Deri në mbylljen e ditës
+biz_day_midnight	Mesnata e kalendarit
+business_day_saved	Dita e punës u ruajt
+report_day_lens	Shfaq «Sot» sipas
+report_day_lens_help	Vetëm pamje — nuk ndryshon se kur «Mbyllja e ditës» e fillon nga e para «Sot». «Sipas mbylljes së ditës» ndjek mbylljen e fundit të ditës; «Sipas mesnatës» pret në orën 00:00 me orën lokale.
+report_lens_day_close	Sipas mbylljes së ditës
+report_lens_midnight	Sipas mesnatës
+refresh_from_shop	Rifresko nga dyqani
+refund	Rimbursim
+remove_selected	Hiq të zgjedhurën
+request_bill	Kërko faturën
+restaurant_name_ph	Emri i dyqanit (opsionale)
+restore_backup	Rikthe kopjen rezervë
+role_both	Të dyja
+role_admin	Administrator
+role_cashier	Arkëtar
+role_customer	Klient
+role_manager	Menaxher
+history_retention	Historia e tregtimit
+history_retention_help	Pastro automatikisht shitjet e vjetra dhe biletat e vjetra. Ilaçet, stafi dhe cilësimet qëndrojnë. Clear tani fshin të gjitha rreshtat e tregtimit dhe vazhdon konfigurimin.
+history_off	Mbaj
+history_day_close	Në mbylljen e ditës
+history_after_hours	Pas orëve
+history_hours_ph	Orë (1–168, parazgjedhja 4)
+history_hours_save	Ruaj orët
+history_clear_now	Pastro historinë tani
+history_hours_saved	Orët e historisë u ruajtën
+rollup	Përmbledhje
+save_brand	Ruaj markën
+save_business_id	Ruaj id e biznesit
+save_features	Ruaj
+save_features_named	Ruaj {name}
+save_features_ok	Konfigurimi u ruajt për {name}
+save_names	Ruaj emrat
+second_way	Mënyra e dytë
+server_ip_ph	IP e serverit (p.sh. 192.168.1.10)
+set_credit_limit	Zbato kufirin te pala
+set_login_selected	Zbato hyrjen te e zgjedhura
+set_login_named	Zbato hyrjen te {name}
+shop	Dyqani
+show	Shfaq
+spreadsheet_csv	Fletëllogaritëse (CSV)
+start_fresh	Fillo nga e para
+stop_extra_tills	Ndalo kasat shtesë
+backup_auto	Kopje rezervë automatike çdo ditë · e fundit {when} · 14 ditët e fundit mbahen në {dir}.
+backup_auto_none	Kopje rezervë automatike çdo ditë — e para nis pas pak.
+backup_copy_to	Kopjet shkojnë edhe te {dir}.
+backup_copy_btn	Kopjo kopjet rezervë edhe në një dosje…
+autostart_off	Fillo me këtë kompjuter
+autostart_on	Niset me këtë kompjuter ✓ — prekni për ta ndalur
+autostart_done_on	Ky kompjuter tani e hap aplikacionin kur niset — serveri i dyqanit kthehet pas një ndërprerjeje rryme.
+autostart_done_off	Ky kompjuter nuk e hap më aplikacionin kur niset.
+device_forgotten	Dyqani e harroi këtë pajisje — çiftojeni përsëri me kodin aktual të dyqanit. Porositë që presin në të mbahen.
+lan_offline	Serveri i dyqanit i paarritshëm
+forget_device	Harro
+last_seen	parë
+copy_pair_code	Kopjo kodin e çiftimit
+new_pair_code	Kod i ri çiftimi
+pair_finishing	Po përfundon çiftimi… po zbatohen librat e dyqanit
+pair_opening	Po hapet kasa…
+lan_offline_waiting	Serveri i dyqanit i paarritshëm · {n} në pritje
+lan_connecting	Po lidhet me dyqanin…
+lan_live	Drejtpërdrejt
+lan_sending	{n} po dërgohen
+lan_sign_in_to_send	Hyni përsëri për të dërguar {n}
+lan_pair_again	Çifto përsëri këtë pajisje
+lan_update_app	Përditëso aplikacionin — kjo pajisje dhe serveri i dyqanit kanë versione të ndryshme
+allow_firewall	Lejo pajisjet e tjera të lidhen
+firewall_blocked	Muri i zjarrit i këtij kompjuteri po bllokon pajisjet e tjera — prekni Lejo pajisjet e tjera të lidhen.
+firewall_waiting	Në pritje të kërkesës së administratorit…
+lan_join_help	Në pajisjen tjetër: Mënyra Terminal → Gjeni serverin e dyqanit (ose shkruani {addr}) → kodi i çiftimit {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Lidheni këtë pajisje me Wi‑Fi për një adresë.
+lan_not_listening	Nuk po pranon pajisje (porta {port} e zënë). Rinisni aplikacionin.
+lan_tills_off	Kasat shtesë janë fikur. Lejojini që një pajisje tjetër të bashkohet.
+paired_with	I çiftuar · {url}
+not_paired	I paçiftuar
+choose_device_use	Zgjidhni Server ose Terminal.
+paired_note	I çiftuar. Zhbllokoni për të shitur, ose Rifresko për të fundit.
+last_update_at	Përditësimi i fundit: {time}.
+pair_intro	Gjeni serverin, ose shkruani adresën dhe kodin e çiftimit.
+queue_waiting	Në pritje për të arritur dyqanin ({n}):
+queue_tries	U provua {n} herë · përgjigjja e fundit: {e}
+save_backup_copy	Ruaj një kopje rezervë…
+backup_copy_saved	Kopja rezervë u ruajt — mbajeni jashtë kësaj pajisjeje (një USB ose një pajisje tjetër)
+backup_copy_overdue	Asnjë kopje rezervë nuk ka dalë nga kjo pajisje për {n} ditë — Cilësimet → Kopja rezervë
+backup_copy_failed	Kopja rezervë nuk u ruajt atje — zgjidhni një vend tjetër
+clock_off	Ora e kësaj pajisjeje është {min} min jashtë serverit të dyqanit — vendosni orën e saktë në këtë pajisje
+printers_heading	Printerët
+printers_help	Gjeni printera, prekni një për ta zgjedhur dhe më pas Printoni një faqe testimi vetëm në atë pajisje. Printerët e faturave: Formati Bill & Slip → Bill.
+printers_host_only	Printerët vendosen në pajisjen e dyqanit (Server). Kjo deri sa të dërgojë faturat dhe biletat e vjetra atje - Gjeni / shtoni / caktoni qëndrimin në server. Faqja e testimit dhe madhësia e printimit të faturës shkojnë te serveri.
+printers_find_heading	Gjej printerët
+printers_find_tip	Gjej skanon këtë pajisje dhe e mban listën të përditësuar.
+printers_pool_empty	(ende asnjë — prekni Gjej)
+printer_assign_dd	Printer real: {place}
+printer_assign_pick	Zgjidh printerin real
+printer_profile_heading	Paraqitja
+vp_delivery_heading	Dërgesë
+vp_delivery_help	Si dërgon punë ky printer virtual - dokument OS, bajt të papërpunuar ose ESC/POS. Përmbajtja e fletëve (madhësia e llojit, mbështjellja, kufijtë) vendoset nga formati i faturës / Slip, jo këtu.
+vp_delivery_spooler	Dokument OS (radha e sistemit)
+vp_delivery_escpos	Komanda termike ESC/POS
+virtual_printer_new	Printer virtual i ri
+virtual_printer_selected	Po ndryshohet “{name}” — prekni një tjetër në listë për të kaluar
+config_layout_portrait	Portret
+config_layout_landscape	Peizazh
+config_send_os	Radha e sistemit
+config_send_escpos	ESC/POS
+virtual_printers_heading	Printerë virtualë
+virtual_printers_empty	Ende pa printerë virtualë — vendosni vlerat më poshtë, pastaj Ruaj. Pasi të keni disa, prekni një në listë për ta ndryshuar.
+virtual_printer_name_ph	Emri i printerit virtual (opsional)
+virtual_printer_create	Krijo printer virtual
+virtual_printer_save	Ruaj printerin virtual
+virtual_printer_delete	Fshi printerin virtual
+virtual_printer_created	Printeri virtual “{name}” u krijua
+virtual_printer_deleted	U fshi printeri virtual “{name}”
+virtual_printer_updated	Printeri virtual u përditësua
+virtual_printer_updated_named	Printeri virtual “{name}” u përditësua
+virtual_draft_layout	Vlerat u vendosën për printerin virtual tjetër
+virtual_need_real	Zgjidhni fillimisht një printer real
+virtual_need_select	Zgjidhni një printer virtual për ta fshirë
+real_printer_selected	U zgjodh: {name}
+route_editing	Po ndryshohet: {name}
+route_cleared	U pastrua {name}
+route_tap_selected	e zgjedhur
+printer_target_ph	Emri i printerit të sistemit ose host:9100
+printer_target_default	printeri i zakonshëm i këtij kompjuteri (adresë bosh)
+route_bill	Fatura
+station_print_pick_first	Zgjidhni fillimisht një seksion dispancerie
+bill_printers_dd	Printerët për faturën
+bill_printers_dd_n	{n} printerë për faturën · prekni për të ndryshuar
+printer_mode_first	I pari që punon
+printer_mode_all	Shtyp te të gjithë
+station_vp_attached	Printeri u bashkëngjit
+station_vp_detached	Printeri u hoq nga stacioni
+print_test_page	Shtyp një faqe prove
+no_printer_assigned	Pa printer
+test_page_pick_first	Zgjidhni printer(ë) për një faqe prove fillimisht — pastaj Shtyp një faqe prove
+test_printers_dd	Printerët për një faqe prove
+test_printers_dd_n	{n} printerë për një faqe prove · prekni për të ndryshuar
+test_printer_picked	Provë te: {name}
+test_printer_cleared	Nuk po provohet te: {name}
+test_page_sent_n	Faqja e provës u dërgua te {n} printerë
+printers_saved	U ruajt
+test_page_sent_one	Faqja e provës u dërgua te {name} — kontrolloni atë printer
+printers_found	U gjetën {n}: {list}
+printers_find_synced	U gjetën {n} — {new} të reja
+printer_already_added	tashmë e shtuar
+printer_already_saved	Tashmë e ruajtur: {name}
+find_printers	Gjej printerët
+printers_looking	Po kërkon…
+saving_printer	Po shtohet printeri…
+cancelled	E anuluar
+press_back_again_exit	Shtypni përsëri Prapa për të dalë
+printers_tap_find	Prekni Gjej për të listuar printerët që kjo pajisje mund të përdorë.
+printers_none_found	Nuk u gjet asnjë — shkruani emrin e printerit të sistemit ose një IP (p.sh. 192.168.1.50).
+printer_from_find	U shtua {name}
+queue_refused	Nuk u pranua nga dyqani ({n}) — kontrolloni secilën te banaku:
+clear_not_accepted	E kontrolluar — pastro këtë listë
+device_name_ph	Emri i kësaj pajisjeje
+lan_last_update	përditësimi i fundit {time}
+lan_not_accepted	{n} të papranuara
+connected_now	e lidhur tani
+backup_failed	Kopja rezervë automatike e fundit dështoi: {e}
+backup_overdue	Pa kopje rezervë për {n} ditë — mbajeni aplikacionin hapur në këtë pajisje që të mund të bëjë kopje.
+disk_low	Vetëm {mb} MB të lira në këtë pajisje — kopjet rezervë së shpejti do të dështojnë. Lironi pak hapësirë.
+connection_to_shop	Lidhja me dyqanin
+supplier_name_ph	Emri i furnitorit (ose pala)
+supplier_ph	Furnitori
+switch_device	Ndërro këtë pajisje
+take_payment	Merr pagesën
+tax_added_till	{tax} i shtuar
+tax_inside_price	{tax} i përfshirë
+tax_invoice	Fatura tatimore
+till_to_bank	Kasa → banka
+units_heading	Njësitë
+unlock_after_pairing	Vendosni PIN-in
+unlock_with_login	Zhblloko me hyrje
+unmark	Hiq shenjën
+update_my_password	Përditëso fjalëkalimin tim
+update_my_pin	Përditëso hyrjen time
+duress_heading	PIN-i i zhbllokimit të urgjencës (vetëm Pronari)
+duress_help	Fakultative. Nëse ky kod PIN është shtypur në shkyçje në vend të tuajit, të gjitha regjistrimet e librave fshihen (shitjet, regjistrat, historiku) dhe kodi hapet si "Owner" duken normal - ilaçet, çmimet, sportelet, stafi dhe cilësimet qëndrojnë. Skema dhe konfigurimi nuk fshihen. Përdoreni vetëm nëse jeni të detyruar ta zhbllokoni. Lëreni bosh dhe ruajeni për ta fikur. Asnjëherë i njëjtë me PIN-in e askujt.
+duress_pin_ph	PIN-i i urgjencës (4–12 shifra)
+duress_confirm_ph	Shkruajeni përsëri për ta konfirmuar
+save_duress_pin	Ruaj PIN-in e urgjencës
+clear_duress_pin	Fik PIN-in e urgjencës
+duress_on	PIN-i i zhbllokimit të urgjencës është ndezur
+duress_off	PIN-i i zhbllokimit të urgjencës është fikur
+duress_saved	PIN-i i zhbllokimit të urgjencës u ruajt
+duress_cleared	PIN-i i zhbllokimit të urgjencës u fik
+upi_amount_ph	Shuma UPI
+void	Anulo
+write_off_ap	Fshi AP
+write_off_heading	Fshirje (pastro pa pagesë)
+write_off_nil	Fshirje / gjendje zero
+your_brand	Marka juaj (në aplikacion)
+your_categories	Kategoritë tuaja
+account_kind	Lloji i llogarisë (prekni një)
+actual_total_cap	TOTALI FAKTIK
+amend_help	Zgjidhni një shitje për ta ndryshuar, anuluar ose rimbursuar. Ndryshimet mbajnë historinë e plotë. Totali i rrumbullakuar fillon i barabartë me të Zbatuarin — ndryshojeni vetëm për të rrumbullakuar. Anulimi dhe rimbursimi mund të kërkojnë PIN të Pronarit ose Menaxherit (shkruar sipër; regjistrohet me emrin tuaj).
+applied_total_cap	TOTALI I ZBATUAR
+bank_balance	Gjendja e bankës
+bank_net_today	Neto e bankës sot
+branch_export_help	Eksporti shkruan branch_snapshot_CODE_DATE.json në dosjen e kopjeve rezervë dhe e kopjon në kujtesën e përkohshme. Për të importuar ditën e një pike tjetër, ruajeni skedarin si import_branch_snapshot.json në të njëjtën dosje, pastaj prekni Importo.
+brand_shown_help	Shfaqet në ekranet brenda aplikacionit. Emri dhe ikona e aplikacionit të instaluar në këtë pajisje qëndrojnë si në listimin e platformës.
+app_icon	Ikona e aplikacionit
+logo_help	Shenja opsionale e dyqanit në ekranet e aplikacionit.
+onboard_layout	Çfarë merrni
+item_photo_help	Opsionale. Pa foto shfaqim inicialet nga emri i artikullit.
+stamp_heading	Vulë
+stamp_image_help	Imazhi opsional i pullës në faturat e printuara dhe ekrani i klientit.
+payment_qr_heading	QR i pagesës
+payment_qr_image_help	QR statike në faturat dhe shfaqjen e klientëve; përndryshe pagesa përdor një UPI QR dinamike nga VPA e mësipërme.
+cash_in_hand	Para në dorë (kasa)
+change_my_pin_heading	Hyrja ime
+connect_to_server	Lidhu me Serverin
+counter_locked	Banaku 01 · I kyçur
+country_pack_help	Një paketë vendi vendos emrin dhe matematikën e tatimit, kanalin e pagesës së menjëhershme dhe id e biznesit të shtypur në fatura. Kumkaj nuk dorëzon tatime dhe nuk lëshon fatura elektronike qeveritare askund.
+currency_use_help	Rrëshqitni dhe prekni Përdor për çdo monedhë të mbështetur.
+day_close_help	Regjistrimi i një mbylljeje dite e ruan këtë përmbledhje (dhe diferencën e sirtarit nëse është numëruar) në regjistrin e auditimit. Nuk e ndalon shitjen.
+expenses_word	Shpenzimet
+feature_access_help	Çfarë mund të hapin — opsionale; puna sipër vendos tashmë një parazgjedhje
+fresh_book_tabiyat	I ri = katalog bosh (shtoni artikuj më vonë). Libri = shkruani aksionet hapëse dhe kush ju ka borxh më poshtë.
+fresh_selected	E re e zgjedhur — katalogu qëndron bosh. Prekni U krye kur të jeni gati.
+gross_word	Bruto
+how_start	Si doni të filloni?
+later_country_pack	Më vonë: Cilësimet → zbato paketën e vendit tuaj për etiketat e tatimit dhe pagesës.
+local_badge	LOKALE
+mix_type_hint_tabiyat	Ndajeni mes para / UPI / kartë / kredi nëse duhet. Kredia ka nevojë për një klient sipër.
+money_in_sales	Para hyrëse (shitje)
+net_word	Neto
+offline_badge	JASHTË LINJE
+optional_login_help	Hyrje opsionale (id + fjalëkalim). Pronari e vendos një herë; vetëm përdoruesi mund ta ndryshojë fjalëkalimin më vonë.
+or_unlock_login	Ose zhblloko me id hyrjeje + fjalëkalim
+or_unlock_shop_login	Ose shkyçe me hyrjen e dyqanit
+shop_login_help	Opsionale: shkyç me emrin e përdoruesit dhe fjalëkalimin e stafit të këtij dyqani në vend të PIN-it (funksionon offline).
+cloud_account_title	Llogaria Tabiyat
+cloud_account_help	Regjistrohu ose hyr me të njëjtën llogari si tabiyat.shop/account. Krijon cloud id-në dhe planin falas.
+cloud_name_ph	Emri (opsionale)
+cloud_email_ph	Email
+cloud_password_ph	Fjalëkalimi
+cloud_continue	Vazhdo
+cloud_forgot	Keni harruar fjalëkalimin?
+cloud_web_methods	Google dhe metoda të tjera në sajt
+cloud_signing_in	Duke u identifikuar…
+cloud_sending_reset	Duke dërguar lidhjen e rivendosjes…
+cloud_forgot_sent	Nëse ai email ka një llogari, një lidhje rivendosjeje është në rrugë.
+cloud_welcome	I futur si {user} · {plan}
+cloud_created	Llogaria u krijua. Kontrolloni emailin për të verifikuar kur mundeni.
+cloud_cancel	Anulo
+permission_preset	Puna
+product_only_tabiyat	Tabiyat është sistemi operativ i farmacisë: shitja e barnave, kontabiliteti i grupit/skadimit, krediti dhe librat — jashtë linje në pajisjet tuaja. Flamujt e programit H / Rx janë shënime të pronarit, jo pajtueshmëri.
+purchases_cogs	Blerjet (COGS)
+restore_help	Rikthim: zgjidhni një kopje rezervë. Librat hapen siç ishin atëherë; librat siç janë tani ruhen fillimisht, kështu që kjo mund të zhbëhet.
+wipe_data_heading	Fshi të dhënat lokale
+wipe_data_help	Vetëm pronari - të njëjtat zgjedhje si çinstalimi i Windows. Regjistrimet e biznesit pastrojnë historinë e tregtimit, por ruan artikujt dhe konfigurimin (si PIN-i i shkyçjes së urgjencës). Konfigurimi i dyqanit heq bazën e të dhënave të librave. Preferencat e ekranit pastrojnë dritaren/gjuhën. Konfirmo me PIN-in e pronarit. PIN-i i shkyçjes së urgjencës në ekip është i veçantë (fshij i fshehtë kur shkyç).
+wipe_trading	Regjistrat e biznesit
+wipe_schema	Konfigurimi i dyqanit
+wipe_ui	Preferencat e ekranit
+wipe_owner_pin_ph	PIN-i i pronarit për të fshirë
+wipe_delete_selected	Fshi të zgjedhurat
+wipe_owner_only	Vetëm Pronari mund të fshijë të dhënat lokale.
+restore_owner_only	Vetëm Pronari mund të rikthejë një kopje rezervë.
+wipe_owner_pin_needed	Vendosni PIN-in e Pronarit për të fshirë të dhënat lokale.
+wipe_nothing_selected	Zgjidhni fillimisht çfarë të fshihet.
+wipe_done	Të dhënat lokale të zgjedhura u fshinë.
+wipe_schema_done	Konfigurimi i dyqanit u fshi — zgjidhni Server ose Terminal për të vazhduar.
+rounded_total	Totali i rrumbullakuar
+setup_app_tabiyat	Vendos Tabiyat
+shop_logo_optional	Logoja e dyqanit (opsionale)
+stock_type_help	Shkruani emrin e artikullit (mjafton një pjesë), një sasi, pastaj rregulloni. Artikujt që nuk numërohen ende kanë nevojë për Fillo gjurmimin një herë.
+team_owner_help	Lini personin bosh për të shtuar dikë: emër, punë, emër përdoruesi, PIN dhe një fjalëkalim opsional, pastaj Shto. Zgjidhni një person për të ndryshuar të njëjtin lloj formulari — emër, emër përdoruesi, fjalëkalim, ekrane dhe të drejta — pastaj Ruaj. PIN-i dhe fjalëkalimi juaj janë një hyrje në fund. Pronari nuk e ndryshon PIN-in e askujt tjetër.
+staff_name_ph	Emri i stafit
+staff_copy_hire_ph	Kopjo konfigurimin nga (opsional)
+staff_copy_hire	Përdor konfigurimin e këtij personi
+staff_edit_name_ph	Emri i shfaqur
+staff_rename	Ruaj emrin
+staff_copy_edit_ph	Kopjo konfigurimin nga një person tjetër
+staff_copy_edit	Kopjo konfigurimin e tyre te i zgjedhuri
+staff_copy_edit_onto	Kopjo konfigurimin e tyre te {name}
+staff_deactivate_named	Hiq {name}
+staff_renamed	Emri u ruajt
+staff_setup_copied_hire	Konfigurimi u kopjua nga {name} — vendosni një emër dhe PIN të ri, pastaj Shto staf
+staff_setup_copied_edit	U kopjua konfigurimi i {from} te {to}
+staff_copy_need_selected	Zgjidhni fillimisht kë të ndryshoni
+staff_copy_same	Ky është i njëjti person — zgjidhni dikë tjetër
+staff_rename_need_selected	Zgjidhni fillimisht kë të riemërtoni
+team_pick_hint	Zgjidh kë të modifikosh - ekranet, të drejtat e parave dhe stacionet shfaqen vetëm për atë person.
+team_features_changed	Ekranet ndryshuan — Ruaj konfigurimin për këtë person
+team_rights_changed	Të drejtat ndryshuan — Ruaj konfigurimin për këtë person
+they_owe_us	Ata na kanë borxh
+unit_at_cap	Njësia @
+units_help	Kode për etiketat e artikujve (kg, copë, thes). Çdo njësi duhet të lidhet — drejtpërdrejt ose përmes njësive të tjera — me një standard (kg · cm · ml · pc), p.sh. 1 crate = 2 box dhe 1 box = 20 cm. Shndërrimet: 1 from = factor to. Monedhat nuk janë kurrë njësi.
+units_picker_help	Prekni Aktiv/Fikur për të shfaqur një njësi te përzgjedhësit e Blerjes dhe të Artikujve. Njësitë e çaktivizuara ende konvertohen.
+unit_picker_on	Ndezur
+unit_picker_off	Fikur
+we_owe_them	Ne u kemi borxh
+who_unlocking	Kush po zhbllokon?
+locked_word	I kyçur
+set_owner_pin	VENDOS PIN-IN E PRONARIT
+enter_owner_passcode	VENDOS KODIN E PRONARIT
+enter_staff_passcode	VENDOS KODIN E STAFIT
+pin_hint_choose	Zgjidhni 4–12 shifra · Enter ose Zhblloko për të ruajtur
+pin_hint_new	PIN i ri i Pronarit me 4–12 shifra · Enter ose Zhblloko
+pin_hint_shop_code	Pajisja e dyqanit · kodi i çiftimit {}
+pin_hint_books	Kjo pajisje mban librat
+pin_hint_paired	Kasa shtesë e çiftuar — zhbllokoni për të shitur
+pin_hint_pair_first	Kasa shtesë — çiftojeni fillimisht me pajisjen e dyqanit
+unlock_to_continue	Zhbllokoni për të vazhduar
+no_staff_yet	Ende pa staf — zhbllokoni si Pronar, pastaj Ekipi
+icon_new_selected	Ikona: skedar i ri i zgjedhur — prekni Ruaj markën
+icon_custom	Ikona: shenja e personalizuar e lokalit
+icon_default	Ikona: shenja Kumkaj (parazgjedhje) — zgjidhni një të personalizuar
+logo_yours	Logoja: logoja e dyqanit tuaj — shfaqet në ekrane dhe dëftesa
+logo_default	Logoja: shenja Kumkaj (parazgjedhje) — zgjidhni tuajën nëse keni
+setup_complete	Konfigurimi u krye
+onboard_fresh_tmpl	E re · {} — katalogu fillon bosh; shtoni artikuj te Artikujt, pastaj U krye.
+onboard_book_tmpl	Libër · {} — shtoni artikuj dhe kredinë fillestare, pastaj U krye.
+tmpl_blurb	Sporteli i farmacisë: barna, grup/skadencë, khata, libra.
+reports_facet_title	Raportet
+reports_facet_help	Librat e ditës, plakja e palëve, postimet e bankës dhe fitim-humbja e periudhës.
+against_bill_ph	Kundrejt faturës # sipër (opsionale)
+aliases_ph	Pseudonimet, emrat e shkurtër - të ndarë me presje
+amount_blank_full_ph	Shuma (bosh = gjendja e plotë)
+amount_owed_ph	Shuma e borxhit
+amount_ph	Shuma
+amount_received_ph	Shuma e marrë
+amount_we_pay_ph	Shuma që paguajmë
+business_name_ph	Emri i biznesit
+code_bag_ph	Kodi (thes)
+conv_factor_ph	Faktori (25 = 1 thes → 25 kg)
+country_code_ph	Kodi i vendit p.sh. IN, GB, US, AE, BR
+credit_khata_amount_ph	Shuma e kredisë / khata
+credit_limit_ph	Kufiri i kredisë (0 = asnjë)
+from_code_ph	Nga kodi (thes)
+login_id_opt_ph	Emri i përdoruesit (i detyrueshëm, unik)
+manager_pin_ph	PIN-i i menaxherit për miratim (vetëm nëse nuk mund të anuloni)
+new_branch_name_ph	Emri i degës së re
+new_password_ph	Fjalëkalim i ri (opsional)
+new_pin_ph	PIN i ri (4–12 shifra)
+note_bank_ph	Shënim (depozitë, tërheqje, …)
+note_buy_expense_ph	Shënim (karburant, qira, …)
+options_tabiyat_ph	Opsione — Madhësia*: Vogël=199, Madhe=399…
+phone_ph	Telefoni
+place_name_ph	Emri i këtij vendi
+qty_example_ph	Sasia (p.sh. 1.5 për kg)
+quantity_ph	Sasia
+reason_required_ph	Arsyeja (e detyrueshme)
+service_pct_ph	Shërbimi % opsional 0/10/12
+short_code_ph	Kodi i shkurtër (MG02)
+starting_password_ph	Fjalëkalimi fillestar (opsional)
+starting_pin_ph	PIN-i fillestar (4–12 shifra)
+tax_rate_ph	Emri ose % e normës së tatimit — Standard, E ulët, 0, 5, 12, 18, 20
+to_code_ph	Te kodi (kg)
+uncleared_no_ph	E pabarazuar # sipër
+unit_cost_ph	Kostoja e njësisë
+unit_name_bag_ph	Emri (Thes)
+unit_plate_ph	Njësia (bosh = secila)
+pay_credit	Kredi
+book_kind_today	Librat e sotëm
+book_kind_month	Librat e këtij muaji
+book_kind_aging	Të papaguara / debit-kredit
+book_kind_balance	Bilanci
+order_help	Prekni një artikull për ta shtuar.
+categories_help	Prekni Përdor për ta vendosur artikullin sipër nën atë kategori. Fotoja i jep kategorisë një pamje; pa të shfaq inicialet.
+dish_search_ph	Kërkoni emrin, kripën ose barkodin…
+sizes_as_items_ph	Madhësitë si artikuj të veçantë (opsionale) — Gjysmë=120, Plotë=200
+dish_group_ph	Grupi i forcës / paketimit (opsionale) - p.sh. Shirit 500 mg
+discount	Zbritje
+remove_discount	Hiq zbritjen
+apply_discount	Zbato zbritjen
+save_opening_cash	Ruaj paratë e hapjes
+close_shift_print	Mbyll turnin dhe shtyp fletën
+discount_ph	10% ose 50
+discount_reason_ph	Arsyeja (p.sh. mysafir i rregullt, ushqim i vonuar)
+opening_float_ph	Para të futura në sirtar këtë mëngjes
+shift_counted_ph	Para të numëruara në dorëzim
+opening_float	Paratë e hapjes (fondi)
+shift_handover	Dorëzimi i turnit
+shift_since	Ky turn që nga
+expected_in_drawer	Pritet në sirtar
+right_discount	Jep një zbritje
+new_category_row	Kategori e re — krijohet kur ruani artikullin
+your_category	Kategoria juaj
+suggested_category	Sugjeruar - nga artikujt tanë
+category_search_ph	Kategoria — kërkoni tuajat ose shkruani një të re
+cancel_item_short	Anulo
+return_to_customer	Ktheje te klienti
+short_by	Mungon
+tip_not_sale	Bakshish (i stafit, jo shitje)
+right_settle	Merr pagesën
+right_allowed	E lejuar
+right_with_approval	Me miratim
+right_denied	Nuk lejohet
+editing_staff	Po ndryshohet
+finding_server	Po kërkohet serveri i dyqanit në këtë Wi‑Fi…
+no_server_found	Nuk u gjet asnjë. Te Serveri: Cilësimet → Pajisje të tjera → Lejo kasa shtesë (i njëjti Wi‑Fi). Ose shkruani IP-në e shfaqur atje.
+servers_found_pick	Prekni dyqanin me të cilin doni të lidheni.
+server_host_selected	Po përdoret {host} — vendosni kodin e çiftimit, pastaj Çifto tani.
+approval_pin_ph	PIN-i i menaxherit (vetëm nëse kërkohet)
+menu_search_ph	Kërko artikull ose kod të shkurtër
+customer_paid_ph	Klienti pagoi
+tip_ph	Bakshish
+find_server	Gjej serverin e dyqanit
+bill_format	Formati i faturës
+bill_header_ph	Adresa | telefoni
+fssai_ph	Licenca e barnave nr. (opsionale - formulimi juaj)
+bill_footer_ph	Fundi (p.sh. Faleminderit, ejani përsëri)
+kot_field_on	shfaq
+kot_field_off	fshih
+kot_field_show	Shfaq
+kot_field_hide	Fshih
+bill_line_shop	Dyqani
+bill_line_address	Adresa
+bill_line_fssai	FSSAI
+bill_line_title	Titulli
+bill_line_customer	Klient
+bill_line_bill_no	Nr. i faturës
+bill_line_time	Ora
+bill_line_cashier	Arkëtar
+bill_line_items	Artikujt
+bill_line_total	Totali
+bill_line_footer	Fundi
+bill_line_upi	UPI
+kot_weight_light	I lehtë
+bill_kot_panel_help	Paraqitja e faturave dhe gjerësia e përmbajtjes. Arkëtari është ai që ka lëshuar ose shlyer faturën - historia e plotë e shitjes mbetet në libra.
+std_size_ph	p.sh. 18, 20, 26…
+kot_weight_regular	I rregullt
+kot_weight_bold	I trashë
+kot_align_start	Fillo
+kot_align_center	Qendra
+kot_align_end	Fundi
+content_width_bill	Gjerësia e përmbajtjes së faturës (mm)
+content_width_ph	Ose shkruani një gjerësi përmbajtjeje, 40–210 mm
+content_width_bill_help	Sa gjerë printohet fatura e klientit. 210 mm e paracaktuar (faqe). Rrëshqitje e ngushtë 58 mm, rrëshqitje e gjerë 80 mm, 4 inç 112 mm, gjerësi A4 210 mm. Shkruani çdo vlerë nga 40 në 210. Biletat kanë gjerësinë e tyre në skedën e fletëve.
+vp_paper_width	Gjerësia e përmbajtjes (mm)
+vp_paper_width_ph	Ose shkruani një gjerësi përmbajtjeje, 40–210 mm
+vp_paper_width_help	Gjerësia e përmbajtjes caktohet në formatin Bill & Slip — veçmas për faturën (parazgjedhja 210 mm) dhe biletën (e parazgjedhur 80 mm).
+std_size	Madhësia e gërmës
+kot_copies	Kopje
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Faturë prove
+test_bill_sent	Shembulli i faturës u dërgua
+test_print_no_printer	Pa printer për atë punë — zgjidhni një në këtë ekran
+std_print	Madhësia e shtypjes së faturës
+std_print_help	Madhësia e shkronjave për punët e faturave standarde të portretit dhe peizazhit në printerët OS / dokumentesh (futni pikat — jo të vogla/normale/të mëdha). E njëjta madhësi në të dy orientimet.
+save_std_print	Ruaj madhësinë e shtypjes së faturës
+std_print_saved	Madhësia e shtypjes së faturës u ruajt
+print_brand_kit	Kompleti i markës së shtypjes
+print_brand_kit_help	Imazhe QR opsionale të vulave dhe pagesave në fytyrat e faturave dhe në ekranin e klientit LAN. UPI QR dinamike nga VPA e mësipërme ende funksionon kur nuk është caktuar imazhi QR i pagesës.
+choose_stamp	Zgjidh vulën
+clear_stamp	Pastro vulën
+stamp_set	Vula: në dosje - shfaqet në ekranin e klientit dhe emërtohet në faturat e printuara
+stamp_none	Vula: asnjë
+choose_payment_qr	Zgjidh QR e pagesës
+clear_payment_qr	Pastro QR e pagesës
+payment_qr_set	QR e pagesës: në skedar - shfaqet në ekranin e klientit (zëvendëson shumën UPI QR atje)
+payment_qr_none	QR e pagesës: asnjë — QR e shumës nga id UPI kur paguhet
+team_pick_ph	Stafi për t’u ndryshuar — emër, emër përdoruesi, ose zgjidhje
+select_staff	Zgjidh këtë staf
+rights_help	Veprimet e parave për këtë person — trokitni lehtë për të cikluar: Lejohet → Nevojë për PIN-in e shefit → Nuk lejohet. Shtypni sërish faturën vetëm për faturat; seksionet janë lista e kontrollit më poshtë.
+own_item_name	Përdore këtë si emrin tuaj të artikullit
+on_your_menu	Në listën e ilaçeve
+edit	Ndrysho
+schemes	Skemat / ofertat
+schemes_help	Bli-një-merr-një, përqindje ulje dhe paketa fikse. Shembull: Blini 2 paracetamol merrni 1 vitaminë.
+scheme_bogo_ph	Blini 2 paracetamole merrni 1 vitaminë
+add_scheme	Shto BOGO
+schedule_ph	Orët (p.sh. Hën-Pre 07:00-11:00)
+upi_vpa_ph	Id UPI (VPA)
+upi_payee_ph	Emri i përfituesit UPI (opsional)
+show_upi_qr	Shfaq UPI QR
+close_upi_qr	Mbyll
+upi_qr_help	Klienti skanon dhe paguan. Prekni Merr pagesën pasi të paguajnë. Ekrani i dytë: hapni URL-në e serverit / shfaqni në LAN.
+role_help_customer	Roli: Klient — khata (ata na kanë borxh). E njëjta palë mund të furnizojë edhe stok.
+role_help_both	Rolet: Klient + Furnitor — një palë, libra khata dhe të pagueshëm, neto te Raportet.
+role_help_supplier	Roli: Furnitor — ne u kemi borxh për blerjet.
+price_ph	Çmimi
+price_ph_gst_inside	Çmimi ({tax} i përfshirë)
+taxable_value	Vlera e tatueshme
+gst_inside_price_note	({tax} i përfshirë)
+template_heading	Artikujt fillestarë
+template_info	Kategoritë {c} dhe artikujt {d} me foto, gati për t'u shtuar. Çmimet fillojnë nga 0 ₹ — caktoni tuajat më pas.
+template_import	Importo shabllonin e plotë
+template_confirm	Të shtohen artikujt {d} me kategoritë e tyre? Artikujt që tashmë i keni mbeten ashtu siç janë.
+template_yes	Po, importo
+template_importing	Importimi i barnave…
+template_import_progress	Po importohet… {d}/{t}
+template_done	Çdo artikull nga shablloni ynë është në artikujt tuaj.
+template_imported	U shtuan artikujt {d} dhe kategoritë {c} — vendosni çmimet e tyre në këtë ekran
+client_template_heading	Katalogu i importit
+client_template_info	{title}: Kategoritë {c}, artikujt {d} me çmime, foto dhe pseudonime. Mungojnë vetëm artikujt - emrat që tashmë keni qëndruar.
+client_template_import	Importoni këto ilaçe
+client_template_confirm	Të shtohen artikujt {d} nga {title}? Artikujt që tashmë i keni mbeten ashtu siç janë.
+client_template_importing	Po importohet {title}…
+client_template_done	Çdo artikull nga {title} është në artikujt tuaj.
+client_template_imported	Shtuar artikuj {d} dhe kategori {c} nga {title}
+app_template_heading	Shabllone dyqani
+app_template_blurb	Zgjidhni një katalog fillestar dhe cilësimet e dyqanit. «Anashkalo për tani» e lë raftin bosh.
+app_template_skip	Anashkalo për tani
+app_template_status	Serveri është gati — importoni një shabllon ose kaloni
+app_template_importing	Po zbatohet {title}…
+app_template_import_selected	Importo të zgjedhurin
+app_template_wipe_warn	Kjo fshin të dhënat tregtare në libra (shitjet, kartelat e palëve) dhe zbaton cilësimet e dyqanit të shabllonit. Të vazhdohet?
+app_template_wipe_continue	Vazhdo
+app_template_wipe_cancel	Anulo
+app_template_from_device	Importo nga kjo pajisje
+app_template_from_device_help	Zgjidhni një dosje që përmban template.json (dhe shop_defaults.json, nëse ka).
+settings_app_tmpl_note	Paketa të plota dyqani: katalogu dhe cilësimet e dyqanit. Riimportimi i një pakete fshin shitjet dhe kartelat e palëve, pastaj zbaton cilësimet e dyqanit të paketës.
+app_tmpl_named	Shabllon dyqani {name}
+cancel	Anulo
+removing	Po hiqet…
+removed	U hoq
+updating_order	Po përditësohet…
+order_updated	Porosia u përditësua
+opening_client	Po hapet terminali…
+preparing_desk	Po përgatitet tavolina…
+opening_server	Po hapet serveri…
+creating_server	Po krijohet serveri…
+setup_restoring	Po rivendoset kopja rezervë…
+setup_restored	U rivendos — zhbllokoni me PIN-in e Pronarit nga ajo kopje.
+add_dishes	Shtoni ilaçe
+order_so_far	Në këtë porosi: {n} · {total}
+no_dish_match	Asnjë artikull nuk përputhet me "{q}"
+pick_done	U krye
+dishes_n	artikuj {n}
+reorder_ph	Bli më shumë te
+set_reorder	Vendos nivelin e riblerjes
+low_stock_alert	Po mbaron — blini së shpejti: {items}
+unpriced_note	Artikujt {n} në artikujt tuaj nuk kanë ende çmim - ata faturohen me 0 derisa të vendosni një të tillë.
+show_unpriced	Shfaq vetëm artikujt pa çmim
+show_all_dishes	Shfaq të gjithë artikujt
+role_title_rest_ph	Titulli i rolit (p.sh. kapiten, kuzhinier kryesor)
+preset_help_rest	Arkëtar: shet. Menaxher: shet + artikuj + anulim/ndryshim.
+kind_resale	Blerë ilaçe
+kind_dish	Mos numëroni aksionet
+buy_unit_ph	Njësia (kg, litër, copë)
+add_another_way	+ Shto një mënyrë tjetër
+parts_status	U fut {a} nga {b} · mbetën {c}
+save_expense	Ruaj shpenzimin
+rest_ph	Pjesa tjetër
+low_badge	Pak
+stock_empty	Ende asgjë në stok — ajo që regjistroni te Blerja shfaqet këtu.
+recent_changes	Ndryshimet e fundit
+lane_declared_label	Fatura tatimore
+lane_owner_label	Dëftesë me para
+money_lane_bill	Fatura: {lane}
+sel_copy	Kopjo
+sel_select_all	Përzgjidh të gjitha
+sel_copied	U kopjua
+nav_loading	Po ngarkohet…
+bill_line_logo	Logo
+bill_logo_picture	Figurë
+bill_logo_help	Gjerësia dhe lartësia në px. Bosh ndjek figurën: njëra bosh ruan formën, të dyja bosh përdorin madhësinë e saj; të dyja të vendosura e fusin brenda, kurrë të tendosur. Pa figurë: një logo e shfaqur e mban lartësinë si hapësirë bosh; Fshih e heq.
+bill_logo_choose	Zgjidh figurë
+bill_logo_remove	Hiq figurën
+bill_logo_none	Pa figurë
+bill_logo_unreadable	Nuk është figurë që aplikacioni e lexon
+bill_logo_width	Gjerësia (px)
+bill_logo_height	Lartësia (px)
+bill_logo_tones	Gri
+bill_logo_tones_help	I plotë: çdo pikë e zezë ose e bardhë, për logo të qarta. Me hije: grit bëhen motive pikash të imta, për foto dhe hije të buta.
+bill_logo_solid	I plotë
+bill_logo_shaded	Me hije
+print_head_dots	Gjerësia e kokës së printimit (pika)
+print_head_dots_help	Pika përgjatë kokës termike — 384 në shumicën e printerëve 58 mm, 576 në shumicën e 80 mm, 832 në disa 104 mm (shih manualin). Vetëm për ESC/POS. Një faturë më e gjerë pritet në skajin e kokës dhe nuk kalon në rreshtin tjetër. Bosh: dërgohet siç është vizatuar.
+settings_sec_sms	SMS lokale
+sms_local_help	Në telefon: hapni SMS Gateway, lejoni një aplikacion të ri, shkruani kodin 6-shifror. I njëjti Wi-Fi. Pa telefon, SMS qëndron në radhë dhe banaku vazhdon.
+sms_local_code_ph	Kod lejeje 6-shifror
+sms_local_pair	Çifto telefonin
+sms_local_forget	Harro telefonin
+sms_local_unpaired	Asnjë telefon i çiftuar — SMS qëndron në radhë
+sms_local_paired	I çiftuar: {url}
+sms_local_server_only	Çiftoni telefonin SMS në pajisjen e dyqanit
+sms_local_pairing	Po kërkohet telefoni në Wi-Fi...
+sms_local_paired_ok	Telefoni u çiftua. SMS në radhë do të niset.
+sms_local_forgotten	Telefoni SMS u harrua. Mesazhet qëndrojnë në radhë.
+sms_local_bad_code	Shkruani kodin 6-shifror nga SMS Gateway
+sms_local_busy	Telefoni po kërkohet tashmë
+sms_local_not_allowed	Nuk lejohet ndryshimi i çiftimit SMS

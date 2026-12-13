@@ -1,0 +1,951 @@
+# Romanian — Română (ro). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Cod de bare / EAN
+composition_ph	Substanță / compoziție (căutabilă)
+schedule_h_off	Schedule H — oprit (marcaj proprietar)
+schedule_h_on	Schedule H — pornit (marcaj proprietar)
+rx_expected_off	Rx așteptat — oprit (marcaj proprietar)
+rx_expected_on	Rx așteptat — pornit (marcaj proprietar)
+rx_note_ph	Notă de rețetă (opțional — formularea ta)
+batch_ph	Nr. lot
+expiry_ph	Expirare (YYYY-MM-DD)
+expiry_alerts	Alerte de expirare (următoarele 7 zile)
+expiry_none	Niciun lot nu expiră în următoarele 7 zile.
+rx_nudge	Proprietarul a marcat Rx / Schedule H — adaugă o notă dacă e nevoie.
+unlock	Deblochează
+sell	Vinde
+buy	Cumpărare
+books	Jurnalul zilei
+books_help	Poziția de azi. Vânzare = bani intrați. Cumpărare = achiziții și cheltuieli. Parteneri = clienți pe credit și furnizori.
+buy_help	Bonuri de cheltuieli și facturi de furnizor (bani ieșiți). Pe cont rămâne în registrul partenerului.
+sell_money_in	Vinde medicamente
+buy_money_out	Cheltuială / factură furnizor
+record_purchase	Înregistrează achiziția
+add_expense	Bon de cheltuieli
+bank_book	Registru bancar
+credit_help	Id-ul partenerului este unic (numele se pot repeta). Un client ține un cont de credit (ne datorează); un furnizor ne vinde stoc (îi datorăm); ambele sunt în regulă. Registrele rămân separate; rapoartele arată netul.
+party_kind_ph	Roluri: Client, Furnizor, ambele…
+reports_help	Jurnalul zilei, debitori și creditori, registru bancar, bonuri de cheltuieli, profit și pierdere.
+reports_today	Jurnalul zilei (azi)
+reports_month	Profit și pierdere (lună)
+reports_aging	Restant / Debit-Credit
+reports_balance_sheet	Bilanț
+reports	Registru bancar și P&P
+undo	Anulează
+stock_minus	− Stoc
+stock_plus	+ Stoc
+settle_cash	Închide cu numerar
+settle_card	Închide cu cardul
+items	Medicamente
+nav_items	Medicamente
+items_help	Atinge un articol ca să-l editezi. Articol nou golește formularul. Caută după nume sau cod scurt, pune un preț (0 e în regulă), apoi Adaugă. Vânzările deja înregistrate păstrează numele cu care au fost taxate.
+add_item	Adaugă articol
+new_item	Articol nou
+adding_item	Se adaugă un articol nou
+editing_item	Editare
+save	Salvează
+remove	Elimină
+removed_items	Articole eliminate
+removed_help	Restaurarea pune articolul înapoi la Articole exact cum era — preț, poză și categorie.
+restore_item	Restaurează
+empty_catalog	Niciun medicament încă.
+total	Total
+cash	Numerar
+upi	UPI
+card	Card
+credit	Parteneri
+clear	Golește
+today_prefix	Azi
+owed	restant
+back	Înapoi
+sold_out	Indisponibil
+restock	Reaprovizionează
+not_tracked	Neurmat
+in_stock	în stoc
+marked_sold_out	Marcat indisponibil
+qty	Greut./Cant.
+actual	Efectiv
+applied	Aplicat
+note_ph	Notă (opțional)
+rounded	ROTUNJIT
+split	Împarte
+bill_item_layout	Așezare articole
+bill_item_layout_columns	Coloane
+bill_item_layout_stacked	Pe rânduri
+bill_item_header	Antete de coloane
+bill_item_name	Nume medicament
+bill_item_qty	Cant.
+bill_item_price	Preț
+bill_item_amount	Sumă
+bill_item_note	Rx / notă de vânzare
+bill_item_col_sep	Linii coloane
+slip_col_width	Lățime (mm)
+paper_heading	Hârtie virtuală
+paper_size	{w} × {h} mm
+paper_roll	rolă de {w} mm
+paper_not_set	hârtia încă necunoscută
+na	N/A
+virtual_width_mm	Lățime virtuală (mm)
+virtual_length_mm	Lungime virtuală (mm)
+reported_width_mm	Lățime raportată (mm)
+reported_length_mm	Lungime raportată (mm)
+reported_paper	Raportat: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Raportat este hârtia pe care este setat driverul acestei imprimante; aplicația doar o citește, iar N/A înseamnă că nu există un driver care să fie întrebat. Virtual este hârtia despre care spuneți că se află cu adevărat în imprimantă, în mm; o lungime goală înseamnă rolă. Imprimanta tipărește pe propria hârtie; hârtia virtuală îi spune aplicației cât din ea este hârtie reală, pentru previzualizare, lungimea paginii și locul bonului. Găsește imprimante completează o hârtie virtuală goală și nu schimbă niciodată una setată de dvs.
+preview_help	Acest bon așa cum se tipărește la imprimanta aleasă mai jos, la dimensiune reală pe hârtia ei virtuală. Albul este locul unde tipărește, hârtia gri este în afara razei imprimantei, iar cerneala estompată este tăiată. Cele nouă pătrate sunt hârtia: atingeți locul unde trebuie să stea bonul. Un bon lung continuă pe mai multe pagini. Alegerea unei imprimante schimbă doar previzualizarea.
+slip_col_start	Spațiu la început (px)
+slip_col_end	Spațiu la sfârșit (px)
+slip_columns	Coloane
+slip_col_header	Antet
+slip_columns_help	Lățimea fiecărei coloane include spațiul de la început și de la sfârșit. Textul se încadrează în coloana sa; ce depășește lățimea conținutului este tăiat, pe hârtie și în previzualizare.
+bill_total_qty_label	Etichetă cant. totală
+bill_total_subtotal_label	Etichetă subtotal
+bill_total_grand_label	Etichetă total general
+bill_total_paid_label	Etichetă total plătit
+bill_meta_pair	Împarte rândul cu
+bill_pair_alone	Singur
+bill_item_piece_on	Pornit
+bill_item_piece_off	Oprit
+bill_total_qty	Cant. totală
+bill_total_subtotal	Subtotal
+bill_total_grand	Total general
+bill_total_number_under	Numărul sub
+bill_total_caption_under	Eticheta sub
+bill_total_own_line	Rând propriu
+bill_total_caption_with	Lângă număr
+bill_total_caption_none	Fără etichetă
+bill_total_place_help	Rând propriu tipărește acest total separat. Sub o coloană, numărul său se tipărește în acea coloană de articole, cu mărimea și grosimea acestui rând; totalurile împart un șir până când o coloană este ocupată, apoi începe un șir nou. Eticheta stă lângă număr, sub o altă coloană sau este omisă. Rândurile de taxă, serviciu, rotunjire și plată urmează Subtotal.
+kot_unassigned	Nealocat
+settings_hub_help	Deschide câte o zonă — mai puțină derulare, alegeri mai clare.
+settings_sec_language	Limbă și monedă
+settings_sec_country	Țară și taxă
+settings_sec_tills	Alte dispozitive
+settings_sec_brand	Marca ta
+settings_sec_units	Unități și conversii
+settings_sec_pickers	Cote de taxă
+settings_sec_printers	Imprimante
+settings_sec_bill	Format notă și fișă
+settings_sec_selling	Scheme și vânzări
+settings_sec_alerts	Alerte
+alerts_help	Cât rămân mesajele de stare pe ecran pentru tine (această autentificare).
+snack_secs_ph	Secunde (3–60, implicit 10)
+snack_secs_save	Salvează timpul alertei
+snack_secs_saved	Timpul alertei salvat — {n} secunde
+settings_sec_backup	Copie de rezervă și restaurare
+settings_sec_diag	Diagnostic
+diag_privacy_help	Jurnalele rămân pe acest dispozitiv. Secretele (PIN, parole) nu sunt niciodată stocate. Partajarea unui pachet în afara dispozitivului cere de fiecare dată aprobarea ta explicită — nu se vinde și nu se dă terților.
+diag_level	Nivel de detaliu
+diag_level_error	Erori
+diag_level_warn	Avertismente
+diag_level_info	Informații
+diag_level_debug	Depanare
+diag_support_start	Începe o sesiune de asistență de 30 min
+diag_support_stop	Încheie sesiunea de asistență
+diag_support_started	Sesiune de asistență pornită — detaliu Depanare timp de 30 de minute
+diag_support_ended	Sesiunea de asistență s-a încheiat
+diag_export_local	Exportă copia locală
+diag_export_local_done	Diagnosticul local e gata la {path} — alege unde salvezi o copie
+diag_approve_send	Aprobă partajarea în afara dispozitivului
+diag_send_help	Aprobarea e pentru un pachet, apoi expiră. Temporar — doar ca să repari sau să îmbunătățești produsul. Nu se partajează cu terți. Merge pe Linux, Windows, macOS și Android.
+diag_send_approved	Partajare aprobată pentru un pachet (expiră curând)
+diag_export_send	Creează pachet de partajare (necesită aprobare)
+diag_export_send_done	Pachetul de partajare e gata la {path} — alege unde îl salvezi, apoi trimite-l doar la suportul Kumkaj
+diag_save_bundle	Salvează copia de diagnostic
+diag_bundle_saved	Copia de diagnostic salvată în {path}
+diag_bundle_failed	Copia de diagnostic nu s-a putut salva acolo — încearcă din nou
+diag_clear	Golește jurnalele de diagnostic
+diag_cleared	Jurnalele de diagnostic au fost golite
+sidebar_settings	Bară laterală
+sidebar_settings_help	Aceleași pictograme ca șina laterală. Trage un rând ca să reordonezi. Comută ca să arăți sau să ascunzi. Setări și Blocare rămân mereu pe bară.
+sidebar_always_on_short	Mereu pornit
+sidebar_menu_items	Articole
+sidebar_enable_all	Activează tot
+sidebar_disable_all	Dezactivează tot
+sidebar_order_saved	Ordinea barei laterale salvată
+sidebar_visibility_saved	Vizibilitatea barei laterale salvată
+sales	Vânzări
+day_close	Închidere de zi
+reports_expenses	Registru bancar și P&P
+nav_reports	Rapoarte
+nav_settings	Setări
+nav_lock	Blochează
+all_items	Toate articolele
+frequent	Frecvente
+added_items	Articol(e) adăugat(e)
+added_items_empty	Nimic pe această notă încă — adaugă un articol din Toate articolele sau dintr-o categorie.
+frequent_config_help	Cele mai vândute articole din notele încheiate. Stabilește câte zile privești și câte articole arăți.
+frequent_days_ph	Zile (1)
+frequent_limit_ph	Articole (24)
+frequent_apply	Aplică
+frequent_saved	Frecvente: ultimele {d} zi(le), top {n} — {c} articole
+frequent_empty	Încă nu sunt vânzări închise în această perioadă — închide o notă (₹0 e permis dacă Setările spun așa) și apar aici.
+zero_sales	Vânzări cu valoare zero
+zero_sales_help	Permite articole cu preț ₹0 și note închise la ₹0 (gratuit / dorința proprietarului). Pornit implicit, ca porțiile gratuite să apară totuși la Frecvente și în jurnalele zilei.
+zero_sales_on	Permite ₹0
+zero_sales_off	Cere preț
+zero_sales_saved_on	Vânzările cu valoare zero sunt permise
+zero_sales_saved_off	Vânzările trebuie să aibă un preț peste ₹0
+added	Adăugat
+owes_word	datorează
+selected_word	Selectat
+chip_clear_credit	golește — Credit sau ia un avans
+chip_missing_customer	Clientul selectat lipsește — alege din nou
+chip_no_customer	Încă niciun client — tastează un nume, apoi atinge Credit
+credit_summary_fmt	{} clienți · credit deschis {} · avansuri reținute {}
+recent_label	Recente:
+inventory	Inventar
+branches	Filiale
+credit_customers	Parteneri (credit și furnizori)
+customer_name_ph	Nume partener
+new_customer_ph	Nume nou de partener
+item_price_ph	Preț
+start_template	Produs
+team	Echipă
+team_pins	Echipă și PIN
+my_pin_settings	PIN-ul meu
+settings_hub_help_my_pin	Schimbă PIN-ul de deblocare al persoanei conectate pe acest dispozitiv.
+team_self_help	O autentificare: un PIN nou, o parolă nouă sau ambele. Lasă o căsuță goală ca să păstrezi ce ai. Întreabă Proprietarul dacă ai nevoie de alte ecrane sau drepturi.
+pick	Alege
+advance	Avans
+owner	Proprietar
+staff	Personal
+photo	Poză
+ok	OK
+this_shop	Server
+extra_till	Client
+off	Oprit
+server	Server
+client	Client
+language_currency	Limbă și monedă
+language	Limbă
+language_setup_hint	Urmează limba acestui dispozitiv sau alege tu una.
+lang_follow_platform	Limba dispozitivului
+lang_pick_user	Alege limba
+lang_platform_now	Limba dispozitivului acum
+selected_language	Selectat
+this_device	ACEST DISPOZITIV
+device_use_q	Cum va fi folosit acest dispozitiv?
+choose_server	Alege un server
+choose_server_hint	Deschide un server existent sau creează unul pentru altă afacere.
+create_new_server	Creează server nou
+open_server	Deschide
+new_server_name_ph	Nume server nou (opțional)
+server_remove_pin_ph	PIN proprietar pentru a elimina un server
+only_owner_remove_server	Doar Proprietarul poate elimina un server
+owner_pin_remove_server	PIN-ul proprietarului e necesar ca să elimini acest server
+device_setup_help	Acest dispozitiv poate fi magazinul (Server) sau o casă extra (Client). Deschiderea unuia nu șterge celălalt. Un Client împerecheat ține minte magazinul — fără cod de împerechere la fiecare repornire. Fără Server încă, «Restaurează copia de rezervă» deschide cărțile dintr-un fișier pe care îl alegeți (aceleași verificări ca Restaurare în Setări).
+currency	Monedă
+backup	Copie de rezervă
+use	Folosește
+dont_use	Nu folosi
+add_branch	Adaugă filială
+add_conversion	Adaugă conversie
+add_dishes_items	Adaugă articole
+add_item_plain	Adaugă articol
+add_note	Adaugă notă
+add_opening_balance	Adaugă sold de deschidere
+add_staff	Adaugă personal
+add_unit	Adaugă unitate
+add_use_name	Adaugă / folosește acest nume
+allow_extra_tills	Permite case suplimentare
+amend	Modifică
+apply_country_pack	Aplică pachetul de țară
+datetime_appearance	Aspect dată și oră
+datetime_appearance_help	Registrele păstrează înăuntru RFC3339 cu anul întâi. Astea schimbă doar cum arată datele și ceasurile pe note, rapoarte și ecran.
+datetime_example	Exemplu acum: {ex}
+date_order	Ordinea datei
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Ceas
+time_format_24h	24 de ore
+time_format_12h	12 ore
+attach_bill_photo	Atașează poza notei
+attach_pdf	Atașează PDF
+attach_photo	Atașează poză
+attachments_last_expense	Atașamente (ultima cheltuială)
+bank	Bancă
+bank_in	Intrare bancă
+bank_out	Ieșire bancă
+bank_reconciliation	Reconciliere bancară
+bank_to_till	Bancă → casă
+book_add_dish	Registru — adaugă articol
+book_opening_credit	Registru — credit de deschidere
+branch_name_sell_ph	Numele filialei din care vinzi
+bring_my_book	Adu registrul meu
+business_tax_id_ph	Id fiscal al afacerii
+caption_bank	BANCĂ
+caption_bills	NOTE
+caption_outstanding	RESTANT
+caption_payments_today	PLĂȚI AZI
+caption_today	AZI
+card_amount_ph	Sumă card
+cash_amount_ph	Sumă numerar
+cash_memo	Notă de casă
+choose_icon	Alege pictograma
+choose_logo	Alege sigla
+clear_icon	Golește pictograma
+clear_photo	Golește poza
+copy_day_book_csv	Copiază jurnalul zilei CSV
+copy_day_close	Copiază închiderea de zi
+copy_items_csv	Copiază articolele CSV
+copy_outstanding_csv	Copiază restanțele CSV
+copy_parties_csv	Copiază partenerii CSV
+copy_party_ledger_csv	Copiază registrul partenerului CSV
+copy_receipt	Copiază chitanța
+share_whatsapp	Partajează WhatsApp
+lan_pages_heading	Pagini pentru clienți pe Wi‑Fi
+lan_pages_help	Pe Wi‑Fi-ul acestui magazin, paginile pentru clienți merg pentru panoul de afișaj și pentru feedback. Cei pe date mobile au nevoie de Cloud mai târziu. Un terminal de card sau un link de plată este opțional și nu blochează niciodată tejgheaua.
+diag_send_heading	Partajează în afara dispozitivului
+crm_heading	Clienți și mesaje
+crm_help	Zi de naștere, loialitate, oaspeți inactivi și de top — coadă SMS sau WhatsApp. Folosește {name} și {points} în mesaj. Proprietarul apasă trimite; nimic nu pleacă singur.
+crm_queue_sms	Pune în coada SMS
+crm_queue_wa	Pune în coada WhatsApp
+crm_seg_bday_week	Săptămâna de naștere
+crm_seg_bday_month	Luna de naștere
+crm_seg_phone	Cu telefon
+crm_seg_loyalty	Loialitate
+crm_seg_inactive	Inactivi
+crm_seg_top	Cei mai cheltuitori
+birthday_ph	Zi de naștere (MM-DD sau YYYY-MM-DD)
+crm_message_ph	La mulți ani, {name}! Ai {points} puncte.
+till_apply_redeem	Aplică pe notă
+till_clear_redeem	Golește răscumpărarea
+till_wallet_topup	Încarcă portofelul
+till_issue_voucher	Emite voucher
+till_points_ph	Puncte de răscumpărat
+till_wallet_ph	Sumă din portofel de cheltuit
+till_voucher_code_ph	Cod voucher
+till_voucher_amt_ph	Sumă voucher (gol = tot)
+till_wallet_topup_ph	Sumă de încărcare a portofelului
+till_voucher_issue_amt_ph	Sumă voucher de emis
+till_voucher_issue_code_ph	Cod voucher nou
+bulk_price_apply	Aplică prețul în masă
+copy_report	Copiază raportul
+counted_cash_ph	Numerar numărat în sertar
+country_tax	Țară și taxă
+create_backup	Creează copie de rezervă
+credit_limit_heading	Limită de credit (partener selectat / numit)
+delete_party	Șterge partenerul selectat
+done_open_books	Gata — deschide registrele
+drawer_count	Numărătoare sertar (opțional)
+expense_heading	Cheltuială
+export_day	Exportă ziua
+extra_note_bill_ph	Notă suplimentară pe această notă / vânzare
+extra_tills_heading	Case suplimentare
+other_devices_help_heading	Configurează alte dispozitive
+other_devices_help	Pe acest dispozitiv (Server): Alte dispozitive → Permite tejghele suplimentare. Notează codul de asociere și adresa Wi‑Fi. Atinge Permite altor dispozitive să se conecteze dacă apare. Pe un calculator, atinge Pornește cu acest calculator. Pe fiecare alt dispozitiv: instalează aplicația, alege Modul client, Găsește serverul magazinului (sau scrie adresa), introdu codul de asociere, Asociază acum. Comenzile așteaptă pe dispozitiv dacă pică Wi‑Fi și pleacă când serverul răspunde din nou. Imprimantele suplimentare se setează pe server (Setări → Imprimante) — tejghelele suplimentare trimit notele acolo.
+forget_shop	Uită acest local
+goods_received	Mărfuri primite
+import_day	Importă ziua
+import_items_csv_plain	Importă articole CSV…
+import_parties_csv	Importă parteneri CSV…
+item_name	Nume articol
+login_id_ph	Nume de utilizator
+mark_cleared	Marchează decontat
+new_party_clear	Partener nou (golește formularul)
+new_party_kind_supplier_ph	Tip partener nou (Furnizor)
+next_order	Comanda următoare (golește tejgheaua)
+note_gstin_ph	Notă / GSTIN / memento de acord
+notes_attach_party	Note și atașamente (partener selectat)
+notes_attach_sale	Note și atașamente (vânzare selectată)
+on_account_ap	Pe cont (AP)
+org_optional_ph	Organizație (opțional)
+paid_by	Plătit de
+paid_now	Plătit acum
+pair_now	Împerechează acum
+pairing_code_ph	Cod de împerechere
+party_name_selected_ph	Nume partener (sau folosește cel selectat)
+password_ph	Parolă
+pay_ap_card	Plătește AP cu cardul
+pay_ap_cash	Plătește AP numerar
+pay_ap_heading	Plătește ce le datorăm (AP)
+pay_ap_upi	Plătește AP cu UPI
+pay_selected_heading	Plătește selecția (stinge datoria / ia avans)
+print_open	Tipărește / deschide
+reason_amend_ph	Motiv pentru modificare / anulare / rambursare
+reason_note_ph	Motiv / notă (pierdere, numărare, …)
+record_day_close	Înregistrează închiderea de zi
+business_day	Când se resetează «Azi»?
+business_day_help	«Până la Închidere de zi» ține «Jurnalul zilei» deschis și după miezul nopții, până când înregistrezi închiderea de zi. «Miezul nopții calendaristic» taie la ora 00:00, ora locală.
+biz_day_until_close	Până la Închidere de zi
+biz_day_midnight	Miezul nopții calendaristic
+business_day_saved	Ziua de lucru a fost salvată
+report_day_lens	Afișează «Azi» ca
+report_day_lens_help	Doar afișare — nu schimbă momentul în care «Închidere de zi» resetează «Azi». «În funcție de Închidere de zi» pornește de la ultima închidere de zi; «În funcție de miezul nopții» taie la ora 00:00, ora locală.
+report_lens_day_close	În funcție de Închidere de zi
+report_lens_midnight	În funcție de miezul nopții
+refresh_from_shop	Reîmprospătează din local
+refund	Rambursare
+remove_selected	Elimină selecția
+request_bill	Cere nota
+restaurant_name_ph	Nume magazin (opțional)
+restore_backup	Restaurează copia de rezervă
+role_both	Ambele
+role_admin	Administrator
+role_cashier	Casier
+role_customer	Client
+role_manager	Manager
+history_retention	Istoric de tranzacții
+history_retention_help	Șterge automat vânzările vechi și tichetele vechi. Medicamentele, personalul și setările rămân. Șterge acum șterge toate rândurile de tranzacții și păstrează configurarea.
+history_off	Păstrează
+history_day_close	La închiderea zilei
+history_after_hours	După ore
+history_hours_ph	Ore (1–168, implicit 4)
+history_hours_save	Salvează orele
+history_clear_now	Golește istoricul acum
+history_hours_saved	Orele istoricului salvate
+rollup	Centralizare
+save_brand	Salvează marca
+save_business_id	Salvează id-ul afacerii
+save_features	Salvează
+save_features_named	Salvează {name}
+save_features_ok	Configurarea pentru {name} salvată
+save_names	Salvează numele
+second_way	A doua cale
+server_ip_ph	IP server (ex. 192.168.1.10)
+set_credit_limit	Aplică limita partenerului
+set_login_selected	Aplică autentificarea celui selectat
+set_login_named	Aplică autentificarea lui {name}
+shop	Local
+show	Arată
+spreadsheet_csv	Foaie de calcul (CSV)
+start_fresh	Începe de la zero
+stop_extra_tills	Oprește casele suplimentare
+backup_auto	Copie de rezervă automată în fiecare zi · ultima {when} · ultimele 14 zile se păstrează în {dir}.
+backup_auto_none	Copie de rezervă automată în fiecare zi — prima pornește într-o clipă.
+backup_copy_to	Copiile merg și în {dir}.
+backup_copy_btn	Copiază și copiile de rezervă într-un folder…
+autostart_off	Pornește cu acest calculator
+autostart_on	Pornește cu acest calculator ✓ — atinge ca să oprești
+autostart_done_on	Acest calculator deschide acum aplicația la pornire — serverul localului revine după o pană de curent.
+autostart_done_off	Acest calculator nu mai deschide aplicația la pornire.
+device_forgotten	Localul a uitat acest dispozitiv — împerechează-l din nou cu codul curent. Comenzile care așteaptă pe el se păstrează.
+lan_offline	Serverul localului e inaccesibil
+forget_device	Uită
+last_seen	văzut
+copy_pair_code	Copiază codul de împerechere
+new_pair_code	Cod nou de împerechere
+pair_finishing	Se termină împerecherea… se aplică registrele localului
+pair_opening	Se deschide casa…
+lan_offline_waiting	Serverul e inaccesibil · {n} așteaptă
+lan_connecting	Se conectează la local…
+lan_live	În direct
+lan_sending	{n} se trimit
+lan_sign_in_to_send	Autentifică-te din nou ca să trimiți {n}
+lan_pair_again	Împerechează acest dispozitiv din nou
+lan_update_app	Actualizează aplicația — acest dispozitiv și serverul localului au versiuni diferite
+allow_firewall	Permite altor dispozitive să se conecteze
+firewall_blocked	Paravanul acestui calculator blochează alte dispozitive — atinge Permite altor dispozitive să se conecteze.
+firewall_waiting	Se așteaptă solicitarea administratorului…
+lan_join_help	Pe celălalt dispozitiv: Modul Client → Găsește serverul localului (sau tastează {addr}) → cod de împerechere {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Conectează acest dispozitiv la Wi‑Fi ca să aibă o adresă.
+lan_not_listening	Nu acceptă dispozitive (portul {port} e ocupat). Repornește aplicația.
+lan_tills_off	Casele suplimentare sunt oprite. Permite-le ca să se alăture alt dispozitiv.
+paired_with	Împerecheat · {url}
+not_paired	Neîmperecheat
+choose_device_use	Alege Server sau Client.
+paired_note	Împerecheat. Deblochează ca să vinzi, sau Reîmprospătează pentru ultimele.
+last_update_at	Ultima actualizare: {time}.
+pair_intro	Găsește serverul sau tastează adresa și codul de împerechere.
+queue_waiting	Așteaptă să ajungă la local ({n}):
+queue_tries	Încercat de {n} ori · ultimul răspuns: {e}
+save_backup_copy	Salvează o copie de rezervă…
+backup_copy_saved	Copie de rezervă salvată — ține-o în afara acestui dispozitiv (un stick USB sau alt dispozitiv)
+backup_copy_overdue	De {n} zile nicio copie de rezervă n-a părăsit acest dispozitiv — Setări → Copie de rezervă
+backup_copy_failed	Copia de rezervă nu s-a putut salva acolo — alege alt loc
+clock_off	Ceasul acestui dispozitiv e decalat cu {min} min față de serverul localului — setează ora corectă
+printers_heading	Imprimante
+printers_help	Găsește imprimante, atinge una ca s-o alegi, apoi Tipărește o pagină de test doar pe dispozitivul acela. Imprimante de notă: Format notă și fișă → Notă.
+printers_host_only	Imprimantele se setează pe dispozitivul magazinului (Server). Această casă trimite notele și tichetele vechi acolo — Găsește / adaugă / alocă rămân pe server. Pagina de test și mărimea de tipărire a notei merg la server.
+printers_find_heading	Găsește imprimante
+printers_find_tip	Căutarea scanează acest dispozitiv și ține lista la zi.
+printers_pool_empty	(încă niciuna — atinge Căutare)
+printer_assign_dd	Imprimantă reală: {place}
+printer_assign_pick	Alege imprimanta reală
+printer_profile_heading	Așezare
+vp_delivery_heading	Livrare
+vp_delivery_help	Cum trimite joburile această imprimantă virtuală — document OS, octeți bruți sau ESC/POS. Conținutul fișei (mărimea caracterelor, împachetarea, marginile) îl decide formatul notei / fișei, nu aici.
+vp_delivery_spooler	Document OS (spooler de sistem)
+vp_delivery_escpos	Comenzi termice ESC/POS
+virtual_printer_new	Imprimantă virtuală nouă
+virtual_printer_selected	Se editează „{name}” — atinge altul din listă ca să schimbi
+config_layout_portrait	Portret
+config_layout_landscape	Peisaj
+config_send_os	Spooler de sistem
+config_send_escpos	ESC/POS
+virtual_printers_heading	Imprimante virtuale
+virtual_printers_empty	Încă nu sunt imprimante virtuale — setează valorile mai jos, apoi Salvează. După ce ai, atinge una din listă ca s-o editezi.
+virtual_printer_name_ph	Nume imprimantă virtuală (opțional)
+virtual_printer_create	Creează imprimantă virtuală
+virtual_printer_save	Salvează imprimanta virtuală
+virtual_printer_delete	Șterge imprimanta virtuală
+virtual_printer_created	Imprimantă virtuală „{name}” creată
+virtual_printer_deleted	Șters imprimanta virtuală „{name}”
+virtual_printer_updated	Imprimantă virtuală actualizată
+virtual_printer_updated_named	Imprimantă virtuală „{name}” actualizată
+virtual_draft_layout	Valori setate pentru următoarea imprimantă virtuală
+virtual_need_real	Alege mai întâi o imprimantă reală
+virtual_need_select	Alege o imprimantă virtuală de șters
+real_printer_selected	Selectat: {name}
+route_editing	Se editează: {name}
+route_cleared	Golit {name}
+route_tap_selected	selectat
+printer_target_ph	Nume imprimantă de sistem sau host:9100
+printer_target_default	imprimanta obișnuită a acestui calculator (adresă goală)
+route_bill	Notă
+station_print_pick_first	Alege mai întâi o secțiune de farmacie
+bill_printers_dd	Imprimante pentru notă
+bill_printers_dd_n	{n} imprimantă(e) pentru notă · atinge pentru a schimba
+printer_mode_first	Prima care merge
+printer_mode_all	Tipărește pe toate
+station_vp_attached	Imprimantă atașată
+station_vp_detached	Imprimantă eliminată de pe stație
+print_test_page	Tipărește o pagină de test
+no_printer_assigned	Nicio imprimantă
+test_page_pick_first	Alege mai întâi imprimanta(ele) pentru o pagină de test — apoi Tipărește o pagină de test
+test_printers_dd	Imprimante pentru o pagină de test
+test_printers_dd_n	{n} imprimantă(e) pentru o pagină de test · atinge pentru a schimba
+test_printer_picked	Test pe: {name}
+test_printer_cleared	Nu se testează pe: {name}
+test_page_sent_n	Pagină de test trimisă la {n} imprimantă(e)
+printers_saved	Salvat
+test_page_sent_one	Pagină de test trimisă la {name} — verifică imprimanta aceea
+printers_found	Găsite {n}: {list}
+printers_find_synced	Găsite {n} — {new} noi
+printer_already_added	deja adăugat
+printer_already_saved	Deja salvat: {name}
+find_printers	Găsește imprimante
+printers_looking	Se caută…
+saving_printer	Se adaugă imprimanta…
+cancelled	Anulat
+press_back_again_exit	Apasă din nou pe Înapoi pentru a ieși
+printers_tap_find	Atinge Căutare ca să listezi imprimantele pe care le poate folosi acest dispozitiv.
+printers_none_found	Nimic găsit — tastează un nume de imprimantă de sistem sau un IP (ex. 192.168.1.50).
+printer_from_find	Adăugat {name}
+queue_refused	Neacceptat de local ({n}) — verifică fiecare la casă:
+clear_not_accepted	Verificat — golește lista asta
+device_name_ph	Numele acestui dispozitiv
+lan_last_update	ultima actualizare {time}
+lan_not_accepted	{n} neacceptate
+connected_now	conectat acum
+backup_failed	Ultima copie de rezervă automată a eșuat: {e}
+backup_overdue	Nicio copie de rezervă de {n} zile — ține aplicația deschisă pe acest dispozitiv ca să poată face backup.
+disk_low	Doar {mb} MB liberi pe acest dispozitiv — copiile de rezervă vor eșua curând. Eliberează spațiu.
+connection_to_shop	Conexiune la local
+supplier_name_ph	Nume furnizor (sau partener)
+supplier_ph	Furnizor
+switch_device	Schimbă acest dispozitiv
+take_payment	Încasează plata
+tax_added_till	{tax} exclusiv
+tax_inside_price	{tax} inclus
+tax_invoice	Factură fiscală
+till_to_bank	Casă → bancă
+units_heading	Unități
+unlock_after_pairing	Introdu PIN
+unlock_with_login	Deblochează cu autentificare
+unmark	Demarchează
+update_my_password	Actualizează parola mea
+update_my_pin	Actualizează autentificarea mea
+duress_heading	PIN de deblocare de urgență (doar Proprietar)
+duress_help	Opțional. Dacă acest PIN este tastat la deblocare în locul tău, toate înregistrările din registre sunt șterse (vânzări, registre, istoric) și casa se deschide ca proprietar și arată normal — medicamentele, prețurile, tejghelele, personalul și setările rămân. Schema și configurația nu se șterg. Folosește-l doar dacă ești forțat să deblochezi. Lasă gol și salvează ca să-l oprești. Niciodată același cu PIN-ul cuiva.
+duress_pin_ph	PIN de urgență (4–12 cifre)
+duress_confirm_ph	Tastează din nou pentru confirmare
+save_duress_pin	Salvează PIN-ul de urgență
+clear_duress_pin	Oprește PIN-ul de urgență
+duress_on	PIN-ul de deblocare de urgență e pornit
+duress_off	PIN-ul de deblocare de urgență e oprit
+duress_saved	PIN de deblocare de urgență salvat
+duress_cleared	PIN de deblocare de urgență oprit
+upi_amount_ph	Sumă UPI
+void	Anulează
+write_off_ap	Trece AP la pierdere
+write_off_heading	Trecere la pierdere (stingere fără plată)
+write_off_nil	Trecere la pierdere / sold zero
+your_brand	Marca ta (în aplicație)
+your_categories	Categoriile tale
+account_kind	Tip de cont (atinge unul)
+actual_total_cap	TOTAL REAL
+amend_help	Alege o vânzare de modificat, anulat sau rambursat. Modificările păstrează istoricul complet. Totalul rotunjit începe egal cu Aplicat — editează doar pentru rotunjire. Anularea și rambursarea pot cere PIN de Proprietar sau Manager (tastat mai sus; înregistrat cu numele tău).
+applied_total_cap	TOTAL APLICAT
+bank_balance	Sold bancar
+bank_net_today	Net bancar azi
+branch_export_help	Exportul scrie branch_snapshot_CODE_DATE.json în folderul de copii de rezervă și îl copiază în clipboard. Ca să imporți ziua altei unități, salvează fișierul ei ca import_branch_snapshot.json în același folder, apoi atinge Import.
+brand_shown_help	Se arată pe ecranele din aplicație. Numele și pictograma aplicației instalate pe acest dispozitiv rămân ca în lista platformei.
+app_icon	Pictogramă aplicație
+logo_help	Marcajul localului, opțional, pe ecranele din aplicație.
+onboard_layout	Ce primești
+item_photo_help	Opțional. Fără poză arătăm inițialele din numele articolului.
+stamp_heading	Ștampilă
+stamp_image_help	Imagine de ștampilă opțională pe notele tipărite și pe afișajul clientului.
+payment_qr_heading	QR de plată
+payment_qr_image_help	QR static pe note și pe afișajul clientului; altfel plata folosește un QR UPI dinamic din VPA-ul de mai sus.
+cash_in_hand	Numerar în casă
+change_my_pin_heading	Autentificarea mea
+connect_to_server	Conectează-te la Server
+counter_locked	Casă 01 · Blocată
+country_pack_help	Un pachet de țară setează numele și calculul taxei, canalul de plată instant și identificatorul de firmă tipărit pe note. Kumkaj nu depune taxe și nu emite facturi electronice guvernamentale nicăieri.
+currency_use_help	Derulează și atinge Folosește pentru orice monedă acceptată.
+day_close_help	Înregistrarea închiderii zilei salvează acest rezumat (și diferența sertarului, dacă a fost numărată) în jurnalul de audit. Nu oprește vânzarea.
+expenses_word	Cheltuieli
+feature_access_help	Ce pot deschide — opțional; postul de mai sus setează deja o valoare implicită
+fresh_book_tabiyat	Nou = catalog gol (adaugi articole mai târziu). Registru = scrie stocul inițial și cine îți datorează, mai jos.
+fresh_selected	Fresh selectat — catalogul rămâne gol. Atinge Gata când ești pregătit.
+gross_word	Brut
+how_start	Cum vrei să începi?
+later_country_pack	Mai târziu: Setări → aplică pachetul de țară pentru etichetele de taxă și plată.
+local_badge	LOCAL
+mix_type_hint_tabiyat	Împarte la numerar / UPI / card / credit dacă e nevoie. Creditul cere un client deasupra.
+money_in_sales	Bani încasați (vânzări)
+net_word	Net
+offline_badge	DECONECTAT
+optional_login_help	Autentificare opțională (id + parolă). Proprietarul setează o dată; doar utilizatorul poate schimba parola mai târziu.
+or_unlock_login	Sau deblochează cu id de autentificare + parolă
+or_unlock_shop_login	Sau deblochează cu autentificarea magazinului
+shop_login_help	Opțional: deblochează cu numele de utilizator și parola personalului acestui magazin în loc de PIN (funcționează offline).
+cloud_account_title	Cont Tabiyat
+cloud_account_help	Înregistrează-te sau autentifică-te cu același cont ca tabiyat.shop/account. Creează id-ul tău cloud și planul gratuit.
+cloud_name_ph	Nume (opțional)
+cloud_email_ph	E-mail
+cloud_password_ph	Parolă
+cloud_continue	Continuă
+cloud_forgot	Ați uitat parola?
+cloud_web_methods	Google și alte metode pe site
+cloud_signing_in	Se autentifică…
+cloud_sending_reset	Se trimite linkul de resetare…
+cloud_forgot_sent	Dacă acel e-mail are un cont, un link de resetare este pe drum.
+cloud_welcome	Conectat ca {user} · {plan}
+cloud_created	Cont creat. Verificați e-mailul pentru a confirma când puteți.
+cloud_cancel	Anulează
+permission_preset	Post
+product_only_tabiyat	Tabiyat este sistemul de operare pentru farmacie: vânzare de medicamente, evidență lot/expirare, credit și registre — offline pe dispozitivele tale. Marcajele Schedule H / Rx sunt notițe ale proprietarului, nu conformitate.
+purchases_cogs	Cumpărări (costul mărfurilor)
+restore_help	Restaurare: alege o copie de rezervă. Cărțile se deschid cum erau atunci; cărțile de acum se salvează întâi, deci asta se poate anula.
+wipe_data_heading	Șterge datele locale
+wipe_data_help	Doar proprietarul — aceleași alegeri ca la dezinstalarea Windows. Înregistrările de afaceri șterg istoricul de tranzacții dar păstrează articolele și configurarea (ca PIN-ul de deblocare de urgență). Configurarea magazinului elimină baza de date a registrelor. Preferințele de ecran șterg fereastra/limba. Confirmă cu PIN-ul proprietarului. PIN-ul de deblocare de urgență de la Echipă este separat (ștergere discretă la deblocare).
+wipe_trading	Înregistrări de afaceri
+wipe_schema	Configurarea localului
+wipe_ui	Preferințe de ecran
+wipe_owner_pin_ph	PIN Proprietar pentru ștergere
+wipe_delete_selected	Șterge selecția
+wipe_owner_only	Doar Proprietarul poate șterge datele locale.
+restore_owner_only	Doar Proprietarul poate restaura o copie de rezervă.
+wipe_owner_pin_needed	Introdu PIN-ul Proprietarului ca să ștergi datele locale.
+wipe_nothing_selected	Alege mai întâi ce să ștergi.
+wipe_done	Datele locale selectate au fost șterse.
+wipe_schema_done	Configurarea localului a fost ștearsă — alege Server sau Client ca să continui.
+rounded_total	Total rotunjit
+setup_app_tabiyat	Configurează Tabiyat
+shop_logo_optional	Logo local (opțional)
+stock_type_help	Tastează numele articolului (o parte e de ajuns), o cantitate, apoi ajustează. Articolele care nu sunt numărate încă au nevoie o dată de Începe urmărirea.
+team_owner_help	Lasă persoana goală ca să adaugi pe cineva: nume, post, nume de utilizator, PIN și o parolă opțională, apoi Adaugă. Alege o persoană ca să editezi același fel de formular — nume, nume de utilizator, parolă, ecrane și drepturi — apoi Salvează. PIN-ul și parola ta sunt o singură autentificare jos. Proprietarul nu schimbă PIN-ul altcuiva.
+staff_name_ph	Nume angajat
+staff_copy_hire_ph	Copiază configurarea de la (opțional)
+staff_copy_hire	Folosește configurarea acestei persoane
+staff_edit_name_ph	Nume afișat
+staff_rename	Salvează numele
+staff_copy_edit_ph	Copiază configurarea de la altă persoană
+staff_copy_edit	Copiază configurarea lor peste cel selectat
+staff_copy_edit_onto	Copiază configurarea lor peste {name}
+staff_deactivate_named	Elimină {name}
+staff_renamed	Nume salvat
+staff_setup_copied_hire	Configurare copiată de la {name} — setează un nume și un PIN noi, apoi Adaugă angajat
+staff_setup_copied_edit	Configurarea lui {from} copiată peste {to}
+staff_copy_need_selected	Alege mai întâi pe cine editezi
+staff_copy_same	E aceeași persoană — alege pe altcineva
+staff_rename_need_selected	Alege mai întâi pe cine redenumești
+team_pick_hint	Alege pe cine editezi — ecranele, drepturile de bani și stațiile apar doar pentru persoana aceea.
+team_features_changed	Ecranele s-au schimbat — Salvează configurarea pentru această persoană
+team_rights_changed	Drepturile s-au schimbat — Salvează configurarea pentru această persoană
+they_owe_us	Ei ne datorează
+unit_at_cap	Unitate @
+units_help	Coduri pentru etichete de articol (kg, bucată, sac). Fiecare unitate trebuie să se lege — direct sau prin alte unități — de un standard (kg · cm · ml · pc), ex. 1 ladă = 2 cutii și 1 cutie = 20 cm. Conversii: 1 din = factor către. Monedele nu sunt niciodată unități.
+units_picker_help	Atinge Pornit/Oprit ca să arăți o unitate în Cumpără și în alegerea articolelor. Unitățile oprite se convertesc în continuare.
+unit_picker_on	Pornit
+unit_picker_off	Oprit
+we_owe_them	Noi le datorăm
+who_unlocking	Cine deblochează?
+locked_word	Blocat
+set_owner_pin	SETEAZĂ PIN PROPRIETAR
+enter_owner_passcode	INTRODU CODUL PROPRIETARULUI
+enter_staff_passcode	INTRODU CODUL PERSONALULUI
+pin_hint_choose	Alege 4–12 cifre · Enter sau Deblochează pentru salvare
+pin_hint_new	PIN Proprietar nou de 4–12 cifre · Enter sau Deblochează
+pin_hint_shop_code	Dispozitivul localului · cod de împerechere {}
+pin_hint_books	Acest dispozitiv ține cărțile
+pin_hint_paired	Casă suplimentară împerecheată — deblochează ca să vinzi
+pin_hint_pair_first	Casă suplimentară — împerecheaz-o întâi cu dispozitivul localului
+unlock_to_continue	Deblochează ca să continui
+no_staff_yet	Încă nu e personal — deblochează ca Proprietar, apoi Echipă
+icon_new_selected	Pictogramă: fișier nou selectat — atinge Salvează marca
+icon_custom	Pictogramă: marcă proprie a localului
+icon_default	Pictogramă: marca Kumkaj (implicit) — alege una proprie
+logo_yours	Logo: logo-ul localului tău — se arată pe ecrane și chitanțe
+logo_default	Logo: marca Kumkaj (implicit) — alege-l pe al tău dacă ai
+setup_complete	Configurare completă
+onboard_fresh_tmpl	Nou · {} — catalogul începe gol; adaugă articole în Articole, apoi Gata.
+onboard_book_tmpl	Registru · {} — adaugă articole și credit de început, apoi Gata.
+tmpl_blurb	Tejghea de farmacie: medicamente, lot/expirare, registru de credit, registre.
+reports_facet_title	Rapoarte
+reports_facet_help	Jurnalele zilei, vechimea partenerilor, înregistrări bancare și profit și pierdere pe perioadă.
+against_bill_ph	La nota nr. de mai sus (opțional)
+aliases_ph	Aliasuri, nume scurte — separate prin virgulă
+amount_blank_full_ph	Sumă (gol = soldul întreg)
+amount_owed_ph	Sumă datorată
+amount_ph	Sumă
+amount_received_ph	Sumă primită
+amount_we_pay_ph	Suma pe care o plătim
+business_name_ph	Numele firmei
+code_bag_ph	Cod (sac)
+conv_factor_ph	Factor (25 = 1 sac → 25 kg)
+country_code_ph	Cod de țară ex. IN, GB, US, AE, BR
+credit_khata_amount_ph	Credit / sumă pe cont
+credit_limit_ph	Limită de credit (0 = niciuna)
+from_code_ph	Din cod (sac)
+login_id_opt_ph	Nume de utilizator (obligatoriu, unic)
+manager_pin_ph	PIN de manager pentru aprobare (doar dacă nu poți anula)
+new_branch_name_ph	Nume sucursală nouă
+new_password_ph	Parolă nouă (opțională)
+new_pin_ph	PIN nou (4–12 cifre)
+note_bank_ph	Notă (depunere, retragere, …)
+note_buy_expense_ph	Notă (combustibil, chirie, …)
+options_tabiyat_ph	Opțiuni — Mărime*: Mic=199, Mare=399…
+phone_ph	Telefon
+place_name_ph	Numele acestui loc
+qty_example_ph	Cant. (ex. 1.5 pentru kg)
+quantity_ph	Cantitate
+reason_required_ph	Motiv (obligatoriu)
+service_pct_ph	Serviciu % opțional 0/10/12
+short_code_ph	Cod scurt (MG02)
+starting_password_ph	Parolă de început (opțională)
+starting_pin_ph	PIN de început (4–12 cifre)
+tax_rate_ph	Nume cotă sau % — Standard, Redus, 0, 5, 12, 18, 20
+to_code_ph	Către cod (kg)
+uncleared_no_ph	Necompensat nr. deasupra
+unit_cost_ph	Cost unitar
+unit_name_bag_ph	Nume (Sac)
+unit_plate_ph	Unitate (gol = fiecare)
+pay_credit	Pe credit
+book_kind_today	Cărțile de azi
+book_kind_month	Cărțile lunii acesteia
+book_kind_aging	Neachitat / debit-credit
+book_kind_balance	Bilanț
+order_help	Atinge un articol ca să-l adaugi.
+categories_help	Atingeți «Folosește» pentru a pune articolul de mai sus în acea categorie. Fotografia dă imagină categoriei; fără ea arată inițialele.
+dish_search_ph	Caută nume, substanță sau cod de bare…
+sizes_as_items_ph	Mărimi ca articole separate (opțional) — Jumătate=120, Întreg=200
+dish_group_ph	Grup concentrație / ambalaj (opțional) — de ex. blister 500 mg
+discount	Reducere
+remove_discount	Elimină reducerea
+apply_discount	Aplică reducerea
+save_opening_cash	Salvează numerarul de deschidere
+close_shift_print	Închide tura și tipărește bonul
+discount_ph	10% sau 50
+discount_reason_ph	Motiv (ex. oaspete obișnuit, mâncare întârziată)
+opening_float_ph	Bani puși în sertar azi-dimineață
+shift_counted_ph	Bani numărați la predare
+opening_float	Numerar de deschidere (fond)
+shift_handover	Predare de tură
+shift_since	Tura aceasta de la
+expected_in_drawer	Așteptat în sertar
+right_discount	Dă o reducere
+new_category_row	Categorie nouă — se creează când salvezi articolul
+your_category	Categoria ta
+suggested_category	Sugerat — din articolele noastre
+category_search_ph	Categorie — caută ale tale sau scrie una nouă
+cancel_item_short	Anulează
+return_to_customer	Înapoiază clientului
+short_by	Lipsește
+tip_not_sale	Bacșiș (al personalului, nu e vânzare)
+right_settle	Încasează plata
+right_allowed	Permis
+right_with_approval	Cu aprobare
+right_denied	Nepermis
+editing_staff	Editare
+finding_server	Se caută serverul localului pe acest Wi‑Fi…
+no_server_found	Nimic găsit. Pe Server: Setări → Alte dispozitive → Permite case suplimentare (același Wi‑Fi). Sau tastează IP-ul afișat acolo.
+servers_found_pick	Atinge localul la care vrei să te conectezi.
+server_host_selected	Se folosește {host} — introdu codul de împerechere, apoi Împerechează acum.
+approval_pin_ph	PIN de manager (doar dacă se cere)
+menu_search_ph	Caută articol sau cod scurt
+customer_paid_ph	Clientul a plătit
+tip_ph	Bacșiș
+find_server	Găsește serverul localului
+bill_format	Format notă
+bill_header_ph	Adresă | telefon
+fssai_ph	Nr. licență medicamente (opțional — formularea ta)
+bill_footer_ph	Subsol (ex. Mulțumim, reveniți)
+kot_field_on	afișează
+kot_field_off	ascunde
+kot_field_show	Afișează
+kot_field_hide	Ascunde
+bill_line_shop	Local
+bill_line_address	Adresă
+bill_line_fssai	FSSAI
+bill_line_title	Titlu
+bill_line_customer	Client
+bill_line_bill_no	Nr. notă
+bill_line_time	Ora
+bill_line_cashier	Casier
+bill_line_items	Articole
+bill_line_total	Total
+bill_line_footer	Subsol
+bill_line_upi	UPI
+kot_weight_light	Subțire
+bill_kot_panel_help	Așezarea notei și lățimea conținutului. Casierul este cine a emis sau a închis nota — toată povestea vânzării rămâne în registre.
+std_size_ph	ex. 18, 20, 26…
+kot_weight_regular	Obișnuit
+kot_weight_bold	Aldin
+kot_align_start	Începe
+kot_align_center	Centru
+kot_align_end	Sfârșit
+content_width_bill	Lățime conținut notă (mm)
+content_width_ph	Sau tastează o lățime de conținut, 40–210 mm
+content_width_bill_help	Cât de lată se tipărește nota clientului. Implicit 210 mm (pagină). 58 mm fișă îngustă, 80 mm fișă lată, 112 mm 4 inci, 210 mm lățime A4. Scrie orice valoare de la 40 la 210. Tichetele au lățimea lor pe fila fișă.
+vp_paper_width	Lățime conținut (mm)
+vp_paper_width_ph	Sau tastează o lățime de conținut, 40–210 mm
+vp_paper_width_help	Lățimea conținutului se setează la Format notă și fișă — separat pentru notă (implicit 210 mm) și pentru tichet (implicit 80 mm).
+std_size	Mărime font
+kot_copies	Copii
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Notă de test
+test_bill_sent	Previzualizarea notei a fost trimisă
+test_print_no_printer	Nicio imprimantă pentru lucrarea aceea — alege una pe acest ecran
+std_print	Mărime tipărire notă
+std_print_help	Mărimea fontului pentru joburile de notă Portret standard și Peisaj pe imprimante OS / document (introdu puncte — nu Mic/Normal/Mare). Aceeași mărime pe ambele orientări.
+save_std_print	Salvează mărimea de tipărire a notei
+std_print_saved	Mărimea de tipărire a notei a fost salvată
+print_brand_kit	Set de marcă pentru tipărire
+print_brand_kit_help	Imagini opționale de ștampilă și QR de plată pe fețele notei și pe afișajul clientului din LAN. QR-ul UPI dinamic din VPA-ul de mai sus merge în continuare când nu e setată o imagine QR de plată.
+choose_stamp	Alege ștampila
+clear_stamp	Golește ștampila
+stamp_set	Ștampilă: pe fișier — apare pe afișajul clientului și e numită pe notele tipărite
+stamp_none	Ștampilă: niciuna
+choose_payment_qr	Alege QR de plată
+clear_payment_qr	Golește QR de plată
+payment_qr_set	QR de plată: pe fișier — apare pe afișajul clientului (înlocuiește acolo QR-ul UPI al sumei)
+payment_qr_none	QR de plată: niciunul — QR de sumă din ID UPI la plată
+team_pick_ph	Personal de editat — nume, nume de utilizator sau alege
+select_staff	Selectează acest angajat
+rights_help	Acțiuni de bani pentru această persoană — atinge ca să treci: Permis → Cere PIN-ul șefului → Nepermis. Tipărește nota din nou e doar pentru note; secțiunile sunt lista de mai jos.
+own_item_name	Folosește asta ca nume propriu de articol
+on_your_menu	În lista de medicamente
+edit	Editează
+schemes	Scheme / oferte
+schemes_help	Unul cumpărat unul gratis, reducere procentuală și pachete fixe. Exemplu: Cumpără 2 paracetamol, primești 1 vitamină.
+scheme_bogo_ph	Cumpără 2 paracetamol, primești 1 vitamină
+add_scheme	Adaugă BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	ID UPI (VPA)
+upi_payee_ph	Nume beneficiar UPI (opțional)
+show_upi_qr	Arată UPI QR
+close_upi_qr	Închide
+upi_qr_help	Clientul scanează și plătește. Atinge Încasează după ce plătește. Al doilea ecran: deschide URL-ul serverului /display pe LAN.
+role_help_customer	Rol: Client — cont (ei ne datorează). Același partener poate și furniza stoc.
+role_help_both	Roluri: Client + Furnizor — un partener, cont și registre de plată, net în Rapoarte.
+role_help_supplier	Rol: Furnizor — le datorăm pentru cumpărături.
+price_ph	Preț
+price_ph_gst_inside	Preț ({tax} inclus)
+taxable_value	Valoare impozabilă
+gst_inside_price_note	({tax} inclus)
+template_heading	Articole de start
+template_info	{c} categorii și {d} articole cu poze, gata de adăugat. Prețurile pornesc de la ₹0 — pune-le pe ale tale după.
+template_import	Importă șablonul complet
+template_confirm	Adaugi {d} articole cu categoriile lor? Articolele pe care le ai deja rămân cum sunt.
+template_yes	Da, importă
+template_importing	Se importă medicamentele…
+template_import_progress	Se importă… {d}/{t}
+template_done	Fiecare articol din șablonul nostru este la articolele tale.
+template_imported	S-au adăugat {d} articole și {c} categorii — pune-le prețurile pe acest ecran
+client_template_heading	Importă catalogul
+client_template_info	{title}: {c} categorii, {d} articole cu prețuri, poze și aliasuri. Doar articolele lipsă — numele pe care le ai deja rămân.
+client_template_import	Importă aceste medicamente
+client_template_confirm	Adaugi {d} articole din {title}? Articolele pe care le ai deja rămân cum sunt.
+client_template_importing	Se importă {title}…
+client_template_done	Fiecare articol din {title} este la articolele tale.
+client_template_imported	S-au adăugat {d} articole și {c} categorii din {title}
+app_template_heading	Șabloane de magazin
+app_template_blurb	Alege un catalog de pornire și setările localului. «Sari deocamdată» lasă raftul gol.
+app_template_skip	Sari deocamdată
+app_template_status	Server pregătit — importați un șablon sau săriți peste
+app_template_importing	Se aplică {title}…
+app_template_import_selected	Importă selecția
+app_template_wipe_warn	Aceasta șterge datele comerciale din evidență (vânzări, registre) și aplică setările localului din șablon. Continui?
+app_template_wipe_continue	Continuă
+app_template_wipe_cancel	Anulează
+app_template_from_device	Importă de pe acest dispozitiv
+app_template_from_device_help	Alege un dosar care conține template.json (și, opțional, shop_defaults.json).
+settings_app_tmpl_note	Pachete complete de local: catalog și setările localului. Reimportul unuia șterge vânzările și registrele, apoi aplică setările localului din pachet.
+app_tmpl_named	Șablon de local {name}
+cancel	Anulează
+removing	Se elimină…
+removed	Eliminat
+updating_order	Se actualizează…
+order_updated	Comanda a fost actualizată
+opening_client	Se deschide clientul…
+preparing_desk	Se pregătește tejgheaua…
+opening_server	Se deschide serverul…
+creating_server	Se creează serverul…
+setup_restoring	Se restaură copia de rezervă…
+setup_restored	Restaurată — deblocați cu PIN-ul de proprietar din acea copie.
+add_dishes	Adaugă medicamente
+order_so_far	În comanda asta: {n} · {total}
+no_dish_match	Niciun articol nu corespunde „{q}”
+pick_done	Gata
+dishes_n	{n} articole
+reorder_ph	Cumpără mai mult de la
+set_reorder	Setează nivelul de recomandă
+low_stock_alert	Se termină — cumpără curând: {items}
+unpriced_note	{n} articole de la tine nu au încă preț — se facturează cu 0 până pui unul.
+show_unpriced	Arată doar articolele fără preț
+show_all_dishes	Arată toate articolele
+role_title_rest_ph	Titlu rol (ex. Căpitan, Bucătar-șef)
+preset_help_rest	Casier: vinde. Manager: vânzare + articole + anulare/modificare.
+kind_resale	Medicament cumpărat
+kind_dish	Nu număra stocul
+buy_unit_ph	Unitate (kg, litru, buc)
+add_another_way	+ Adaugă alt mod
+parts_status	Introdus {a} din {b} · au rămas {c}
+save_expense	Salvează cheltuiala
+rest_ph	Restul
+low_badge	Scăzut
+stock_empty	Încă nimic în stoc — ce înregistrezi la Cumpărare apare aici.
+recent_changes	Modificări recente
+lane_declared_label	Factură fiscală
+lane_owner_label	Notă de casă
+money_lane_bill	Notă: {lane}
+sel_copy	Copiază
+sel_select_all	Selectează tot
+sel_copied	Copiat
+nav_loading	Se încarcă…
+bill_line_logo	Siglă
+bill_logo_picture	Imagine
+bill_logo_help	Lățime și înălțime în px. Golul urmează imaginea: unul gol păstrează forma, ambele goale folosesc mărimea ei; ambele setate o încadrează înăuntru, niciodată întinsă. Fără imagine: o siglă afișată își păstrează înălțimea ca spațiu gol; Ascunde o elimină.
+bill_logo_choose	Alege imaginea
+bill_logo_remove	Elimină imaginea
+bill_logo_none	Nicio imagine
+bill_logo_unreadable	Nu este o imagine pe care aplicația o poate citi
+bill_logo_width	Lățime (px)
+bill_logo_height	Înălțime (px)
+bill_logo_tones	Nuanțe de gri
+bill_logo_tones_help	Plin: fiecare punct negru sau alb, pentru sigle clare. Umbrit: griurile devin modele fine de puncte, pentru fotografii și umbre moi.
+bill_logo_solid	Plin
+bill_logo_shaded	Umbrit
+print_head_dots	Lățimea capului de imprimare (puncte)
+print_head_dots_help	Puncte pe lățimea capului termic — 384 la majoritatea imprimantelor de 58 mm, 576 la majoritatea celor de 80 mm, 832 la unele de 104 mm (vezi manualul). Doar pentru ESC/POS. O bonă mai lată este tăiată la marginea capului în loc să treacă pe rândul următor. Gol: se trimite așa cum a fost desenată.
+settings_sec_sms	SMS local
+sms_local_help	Pe telefon: deschideți SMS Gateway, permiteți o aplicație nouă și scrieți codul de 6 cifre. Același Wi-Fi. Fără telefon, SMS rămâne la coadă și tejgheaua merge mai departe.
+sms_local_code_ph	Cod de permisiune de 6 cifre
+sms_local_pair	Asociază telefonul
+sms_local_forget	Uită telefonul
+sms_local_unpaired	Niciun telefon asociat — SMS rămâne la coadă
+sms_local_paired	Asociat: {url}
+sms_local_server_only	Asociați telefonul SMS pe aparatul magazinului
+sms_local_pairing	Caut telefonul pe Wi-Fi...
+sms_local_paired_ok	Telefon asociat. SMS din coadă va pleca.
+sms_local_forgotten	Telefonul SMS a fost uitat. Mesajele rămân la coadă.
+sms_local_bad_code	Scrieți codul de 6 cifre din SMS Gateway
+sms_local_busy	Telefonul este deja căutat
+sms_local_not_allowed	Nu puteți schimba asocierea SMS

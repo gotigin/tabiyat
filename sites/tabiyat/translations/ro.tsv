@@ -1,0 +1,237 @@
+# Romanian — Română (ro). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Exemplu
+download_free	Descarcă gratuit
+whatsapp_for_a_demo	Demo pe WhatsApp
+free_on_android_windows_and	Gratuit pe Android, Windows și Linux.
+the_pharmacy_counter	ghișeul farmaciei
+pharmacy_counter	Ghișeul farmaciei
+tabiyat_the_pharmacy_counter	TABIYAT · GHIȘEUL FARMACIEI
+pharmacy_counter_offline_your_books	Ghișeul farmaciei. Fără internet. Registrele tale.
+medicines_barcode_and_salt_search	Medicamente, căutare după cod de bare și substanță activă, lot și dată de expirare pentru propriile registre — pe dispozitivele tale. Doar marcaje ale proprietarului; niciodată o falsă conformitate cu legea medicamentului.
+tap_the_bill_to_walk	Atinge bonul ca să parcurgi o vânzare la casă
+cash_memo	Bon de casă
+ready	Gata
+total	Total de plată
+tap_to_add_the_first	Atinge ca să adaugi primul medicament
+example_pharmacy_lines_not_a	Rânduri de exemplu dintr-o farmacie, nu o casă reală. Tabiyat urmează același drum: vânzare → încasare → jurnalul zilei.
+n_2_counter_sell	2 · VÂNZARE LA CASĂ
+medicine_quantity_pay_three_taps	Medicament, cantitate, plată — trei atingeri.
+upi_qr_ready	Cod QR UPI gata
+example_bill	Bon de exemplu
+fast_counter_billing	Încasare rapidă la ghișeu
+add_the_line_set_the	Adaugă rândul, setează cantitatea, încasează — numerar, UPI sau mixt.
+gst_tax_invoice_or_cash	Factură fiscală GST sau bon de casă
+the_bill_lane_you_need	Tipul de document de care ai nevoie pentru vânzare.
+day_book_follows	Jurnalul zilei urmează
+every_tender_lands_in_books	Fiecare plată ajunge în Registre când închizi vânzarea.
+n_3_barcode_salt	3 · COD DE BARE ȘI SUBSTANȚĂ ACTIVĂ
+scan_the_barcode_or_find	Scanează codul de bare — sau găsește-l după substanța activă.
+search	Căutare
+composition_paracetamol_strip_of_10	Compoziție: paracetamol · folie de 10
+salt_amoxicillin	Substanță activă: amoxicilină
+ranks_barcode_name_and_composition	Ordonează rezultatele după cod de bare, nume și compoziție, laolaltă.
+wedge_scanner_or_type_enter	Scaner tip tastatură sau tasta Enter — rândul ajunge pe bon.
+barcode_first	Mai întâi codul de bare
+scan_or_paste_the_code	Scanează sau lipește codul; apare potrivirea din catalog.
+salt_composition	Substanță activă / compoziție
+type_the_salt_when_the	Scrie substanța activă când clientul n-a spus numele comercial.
+owner_rx_schedule_h_flags	Marcaje ale proprietarului pentru rețetă / Schedule H
+reminders_you_set_not_a	Mementouri pe care le setezi tu — nu un registru legal și nici sfat medical.
+n_4_batch_expiry	4 · LOT ȘI EXPIRARE
+batch_and_expiry_on_your	Lot și dată de expirare în registrele tale — alerte pentru proprietar.
+buy_batch_a12	Cumpărare · lot A12
+expires_2027_03_alert_in	Expiră 2027-03 · alertă în 7 zile
+ors_sachets_batch_b04	Plicuri ORS · lot B04
+expires_2026_11_near_expiry	Expiră 2026-11 · bandă „aproape de expirare” în Registre
+shop_bookkeeping_only_not_drugs	Doar evidența magazinului — nu conformitate cu legea medicamentului.
+batch_on_buy	Lot la cumpărare
+record_batch_and_expiry_when	Înregistrează lotul și data de expirare când intră marfa.
+near_expiry_alerts	Alerte de expirare apropiată
+books_and_sell_can_hint	Registre și Vinde te pot avertiza înainte să treacă data.
+owner_practice	Practica proprietarului
+fefo_hints_and_rx_notes	Sugestiile FEFO și notele despre rețete sunt ale tale de urmat — Tabiyat înregistrează ce introduci.
+n_5_khata	5 · CAIETUL DE DATORII
+customer_credit_and_supplier_dues	Creditul clienților și datoriile către furnizori într-un singur registru de parteneri.
+mehta_clinic_customer	Clinica Mehta · Client
+due_from_earlier	Datorie mai veche
+today_s_sale_due	+ vânzarea de azi (pe datorie)
+balance	Sold
+settle_later_part_cash_part	Achită mai târziu — o parte numerar, o parte UPI. Datoriile către furnizori stau pe același ecran Parteneri.
+due_on_the_bill	Datorie pe bon
+leave_a_balance_on_khata	Lasă un sold în caietul de datorii, fără o aplicație separată de evidență.
+supplier_buys_too	Și cumpărările de la furnizori
+who_you_owe_updates_when	Datoriile tale se actualizează când sosește marfa.
+auditable	Verificabil
+who_when_and_how_much	Cine, când și cât rămân în jurnalul zilei.
+n_6_internet_down	6 · A CĂZUT INTERNETUL?
+the_internet_drops_the_counter	Internetul cade. Casa vinde mai departe.
+router_no_internet	Router: fără internet
+main_counter_selling_and_settling	Casa principală: vinde și încasează
+second_till_joined_on_your	A doua casă: conectată la propria ta rețea Wi-Fi
+books_live_on_the_shop	Registrele stau pe dispozitivele magazinului
+when_the_internet_drops_nothing	Când cade internetul, nimic de la ghișeul farmaciei nu-l așteaptă.
+one_server_lan_clients	Un server, clienți în LAN
+extra_tills_share_the_same	Casele suplimentare folosesc aceleași registre prin rețeaua magazinului.
+n_7_free_forever_locally	7 · GRATUIT PENTRU TOTDEAUNA, LOCAL
+free_forever_on_your_devices	Gratuit pentru totdeauna pe dispozitivele tale.
+no_per_bill_charge	Fără taxă pe bon
+no_fee_per_sale_medicine	Fără taxă pe vânzare, medicament, casă sau PIN de angajat în instalarea locală.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Același Tabiyat pe telefon și pe casa de pe calculator.
+optional_kumkaj_cloud	Kumkaj Cloud opțional
+yearly_steady_6k_swift_12k	Anual: Steady ₹6k · Swift ₹14k · Priority ₹28k fără taxe (sau ofertă personalizată). Cumpără în /shop.
+n_8_start	8 · ÎNCEPE
+put_tabiyat_on_the_counter	Pune Tabiyat pe ghișeu.
+download_free_or_whatsapp_for	Descarcă gratuit sau scrie-ne pe WhatsApp pentru o demonstrație potrivită farmaciei și orașului tău.
+privacy	Confidențialitate
+terms	Termeni
+cancellation	Anulare
+cloud_shop	Magazin cloud
+account	Cont
+chapter_counter_sell	Vânzare la casă
+chapter_barcode_salt	Cod de bare și substanță activă
+chapter_batch_expiry	Lot și expirare
+chapter_khata	Caietul de datorii
+chapter_extra_till	Casă suplimentară
+chapter_offline	Fără internet
+chapter_start	Început
+bill_selling	Vânzare în curs
+bill_settle	Încasare
+bill_paid	Plătită
+bill_next_line	Atinge ca să adaugi următorul rând
+bill_settle_hint	Atinge ca să încasezi — numerar sau UPI
+bill_upi_paid	UPI ₹ 162 · plătit
+bill_paid_line	Plătit · jurnalul zilei actualizat
+lan_eyebrow	6 · CASĂ SUPLIMENTARĂ
+lan_title	Încă o casă în rețeaua Wi-Fi a magazinului.
+cta_installers_note	Instalatoarele apar aici după ce fiecare trece testul de instalare pe un sistem curat. Până atunci, cere o demonstrație pe WhatsApp.
+cta_whatsapp_soon	Linia de demo pe WhatsApp se deschide în curând. Mesajul tău va fi: „{message}”.
+acct_page_title	Cont — Tabiyat
+acct_lede	Un singur cont pentru site și aplicații — același formular, fie că ești nou, fie că revii.
+acct_email	E-mail
+acct_name_optional	Nume (opțional)
+acct_password	Parolă
+acct_continue	Continuă
+acct_forgot	Ai uitat parola?
+acct_reset_hint	Îți trimitem pe e-mail un link de resetare. Folosește aceeași adresă cu care te-ai înregistrat.
+acct_send_reset	Trimite linkul de resetare
+acct_cancel	Anulează
+acct_or_continue	sau continuă cu
+acct_phone	Telefon
+acct_mobile	Număr de mobil
+acct_send_sms	Trimite codul prin SMS
+acct_sms_code	Cod SMS
+acct_sms_expired	Sesiunea SMS a expirat — solicită un cod nou.
+acct_auth_timeout	Nu s-au putut accesa serviciile de autentificare. Verifică-ți conexiunea la internet și reîncarcă pagina.
+acct_confirm_code	Confirmă codul
+acct_signed_in	Autentificat
+acct_signed_in_as	Autentificat ca
+acct_status	Stare
+acct_sign_in_methods	Metode de autentificare
+acct_cloud_username	Nume de utilizator în cloud
+acct_plan	Abonament
+acct_resend_verify	Retrimite e-mailul de verificare
+acct_sign_out	Deconectare
+acct_current_password	Parola actuală
+acct_email_for_password	E-mail pentru autentificarea cu parolă
+acct_new_password	Parola nouă
+acct_confirm_new_password	Confirmă parola nouă
+acct_add_way	Adaugă o altă metodă de autentificare
+acct_link_hint	Leagă mai multe metode de același cont ca să-ți poți recupera accesul dacă una nu funcționează.
+acct_link_google	Leagă Google
+acct_link_microsoft	Leagă Microsoft
+acct_link_github	Leagă GitHub
+acct_link_phone	Leagă telefonul
+acct_send_sms_link	Trimite SMS pentru legare
+acct_confirm_link_phone	Confirmă și leagă telefonul
+shop_page_title	Magazin — Tabiyat
+shop_lede	Abonamente cloud anuale — taxele se adaugă la plată. Aplicația Tabiyat completă pe propriile dispozitive rămâne gratuită pentru totdeauna, fără reclame.
+shop_cart	Coș
+shop_cart_empty_hint	Coșul tău e gol. Adaugă Steady, Swift sau Priority.
+shop_checkout	Finalizează comanda
+shop_clear	Golește
+shop_checkout_hint	La finalizare te autentifici în Cont, apoi pornește plata.
+acct_billing_hint	Abonamente anuale — taxele le adaugă procesatorul de plăți la finalizare. Utilizarea locală rămâne gratuită pentru totdeauna. Abonamentul personalizat e pe bază de ofertă (poate fi sub Steady sau peste Priority).
+shop_cloud_plans	Abonamente cloud
+acct_federated	Autentificare federată
+acct_err_invalid_email	Introdu o adresă de e-mail validă.
+acct_err_weak_password	Folosește o parolă de cel puțin 6 caractere.
+acct_err_wrong_password	Parolă greșită.
+acct_err_invalid_credential	E-mailul sau parola sunt greșite.
+acct_err_popup_closed	Fereastra de autentificare a fost închisă.
+acct_err_popup_cancelled	Autentificarea a fost anulată.
+acct_err_unauthorized_domain	Acest domeniu nu este autorizat pentru Firebase Auth.
+acct_err_method_disabled	Această metodă de autentificare nu este încă activată.
+acct_err_too_many	Prea multe încercări. Încearcă din nou mai târziu.
+acct_err_phone_format	Folosește numărul de telefon complet, cu prefixul țării (de ex. +91…).
+acct_err_sms_code	Codul SMS e greșit sau a expirat.
+acct_err_no_account	Nu există niciun cont cu acest e-mail. Continuă ca să creezi unul sau folosește altă metodă.
+acct_err_recent_login	Din motive de securitate, autentifică-te din nou, apoi reîncearcă această modificare.
+acct_err_credential_in_use	Această metodă de autentificare este deja folosită de alt cont.
+acct_err_email_in_use	Acest e-mail este deja folosit de alt cont.
+acct_err_already_linked	Această metodă este deja legată de acest cont.
+acct_err_exists_other_method	Există deja un cont cu acest e-mail, dar cu altă metodă de autentificare. Autentifică-te mai întâi cu metoda aceea, apoi leag-o pe aceasta din pagina contului.
+acct_err_generic	Ceva n-a mers bine.
+acct_method_password	E-mail și parolă
+acct_pw_hint_change	Schimbă-ți parola. Vei confirma cu parola actuală.
+acct_pw_hint_add	Adaugă o parolă ca să te poți autentifica și cu e-mailul (util dacă un furnizor nu e disponibil).
+acct_pw_change	Schimbă parola
+acct_pw_add	Adaugă parolă
+acct_billing_off	Facturarea nu este încă activată în API-ul cloud.
+price_quote	Ofertă
+price_per_year	₹{amount}/an fără taxe
+acct_pay_received	Plată primită — îți actualizăm abonamentul…
+acct_pay_declined	Plata a fost refuzată sau a eșuat
+acct_pay_failed_detail	{detail}. Abonamentul tău nu a fost modificat.
+acct_checkout_closed	Finalizarea a fost închisă — nicio plată efectuată. Abonamentul tău rămâne neschimbat.
+acct_checkout_failed	Finalizarea a eșuat
+acct_pay_with	Plătește cu {provider}
+acct_plan_until	{plan} · până la {date}
+acct_unavailable	Indisponibil
+acct_continue_hint	Continuă cu e-mailul, un furnizor sau telefonul.
+acct_signed_in_fallback	(autentificat)
+acct_email_verified	E-mail verificat
+acct_email_unverified	E-mailul nu e încă verificat — verifică-ți căsuța de e-mail
+acct_signed_in_phone	Autentificat cu telefonul
+acct_none_listed	Deocamdată nimic
+acct_signed_in_status	Ești autentificat.
+acct_created	Cont creat. Verifică-ți e-mailul ca să-l confirmi când poți.
+acct_reset_sent	Dacă există un cont pentru acest e-mail, linkul de resetare e pe drum. Verifică-ți căsuța de e-mail.
+acct_another_method	altă metodă
+acct_exists_via	Există deja un cont pentru {email} prin {method}. Autentifică-te mai întâi așa, apoi leagă acest furnizor din pagina contului.
+acct_enter_current_pw	Introdu parola actuală.
+acct_relogin_retry	Deconectează-te și autentifică-te din nou, apoi reîncearcă.
+acct_pw_mismatch	Parola nouă și confirmarea nu se potrivesc.
+acct_pw_updated	Parola a fost actualizată.
+acct_enter_email_pw	Introdu un e-mail pentru autentificarea cu parolă.
+acct_pw_added	Parola a fost adăugată. Acum te poți autentifica și cu e-mailul.
+acct_method_linked	Metoda de autentificare a fost legată.
+acct_phone_linked	Telefonul a fost legat de acest cont.
+acct_verify_sent	E-mailul de verificare a fost trimis — verifică-ți căsuța de e-mail.
+shop_pricing_soon	Prețurile vin în curând
+shop_request_quote	Cere o ofertă
+shop_add_to_cart	Adaugă în coș
+shop_notify_later	Anunță-mă mai târziu
+shop_included	Inclus
+shop_in_cart	{plan} este în coșul tău.
+shop_remove	Elimină
+shop_cart_is_empty	Coșul e gol.
+shop_prices_unpublished	Prețurile pentru cumpărare directă nu sunt încă publicate pentru acest produs. Cere o ofertă personalizată sau revino mai târziu.
+shop_cart_cleared	Coșul a fost golit.
+plan_free_title	Gratuit pentru totdeauna
+plan_free_blurb	Produsul local complet pe dispozitivele tale. Fără taxă de cloud.
+plan_steady_blurb	Cloud activ · 10 GB · lățime de bandă mai mică
+plan_swift_blurb	Cloud activ · 25 GB · lățime de bandă medie
+plan_priority_blurb	Cloud activ · 50 GB · cea mai mare lățime de bandă standard
+plan_custom_title	Personalizat
+plan_custom_blurb	Cotă și lățime de bandă convenite. Oferta poate fi sub Steady sau peste Priority.
+boot_loading	Se încarcă…
+boot_starting	Se pornește…
+boot_reload	Reîncarcă
+boot_slow	Pe o conexiune lentă poate dura puțin mai mult.
+boot_load_failed	Pagina nu a putut fi încărcată. Verifică conexiunea.
+boot_start_failed	Pagina nu a putut porni.
+boot_no_webgl	Această pagină are nevoie de WebGL, care este dezactivat în acest browser.
+lang_search_placeholder	Caută printre {n} limbi…
+lang_search_label	Căutare limbi
+lang_no_match	Nicio limbă nu se potrivește

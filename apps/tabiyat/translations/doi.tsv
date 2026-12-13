@@ -1,0 +1,951 @@
+# Dogri — डोगरी (doi). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	बारकोड / ईएएन
+composition_ph	नमक / रचना (खोजने योग्य)
+schedule_h_off	अनुसूची एच — बंद (मालिक झंडा)
+schedule_h_on	अनुसूची एच — पर (मालिक झंडा)
+rx_expected_off	आरएक्स उम्मीद — बंद (मालिक झंडा)
+rx_expected_on	आरएक्स उम्मीद — पर (मालिक झंडे)
+rx_note_ph	पर्चे दा नोट (वैकल्पिक — तुंदा शब्दावली)
+batch_ph	बैच न.
+expiry_ph	समाप्ति (वाईवाईवाई-एमएम-डीडी)
+expiry_alerts	एक्सपायरी अलर्ट (अगले 7 दिन)
+expiry_none	अगले 7 दिनें च कोई बैच एक्सपायरी नेईं होग।
+rx_nudge	मालिक ने Rx / शेड्यूल एच ध्वजांकित कीता — जरूरत पौने पर इक नोट जोड़ो।
+unlock	अनलॉक करना
+sell	बेचो
+buy	खरीदो
+books	दिन लेजर
+books_help	अज्ज दी स्थिति। बेचो = पैसे अंदर। खरीदो = खरीद ते खर्चा। पार्टियां = क्रेडिट ग्राहक ते आपूर्तिकर्ता।
+buy_help	खर्चे दी रसीदें ते सप्लायर बिल (पैसा बाहर)। खाता पर ग्राहक जां सप्लायर लेजर पर रौंह् दा ऐ।
+sell_money_in	दवाई बेच दे
+buy_money_out	खर्चा / आपूर्तिकर्ता दा बिल
+record_purchase	खरीददारी बचाओ
+add_expense	खरच दी रसीद
+bank_book	बैंक दा लेजर
+credit_help	ग्राहक जां सप्लायर आईडी अनोखी ऐ (नाम दोहरा सकदे न)। इक ग्राहक क्रेडिट लेजर चलांदा ऐ (साढ़े उप्पर बकाया ऐ); इक सप्लायर असेंगी स्टॉक बेचदा ऐ (अस उंदे उप्पर बकाया आं); दोनों ठीक हैं। लेजर अलग-अलग रेहंदे न; रिपोर्टें नेट दिखाई दे।
+party_kind_ph	भूमिकाएं: ग्राहक, आपूर्तिकर्ता, दोनों...
+reports_help	दिन लेजर, कर्जदार ते लेनदार, बैंक लेजर, खर्च रसीदें, मुनाफे ते हानि।
+reports_today	दिन लेजर (आज)
+reports_month	मुनाफा ते हानि (महीना)
+reports_aging	बकाया / डेबिट-क्रेडिट ऐ
+reports_balance_sheet	बैलेंस शीट
+reports	बैंक लेजर एंड पी एंड एल
+undo	पूर्ववत करो
+stock_minus	− स्टॉक ऐ
+stock_plus	+ स्टॉक
+settle_cash	नकद निपटारा करो
+settle_card	कार्ड सेटल करो
+items	दवाइयां
+nav_items	दवाइयां
+items_help	कुसै आइटम गी संपादत करने लेई टैप करो। नई आइटम फार्म क्लियर करदा ऐ। नाम जां शॉर्ट कोड कन्नै सर्च करो, इक कीमत सेट करो (0 ठीक ऐ), फिर जोड़ो। पैह् ले थमां गै रिकार्ड कीती गेदी बिक्री उस नांऽ गी गै रक्खदी ऐ जिसदा उंदे उप्पर चार्ज कीता गेआ हा।
+add_item	आइटम जोड़ो
+new_item	नवीन आइटम
+adding_item	इक नमां आइटम जोड़ना
+editing_item	संपादन करना
+save	सेव करो
+remove	हटाओ
+removed_items	आइटम हटा दी गई
+removed_help	रिस्टोर आइटम गी वापस आइटम च ठीक उस्सै चाल्लीं रखदा ऐ जिस्सै चाल्लीं ओह् हा — कीमत, फोटो ते श्रेणी।
+restore_item	बहाल कर दे
+empty_catalog	अजे तक कोई दवाई नहीं।
+total	कुल
+cash	नकद
+upi	UPI
+card	कार्ड
+credit	ग्राहक ते आपूर्तिकर्ता
+clear	साफ कर दे
+today_prefix	आज
+owed	बकाया ऐ
+back	वापस
+sold_out	अनुपलब्ध ऐ
+restock	रिस्टॉक करो
+not_tracked	ट्रैक नहीं कीता
+in_stock	स्टॉक में
+marked_sold_out	अनुपलब्ध चिह्नित कीता गेदा ऐ
+qty	Wt/Qty ऐ
+actual	असल च
+applied	लागू कीता
+note_ph	नोट (वैकल्पिक) ऐ।
+rounded	गोल कीता
+split	बंटवारा हो जाओ
+bill_item_layout	आइटम लेआउट
+bill_item_layout_columns	स्तंभ
+bill_item_layout_stacked	ढेर हो गया
+bill_item_header	कॉलम हेडर
+bill_item_name	दवाई दा नाम
+bill_item_qty	मात्रा
+bill_item_price	कीमत
+bill_item_amount	रकम
+bill_item_note	आरएक्स / बिक्री नोट
+bill_item_col_sep	स्तंभ नियम
+slip_col_width	चौड़ाई (mm)
+paper_heading	आभासी कागज
+paper_size	{w} × {h} mm
+paper_roll	{w} mm रोल
+paper_not_set	कागज अजें पता नेईं
+na	एन / ए
+virtual_width_mm	आभासी चौड़ाई (mm)
+virtual_length_mm	आभासी लम्बाई (mm)
+reported_width_mm	दस्सी गेदी चौड़ाई (mm)
+reported_length_mm	दस्सी गेदी लम्बाई (mm)
+reported_paper	दस्सेआ गेआ: {paper}
+virtual_paper	आभासी: {paper}
+printer_paper_help	दस्सेआ गेआ ओह् कागज ऐ जिस उप्पर इस प्रिंटर दा ड्राइवर सेट ऐ; ऐप उसी सिर्फ पढ़दा ऐ, ते एन / ए दा मतलब ऐ जे पुच्छने आस्तै कोई ड्राइवर नेईं ऐ। आभासी ओह् कागज ऐ जेह्ड़ा तुस आखदे ओ जे प्रिंटर च सच्चें गै लग्गे दा ऐ, mm च; खाली लम्बाई दा मतलब रोल ऐ। प्रिंटर अपने कागज उप्पर छापदा ऐ; आभासी कागज ऐप गी दसदा ऐ जे उस चा किन्ना असली कागज ऐ, झलक, पन्ने दी लम्बाई ते पर्ची दी जगह आस्तै। प्रिंटर ढूंढो खाली आभासी कागज भरी दिंदा ऐ ते तुंदा सेट कीते दा कदें नेईं बदलदा।
+preview_help	एह् पर्ची जियां थल्लै चुने दे प्रिंटर उप्पर छपदी ऐ, उसदे आभासी कागज उप्पर असली नाप च। चिट्टी जगह उप्पर छपदा ऐ, स्लेटी कागज तगर प्रिंटर नेईं पुज्जदा, ते फिक्की स्याही कट्टी जंदी ऐ। नौ खाने कागज न: जित्थें पर्ची बौह्नी चाहिदी उत्थें टैप करो। लम्मी पर्ची होर पन्नें उप्पर जंदी ऐ। प्रिंटर चुनने कन्नै सिर्फ झलक बदलदी ऐ।
+slip_col_start	शुरू दी थाह् (px)
+slip_col_end	अंत दी थाह् (px)
+slip_columns	स्तंभ
+slip_col_header	हेडर
+slip_columns_help	हर स्तंभ दी चौड़ाई च उसदी शुरू ते अंत दी थाह् शामल ऐ। लिखत अपने स्तंभ दे अंदर लपेटोंदी ऐ; सामग्री दी चौड़ाई थमां बाह्र जो ऐ ओह् कागज ते पूर्वावलोकन दोनें च कट्टी जंदा ऐ।
+bill_total_qty_label	कुल मात्रा लेबल
+bill_total_subtotal_label	उप कुल लेबल
+bill_total_grand_label	ग्रांड टोटल लेबल
+bill_total_paid_label	भुगतान कुल लेबल
+bill_meta_pair	साथ लाइन शेयर करो
+bill_pair_alone	अकेला
+bill_item_piece_on	पर
+bill_item_piece_off	बंद
+bill_total_qty	कुल मात्रा
+bill_total_subtotal	उप कुल
+bill_total_grand	ग्रांड टोटल
+bill_total_number_under	संख्या इसदे थल्लै
+bill_total_caption_under	लेबल इसदे थल्लै
+bill_total_own_line	अपनी लाइन
+bill_total_caption_with	संख्या कन्नै
+bill_total_caption_none	कोई लेबल नेईं
+bill_total_place_help	“अपनी लाइन” इस कुल गी इक्कला छापदा ऐ। स्तंभ दे थल्लै होने पर इसदी संख्या उस्सै आइटम स्तंभ च, इस लाइन दे नाप ते मोटाई च छपदी ऐ; जदूं तगर कोई स्तंभ भरी नेईं जंदा कुल इक्कै कतार बंडदे न, फ्ही नमीं कतार शुरू होंदी ऐ। लेबल संख्या कन्नै, दूए स्तंभ दे थल्लै जंदा ऐ, जां छड्डी दित्ता जंदा ऐ। टैक्स, सेवा, राउंडिंग ते भुगतान दियां लाइनां “उप कुल” दे पिच्छें चलदियां न।
+kot_unassigned	अनसाइन कीता गेदा
+settings_hub_help	इक बारी च इक इलाका खोलो — कम स्क्रॉल, साफ विकल्प।
+settings_sec_language	भाषा & मुद्रा
+settings_sec_country	देश & कर
+settings_sec_tills	होर उपकरण
+settings_sec_brand	तेरा ब्रांड
+settings_sec_units	इकाइयां & रूपांतरण
+settings_sec_pickers	कर दरें
+settings_sec_printers	प्रिंटर
+settings_sec_bill	बिल एंड स्लिप प्रारूप
+settings_sec_selling	योजनाएं ते बिक्री
+settings_sec_alerts	अलर्ट दे
+alerts_help	स्टेटस संदेश तुंदे आस्तै स्क्रीन पर किन्नी देर रौंह्दे न (इस लॉगिन)।
+snack_secs_ph	सेकंड (3-60, डिफ़ॉल्ट 10) ऐ।
+snack_secs_save	अलर्ट टाइम बचाओ
+snack_secs_saved	अलर्ट समय बचाया — {n} सेकंड
+settings_sec_backup	बैकअप & रिस्टोर करना
+settings_sec_diag	निदान करना
+diag_privacy_help	लॉग इस डिवाइस पर रौंह्दे न। राज (PIN, पासवर्ड) कदें बी संग्रहीत नेईं कीते जंदे न। डिवाइस थमां इक पैकेज साझा करने लेई हर बारी तुंदी स्पश्ट मंजूरी दी लोड़ होंदी ऐ — कदें बी नेईं बेची जां त्रीयें पार्टी गी नेईं दित्ती गेई।
+diag_level	विस्तार स्तर
+diag_level_error	त्रुटियां
+diag_level_warn	चेतावनी दे दी
+diag_level_info	इन्फो
+diag_level_debug	डिबग करो
+diag_support_start	30 मिनट दा समर्थन सत्र शुरू करो
+diag_support_stop	समर्थन सत्र समाप्त करो
+diag_support_started	समर्थन सत्र पर — 30 मिनटें लेई विस्तार गी डिबग करो
+diag_support_ended	समर्थन सत्र खत्म हो गया
+diag_export_local	लोकल कॉपी निर्यात करो
+diag_export_local_done	{path} पर तैयार लोकल डायग्नोस्टिक्स — इक कापी कुत्थें सेव करना ऐ, चुनो
+diag_approve_send	इस डिवाइस बंद शेयर गी मंजूरी देओ
+diag_send_help	मंजूरी इक पैकेज ऐ, फिर समाप्त होई जंदी ऐ। अस्थायी — सिर्फ उत्पाद गी ठीक करने जां सुधारने लेई इस्तेमाल कीता जंदा ऐ। त्रीयें पार्टी कन्नै सांझा नेईं कीता गेआ। Linux, Windows, macOS, ते Android पर कम्म करदा ऐ।
+diag_send_approved	इक पैकेज लेई शेयर मंजूर (जल्द गै समाप्त होग)
+diag_export_send	शेयर पैकेज बनाओ (मंजूरी दी लोड़ ऐ)
+diag_export_send_done	{path} पर तैयार पैकेज साझा करो — कुत्थें बचाना ऐ चुनो, फिर सिर्फ Kumkaj समर्थन गी भेजो
+diag_save_bundle	डायग्नोस्टिक्स कॉपी बचाओ
+diag_bundle_saved	डायग्नोस्टिक्स कॉपी {path} पर सेव कीती गेई
+diag_bundle_failed	डायग्नोस्टिक्स दी नकल बचाई नेईं सकेआ — दुबारा कोशश करो
+diag_clear	डायग्नोस्टिक लॉग साफ करो
+diag_cleared	डायग्नोस्टिक लॉग साफ हो गए
+sidebar_settings	साइडबार
+sidebar_settings_help	साइड रेल दे समान आइकन। फिर से क्रमबद्ध करने लेई इक पंक्ति खींचो। दिखाने या छिपाने के लिए स्विच फ्लिप करो। सेटिंग्स ते लॉक हमेशा बार पर गै रौंह्दे न।
+sidebar_always_on_short	सदा चालू
+sidebar_menu_items	आइटम
+sidebar_enable_all	सारे सक्षम करो
+sidebar_disable_all	सारे अक्षम करो
+sidebar_order_saved	साइडबार आर्डर बचाया
+sidebar_visibility_saved	साइडबार दृश्यता बचाई गेई
+sales	बिक्री
+day_close	दिन बंद करो
+reports_expenses	बैंक लेजर एंड पी एंड एल
+nav_reports	रिपोर्टां दी
+nav_settings	सेटिंग्स
+nav_lock	ताला लगाओ
+all_items	सारे आइटम
+frequent	बार बार
+added_items	आइटम जोड़े गए
+added_items_empty	इस बिल पर अजें तगर किश नेईं — सारे आइटम जां इक श्रेणी थमां इक आइटम जोड़ो।
+frequent_config_help	ज्यादातर बिकने आली चीजां पूरा कीते गेदे बिलें थमां। कितने दिनें गी दिक्खना ते कितने आइटम दस्सना ऐ, सेट करो।
+frequent_days_ph	दिन (१) ऐ.
+frequent_limit_ph	आइटम (24) ऐ।
+frequent_apply	आवेदन करो
+frequent_saved	बार-बार: पिछले {d} दिन (s), शीर्ष {n} — {c} आइटम
+frequent_empty	इस अवधि च अजें तगर कोई पूरी बिक्री नेईं — इक बिल दा निपटारा करो (₹0 दी अनुमति जिसलै सेटिंग्स ऐसा आखदी ऐ) ते ओह् इत्थै दस्सदे न।
+zero_sales	शून्य मूल्य दी बिक्री
+zero_sales_help	₹0 दी कीमत आह् ली चीजें ते ₹0 पर निपटारा कीते गेदे बिल (मान्यता / मालिक दी इच्छा) दी अनुमति देओ। डिफ़ॉल्ट रूप कन्नै चालू इसलेई मुफ्त कवर अजें बी फ्रीक्वेंसी ते दिन दी किताबें च दिक्खे जंदे न।
+zero_sales_on	₹0 दी अनुमति देओ
+zero_sales_off	कीमत दी लोड़ ऐ
+zero_sales_saved_on	शून्य मूल्य बिक्री दी अनुमति दित्ती गेई
+zero_sales_saved_off	बिक्री दी कीमत ₹0 थमां मती होनी चाहिदी
+added	जोड़ा गया
+owes_word	बकाया ऐ
+selected_word	चयनित कीता गेआ
+chip_clear_credit	clear — क्रेडिट देना या अग्रिम लेना
+chip_missing_customer	चयनित ग्राहक गायब — फिर चुनें
+chip_no_customer	अजें तगर कोई ग्राहक नेईं ऐ — इक नांऽ टाइप करो, फिर क्रेडिट टैप करो
+credit_summary_fmt	{} ग्राहक · खुला क्रेडिट {} · अग्रिम आयोजित {}
+recent_label	हाल ही च:
+inventory	इन्वेंट्री दी
+branches	शाखाएं
+credit_customers	ग्राहक ते आपूर्तिकर्ता (क्रेडिट खाते)
+customer_name_ph	ग्राहक या आपूर्तिकर्ता दा नाम
+new_customer_ph	नए ग्राहक या आपूर्तिकर्ता दा नाम
+item_price_ph	कीमत
+start_template	प्रोडक्ट
+team	टीम
+team_pins	टीम ते PINs
+my_pin_settings	मेरा PIN
+settings_hub_help_my_pin	इस डिवाइस पर साइन इन कीते गेदे व्यक्ति आस्तै अनलॉक PIN बदलो।
+team_self_help	इक साइन-इन: इक नमां PIN, इक नमां पासवर्ड, जां दवैं। जो कुछ तुहाडे कोल है ओ रखन वास्ते इक डिब्बा खाली छोड़ो। मालिक कोला पुच्छो जे तुसेंगी बक्ख-बक्ख स्क्रीन जां अधिकारें दी लोड़ ऐ।
+pick	पिक
+advance	अग्रिम
+owner	मालिक
+staff	स्टाफ ने दी
+photo	फोटो
+ok	ठीक ऐ
+this_shop	सर्वर मोड
+extra_till	क्लाइंट मोड
+off	बंद
+server	सर्वर मोड
+client	क्लाइंट मोड
+language_currency	भाषा & मुद्रा
+language	भाशा
+language_setup_hint	इस डिवाइस दी भाशा दा पालन करो, जां अपने आपै च इक चुनो।
+lang_follow_platform	डिवाइस भाषा
+lang_pick_user	भाशा चुनें
+lang_platform_now	डिवाइस भाषा अब
+selected_language	चयनित कीता गेआ
+this_device	इस डिवाइस दा
+device_use_q	इस उपकरण दा इस्तेमाल किस चाल्ली कीता जाग ?
+choose_server	इक सर्वर चुनो
+choose_server_hint	इक मौजूदा सर्वर खोह् ल्लो, जां कुसै होर कारोबार आस्तै इक बनाओ.
+create_new_server	नमां सर्वर बनाओ
+open_server	खुला
+new_server_name_ph	नमां सर्वर दा नांऽ (वैकल्पिक)
+server_remove_pin_ph	मालिक PIN किसी सर्वर गी हटाने लेई
+only_owner_remove_server	सिर्फ मालिक गै इक सर्वर गी हटाई सकदा ऐ
+owner_pin_remove_server	इस सर्वर गी हटाने लेई मालिक PIN दी लोड़ ऐ
+device_setup_help	एह डिवाइस दुकान (सर्वर) जां अतिरिक्त टिल (क्लाइंट) होई सकदी ऐ। इक खोळने कन्नै दूई मिटदी नेईं। जोड़या क्लाइंट दुकान याद रक्खदा ऐ — हर रीस्टार्ट ते जोड़ने दा कोड नेईं। हुण सर्वर नेईं होए तां «बैकअप बहाल करो» तुंदा चुनेआ फाइल थमां बही खोळदा ऐ (जाँच सेटिंग्स बहाली सां)।
+currency	मुद्रा
+backup	बैकअप लेना
+use	इस्तेमाल करो
+dont_use	इस्तेमाल मत करो
+add_branch	शाखा जोड़ना
+add_conversion	रूपांतरण जोड़ो
+add_dishes_items	आइटम जोड़ना
+add_item_plain	आइटम जोड़ो
+add_note	नोट जोड़ो
+add_opening_balance	ओपनिंग बैलेंस जोड़ो
+add_staff	स्टाफ जोड़ना
+add_unit	इकाई जोड़ना
+add_use_name	इस नाम गी जोड़ो / इस्तेमाल करो
+allow_extra_tills	एक्स्ट्रा टिल्स दी अनुमति देओ
+amend	संशोधन करो
+apply_country_pack	देश पैक लगाओ
+datetime_appearance	तारीख & समय दिखाई देना
+datetime_appearance_help	किताबें अंदर साल-पैहली RFC3339 रखदी ऐ। एह् सिर्फ बदलदे न जे बिलें, रिपोर्टें ते स्क्रीन पर तारीखें ते घड़ियां किस चाल्लीं दिक्खदियां न।
+datetime_example	उदाहरण अब: {ex}
+date_order	तारीख दा हुक्म
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	घड़ी
+time_format_24h	24 घंटे दा
+time_format_12h	12 घंटे दा
+attach_bill_photo	बिल फोटो संलग्न करो
+attach_pdf	संलग्न करो PDF
+attach_photo	फोटो संलग्न करो
+attachments_last_expense	अटैचमेंट (अंतिम खर्चा) ऐ।
+bank	बैंक
+bank_in	बैंक में
+bank_out	बैंक से बाहर नकद
+bank_reconciliation	बैंक सुलह
+bank_to_till	बैंक → टिल्ल
+book_add_dish	किताब — आइटम जोड़ो
+book_opening_credit	लेजर — क्रेडिट खोलने दा
+branch_name_sell_ph	शाखा दा नां बेचना
+bring_my_book	मेरा लेजर लाओ
+business_tax_id_ph	बिजनेस टैक्स आईडी
+caption_bank	बैंक ने दी
+caption_bills	बिल
+caption_outstanding	बकाया ऐ
+caption_payments_today	आज भुगतान
+caption_today	आज
+card_amount_ph	कार्ड दी रकम
+cash_amount_ph	नकद रकम
+cash_memo	नकद ज्ञापन
+choose_icon	आइकन चुनें
+choose_logo	लोगो चुनें
+clear_icon	आइकन साफ करो
+clear_photo	साफ फोटो
+copy_day_book_csv	प्रतिलिपि दिन लेजर CSV
+copy_day_close	कॉपी डे बंद करो
+copy_items_csv	आइटम नकल करो CSV
+copy_outstanding_csv	प्रतिलिपि बकाया ऐ CSV
+copy_parties_csv	ग्राहक ते आपूर्तिकर्ताएं दी नकल करो CSV
+copy_party_ledger_csv	ग्राहक लेजर दी नकल करो CSV
+copy_receipt	रसीद दी नकल करो
+share_whatsapp	शेयर करो WhatsApp ऐ
+lan_pages_heading	वाई-फाई पर ग्राहक पृष्ठ
+lan_pages_help	इस दुकान दे वाई-फाई पर, ग्राहक पृष्ठ डिस्प्ले बोर्ड ते प्रतिक्रिया आस्तै कम्म करदे न। मोबाइल डेटा पर लोकें गी बाद च क्लाउड दी लोड़ होंदी ऐ। कार्ड टर्मिनल जां भुगतान लिंक वैकल्पिक ऐ ते कदें बी काउंटर गी ब्लॉक नेईं करदा ऐ।
+diag_send_heading	इस डिवाइस गी शेयर बंद करो
+crm_heading	ग्राहक & संदेश
+crm_help	जन्मदिन, वफादारी, निष्क्रिय ते शीर्ष मेहमान — कतार SMS या WhatsApp इरादे। संदेश च {name} ते {points} दा इस्तेमाल करो। मालिक नल भेजदा ऐ; कोई बी चीज़ अपने आप धमाका नहीं करदी।
+crm_queue_sms	कतार SMS ऐ
+crm_queue_wa	कतार WhatsApp ऐ
+crm_seg_bday_week	जन्मदिन दा हफ्ता
+crm_seg_bday_month	जन्मदिन दा महीना
+crm_seg_phone	फोन दे नाल
+crm_seg_loyalty	वफादारी
+crm_seg_inactive	निष्क्रिय
+crm_seg_top	टॉप खर्च करने वाले
+birthday_ph	जन्मदिन (एमएम-डीडी या वाईवाईवाई-एमएम-डीडी)
+crm_message_ph	जन्मदिन दी शुभकामनाएं {name}! तुहाडे कोल {points} अंक हन।
+till_apply_redeem	बिल पर आवेदन करो
+till_clear_redeem	साफ रिडीम करो
+till_wallet_topup	बटुआ टॉप अप करो
+till_issue_voucher	वाउचर जारी करना
+till_points_ph	रिडीम करने दे बिंदु
+till_wallet_ph	बटुआ रकम खर्च करने दी
+till_voucher_code_ph	वाउचर कोड
+till_voucher_amt_ph	वाउचर दी रकम (रिक्त = सारे)
+till_wallet_topup_ph	टॉप-अप बटुआ रकम
+till_voucher_issue_amt_ph	वाउचर दी रकम जारी करो
+till_voucher_issue_code_ph	नए वाउचर कोड
+bulk_price_apply	थोक कीमत लागू करो
+copy_report	रिपोर्ट दी नकल करो
+counted_cash_ph	दराज में नकद गिनती
+country_tax	देश & कर
+create_backup	बैकअप बनाओ
+credit_limit_heading	क्रेडिट सीमा (चयनित ग्राहक जां आपूर्तिकर्ता)
+delete_party	चयनित ग्राहक जां आपूर्तिकर्ता गी हटाओ
+done_open_books	हो गया — खुले लेजर
+drawer_count	दराज गिनती (वैकल्पिक) ऐ
+expense_heading	खर्चा
+export_day	निर्यात दिवस
+extra_note_bill_ph	इस बिल / बिक्री पर अतिरिक्त नोट
+extra_tills_heading	एक्स्ट्रा टिल्स
+other_devices_help_heading	होर डिवाइस सेट करो
+other_devices_help	इस डिवाइस (सर्वर) पर: होर डिवाइस → अतिरिक्त टिल्स दी अनुमति देओ। जोड़ी कोड ते वाई-फाई पता पर ध्यान देओ। जेकर एह् दिक्खने गी लग्गदा ऐ तां दूए डिवाइस गी कनेक्ट होने दी अनुमति देओ टैप करो। कंप्यूटर पर, इस कंप्यूटर कन्नै शुरू करो पर टैप करो। इक दुए डिवाइस पर: ऐप इंस्टॉल करो, क्लाइंट मोड चुनो, दुकान दा सर्वर ढूंढो (जां पता टाइप करो), जोड़ी कोड दर्ज करो, हून जोड़ी बनाओ। जेकर वाई-फाई ड्रॉप होई जंदा ऐ तां आर्डर डिवाइस पर इंतजार करदे न ते जदूं सर्वर दुबारा जवाब दिंदा ऐ तां जांदे न। अतिरिक्त प्रिंटर सर्वर (सेटिंग्स → प्रिंटर) पर सेट कीते जंदे न — अतिरिक्त टिल्ल उत्थै बिल भेजदे न।
+forget_shop	इस दुकान को भूल जाओ
+goods_received	माल मिल गया
+import_day	आयात दिवस
+import_items_csv_plain	आइटम आयात करो CSV...
+import_parties_csv	आयात ग्राहक ते आपूर्तिकर्ता CSV...
+item_name	आइटम दा नाम
+login_id_ph	यूजरनेम
+mark_cleared	मार्क ने साफ कर दित्ता
+new_party_clear	नमां ग्राहक जां आपूर्तिकर्ता (साफ फार्म)
+new_party_kind_supplier_ph	नए ग्राहक या आपूर्तिकर्ता किस्म (आपूर्तिकर्ता)
+next_order	अगला आर्डर (साफ डेस्क)
+note_gstin_ph	नोट / GSTIN / समझौता याद दिलाओ
+notes_attach_party	नोट ते अटैचमेंट (चयनित ग्राहक जां आपूर्तिकर्ता)
+notes_attach_sale	नोट ते संलग्नक (चयनित बिक्री)
+on_account_ap	खाते पर (एपी)
+org_optional_ph	संगठन (वैकल्पिक) ऐ
+paid_by	द्वारा भुगतान कीता
+paid_now	भुगतान कर दिया हुन
+pair_now	हून जोड़ो
+pairing_code_ph	जोड़ी बनाना कोड
+party_name_selected_ph	ग्राहक जां आपूर्तिकर्ता दा नांऽ (जां चुनेआ गेदा इस्तेमाल)
+password_ph	पासवर्ड
+pay_ap_card	एपी कार्ड दा भुगतान करो
+pay_ap_cash	एपी नकद भुगतान करो
+pay_ap_heading	उन्दे उप्पर जेह्ड़ा बकाया ऐ, उसी चुकाओ (एपी)
+pay_ap_upi	ए पी UPI देना
+pay_selected_heading	चयनित भुगतान (कर्ज निपटाना / अग्रिम लेना)
+print_open	छाप / खोलो
+reason_amend_ph	संशोधन / शून्य / वापसी दा कारण
+reason_note_ph	कारण / नोट (बर्बाद, गिनती, ...)
+record_day_close	दिन बंद बचाओ
+business_day	«आज» कदूं नमें सिरेआ शुरू होंदा ऐ?
+business_day_help	«दिन बंद करो तगर» चुनने पर «दिन लेजर» अद्धी रातीं दे बाद बी चलदा रौंह्दा ऐ, जदूं तगर तुस दिन बंद दर्ज नेईं करदे। «कैलेंडर दी अद्धी रात» चुनने पर दिन स्थानी समें मताबक रातीं 00:00 बजे कटी जंदा ऐ।
+biz_day_until_close	दिन बंद करो तगर
+biz_day_midnight	कैलेंडर दी अद्धी रात
+business_day_saved	कारोबारी दिन सेव होई गेआ
+report_day_lens	«आज» गी इ'यां दिक्खो
+report_day_lens_help	सिर्फ दिक्खने लेई — इस कन्नै एह् नेईं बदलदा जे «दिन बंद करो» कदूं «आज» गी नमें सिरेआ शुरू करदा ऐ। «दिन बंद करो दे मताबक» पिछले दिन बंद थमां गिनदा ऐ; «अद्धी रातीं दे मताबक» स्थानी समें मताबक रातीं 00:00 बजे कटदा ऐ।
+report_lens_day_close	दिन बंद करो दे मताबक
+report_lens_midnight	अद्धी रातीं दे मताबक
+refresh_from_shop	दुकान से ताज़ा हो जाओ
+refund	वापसी
+remove_selected	चयनित हटाओ
+request_bill	बिल दी गुजारिश करो
+restaurant_name_ph	दुकान दा नाम (वैकल्पिक)
+restore_backup	बैकअप बहाल करो
+role_both	दोनों
+role_admin	एडमिन ने दी
+role_cashier	कैशियर जी
+role_customer	ग्राहक
+role_manager	प्रबंधक ने दी
+history_retention	व्यापारिक इतिहास
+history_retention_help	पुरानी बिक्री ते पुरानी टिकटें गी ऑटो-क्लियर करो। दवाईयां, स्टाफ, ते सेटिंग्स रुकदे न। क्लियर हुण सारे ट्रेडिंग पंक्तियां पोंछदा ऐ ते सेटअप रखदा ऐ।
+history_off	रखो
+history_day_close	दिन बंद होने पर
+history_after_hours	घंटों के बाद
+history_hours_ph	घंटे (1-168, डिफ़ॉल्ट 4) ऐ।
+history_hours_save	घंटों बचाओ
+history_clear_now	इतिहास साफ करो अब
+history_hours_saved	इतिहास घंटे बचाया
+rollup	सारांश रोलअप करना
+save_brand	ब्रांड बचाओ
+save_business_id	बिजनेस आईडी बचाओ
+save_features	सेव करो
+save_features_named	{name} बचाओ
+save_features_ok	{name} लेई सेव कीता गेदा सेटअप
+save_names	नाम बचाओ
+second_way	दूजा रास्ता
+server_ip_ph	सर्वर आईपी (जैसे 192.168.1.10)
+set_credit_limit	ग्राहक जां आपूर्तिकर्ता पर सीमा लागू करो
+set_login_selected	चयनित पर लॉगिन लागू करो
+set_login_named	{name} पर लॉगिन लागू करो
+shop	दुकान
+show	दिखाओ
+spreadsheet_csv	स्प्रेडशीट (CSV) ऐ।
+start_fresh	ताजा शुरू करो
+stop_extra_tills	एक्स्ट्रा टिल्स बंद कर दे
+backup_auto	हर रोज स्वचालित रूप कन्नै बैकअप लैता जंदा ऐ · पिछले {when} · पिछले 14 दिनें गी {dir} च रक्खेआ जंदा ऐ।
+backup_auto_none	हर रोज स्वतः बैकअप लैता जंदा ऐ — पैह्ला इक पल च चलदा ऐ।
+backup_copy_to	प्रतियां बी {dir} च जांदे न।
+backup_copy_btn	बैकअप गी बी इक फोल्डर च कॉपी करो...
+autostart_off	इस कंप्यूटर कन्नै शुरू करो
+autostart_on	इस कंप्यूटर कन्नै शुरू होंदा ऐ ✓ — रुकने लेई टैप करो
+autostart_done_on	एह् कंप्यूटर हून शुरू होने पर ऐप खोह् लदा ऐ — बिजली कटौती दे बाद दुकान दा सर्वर वापस आई गेदा ऐ।
+autostart_done_off	एह् कंप्यूटर शुरू होने पर ऐप नेईं खोह् लदा ऐ।
+device_forgotten	दुकान इस डिवाइस गी भुल्ली गेई — इसगी दुकान दे मौजूदा कोड कन्नै फिरी जोड़ी देओ। इस पर इंतजार करदे आर्डर रखे जांदे न।
+lan_offline	दुकान सर्वर अप्राप्य
+forget_device	भूल जाओ
+last_seen	दे खा
+copy_pair_code	जोड़ी कोड नकल करो
+new_pair_code	नई जोड़ी कोड
+pair_finishing	जोड़ी खत्म करना... दुकान दे लेजर लाना
+pair_opening	टिल्ल खोलदे होई...
+lan_offline_waiting	दुकान सर्वर अनपहुंच · {n} इंतजार करदा ऐ
+lan_connecting	दुकान कन्नै कनेक्ट होंदे होई...
+lan_live	जीओ
+lan_sending	{n} भेजना
+lan_sign_in_to_send	भेजने लेई फिर साइन इन करो {n}
+lan_pair_again	इस डिवाइस गी फिरी जोड़ी देओ
+lan_update_app	ऐप गी अपडेट करो — इस डिवाइस ते दुकान दे सर्वर दे बक्ख-बक्ख संस्करण न
+allow_firewall	होर डिवाइस गी कनेक्ट होने दी अनुमति देओ
+firewall_blocked	इस कंप्यूटर दा फायरवाल होर डिवाइस गी ब्लॉक करदा ऐ — टैप करो होर डिवाइसें गी कनेक्ट होने दी अनुमति देओ।
+firewall_waiting	एडमिन प्रॉम्प्ट दा इंतजार करदा ऐ...
+lan_join_help	दूए डिवाइस पर: क्लाइंट मोड → दुकान दा सर्वर (जां टाइप {addr}) → जोड़ी कोड {code} ढूंढो।
+lan_pair_status	Wi‑Fi {addr} दा
+lan_join_help_no_addr	इस डिवाइस गी इक पते आस्तै Wi‑Fi कन्नै कनेक्ट करो।
+lan_not_listening	डिवाइस गी स्वीकार नेईं करना (पोर्ट {port} व्यस्त)। ऐप गी दुबारा शुरू करो।
+lan_tills_off	एक्स्ट्रा टिल्स बंद होंदे न। उनेंगी कुसै होर डिवाइस गी ज्वाइन करने दी अनुमति देओ।
+paired_with	जोड़ीदार · {url} ऐ
+not_paired	जोड़ीदार नहीं
+choose_device_use	सर्वर जां क्लाइंट चुनो।
+paired_note	जोड़ी बना दी। बेचने लेई अनलॉक करो, जां नवीनतम लेई ताज़ा करो।
+last_update_at	आखिरी अपडेट: {time} ऐ।
+pair_intro	सर्वर गी ढूंढो, जां उंदा पता ते जोड़ी कोड टाइप करो.
+queue_waiting	दुकान पर पहुंचने दा इंतजार ({n}):
+queue_tries	कोशिश कीती {n} बार · आखिरी जवाब: {e}
+save_backup_copy	इक बैकअप कॉपी बचाओ...
+backup_copy_saved	बैकअप कापी सेव कीती गेई ऐ — इस डिवाइस (यूएसबी स्टिक जां कुसै होर डिवाइस) थमां दूर रक्खो
+backup_copy_overdue	{n} दिनें लेई इस डिवाइस गी कोई बी बैकअप कापी नेईं छड्डी ऐ — सेटिंग्स → बैकअप
+backup_copy_failed	बैकअप कापी उत्थें सेव नेईं होई सकेआ — कुसै होर थाह् र चुनो
+clock_off	इस डिवाइस दी घड़ी दुकान दे सर्वर थमां {min} मिंट दूर ऐ — इस डिवाइस पर सही समां सेट करो
+printers_heading	प्रिंटर
+printers_help	प्रिंटर ढूंढो, इसगी चुनने लेई इक टैप करो, फिर सिर्फ उस डिवाइस पर इक परीक्षण पृष्ठ प्रिंट करो। बिल प्रिंटर: बिल एंड स्लिप प्रारूप → बिल।
+printers_host_only	प्रिंटर दुकान दे डिवाइस (सर्वर) पर सेट कीते जंदे न। एह् टिल्ल उत्थें बिल ते पुरानी टिकट भेजदा ऐ — सर्वर पर रौह् ने गी ढूंढो / जोड़ो / असाइन करो। परीक्षण पृष्ठ ते बिल प्रिंट आकार सर्वर पर जाओ।
+printers_find_heading	प्रिंटर ढूंढो
+printers_find_tip	खोज इस डिवाइस गी स्कैन करदा ऐ ते सूची गी अद्यतन रखदा ऐ।
+printers_pool_empty	(अभी तक कोई नहीं — ढूंढें टैप करो)
+printer_assign_dd	असली प्रिंटर: {place} ऐ।
+printer_assign_pick	असली प्रिंटर चुनें
+printer_profile_heading	लेआउट
+vp_delivery_heading	डिलीवरी
+vp_delivery_help	एह् आभासी प्रिंटर किस चाल्लीं कम्म भेजदा ऐ — ओएस दस्तावेज, कच्चे बाइटें, जां ईएससी/पीओएस। स्लिप सामग्री (टाइप साइज, रैप, मार्जिन) दा फैसला बिल / स्लिप फार्मेट कन्नै कीता जंदा ऐ, इत्थै नेईं।
+vp_delivery_spooler	ओएस दस्तावेज (सिस्टम स्पूलर) ऐ।
+vp_delivery_escpos	ESC/POS थर्मल कमांड
+virtual_printer_new	नमां आभासी प्रिंटर
+virtual_printer_selected	“{name}” गी संपादत करना — स्विच करने लेई सूची च इक होर टैप करो
+config_layout_portrait	चित्र
+config_layout_landscape	लैंडस्केप
+config_send_os	सिस्टम स्पूलर
+config_send_escpos	ESC/POS
+virtual_printers_heading	आभासी प्रिंटर
+virtual_printers_empty	अजें तगर कोई आभासी प्रिंटर नेईं — हेठ मूल्य सेट करो, फिर बचाओ. तुंदे कोल किश होने दे बाद, संपादत करने लेई सूची च इक टैप करो।
+virtual_printer_name_ph	आभासी प्रिंटर दा नांऽ (वैकल्पिक)
+virtual_printer_create	आभासी प्रिंटर बनाओ
+virtual_printer_save	आभासी प्रिंटर बचाओ
+virtual_printer_delete	आभासी प्रिंटर गी हटाओ
+virtual_printer_created	आभासी प्रिंटर “{name}” बनाया गेआ
+virtual_printer_deleted	आभासी प्रिंटर “{name}” हटाया गेआ ऐ
+virtual_printer_updated	आभासी प्रिंटर अपडेट कीता गेआ
+virtual_printer_updated_named	आभासी प्रिंटर “{name}” अपडेट कीता गेआ
+virtual_draft_layout	अगले आभासी प्रिंटर आस्तै सेट कीते गेदे मान
+virtual_need_real	पैह् ले इक असली प्रिंटर चुनो
+virtual_need_select	हटाने लेई इक आभासी प्रिंटर चुनो
+real_printer_selected	चयनित: {name} ऐ।
+route_editing	संपादन: {name} ऐ।
+route_cleared	साफ हो गया {name}
+route_tap_selected	चयनित कीता गेआ
+printer_target_ph	सिस्टम प्रिंटर दा नांऽ जां मेजबान:9100
+printer_target_default	इस कंप्यूटर दा सामान्य प्रिंटर (खाली पता)
+route_bill	बिल
+station_print_pick_first	पैह्ले इक औषधालय दा खंड चुनो
+bill_printers_dd	बिल लेई प्रिंटर
+bill_printers_dd_n	{n} बिल लेई प्रिंटर · बदलने लेई टैप करो
+printer_mode_first	पैह्ले जेह्ड़ा कम्म करदा ऐ
+printer_mode_all	सब पर छापें
+station_vp_attached	प्रिंटर संलग्न ऐ
+station_vp_detached	स्टेशन से प्रिंटर हटाया
+print_test_page	इक परीक्षण पृष्ठ प्रिंट करो
+no_printer_assigned	कोई प्रिंटर नहीं
+test_page_pick_first	पैह् ले इक परीक्षण पृष्ठ आस्तै प्रिंटर चुनो — फिर इक परीक्षण पृष्ठ प्रिंट करो
+test_printers_dd	इक परीक्षण पृष्ठ आस्तै प्रिंटर
+test_printers_dd_n	{n} इक परीक्षण पृष्ठ लेई प्रिंटर · बदलने लेई टैप करो
+test_printer_picked	पर परीक्षण करो: {name}
+test_printer_cleared	पर परीक्षण नेईं कीता जा करदा: {name}
+test_page_sent_n	{n} प्रिंटरें गी भेजे गेदे परीक्षण पृष्ठ
+printers_saved	बचाया गया
+test_page_sent_one	{name} गी भेजे गेदे परीक्षण पृष्ठ — उस प्रिंटर दी जांच करो
+printers_found	पाया {n}: {list} ऐ
+printers_find_synced	पाया {n} — {new} नए
+printer_already_added	पहले ही जोड़ा गया
+printer_already_saved	पहले से ही बचाया गया: {name}
+find_printers	प्रिंटर ढूंढो
+printers_looking	देख रहा है...
+saving_printer	प्रिंटर जोड़ने दा...
+cancelled	रद्द कर दी गई
+press_back_again_exit	बाहर निकलने लेई दुबारा «वापस» दबाओ
+printers_tap_find	प्रिंटरें गी सूचीबद्ध करने लेई ढूँढो टैप करो जेह् ड़ा इस डिवाइस दा इस्तेमाल करी सकदा ऐ।
+printers_none_found	कोई बी नेईं लब्भा — सिस्टम प्रिंटर दा नांऽ जां आईपी (जियां 192.168.1.50) टाइप करो.
+printer_from_find	जोड़ा गया {name}
+queue_refused	दुकान ने स्वीकार नहीं कीता ({n}) — काउंटर पर हर इक दी जांच करो:
+clear_not_accepted	चेक कीता — इस सूची गी साफ करो
+device_name_ph	इस डिवाइस दा नां
+lan_last_update	पिछले अपडेट {time} ऐ
+lan_not_accepted	{n} स्वीकार नहीं कीता
+connected_now	जुड़े हुए हुन
+backup_failed	पिछले स्वचालित बैकअप असफल: {e}
+backup_overdue	{n} दिनें लेई कोई बैकअप नेईं — इस डिवाइस पर ऐप गी खुल्ला रक्खो तां जे एह् बैकअप लै सकै।
+disk_low	इस डिवाइस पर सिर्फ {mb} एमबी मुफ्त — बैकअप जल्द गै असफल होई जाङन। कुछ जगह मुक्त कर दे।
+connection_to_shop	दुकान कन्नै कनेक्शन
+supplier_name_ph	आपूर्तिकर्ता दा नांऽ (या ग्राहक)
+supplier_ph	सप्लायर दा
+switch_device	इस डिवाइस गी स्विच करो
+take_payment	भुगतान ले
+tax_added_till	{tax} अनन्य
+tax_inside_price	{tax} समावेशी ऐ
+tax_invoice	कर चालान दा
+till_to_bank	टिल्ल → बैंक
+units_heading	इकाइयां
+unlock_after_pairing	PIN दर्ज करो
+unlock_with_login	लॉगिन कन्नै अनलॉक करो
+unmark	अनमार्क
+update_my_password	मेरा पासवर्ड अपडेट करो
+update_my_pin	मेरा साइन-इन अपडेट करो
+duress_heading	आपातकालीन अनलॉक PIN (केवल मालिक)
+duress_help	विकल्पी। जेकर एह् पिन तुंदे बजाय अनलॉक पर टाइप कीता जंदा ऐ तां सब्भै किताबें दी प्रविश्टी पोंछी जंदी ऐ (बिक्री, लेजर, इतिहास) ते टिल्ल खुल्ली जंदी ऐ जि’यां मालिक सामान्य दिक्खने गी मिलदा ऐ — दवाईयां, कीमतें, काउंटरें, स्टाफ ते सेटिंग्स रौंह्दियां न। स्कीमा ते कॉन्फ़िगरेशन गी हटाया नेईं जंदा ऐ। तदूं गै इस्तेमाल करो जेकर तुस अनलॉक करने लेई मजबूर ओ। खाली छोड़ो ते बंद करने लेई बचाओ। कदें बी कुसै दे पिन दे समान नेईं।
+duress_pin_ph	आपातकालीन PIN (4-12 अंक) ऐ।
+duress_confirm_ph	पुष्टि करने लेई दुबारा टाइप करो
+save_duress_pin	इमरजेंसी बचाओ PIN
+clear_duress_pin	इमरजेंसी बंद करो PIN
+duress_on	आपातकालीन अनलॉक PIN चालू ऐ
+duress_off	आपातकालीन अनलॉक PIN बंद ऐ
+duress_saved	आपातकालीन अनलॉक PIN बचाया
+duress_cleared	आपातकालीन अनलॉक PIN बंद हो गया
+upi_amount_ph	UPI दी रकम
+void	बिक्री शून्य
+write_off_ap	ए पी बंद लिख दे
+write_off_heading	बंद करो (बिना भुगतान दे साफ)
+write_off_nil	बंद लिखो / शून्य बैलेंस
+your_brand	तुंदा ब्रांड (एप च)
+your_categories	तेरी श्रेणियां
+account_kind	खाता किस्म (एक टैप करो)
+actual_total_cap	ACTUAL TOTAL दा
+amend_help	संशोधन, शून्य, जां वापसी आस्तै इक बिक्री चुनो। संशोधन पूरा इतिहास रखे। गोल कुल लागू होने दे बराबर शुरू होंदा ऐ — सिर्फ गोल करने आस्तै संपादत करो। शून्य ते वापसी गी इक मालिक जां प्रबंधक PIN (ऊपर टाइप कीता गेदा; तुंदे नांऽ कन्नै रिकार्ड कीता गेदा) दी लोड़ होग।
+applied_total_cap	लागू कीता गेआ कुल
+bank_balance	बैंक बैलेंस
+bank_net_today	बैंक नेट आज
+branch_export_help	निर्यात बैकअप फोल्डर च branch_snapshot_CODE_DATE.json लिखदा ऐ ते इसदी नकल क्लिपबोर्ड च करदा ऐ. कुसै होर आउटलेट दे दिन आयात करने लेई, उस्सै फोल्डर च इसदी फाइल गी import_branch_snapshot.json दे रूप च सेव करो, फ्ही आयात पर टैप करो.
+brand_shown_help	ऐप दे अंदर स्क्रीन पर दिक्खेआ जंदा ऐ। इस डिवाइस पर इंस्टॉल कीते गेदे ऐप दा नांऽ ते आइकन प्लेटफार्म लिस्टिंग दे रूप च रौंह् दे न।
+app_icon	ऐप आइकन
+logo_help	ऐप च स्क्रीन पर वैकल्पिक दुकान निशान।
+onboard_layout	जो मिलदा ऐ
+item_photo_help	वैकल्पिक ऐ। बिना फोटो दे अस आइटम दे नांऽ थमां आद्याक्षर दस्सने आं।
+stamp_heading	डाक टिकट
+stamp_image_help	मुद्रित बिल ते ग्राहक प्रदर्शन पर वैकल्पिक डाक टिकट छवि।
+payment_qr_heading	भुगतान क्यूआर
+payment_qr_image_help	बिल ते ग्राहक प्रदर्शन पर स्थिर क्यूआर; नेईं ते भुगतान करने च उपर दित्ते गेदे वीपीए थमां इक गतिशील यूपीआई क्यूआर दा उपयोग होंदा ऐ।
+cash_in_hand	हत्थ च नकद (तिल)
+change_my_pin_heading	मेरा साइन इन करना
+connect_to_server	सर्वर कन्नै कनेक्ट होओ
+counter_locked	काउंटर 01 · ताला लगाया
+country_pack_help	इक कंट्री पैक टैक्स दा नांऽ ते गणित, इंस्टेंट-पे रेल, ते बिलें पर छपी दी बिजनेस आईडी सेट करदा ऐ। Kumkaj कुतै बी टैक्स दायर नेईं करदा ते सरकारी ई-चालान जारी नेईं करदा।
+currency_use_help	स्क्रॉल करो ते टैप करो कुसै बी समर्थत मुद्रा आस्तै इस्तेमाल करो।
+day_close_help	इक दिन बंद रिकार्ड करने कन्नै इस सारांश (ते दराज विचरण जेकर गिनती कीती गेई ऐ तां) आडिट लॉग च बचाई जंदी ऐ। बेचना बंद नहीं करदा।
+expenses_word	खर्चे
+feature_access_help	क्या ओह खोल सकदे न — वैकल्पिक; उपरली नौकरी पैह् ले थमां गै डिफ़ॉल्ट सेट करदा ऐ
+fresh_book_tabiyat	ताजा = खाली कैटलॉग (बाद च आइटम जोड़ो)। किताब = टाइप ओपनिंग स्टॉक ते तुहाडे कोल नीचे कौन है।
+fresh_selected	ताजा चयनित — कैटलॉग खाली रेहंदी ऐ। तैयार होने पर Done टैप करो।
+gross_word	सकल
+how_start	तुस किस चाल्ली शुरू करना चांह्दे ओ ?
+later_country_pack	बाद च: सेटिंग्स → कर ते भुगतान लेबल आस्तै अपना देश पैक लागू करो।
+local_badge	लोकल
+mix_type_hint_tabiyat	जरूरत पौने पर नकद / UPI / कार्ड / क्रेडिट दे पार बंडो। क्रेडिट गी उप्पर इक ग्राहक दी लोड़ ऐ।
+money_in_sales	(बिक्री) च पैसे
+net_word	नेट
+offline_badge	ऑफलाइन
+optional_login_help	वैकल्पिक लॉगिन (आईडी + पासवर्ड)। मालिक इक बारी सेट करदा ऐ; सिर्फ बरतूनी गै बाद च पासवर्ड बदली सकदा ऐ।
+or_unlock_login	या लॉगिन आईडी + पासवर्ड कन्नै अनलॉक करो
+or_unlock_shop_login	या दुकान लॉगिन कन्नै अनलॉक करो
+shop_login_help	वैकल्पिक: इस दुकान दे स्टाफ यूजरनेम ते पासवर्ड कन्नै पिन (ऑफलाइन कम्म करदा ऐ) दे बजाय अनलॉक करो।
+cloud_account_title	तबीयत खाता
+cloud_account_help	tabiyat.shop/account दे समान खाते कन्नै रजिस्टर करो जां साइन इन करो। तुंदी क्लाउड आईडी ते मुफ्त प्लान बनांदा ऐ।
+cloud_name_ph	नाम (वैकल्पिक) ऐ
+cloud_email_ph	ईमेल करो
+cloud_password_ph	पासवर्ड
+cloud_continue	जारी रक्खना
+cloud_forgot	पासवर्ड भूल गए?
+cloud_web_methods	गूगल ते होर तरीके वेबसाइट पर
+cloud_signing_in	साइन इन करदे होई...
+cloud_sending_reset	रीसेट लिंक भेजना...
+cloud_forgot_sent	जेकर उस ईमेल दा खाता ऐ तां रीसेट लिंक रस्ते च ऐ।
+cloud_welcome	{user} · {plan} दे रूप च साइन इन कीता गेदा ऐ
+cloud_created	खाता बनाया गया। कदूं करी सकदे ओ इस गल्लै गी सत्यापन करने लेई अपने ईमेल दी जांच करो।
+cloud_cancel	रद्द करो
+permission_preset	नौकरी
+product_only_tabiyat	तबियात फार्मेसी ऑपरेटिंग सिस्टम ऐ: दवाई बेचना, बैच/एक्सपायरी बहीखाता, क्रेडिट ते किताबें — तुंदे डिवाइस पर ऑफलाइन। अनुसूची एच / आरएक्स झंडे मालिक दे नोट न, अनुपालन नेईं।
+purchases_cogs	खरीददारी (COGS) ऐ।
+restore_help	बहाल करो: इक बैकअप चुनो। लेजर उस बेल्लै दे समान खुलदे न; लेजर जि’यां हून न, पैह् ले बचाइयै रक्खेआ जंदा ऐ, तां जे इसगी वापस कीता जाई सकै।
+wipe_data_heading	लोकल डेटा गी हटाओ
+wipe_data_help	सिर्फ मालिक — विंडोज अनइंस्टॉल दे समान विकल्प। बिजनेस रिकार्ड ट्रेडिंग इतिहास गी साफ करदा ऐ पर आइटम ते सेटअप (जियां आपातकालीन अनलॉक पिन) रखदा ऐ। दुकान सेटअप किताबें दा डेटाबेस हटांदा ऐ। स्क्रीन प्राथमिकताएं विंडो/भाषा साफ करदी ऐ। मालिक पिन कन्नै पुष्टि करो। टीम पर आपातकालीन अनलॉक पिन बक्खरा ऐ (अनलॉक पर गुप्त पोंछना)।
+wipe_trading	बिजनेस रिकार्ड
+wipe_schema	दुकान सेटअप करना
+wipe_ui	स्क्रीन प्राथमिकताएं
+wipe_owner_pin_ph	मालिक PIN हटाने के लिए
+wipe_delete_selected	चयनित हटाओ
+wipe_owner_only	सिर्फ मालक गै लोकल डेटा गी हटाई सकदा ऐ।
+restore_owner_only	सिर्फ मालिक गै इक बैकअप गी बहाल करी सकदा ऐ।
+wipe_owner_pin_needed	लोकल डेटा गी हटाने लेई मालिक PIN दर्ज करो।
+wipe_nothing_selected	पैह्ले कीऽ हटाना ऐ, इसगी चुनो।
+wipe_done	चयनित लोकल डेटा हटाई दित्ता गेआ।
+wipe_schema_done	दुकान सेटअप मिटा गेआ — जारी रक्खने लेई सर्वर जां क्लाइंट चुनो.
+rounded_total	गोल कुल
+setup_app_tabiyat	तबियात सेट कर दे
+shop_logo_optional	दुकान दा लोगो (वैकल्पिक)
+stock_type_help	आइटम दा नांऽ (इसदा इक हिस्सा काफी ऐ), इक मात्रा टाइप करो, फिर समायोजित करो। आइटम जेह् ड़े अजें तगर गिने गेदे नेईं न, उ’नेंगी इक बारी ट्रैकिंग शुरू करने दी लोड़ ऐ।
+team_owner_help	किसे गी जोड़ने लेई व्यक्ति गी खाली छोड़ो: नांऽ, नौकरी, यूजरनेम, PIN, ते इक वैकल्पिक पासवर्ड, फिर जोड़ो. उस्सै किस्म दे फार्म गी संपादत करने आस्तै इक माह् नू चुनो — नांऽ, यूजरनेम, पासवर्ड, स्क्रीन, ते अधिकार — फिर सेव करो. तुंदा अपना PIN ते पासवर्ड थल्ले इक साइन-इन ऐ। मालिक किसे होर दा PIN नहीं बदलदा।
+staff_name_ph	स्टाफ दा नाम
+staff_copy_hire_ph	(वैकल्पिक) थमां सेटअप दी नकल करो
+staff_copy_hire	इस व्यक्ति दे सेटअप दा इस्तेमाल करो
+staff_edit_name_ph	नाम प्रदर्शित करो
+staff_rename	नाम बचाओ
+staff_copy_edit_ph	सेटअप गी कुसै होर माह् नू थमां नकल करो
+staff_copy_edit	चयनित पर उंदा सेटअप कॉपी करो
+staff_copy_edit_onto	उंदे सेटअप गी {name} पर कॉपी करो
+staff_deactivate_named	{name} गी हटाओ
+staff_renamed	नाम बचाया
+staff_setup_copied_hire	सेटअप {name} थमां नकल कीता गेआ — इक नमां नांऽ ते PIN सेट करो, फिर स्टाफ जोड़ो
+staff_setup_copied_edit	{from} दे सेटअप गी {to} पर नकल कीता गेआ।
+staff_copy_need_selected	पैह्ले किस गी संपादत करना ऐ, चुनो
+staff_copy_same	वही व्मजक्त शै — ककवी औय को ऩसॊद कयें
+staff_rename_need_selected	पैह् ले कुस दा नांऽ बदलना ऐ चुनो
+team_pick_hint	किस गी संपादत करना ऐ चुनो — स्क्रीन, पैसे दे अधिकार, ते स्टेशन सिर्फ उस व्यक्ति आस्तै गै दिक्खे जंदे न।
+team_features_changed	स्क्रीन बदली गेई — इस व्यक्ति आस्तै सेटअप बचाओ
+team_rights_changed	अधिकार बदले गे — इस व्यक्ति आस्तै सेटअप बचाओ
+they_owe_us	उह साडे कोल कर्जादार हन
+unit_at_cap	इकाई @
+units_help	आइटम लेबल (किलोग्राम, टुकड़ा, बैग) लेई कोड। हर इक इकाई गी — सीधे जां होर इकाइयें दे माध्यम कन्नै — इक मानक (किलोग्राम · सेमी · मिलीलीटर · पीसी) कन्नै जोड़ना होग, उदा. 1 टोकरा = 2 डिब्बा ते 1 डिब्बा = 20 सेमी। रूपांतरण: 1 थमां = कारक ते। मुद्राएं कदें बी इकाइयां नेईं होंदियां न।
+units_picker_help	खरीदें ते आइटम पिकरें च इक इकाई गी दस्सने लेई चालू/बंद टैप करो। बंद इकाइयां अजें बी बदलदियां न।
+unit_picker_on	पर
+unit_picker_off	बंद
+we_owe_them	असी उंदे उप्पर कर्जादार आं
+who_unlocking	कौन अनलॉक कर रहा है?
+locked_word	ताला लगा दी
+set_owner_pin	सेट मालिक PIN ऐ
+enter_owner_passcode	मालिक पासकोड दर्ज करो
+enter_staff_passcode	स्टाफ पासकोड दर्ज करो
+pin_hint_choose	4–12 अंक चुनो · सेव करने लेई दर्ज करो जां अनलॉक करो
+pin_hint_new	नमें 4–12 अंकें दा मालिक PIN · दर्ज करो जां अनलॉक करो
+pin_hint_shop_code	दुकान डिवाइस · जोड़ी कोड {}
+pin_hint_books	एह् उपकरण लेजरें गी पकड़दा ऐ
+pin_hint_paired	जोड़ीदार होने तक अतिरिक्त — बेचने के लिए अनलॉक
+pin_hint_pair_first	अतिरिक्त टिल्ल — पहले दुकान डिवाइस कन्नै जोड़ी
+unlock_to_continue	जारी रखने लेई अनलॉक करो
+no_staff_yet	अजे तक कोई स्टाफ नहीं — मालिक दे रूप च अनलॉक, फिर टीम
+icon_new_selected	आइकन: नमीं फाइल चुनी गेई ऐ — ब्रांड सहेजें टैप करो
+icon_custom	आइकन: कस्टम स्थल निशान
+icon_default	आइकन: Kumkaj निशान (डिफ़ॉल्ट) — इक कस्टम इक चुनें
+logo_yours	लोगो: तुंदी दुकान दा लोगो — स्क्रीन ते रसीदें पर दस्सेआ गेदा ऐ
+logo_default	लोगो: Kumkaj निशान (डिफ़ॉल्ट) — जेकर तुंदे कोल ऐ तां अपना चुनो
+setup_complete	सेटअप पूरा होई गेआ
+onboard_fresh_tmpl	ताजा · {} — कैटलॉग खाली शुरू होंदी ऐ; आइटम च जोड़ो, फिर पूरा होई गेआ।
+onboard_book_tmpl	लेजर · {} — आइटम ते ओपनिंग क्रेडिट जोड़ो, फिर पूरा होई गेआ।
+tmpl_blurb	फार्मेसी काउंटर: दवाईयां, बैच/एक्सपायरी, खाटा, किताबें।
+reports_facet_title	रिपोर्टां दी
+reports_facet_help	दिन लेजर, ग्राहक जां आपूर्तिकर्ता दी उम्र बढ़ने, बैंक पोस्टें, ते अवधि पी एंड एल।
+against_bill_ph	उपरले बिल # दे खिलाफ (वैकल्पिक)
+aliases_ph	उपनाम, छोटे नाम — अल्पविराम अलग
+amount_blank_full_ph	रकम (रिक्त = पूरा बैलेंस)
+amount_owed_ph	बकाया रकम
+amount_ph	रकम
+amount_received_ph	मिली रकम
+amount_we_pay_ph	रकम असीं देंदे हां
+business_name_ph	बिजनेस दा नाम
+code_bag_ph	कोड (बैग) ऐ।
+conv_factor_ph	कारक (25 = 1 बैग → 25 किलो) ऐ।
+country_code_ph	देश कोड उदा. आईएन, जीबी, यूएस, एई, बीआर
+credit_khata_amount_ph	क्रेडिट / क्रेडिट लेजर दी रकम
+credit_limit_ph	क्रेडिट सीमा (0 = कोई बी नेईं)
+from_code_ph	कोड (बैग) थमां
+login_id_opt_ph	उपयोगकर्ता दा नांऽ (आवश्यक, अनोखा)
+manager_pin_ph	प्रबंधक PIN गी मंजूरी देना (केवल जेकर तुस शून्य नेईं करी सकदे)
+new_branch_name_ph	नई शाखा दा नाम
+new_password_ph	नमां पासवर्ड (वैकल्पिक)
+new_pin_ph	नई PIN (4-12 अंक) ऐ।
+note_bank_ph	नोट (जमा, निकासी, ...) ऐ।
+note_buy_expense_ph	नोट (ईंधन, किराया, ...) ऐ।
+options_tabiyat_ph	विकल्प — आकार *: छोटे = 199, बड़ा = 399…
+phone_ph	फोन
+place_name_ph	इस जगह दा नाम
+qty_example_ph	मात्रा (जैसे किलोग्राम लेई 1.5)
+quantity_ph	मात्रा
+reason_required_ph	कारण (आवश्यक) ऐ
+service_pct_ph	सेवा % वैकल्पिक 0/10/12 ऐ
+short_code_ph	लघु कोड (एमजी02) ऐ।
+starting_password_ph	पासवर्ड शुरू करना (वैकल्पिक)
+starting_pin_ph	PIN (4-12 अंक) शुरू करना
+tax_rate_ph	कर दर दा नांऽ जां % — मानक, घट्ट कीता गेआ, 0, 5, 12, 18, 20
+to_code_ph	कोड करने लेई (किलो)
+uncleared_no_ph	ऊपर अस्पष्ट #
+unit_cost_ph	इकाई लागत
+unit_name_bag_ph	नाम (बैग) दा
+unit_plate_ph	इकाई (खाली = हर एक)
+pay_credit	खाते पर
+book_kind_today	आज लेजर
+book_kind_month	इस महीने लेजर
+book_kind_aging	बकाया / डेबिट-क्रेडिट ऐ
+book_kind_balance	बैलेंस शीट दा
+order_help	आइटम गी जोड़ने लेई टैप करो।
+categories_help	उपरले आइटम गी उस श्रेणी दे हेठ रक्खने लेई «इस्तेमाल करो» टैप करो। फोटो श्रेणी गी तस्वीर दिंदा ऐ; बगैर आद्याक्षर दस्सदा ऐ।
+dish_search_ph	नाम, नमक या बारकोड सर्च करो...
+sizes_as_items_ph	अलग आइटम दे रूप च आकार (वैकल्पिक) — आधा = 120, पूरा = 200
+dish_group_ph	ताकत / पैक समूह (वैकल्पिक) — उदा. 500 मिलीग्राम पट्टी
+discount	छूट दी
+remove_discount	छूट हटा दे
+apply_discount	छूट लागू करो
+save_opening_cash	ओपनिंग कैश बचाओ
+close_shift_print	शिफ्ट बंद करो ते पर्ची प्रिंट करो
+discount_ph	10% या 50 दा
+discount_reason_ph	कारण (नियमित ग्राहक, देरी…)
+opening_float_ph	आज सवेरे दराज में डाल दी नकदी
+shift_counted_ph	हैंडओवर पर नकद गिनेआ
+opening_float	नकद खोलना (फ्लोट)
+shift_handover	शिफ्ट हैंडओवर
+shift_since	इस बदलाव दे बाद दा
+expected_in_drawer	दराज में उम्मीद ऐ
+right_discount	छूट दे दे
+new_category_row	नमीं श्रेणी — उसलै बनाई जंदी ऐ जिसलै तुस आइटम गी सेव करदे ओ
+your_category	तुंदी श्रेणी
+suggested_category	सुझाव दित्ता गेआ — साढ़े आइटमें थमां
+category_search_ph	श्रेणी — अपनी खोज करो या कोई नमां टाइप करो
+cancel_item_short	रद्द करो
+return_to_customer	ग्राहक गी वापस आओ
+short_by	संक्षेप च
+tip_not_sale	टिप (स्टाफ दा, बिक्री नहीं)
+right_settle	भुगतान ले
+right_allowed	अनुमति दी गई
+right_with_approval	मंजूरी दे नाल
+right_denied	इजाजत नहीं
+editing_staff	संपादन करना
+finding_server	इस Wi‑Fi पर दुकान दा सर्वर ढूंढ रहे हो।
+no_server_found	कोई नहीं पाया। सर्वर पर: सेटिंग्स → होर डिवाइस → अतिरिक्त टिल्स (उसी Wi‑Fi) दी अनुमति देओ। या उथे दस्सेआ गेदा आईपी टाइप करो।
+servers_found_pick	जिस दुकान कन्नै तुस कनेक्ट होना चांह् दे ओ उस दुकान पर टैप करो।
+server_host_selected	{host} दा उपयोग करदे होई — जोड़ी कोड दर्ज करो, फिर हून जोड़ी करो।
+approval_pin_ph	प्रबंधक PIN (केवल पूछे जाने पर)
+menu_search_ph	आइटम जां शॉर्ट कोड दी खोज करो
+customer_paid_ph	ग्राहक ने भुगतान कीता
+tip_ph	टिप
+find_server	दुकान दा सर्वर ढूंढो
+bill_format	बिल दा प्रारूप
+bill_header_ph	पता | फोन
+fssai_ph	नशा लाइसेंस न. (वैकल्पिक — तुंदी शब्दावली)
+bill_footer_ph	पाद लेख (जैसे धन्यवाद, दोबारा दौरा करो)
+kot_field_on	दिखाओ
+kot_field_off	छुपा दे
+kot_field_show	दिखाओ
+kot_field_hide	छुपा दे
+bill_line_shop	दुकान
+bill_line_address	पता
+bill_line_fssai	FSSAI
+bill_line_title	शीर्षक
+bill_line_customer	ग्राहक
+bill_line_bill_no	बिल नं.
+bill_line_time	वक्त
+bill_line_cashier	कैशियर जी
+bill_line_items	आइटम
+bill_line_total	कुल
+bill_line_footer	पाद लेख
+bill_line_upi	UPI
+kot_weight_light	रोशनी
+bill_kot_panel_help	बिल लेआउट ते सामग्री दी चौड़ाई। कैशियर ने बिल जारी कीता जां निपटाया — पूरी बिक्री दी कहानी किताबें च गै रौंह्दी ऐ।
+std_size_ph	उदा. 18, 20, 26 ऐ...
+kot_weight_regular	नियमित
+kot_weight_bold	बोल्ड
+kot_align_start	शुरू कर दे
+kot_align_center	केंद्र
+kot_align_end	अंत
+content_width_bill	बिल सामग्री चौड़ाई (मिमी) ऐ।
+content_width_ph	या इक सामग्री चौड़ाई, 40-210 मिमी टाइप करो
+content_width_bill_help	ग्राहक दा बिल किन्ना चौड़ा छपदा ऐ। डिफ़ॉल्ट 210 मिमी (पृष्ठ)। 58 मिमी संकीर्ण पर्ची, 80 मिमी चौड़ी पर्ची, 112 मिमी 4-इंच, 210 मिमी ए4-चौड़ाई। 40 थमां 210 तगर दा कोई बी वैल्यू टाइप करो टिकटें दी अपनी चौड़ाई स्लिप टैब पर होंदी ऐ।
+vp_paper_width	सामग्री चौड़ाई (मिमी) ऐ।
+vp_paper_width_ph	या इक सामग्री चौड़ाई, 40-210 मिमी टाइप करो
+vp_paper_width_help	सामग्री दी चौड़ाई बिल एंड स्लिप फार्मेट दे अंतर्गत सेट कीती जंदी ऐ — बिल (डिफ़ॉल्ट 210 मिमी) ते टिकट (डिफ़ॉल्ट 80 मिमी) आस्तै बक्ख-बक्ख।
+std_size	फॉन्ट दा साइज
+kot_copies	प्रतियां
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	टेस्ट बिल
+test_bill_sent	बिल पूर्वावलोकन भेजा
+test_print_no_printer	उस कम्मै आस्तै कोई प्रिंटर नेईं — इस स्क्रीन पर इक चुनो
+std_print	बिल प्रिंट साइज
+std_print_help	ओएस / दस्तावेज प्रिंटरें पर मानक पोर्ट्रेट ते लैंडस्केप बिल जॉबें लेई फॉन्ट आकार (बिंदु दर्ज करो — छोटे/सामान्य/बड्डे नेईं)। दोनों ओरिएंटेशन पर इक ही आकार।
+save_std_print	बिल प्रिंट साइज बचाओ
+std_print_saved	बिल प्रिंट साइज बचाया
+print_brand_kit	प्रिंट ब्रांड किट
+print_brand_kit_help	बिल चेहरे ते लैन ग्राहक डिस्प्ले पर वैकल्पिक स्टाम्प ते भुगतान क्यूआर छवियां। उपर दित्ते गेदे वीपीए थमां डायनामिक यूपीआई क्यूआर अजें बी उसलै कम्म करदा ऐ जिसलै कोई बी भुगतान क्यूआर छवि सेट नेईं कीती जंदी ऐ।
+choose_stamp	डाक टिकट चुनें
+clear_stamp	साफ डाक टिकट
+stamp_set	डाक टिकट: फाइल पर — ग्राहक प्रदर्शन पर दस्सेआ गेआ ऐ ते छपे दे बिलें पर नांऽ दित्ता गेआ ऐ
+stamp_none	डाक टिकट: कोई नहीं
+choose_payment_qr	भुगतान क्यूआर चुनें
+clear_payment_qr	भुगतान साफ करो क्यूआर
+payment_qr_set	भुगतान QR: फाइल पर — ग्राहक प्रदर्शन पर दिक्खेआ गेआ (उत्थें रकम यूपीआई QR दी जगह लैंदा ऐ)
+payment_qr_none	भुगतान क्यूआर: कोई बी नेईं — भुगतान करदे बेल्लै UPI आईडी थमां रकम क्यूआर
+team_pick_ph	संपादत करने आस्तै स्टाफ — नांऽ, यूजरनेम, जां चुनना
+select_staff	इस स्टाफ गी चुनो
+rights_help	इस व्यक्ति आस्तै पैसे दी कार्रवाई — साइकिल करने लेई टैप करो: अनुमति ऐ → बॉस पिन दी लोड़ ऐ → अनुमति नेईं ऐ। प्रिंट बिल फिर बिल ही है; खंड हेठ दित्ती गेदी जांच सूची ऐ।
+own_item_name	इसदा इस्तेमाल अपने खुद दे आइटम दे नांऽ दे रूप च करो
+on_your_menu	दवाई दी सूची च
+edit	संपादन करो
+schemes	योजनाएं / पेशकशें
+schemes_help	खरीद-एक-मिल-एक, प्रतिशत छूट, ते फिक्स्ड बंडल। उदाहरण : 2 पेरासिटामोल खरीदें 1 विटामिन पाओ।
+scheme_bogo_ph	2 पेरासिटामोल खरीदें 1 विटामिन पाओ
+add_scheme	BOGO जोड़ दे
+schedule_ph	समय (जैसे सोम-शुक्र 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI भुगतानकर्ता दा नाम (वैकल्पिक)
+show_upi_qr	UPI क्यूआर दिखाओ
+close_upi_qr	बंद करो
+upi_qr_help	ग्राहक स्कैन करदा ऐ ते भुगतान करदा ऐ। टैप करो भुगतान लेओ उंदे भुगतान दे बाद। दूई स्क्रीन: लैन पर सर्वर यूआरएल /प्रदर्शन खोलो।
+role_help_customer	भूमिका: ग्राहक — क्रेडिट लेजर (ओह् साढ़े उप्पर बकाया न)। उसी ग्राहक जां आपूर्तिकर्ता स्टॉक दी आपूर्ति बी करी सकदा ऐ।
+role_help_both	भूमिकाएं: ग्राहक + आपूर्तिकर्ता — इक ग्राहक जां आपूर्तिकर्ता, क्रेडिट लेजर ते देय लेजर, रिपोर्टें च शुद्ध।
+role_help_supplier	भूमिका: आपूर्तिकर्ता — खरीददारी लेई अस उंदे उप्पर बकाया आं।
+price_ph	कीमत
+price_ph_gst_inside	कीमत ({tax} समेत) ऐ।
+taxable_value	कर योग्य मूल्य
+gst_inside_price_note	({tax} समेत) ऐ।
+template_heading	स्टार्टर आइटम
+template_info	{c} श्रेणियां ते {d} आइटम फोटो कन्नै, जोड़ने लेई तैयार। कीमतें ₹0 थमां शुरू होंदी ऐ — बाद च अपना सेट करो।
+template_import	पूरा टेम्पलेट आयात करो
+template_confirm	{d} आइटम गी उंदी श्रेणियें कन्नै जोड़ो? तुहाडे कोल पहले तों ही आइटम जिवें हन उवें ही रहंदे ने।
+template_yes	जी हां, आयात
+template_importing	दवाईयां आयात करदे होई...
+template_import_progress	आयात करना... {d}/{t}
+template_done	साढ़े टेम्पलेट दा हर इक आइटम तुंदी आइटम पर ऐ।
+template_imported	{d} आइटम ते {c} श्रेणियां जोड़ियां गेइयां — इस स्क्रीन पर उंदी कीमतें गी सेट करो
+client_template_heading	आयात कैटलॉग
+client_template_info	{title}: {c} श्रेणियां, कीमतें, फोटो, ते उपनाम कन्नै {d} आइटम। सिर्फ लापता आइटम — तुंदे कोल पैह्ले थमां गै नांऽ रौंह्दे न।
+client_template_import	इन दवाइयां आयात करें
+client_template_confirm	{title} थमां {d} आइटम जोड़ो? तुहाडे कोल पहले तों ही आइटम जिवें हन उवें ही रहंदे ने।
+client_template_importing	आयात करना {title}...
+client_template_done	{title} दा हर आइटम तुंदी आइटम पर ऐ।
+client_template_imported	{title} थमां {d} आइटम ते {c} श्रेणियां जोड़ियां गेइयां
+app_template_heading	दुकान टेम्पलेट
+app_template_blurb	शुरुआती कैटलॉग ते दुकान सेटिंग्स चुनो। «फिलहाल छोड़ दे» टैप करने पर शेल्फ खाली रौह्ग।
+app_template_skip	फिलहाल छोड़ दे
+app_template_status	सर्वर त्यार ऐ — टेम्पलेट आयात करो, जां छोड़ी देओ
+app_template_importing	{title} लागू करदे होई...
+app_template_import_selected	चुनेआ दा आयात करो
+app_template_wipe_warn	इस कन्नै बही दा कारोबारी डेटा (बिक्री, खाते) साफ होई जाग ते टेम्पलेट दी दुकान सेटिंग्स लागू होई जाङन। जारी रक्खना ऐ?
+app_template_wipe_continue	जारी रखो
+app_template_wipe_cancel	रद्द करो
+app_template_from_device	इस डिवाइस थमां आयात करो
+app_template_from_device_help	ओह् फोल्डर चुनो जिस च template.json ऐ (shop_defaults.json होऐ तां ओह् बी)।
+settings_app_tmpl_note	पूरे दुकान पैक: कैटलॉग ते दुकान सेटिंग्स। कुसै पैक गी दबारा आयात करने पर बिक्री ते खाते साफ होई जंदे न, फ्ही पैक दी दुकान सेटिंग्स लागू होंदियां न।
+app_tmpl_named	{name} दुकान टेम्पलेट
+cancel	रद्द करो
+removing	हटाया जा करदा…
+removed	हटाई दित्ता
+updating_order	अपडेट होआ करदा…
+order_updated	ऑर्डर अपडेट होई गेआ
+opening_client	क्लाइंट खोलने दा...
+preparing_desk	डेस्क तैयार करदे होई...
+opening_server	सर्वर खोलने दा...
+creating_server	सर्वर बनाना...
+setup_restoring	बैकअप बहाल होआ करदा ऐ…
+setup_restored	बहाल होई गेआ — उस बैकअप दे मालिक PIN कन्नै अनलॉक करो।
+add_dishes	दवाइयां पाओ
+order_so_far	इस आर्डर पर: {n} · {total}
+no_dish_match	कोई बी आइटम “{q}” कन्नै मेल नेईं खंदा।
+pick_done	हो गया
+dishes_n	{n} आइटम
+reorder_ph	पर और खरीदें
+set_reorder	पुनर्क्रमण स्तर सेट करो
+low_stock_alert	कम चलने — जल्द ही खरीदें: {items}
+unpriced_note	तुंदी आइटमें पर {n} आइटमें दी अजें तगर कोई कीमत नेईं ऐ — ओह् 0 पर बिल करदे न जदूं तगर तुस इक सेट नेईं करदे ओ।
+show_unpriced	बिना कीमत दे सिर्फ आइटम दिखाओ
+show_all_dishes	सारे आइटम दिखाओ
+role_title_rest_ph	भूमिका दा शीर्षक (जैसे कप्तान, हेड कुक)
+preset_help_rest	कैशियर : बेच दे। प्रबंधक: बेचना + आइटम + शून्य / संशोधन करना।
+kind_resale	दवाई खरीदी
+kind_dish	स्टॉक ना गिनना
+buy_unit_ph	इकाई (किलो, लीटर, पीसी) ऐ।
+add_another_way	+ इक होर तरीका जोड़ो
+parts_status	{b} · {c} बाएं दा {a} दर्ज कीता
+save_expense	खर्चा बचाओ
+rest_ph	आराम करो
+low_badge	कम
+stock_empty	अजें तगर स्टॉक च कुसै बी चीजै दा नेईं — जेह्ड़ा तुस खरीदने पर रिकार्ड करदे ओ ओह् इत्थै दिक्खेआ जंदा ऐ।
+recent_changes	हाल दे बदलाव
+lane_declared_label	कर चालान दा
+lane_owner_label	नकद ज्ञापन
+money_lane_bill	बिल: {lane} ऐ।
+sel_copy	नकल करो
+sel_select_all	सब चुनो
+sel_copied	नकल होई गेई
+nav_loading	लोड होआ करदा ऐ…
+bill_line_logo	लोगो
+bill_logo_picture	तस्वीर
+bill_logo_help	चौड़ाई ते उच्चाई px च। खाली होऐ तां तस्वीर दे मताबक: इक खाली तां आकार बनेआ रौंह्‌दा, दोऐ खाली तां अपना असली नाप; दोऐ भरे तां अंदर समाई जंदी, कदें खिच्चदी नेईं। तस्वीर नेईं: दस्सेआ लोगो अपनी उच्चाई खाली थाह्‌र बनाइयै रखदा; छपाओ उसी हटाई दिंदा।
+bill_logo_choose	तस्वीर चुनो
+bill_logo_remove	तस्वीर हटाओ
+bill_logo_none	कोई तस्वीर नेईं
+bill_logo_unreadable	एह् ऐप पढ़ी सकने आह्‌ली तस्वीर नेईं
+bill_logo_width	चौड़ाई (px)
+bill_logo_height	उच्चाई (px)
+bill_logo_tones	धूसर
+bill_logo_tones_help	ठोस: हर बिंदु काला जां चिट्टा, साफ लोगो आस्तै। छायादार: धूसर बरीक बिंदुएं दे नमूने बनी जंदे, तस्वीरें ते हल्की छाया आस्तै।
+bill_logo_solid	ठोस
+bill_logo_shaded	छायादार
+print_head_dots	प्रिंट हेड दी चौड़ाई (डॉट)
+print_head_dots_help	थर्मल हेड च आड़े डॉट दी गिनतरी — मते सारे 58 mm प्रिंटरें च 384, मते सारे 80 mm च 576, केईं 104 mm च 832 (ओदा मैनुअल दिक्खो)। सिर्फ ESC/POS लेई। इस थमां चौड़ी पर्ची हेड दे कनारे उप्पर कट्टी दित्ती जंदी ऐ, अगली लैन च लपेटी नेईं जंदी। खाली: जिʼयां बनी ऐ तिʼयां भेजी जंदी ऐ।
+settings_sec_sms	स्थानीय SMS
+sms_local_help	फोन पर: SMS Gateway खोलो, नमें ऐप गी इजाजत देओ, 6 अंकां दा कोड इत्थें लिखो। इक्को Wi-Fi। फोन ना जुड़या होए तां SMS कतार च रौह्ग, काउंटर चलदा रौह्ग।
+sms_local_code_ph	6 अंकां दा इजाजत कोड
+sms_local_pair	फोन जोड़ो
+sms_local_forget	फोन भुल्लो
+sms_local_unpaired	कोई फोन नेईं जुड़या — SMS कतार च ऐ
+sms_local_paired	जुड़ गेआ: {url}
+sms_local_server_only	दुकान दे डिवाइस पर SMS फोन जोड़ो
+sms_local_pairing	Wi-Fi पर फोन खोह्जदा प्या ऐ...
+sms_local_paired_ok	फोन जुड़ गेआ। कतार दा SMS जाग।
+sms_local_forgotten	SMS फोन भुल्लया गेआ। संदेश कतार च रौह्गन।
+sms_local_bad_code	SMS Gateway दा 6 अंकां दा कोड लिखो
+sms_local_busy	फोन पैह्थें थमां खोह्जदा प्या ऐ
+sms_local_not_allowed	SMS जोड़ाई बदलने दी इजाजत नेईं

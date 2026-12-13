@@ -1,0 +1,237 @@
+# Armenian — Հայերեն (hy). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Օրինակ
+download_free	Ներբեռնել անվճար
+whatsapp_for_a_demo	Ցուցադրում WhatsApp-ով
+free_on_android_windows_and	Անվճար Android-ում, Windows-ում և Linux-ում։
+the_pharmacy_counter	դեղատան վաճառասեղան
+pharmacy_counter	Դեղատան վաճառասեղան
+tabiyat_the_pharmacy_counter	TABIYAT · ԴԵՂԱՏԱՆ ՎԱՃԱՌԱՍԵՂԱՆ
+pharmacy_counter_offline_your_books	Դեղատան վաճառասեղան։ Անցանց։ Ձեր հաշվառումը։
+medicines_barcode_and_salt_search	Դեղեր, որոնում շտրիխ-կոդով և ակտիվ նյութով, խմբաքանակ և պիտանելիության ժամկետ ձեր հաշվառման համար՝ ձեր սարքերում։ Միայն սեփականատիրոջ նշումներ. երբեք կեղծ համապատասխանություն դեղերի մասին օրենքին։
+tap_the_bill_to_walk	Հպեք հաշվին՝ վաճառասեղանի վաճառքը հետևելու համար
+cash_memo	Կանխիկ կտրոն
+ready	Պատրաստ
+total	Ընդամենը
+tap_to_add_the_first	Հպեք՝ առաջին դեղն ավելացնելու համար
+example_pharmacy_lines_not_a	Դեղատան տողերի օրինակ, ոչ թե իրական դրամարկղ։ Tabiyat-ը գնում է նույն ճանապարհով՝ վաճառք → հաշվարկ → օրվա մատյան։
+n_2_counter_sell	2 · ՎԱՃԱՌՔ ՎԱՃԱՌԱՍԵՂԱՆԻ ՄՈՏ
+medicine_quantity_pay_three_taps	Դեղ, քանակ, վճարում՝ երեք հպում։
+upi_qr_ready	UPI QR-ը պատրաստ է
+example_bill	Հաշվի օրինակ
+fast_counter_billing	Արագ հաշիվներ վաճառասեղանի մոտ
+add_the_line_set_the	Ավելացրեք տող, նշեք քանակը, հաշվարկեք՝ կանխիկ, UPI կամ բաժանված։
+gst_tax_invoice_or_cash	GST հարկային հաշիվ-ապրանքագիր կամ կանխիկ կտրոն
+the_bill_lane_you_need	Հաշվի այն տեսակը, որ անհրաժեշտ է վաճառքի համար։
+day_book_follows	Օրվա մատյանը հետևում է
+every_tender_lands_in_books	Վաճառքը փակելիս յուրաքանչյուր վճարում ընկնում է «Օրվա մատյան»։
+n_3_barcode_salt	3 · ՇՏՐԻԽ-ԿՈԴ ԵՎ ԱԿՏԻՎ ՆՅՈՒԹ
+scan_the_barcode_or_find	Սկանավորեք շտրիխ-կոդը կամ գտեք ակտիվ նյութով։
+search	Որոնել
+composition_paracetamol_strip_of_10	Բաղադրություն՝ Paracetamol · բլիստեր 10 հաբով
+salt_amoxicillin	Ակտիվ նյութ՝ amoxicillin
+ranks_barcode_name_and_composition	Դասավորում է շտրիխ-կոդը, անունը և բաղադրությունը միասին։
+wedge_scanner_or_type_enter	Ստեղնաշարային սկաներ կամ Enter՝ տողը հայտնվում է հաշվում։
+barcode_first	Նախ՝ շտրիխ-կոդ
+scan_or_paste_the_code	Սկանավորեք կամ տեղադրեք կոդը. կատալոգի համապատասխանը կհայտնվի։
+salt_composition	Ակտիվ նյութ / բաղադրություն
+type_the_salt_when_the	Մուտքագրեք ակտիվ նյութը, երբ ապրանքանիշի անունն այն չէ, ինչ ասել է հաճախորդը։
+owner_rx_schedule_h_flags	Սեփականատիրոջ նշումներ՝ դեղատոմս / Schedule H
+reminders_you_set_not_a	Ձեր սահմանած հիշեցումներ՝ ոչ օրենքով սահմանված գրանցամատյան, ոչ բժշկական խորհուրդ։
+n_4_batch_expiry	4 · ԽՄԲԱՔԱՆԱԿ ԵՎ ԺԱՄԿԵՏ
+batch_and_expiry_on_your	Խմբաքանակ և պիտանելիության ժամկետ ձեր հաշվառման մեջ՝ զգուշացումներ սեփականատիրոջ համար։
+buy_batch_a12	Գնում · խմբաքանակ A12
+expires_2027_03_alert_in	Ժամկետը՝ 2027-03 · զգուշացում 7 օրից
+ors_sachets_batch_b04	ORS-ի փաթեթիկներ · խմբաքանակ B04
+expires_2026_11_near_expiry	Ժամկետը՝ 2026-11 · «ժամկետը մոտենում է» գիծ «Օրվա մատյան»-ում
+shop_bookkeeping_only_not_drugs	Միայն խանութի հաշվառում, ոչ թե համապատասխանություն դեղերի մասին օրենքին։
+batch_on_buy	Խմբաքանակ գնման ժամանակ
+record_batch_and_expiry_when	Գրանցեք խմբաքանակը և պիտանելիության ժամկետը, երբ պաշարը մուտք է գործում։
+near_expiry_alerts	Մոտեցող ժամկետի զգուշացումներ
+books_and_sell_can_hint	«Օրվա մատյան»-ը և «Վաճառել»-ը կարող են հուշել մինչև ժամկետի անցնելը։
+owner_practice	Սեփականատիրոջ պրակտիկա
+fefo_hints_and_rx_notes	FEFO-ի հուշումները և դեղատոմսի նշումները ձեզ են մնում հետևելու համար. Tabiyat-ը գրանցում է այն, ինչ մուտքագրում եք։
+n_5_khata	5 · ԱՊԱՌԻԿՆԵՐԻ ՄԱՏՅԱՆ
+customer_credit_and_supplier_dues	Հաճախորդների ապառիկը և մատակարարների պարտքերը մեկ գործընկերների մատյանում։
+mehta_clinic_customer	Mehta կլինիկա · Հաճախորդ
+due_from_earlier	Նախկին պարտք
+today_s_sale_due	+ այսօրվա վաճառք (պարտք)
+balance	Մնացորդ
+settle_later_part_cash_part	Մարեք ավելի ուշ՝ մասամբ կանխիկ, մասամբ UPI։ Մատակարարների պարտքերը նույն «Գործընկերներ» էկրանին են։
+due_on_the_bill	Պարտք հաշվում
+leave_a_balance_on_khata	Թողեք մնացորդը ապառիկների մատյանում՝ առանց առանձին հաշվապահական հավելվածի։
+supplier_buys_too	Գնումներ մատակարարներից նույնպես
+who_you_owe_updates_when	Ում պարտք եք, թարմացվում է պաշարի ժամանելիս։
+auditable	Ստուգելի
+who_when_and_how_much	Ով, երբ և որքան՝ մնում է օրվա մատյանում։
+n_6_internet_down	6 · ԻՆՏԵՐՆԵ՞ՏԸ ԱՆՋԱՏՎԵԼ Է
+the_internet_drops_the_counter	Ինտերնետն անջատվում է։ Վաճառասեղանը շարունակում է վաճառել։
+router_no_internet	Երթուղիչ՝ ինտերնետ չկա
+main_counter_selling_and_settling	Գլխավոր վաճառասեղան՝ վաճառում և հաշվարկում է
+second_till_joined_on_your	Երկրորդ դրամարկղ՝ միացված ձեր սեփական Wi-Fi-ին
+books_live_on_the_shop	Հաշվառումը պահվում է խանութի սարքերում
+when_the_internet_drops_nothing	Երբ ինտերնետն անջատվում է, դեղատան վաճառասեղանի մոտ ոչինչ դրան չի սպասում։
+one_server_lan_clients	Մեկ սերվեր, LAN հաճախորդներ
+extra_tills_share_the_same	Լրացուցիչ դրամարկղերը կիսում են նույն հաշվառումը խանութի ցանցով։
+n_7_free_forever_locally	7 · ՏԵՂԱՅԻՆ ՕԳՏԱԳՈՐԾՄԱՆ ՀԱՄԱՐ ԸՆԴՄԻՇՏ ԱՆՎՃԱՐ
+free_forever_on_your_devices	Ընդմիշտ անվճար ձեր սարքերում։
+no_per_bill_charge	Վճար չկա ըստ հաշվի
+no_fee_per_sale_medicine	Տեղային տեղադրման դեպքում վճար չկա ըստ վաճառքի, դեղի, դրամարկղի կամ աշխատակցի PIN-ի։
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Նույն Tabiyat-ը հեռախոսում և համակարգչային դրամարկղում։
+optional_kumkaj_cloud	Ընտրովի Kumkaj Cloud
+yearly_steady_6k_swift_12k	Տարեկան՝ Steady ₹6k · Swift ₹14k · Priority ₹28k առանց հարկի (կամ անհատական առաջարկ)։ Գնեք /shop-ում։
+n_8_start	8 · ՍԿԻԶԲ
+put_tabiyat_on_the_counter	Տեղադրեք Tabiyat-ը վաճառասեղանին։
+download_free_or_whatsapp_for	Ներբեռնեք անվճար կամ գրեք WhatsApp-ով՝ ձեր դեղատան և քաղաքի համար ցուցադրում ստանալու համար։
+privacy	Գաղտնիություն
+terms	Պայմաններ
+cancellation	Չեղարկում
+cloud_shop	Ամպային խանութ
+account	Հաշիվ
+chapter_counter_sell	Վաճառք վաճառասեղանի մոտ
+chapter_barcode_salt	Շտրիխ-կոդ և ակտիվ նյութ
+chapter_batch_expiry	Խմբաքանակ և ժամկետ
+chapter_khata	Ապառիկների մատյան
+chapter_extra_till	Լրացուցիչ դրամարկղ
+chapter_offline	Անցանց
+chapter_start	Սկիզբ
+bill_selling	Վաճառվում է
+bill_settle	Հաշվարկել
+bill_paid	Վճարված
+bill_next_line	Հպեք՝ հաջորդ տողն ավելացնելու համար
+bill_settle_hint	Հպեք՝ հաշվարկելու համար՝ կանխիկ կամ UPI
+bill_upi_paid	UPI ₹ 162 · վճարված է
+bill_paid_line	Վճարված է · օրվա մատյանը թարմացվեց
+lan_eyebrow	6 · ԼՐԱՑՈՒՑԻՉ ԴՐԱՄԱՐԿՂ
+lan_title	Եվս մեկ դրամարկղ խանութի Wi-Fi-ով։
+cta_installers_note	Տեղադրիչները կհայտնվեն այստեղ, երբ յուրաքանչյուրն անցնի մաքուր համակարգչի վրա տեղադրման ստուգումը։ Մինչ այդ ցուցադրում խնդրեք WhatsApp-ով։
+cta_whatsapp_soon	WhatsApp-ի ցուցադրման գիծը շուտով կբացվի։ Ձեր հաղորդագրությունը կլինի՝ «{message}»։
+acct_page_title	Հաշիվ — Tabiyat
+acct_lede	Մեկ հաշիվ կայքի և հավելվածների համար՝ նույն ձևը, լինեք նոր, թե վերադարձող։
+acct_email	Էլ. փոստ
+acct_name_optional	Անուն (ըստ ցանկության)
+acct_password	Գաղտնաբառ
+acct_continue	Շարունակել
+acct_forgot	Մոռացե՞լ եք գաղտնաբառը
+acct_reset_hint	Վերականգնման հղումը կուղարկենք էլ. փոստով։ Օգտագործեք նույն հասցեն, որով գրանցվել եք։
+acct_send_reset	Ուղարկել վերականգնման հղումը
+acct_cancel	Չեղարկել
+acct_or_continue	կամ շարունակել
+acct_phone	Հեռախոս
+acct_mobile	Բջջային համար
+acct_send_sms	Ուղարկել SMS կոդը
+acct_sms_code	SMS կոդ
+acct_sms_expired	SMS նստաշրջանը ավարտվել է — խնդրեք նոր կոդ։
+acct_auth_timeout	Չհաջողվեց կապ հաստատել մուտքի ծառայությունների հետ։ Ստուգեք ինտերնետային կապը և թարմացրեք էջը։
+acct_confirm_code	Հաստատել կոդը
+acct_signed_in	Մուտք եք գործել
+acct_signed_in_as	Մուտք եք գործել որպես
+acct_status	Կարգավիճակ
+acct_sign_in_methods	Մուտքի եղանակներ
+acct_cloud_username	Ամպի օգտանուն
+acct_plan	Պլան
+acct_resend_verify	Կրկին ուղարկել հաստատման նամակը
+acct_sign_out	Ելք
+acct_current_password	Ընթացիկ գաղտնաբառ
+acct_email_for_password	Էլ. փոստ գաղտնաբառով մուտքի համար
+acct_new_password	Նոր գաղտնաբառ
+acct_confirm_new_password	Հաստատել նոր գաղտնաբառը
+acct_add_way	Ավելացնել մուտքի այլ եղանակ
+acct_link_hint	Կապեք եղանակները նույն հաշվին, որպեսզի կարողանաք վերականգնել մուտքը, եթե մեկը չաշխատի։
+acct_link_google	Կապել Google-ը
+acct_link_microsoft	Կապել Microsoft-ը
+acct_link_github	Կապել GitHub-ը
+acct_link_phone	Կապել հեռախոսը
+acct_send_sms_link	Ուղարկել SMS կապելու համար
+acct_confirm_link_phone	Հաստատել և կապել հեռախոսը
+shop_page_title	Խանութ — Tabiyat
+shop_lede	Տարեկան ամպային պլաններ՝ հարկն ավելանում է վճարման պահին։ Ամբողջական Tabiyat հավելվածը ձեր սարքերում մնում է ընդմիշտ անվճար, առանց գովազդի։
+shop_cart	Զամբյուղ
+shop_cart_empty_hint	Ձեր զամբյուղը դատարկ է։ Ավելացրեք Steady, Swift կամ Priority։
+shop_checkout	Վճարում
+shop_clear	Մաքրել
+shop_checkout_hint	Վճարման ժամանակ նախ մուտք եք գործում ձեր հաշվի էջում, ապա սկսվում է վճարումը։
+acct_billing_hint	Տարեկան պլաններ՝ հարկն ավելացնում է վճարային համակարգը վճարման պահին։ Տեղային օգտագործումը մնում է ընդմիշտ անվճար։ Անհատական պլանը գնային առաջարկ է (կարող է լինել Steady-ից ցածր կամ Priority-ից բարձր)։
+shop_cloud_plans	Ամպային պլաններ
+acct_federated	Մուտք այլ հաշվով
+acct_err_invalid_email	Մուտքագրեք վավեր էլ. փոստի հասցե։
+acct_err_weak_password	Օգտագործեք առնվազն 6 նիշից բաղկացած գաղտնաբառ։
+acct_err_wrong_password	Սխալ գաղտնաբառ։
+acct_err_invalid_credential	Էլ. փոստը կամ գաղտնաբառը սխալ է։
+acct_err_popup_closed	Մուտքի պատուհանը փակվեց։
+acct_err_popup_cancelled	Մուտքը չեղարկվեց։
+acct_err_unauthorized_domain	Այս տիրույթը թույլատրված չէ Firebase Auth-ի համար։
+acct_err_method_disabled	Մուտքի այդ եղանակը դեռ միացված չէ։
+acct_err_too_many	Չափազանց շատ փորձեր։ Փորձեք ավելի ուշ։
+acct_err_phone_format	Օգտագործեք հեռախոսի ամբողջական համարը՝ երկրի կոդով (օրինակ՝ +91…)։
+acct_err_sms_code	SMS կոդը սխալ է կամ ժամկետանց։
+acct_err_no_account	Այդ էլ. փոստով հաշիվ չկա։ Շարունակեք՝ նորը ստեղծելու համար, կամ օգտագործեք այլ եղանակ։
+acct_err_recent_login	Անվտանգության համար կրկին մուտք գործեք, ապա նորից փորձեք այս փոփոխությունը։
+acct_err_credential_in_use	Մուտքի այդ եղանակն արդեն օգտագործվում է այլ հաշվի կողմից։
+acct_err_email_in_use	Այդ էլ. փոստն արդեն օգտագործվում է այլ հաշվի կողմից։
+acct_err_already_linked	Այդ եղանակն արդեն կապված է այս հաշվին։
+acct_err_exists_other_method	Այս էլ. փոստով արդեն կա հաշիվ, որն օգտագործում է մուտքի այլ եղանակ։ Նախ մուտք գործեք այդ եղանակով, ապա կապեք սա ձեր հաշվի էջից։
+acct_err_generic	Ինչ-որ բան սխալ ընթացավ։
+acct_method_password	Էլ. փոստ և գաղտնաբառ
+acct_pw_hint_change	Փոխեք ձեր գաղտնաբառը։ Կհաստատեք ընթացիկով։
+acct_pw_hint_add	Ավելացրեք գաղտնաբառ, որպեսզի կարողանաք մուտք գործել նաև էլ. փոստով (օգտակար է, եթե մատակարարն անհասանելի է)։
+acct_pw_change	Փոխել գաղտնաբառը
+acct_pw_add	Ավելացնել գաղտնաբառ
+acct_billing_off	Ամպային API-ում վճարումները դեռ միացված չեն։
+price_quote	Գնային առաջարկ
+price_per_year	₹{amount}/տարի առանց հարկի
+acct_pay_received	Վճարումը ստացվեց՝ ձեր պլանը թարմացվում է…
+acct_pay_declined	Վճարումը մերժվեց կամ ձախողվեց
+acct_pay_failed_detail	{detail}։ Ձեր պլանը չի փոխվել։
+acct_checkout_closed	Վճարումը փակվեց՝ ոչ մի վճարում չի ավարտվել։ Ձեր պլանը չի փոխվել։
+acct_checkout_failed	Վճարումը ձախողվեց
+acct_pay_with	Վճարել {provider}-ով
+acct_plan_until	{plan} · մինչև {date}
+acct_unavailable	Անհասանելի է
+acct_continue_hint	Շարունակեք էլ. փոստով, մատակարարով կամ հեռախոսով։
+acct_signed_in_fallback	(մուտք եք գործել)
+acct_email_verified	Էլ. փոստը հաստատված է
+acct_email_unverified	Էլ. փոստը դեռ հաստատված չէ՝ ստուգեք մուտքային արկղը
+acct_signed_in_phone	Մուտք եք գործել հեռախոսով
+acct_none_listed	Դեռ ոչինչ չկա
+acct_signed_in_status	Դուք մուտք եք գործել։
+acct_created	Հաշիվը ստեղծված է։ Ստուգեք ձեր էլ. փոստը՝ հաստատելու համար, երբ հնարավորություն ունենաք։
+acct_reset_sent	Եթե այդ էլ. փոստով հաշիվ կա, վերականգնման հղումն արդեն ճանապարհին է։ Ստուգեք մուտքային արկղը։
+acct_another_method	այլ եղանակ
+acct_exists_via	{email}-ի հաշիվն արդեն կա {method}-ով։ Նախ մուտք գործեք այդ ճանապարհով, ապա կապեք այս մատակարարը ձեր հաշվի էջից։
+acct_enter_current_pw	Մուտքագրեք ընթացիկ գաղտնաբառը։
+acct_relogin_retry	Դուրս եկեք և կրկին մուտք գործեք, ապա նորից փորձեք։
+acct_pw_mismatch	Նոր գաղտնաբառը և հաստատումը չեն համընկնում։
+acct_pw_updated	Գաղտնաբառը թարմացվեց։
+acct_enter_email_pw	Մուտքագրեք էլ. փոստը գաղտնաբառով մուտքի համար։
+acct_pw_added	Գաղտնաբառն ավելացվեց։ Այժմ կարող եք մուտք գործել նաև էլ. փոստով։
+acct_method_linked	Մուտքի եղանակը կապվեց։
+acct_phone_linked	Հեռախոսը կապվեց այս հաշվին։
+acct_verify_sent	Հաստատման նամակն ուղարկվեց՝ ստուգեք մուտքային արկղը։
+shop_pricing_soon	Գները՝ շուտով
+shop_request_quote	Խնդրել գնային առաջարկ
+shop_add_to_cart	Ավելացնել զամբյուղ
+shop_notify_later	Տեղեկացնել ավելի ուշ
+shop_included	Ներառված է
+shop_in_cart	{plan}-ը ձեր զամբյուղում է։
+shop_remove	Հեռացնել
+shop_cart_is_empty	Զամբյուղը դատարկ է։
+shop_prices_unpublished	Այս ապրանքի ինքնասպասարկման գները դեռ հրապարակված չեն։ Խնդրեք անհատական առաջարկ կամ այցելեք ավելի ուշ։
+shop_cart_cleared	Զամբյուղը մաքրվեց։
+plan_free_title	Ընդմիշտ անվճար
+plan_free_blurb	Ամբողջական տեղային արտադրանք ձեր սարքերում։ Առանց ամպային վճարի։
+plan_steady_blurb	Կենդանի ամպ · 10 GB · ցածր թողունակություն
+plan_swift_blurb	Կենդանի ամպ · 25 GB · միջին թողունակություն
+plan_priority_blurb	Կենդանի ամպ · 50 GB · ամենաբարձր ստանդարտ թողունակություն
+plan_custom_title	Անհատական
+plan_custom_blurb	Համաձայնեցված քվոտա և թողունակություն։ Առաջարկը կարող է լինել Steady-ից ցածր կամ Priority-ից բարձր։
+boot_loading	Բեռնվում է…
+boot_starting	Գործարկվում է…
+boot_reload	Վերաբեռնել
+boot_slow	Դանդաղ կապի դեպքում կարող է մի փոքր ավելի երկար տևել։
+boot_load_failed	Այս էջը չհաջողվեց բեռնել։ Ստուգեք կապը։
+boot_start_failed	Այս էջը չհաջողվեց գործարկել։
+boot_no_webgl	Այս էջին անհրաժեշտ է WebGL, որն այս դիտարկիչում անջատված է։
+lang_search_placeholder	Որոնել {n} լեզուների մեջ…
+lang_search_label	Լեզուների որոնում
+lang_no_match	Համապատասխանություն չկա

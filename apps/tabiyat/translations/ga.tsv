@@ -1,0 +1,951 @@
+# Irish — Gaeilge (ga). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Barcode / EAN
+composition_ph	Salann / comhdhéanamh (inchuardaithe)
+schedule_h_off	Sceideal H — múchta (bratach an úinéara)
+schedule_h_on	Sceideal H — ar (bratach an úinéara)
+rx_expected_off	Rx ag súil leis — múchta (bratach an úinéara)
+rx_expected_on	Rx ag súil leis - ar siúl (bratach an úinéara)
+rx_note_ph	Nóta oideas (roghnach — d’fhoclaíocht)
+batch_ph	Baisc uimh.
+expiry_ph	Dul in éag (BBBB-MM-DD)
+expiry_alerts	Foláirimh éaga (7 lá eile)
+expiry_none	Ní rachaidh aon bhaisceanna in éag sna 7 lá atá romhainn.
+rx_nudge	Úinéir faoi bhratach Rx / Sceideal H — cuir nóta leis más gá.
+unlock	Díghlasáil
+sell	Díol
+buy	Ceannach
+books	Leabhar lae
+books_help	Staid an lae inniu. Díol = airgead isteach. Ceannach = ceannacháin agus costais. Páirtithe = custaiméirí creidmheasa agus soláthraithe.
+buy_help	Dearbháin chostais agus billí soláthróirí (airgead amach). Fanacht ar an gcuntas ar mhórleabhar an pháirtí.
+sell_money_in	Cógais a dhíol
+buy_money_out	Bille Speansais /Soláthair
+record_purchase	Ceannach taifead
+add_expense	Dearbhán costais
+bank_book	Leabhar bainc
+credit_help	Tá aitheantas cóisire uathúil (d'fhéadfadh ainmneacha a bheith ann arís). Ritheann Custaiméir cluaisín khata (faoi chomaoin againn); Díolann Soláthraí stoc dúinn (táimid faoi chomaoin acu); tá an dá rud go breá. Fanann mórleabhair ar leithligh; taispeánann tuairiscí glan.
+party_kind_ph	Róil: Custaiméir, Soláthraí, an dá…
+reports_help	Leabhar lae, féichiúnaithe & creidiúnaithe, leabhar bainc, dearbháin chostais, brabús & caillteanas.
+reports_today	Leabhar lae (inniu)
+reports_month	Brabús & caillteanas (mí)
+reports_aging	Sármhaith /Dr - Cr
+reports_balance_sheet	Clár comhardaithe
+reports	Leabhar bainc & P&L
+undo	Cealaigh
+stock_minus	ceap
+stock_plus	ceap
+settle_cash	Socraigh airgead tirim
+settle_card	Cárta Settle
+items	Cógais
+nav_items	Cógais
+items_help	Tapáil mír chun é a chur in eagar. Glanann mír nua an fhoirm. Cuardaigh de réir ainm nó cód gearr, socraigh praghas (tá 0 go breá), ansin Cuir leis. Coinníonn díolacháin a taifeadadh cheana an t-ainm ar cúisíodh iad.
+add_item	Suimigh Comhad
+new_item	Mír
+adding_item	Mír nua a chur leis
+editing_item	Eagarthóireacht
+save	Sábháil
+remove	Bain
+removed_items	Míreanna bainte
+removed_help	Cuireann Restore an mhír ar ais i Míreanna díreach mar a bhí sé - praghas, grianghraf agus catagóir.
+restore_item	Scríos
+empty_catalog	Níl aon leigheasanna fós.
+total	Iomlán
+cash	Airgead tirim
+upi	UPI
+card	Cárta
+credit	Páirtithe
+clear	Glan
+today_prefix	Inniu
+owed	amuigh
+back	Ar ais
+sold_out	Ar Fáil:
+restock	Athstocáil
+not_tracked	Gan rianú
+in_stock	sa stoc
+marked_sold_out	Níl sé marcáilte ar fáil
+qty	Meá/Cainn
+actual	Iarbhír
+applied	Fheidhmeach
+note_ph	Nóta (roghnach)
+rounded	CÉIMNITHE
+split	Roinn
+bill_item_layout	Leagan amach na míre
+bill_item_layout_columns	Colúin
+bill_item_layout_stacked	Cruachta
+bill_item_header	Ceanntásca colúin
+bill_item_name	Ainm an leighis
+bill_item_qty	Cainníocht
+bill_item_price	Praghas
+bill_item_amount	Suim
+bill_item_note	Rx / nóta díola
+bill_item_col_sep	Rialacha colúin
+slip_col_width	Leithead (mm)
+paper_heading	Páipéar fíorúil
+paper_size	{w} × {h} mm
+paper_roll	rolla {w} mm
+paper_not_set	páipéar nach eol fós
+na	N/B
+virtual_width_mm	Leithead fíorúil (mm)
+virtual_length_mm	Fad fíorúil (mm)
+reported_width_mm	Leithead tuairiscithe (mm)
+reported_length_mm	Fad tuairiscithe (mm)
+reported_paper	Tuairiscithe: {paper}
+virtual_paper	Fíorúil: {paper}
+printer_paper_help	Is é Tuairiscithe an páipéar a bhfuil tiománaí an phrintéara seo socraithe dó; ní dhéanann an aip ach é a léamh, agus ciallaíonn N/B nach bhfuil tiománaí ann le ceistiú. Is é Fíorúil an páipéar a deir tusa atá sa phrintéir dáiríre, i mm; is rolla é fad folamh. Priontálann an printéir ar a pháipéar féin; insíonn an páipéar fíorúil don aip cé mhéad de atá ina fhíorpháipéar, don réamhamharc, d'fhad an leathanaigh agus d'áit an duillín. Líonann Faigh priontálaithe páipéar fíorúil folamh agus ní athraíonn sé riamh ceann atá socraithe agat.
+preview_help	An duillín seo mar a phriontáiltear é ar an bprintéir a roghnaíodh thíos, ar a fhíormhéid ar a pháipéar fíorúil. Is bán an áit a bpriontáiltear, tá páipéar liath lasmuigh de raon an phrintéara, agus gearrtar dúch tréigthe. Is iad na naoi gcearnóg an páipéar: tapáil an áit ar chóir don duillín suí. Leanann duillín fada ar aghaidh ar thuilleadh leathanach. Ní athraíonn roghnú printéara ach an réamhamharc.
+slip_col_start	Spás tosaigh (px)
+slip_col_end	Spás deiridh (px)
+slip_columns	Colúin
+slip_col_header	Ceanntásc
+slip_columns_help	Áirítear spás tosaigh agus deiridh gach colúin ina leithead. Timfhillteann an téacs taobh istigh dá cholún; gearrtar aon rud thar leithead an ábhair, ar pháipéar agus sa réamhamharc.
+bill_total_qty_label	Lipéad qty iomlán
+bill_total_subtotal_label	Lipéad fo - iomlán
+bill_total_grand_label	Mórlipéad iomlán
+bill_total_paid_label	Lipéad iomlán íoctha
+bill_meta_pair	Roinn líne le
+bill_pair_alone	Aonar
+bill_item_piece_on	Air
+bill_item_piece_off	As
+bill_total_qty	Iomlán qty
+bill_total_subtotal	Fo-iomlán
+bill_total_grand	Móriomlán
+bill_total_number_under	Uimhir faoi
+bill_total_caption_under	Lipéad faoi
+bill_total_own_line	Líne féin
+bill_total_caption_with	Leis an uimhir
+bill_total_caption_none	Gan lipéad
+bill_total_place_help	Priontálann Líne féin an t-iomlán seo leis féin. Faoi cholún, priontáiltear a uimhir sa cholún earraí sin, i méid agus i meáchan na líne seo; roinneann iomláin sraith go dtí go mbíonn colún tógtha, ansin tosaíonn sraith nua. Téann an lipéad leis an uimhir, faoi cholún eile, nó fágtar ar lár é. Leanann línte cánach, seirbhíse, slánaithe agus íocaíochta Fo-iomlán.
+kot_unassigned	Neamhshannta
+settings_hub_help	Oscail réimse amháin ag an am — roghanna níos lú scrollaithe, níos soiléire.
+settings_sec_language	& Airgeadra teanga
+settings_sec_country	Tír & cáin
+settings_sec_tills	Gléasanna eile
+settings_sec_brand	Do bhranda
+settings_sec_units	Aonaid & tiontuithe
+settings_sec_pickers	Rátaí cánach
+settings_sec_printers	Printéirí
+settings_sec_bill	Formáid Bille & Duillín
+settings_sec_selling	Scéimeanna & díolacháin
+settings_sec_alerts	Foláirimh
+alerts_help	Cé chomh fada agus a fhanann teachtaireachtaí stádais ar an scáileán duit (an logáil isteach seo).
+snack_secs_ph	Soicindí (3 -60, réamhshocrú 10)
+snack_secs_save	Sábháil am foláirimh
+snack_secs_saved	Sábháladh an t — am foláirimh — {n} soicind
+settings_sec_backup	Déan cúltaca agus athchóirigh
+settings_sec_diag	Diagnóisic
+diag_privacy_help	Fanann na loganna ar an bhfeiste seo. Ní stóráiltear rúnachtaí (PIN, pasfhocail) riamh. Éilíonn páipéar a roinnt as an bhfeiste do chead soiléir gach uair — ní dhíoltar ná ní thugtar dóibh tríú páirtí riamh.
+diag_level	Leibhéal sonraí
+diag_level_error	Earráidí
+diag_level_warn	Rabhaidh
+diag_level_info	Info
+diag_level_debug	Debug
+diag_support_start	Tosaigh seisiún tacaíochta 30 nóiméad
+diag_support_stop	Cuir deireadh leis an seisiún tacaíochta
+diag_support_started	Seisiún tacaíochta ar — sonraí Debug ar feadh 30 nóiméad
+diag_support_ended	Cuireadh deireadh leis an seisiún tacaíochta
+diag_export_local	Easpórtáil cóip logánta
+diag_export_local_done	Tá diagnóisíocht áitiúil réidh ag {path} — roghnaigh cá háit le cóip a shábháil
+diag_approve_send	Ceadaigh scaireáil as an bhfeiste seo
+diag_send_help	Is pacáiste amháin é ceadúnais, ansin éiríonn sé as feidhm. Sealadach — úsáidtear é ach chun an táirge a dheisiú nó a fheabhsú. Ní roinntear le tríú páirtithe. Oibríonn sé ar Linux, Windows, macOS, agus Android.
+diag_send_approved	Roinn ceadaithe do phacáiste amháin (bainfidh sé rátáil go luath)
+diag_export_send	Cruthaigh pacáiste scaire (riachtanas faomhadh)
+diag_export_send_done	Pacáiste scaireála réidh ag {path} — roghnaigh cá háit le sábháil, ansin seol go dtí tacaíocht amháin Kumkaj
+diag_save_bundle	Sábháil cóip dhiagnóise
+diag_bundle_saved	Cóip dhiagnóiseacha sábháilte go {path}
+diag_bundle_failed	Níorbh fhéidir cóip na diagnóisí a shábháil — bain triail eile as
+diag_clear	Glan dialanna diagnóis
+diag_cleared	Lóga diagnóise glanta
+sidebar_settings	Tábla taobh
+sidebar_settings_help	Na héilimintí céanna leis an ngabhálais taobh. Tarraing sraith chun athordú. Cas an lasc chun a thaispeáint nó a cheilt. Fanann Socruithe agus Glasáil i gcónaí ar an mbarra.
+sidebar_always_on_short	Bíonn sé i gcónaí ar
+sidebar_menu_items	Míreanna
+sidebar_enable_all	Cumas Gach Rud
+sidebar_disable_all	Múch Gach Rud
+sidebar_order_saved	Ordú barra taobh sábháilte
+sidebar_visibility_saved	Infheictheacht na taobhbhair shábháilte
+sales	Díolacháin
+day_close	Dún an lae
+reports_expenses	Leabhar bainc & P&L
+nav_reports	Tuairiscí
+nav_settings	Socruithe
+nav_lock	Dúnta
+all_items	Gach mír
+frequent	Go minic
+added_items	Mír(nna) Cuirthe Leis
+added_items_empty	Níl aon rud ar an mbille seo fós - cuir earra ó Gach earra nó catagóir leis.
+frequent_config_help	Dhíol an chuid is mó earraí ó bhillí críochnaithe. Socraigh cé mhéad lá le breathnú orthu agus cé mhéad rud atá le taispeáint.
+frequent_days_ph	Laethanta (1)
+frequent_limit_ph	Míreanna (24)
+frequent_apply	Cuir i bhfeidhm
+frequent_saved	Go minic: an lá deiridh {d}, míreanna barr {n} - {c}
+frequent_empty	Níl aon díolacháin críochnaithe sa tréimhse seo fós — íoc billí (ceadaítear ₹0 nuair a deir Socruithe é) agus taispeánfar iad anseo.
+zero_sales	Díolacháin luacha-nialas
+zero_sales_help	Ceadaigh míreanna ar phraghas ₹0 agus billí socraithe ag ₹ 0 (mian saor in aisce / úinéara). Ar aghaidh de réir réamhshocraithe agus mar sin tá clúdaigh in aisce fós le feiceáil i leabhair mhinicíochta agus lae.
+zero_sales_on	Ceadaigh ₹0
+zero_sales_off	Teastaíonn praghas
+zero_sales_saved_on	Ceadaíodh díolacháin luach-nialas
+zero_sales_saved_off	Caithfidh praghas a bheith ag díol os cionn ₹0
+added	Cuireadh leis
+owes_word	tá iasacht
+selected_word	Roghnaithe
+chip_clear_credit	soiléir — Creidmheas nó glac roimh ré
+chip_missing_customer	Níor aimsíodh an custaiméir roghnaithe — roghnaigh arís
+chip_no_customer	Gan custaiméir fós — clóscríobh ainm, ansin sconna ar Creidmheas
+credit_summary_fmt	{} custaiméirí · creidmheas oscailte {} · réamhíocaíochtaí coimeádta {}
+recent_label	Le déanaí:
+inventory	Fardal
+branches	Craobhacha
+credit_customers	Páirtithe (khata & soláthraithe)
+customer_name_ph	Ainm páirtí
+new_customer_ph	Ainm páirtí nua
+item_price_ph	Praghas
+start_template	Táirge
+team	Foireann
+team_pins	Foireann & PINanna
+my_pin_settings	Mo PIN
+settings_hub_help_my_pin	Athraigh an PIN díghlasála don duine atá sínithe isteach ar an bhfeiste seo.
+team_self_help	Logáil isteach amháin: PIN nua, pasfhocal nua, nó an dá rud. Fág bosca folamh chun an méid atá agat a choinneáil. Iarr ar an Úinéir má tá scáileáin nó cearta éagsúla uait.
+pick	Roghnaigh
+advance	Réamhíocaíocht
+owner	Úinéir
+staff	Foireann
+photo	Grianghraf
+ok	Ceart go leor
+this_shop	Server
+extra_till	Client
+off	As
+server	Server
+client	Client
+language_currency	& Airgeadra teanga
+language	Teanga
+language_setup_hint	Lean teanga an ghléis seo, nó roghnaigh ceann duit féin.
+lang_follow_platform	Teanga an ghléis
+lang_pick_user	Roghnaigh teanga
+lang_platform_now	Teanga an ghléis anois
+selected_language	Roghnaithe
+this_device	AN GLÉAS SEO
+device_use_q	Conas a úsáidfear an gléas seo?
+choose_server	Roghnaigh freastalaí
+choose_server_hint	Oscail freastalaí atá ann cheana, nó cruthaigh ceann do ghnó eile.
+create_new_server	Cruthaigh freastalaí nua
+open_server	Oscail
+new_server_name_ph	Ainm freastalaí nua (roghnach)
+server_remove_pin_ph	PIN úinéara chun freastalaí a bhaint
+only_owner_remove_server	Ní féidir leis an Úinéir amháin freastalaí a bhaint
+owner_pin_remove_server	Teastaíonn PIN an úinéara chun an freastalaí seo a bhaint
+device_setup_help	Is féidir leis an ngléas seo a bheith ina siopa (Freastalaí) nó caiséad breise (Cliant). Ní scriosann oscailt ceann amháin an ceann eile. Cuimhníonn Cliant péireáilte ar an siopa — gan cód péireála ar gach atosú. Gan Freastalaí fós, osclaíonn «Athbhunú cúltaca» na leabhair ó chomhad a roghnaíonn tú (na seiceálacha céanna le hathchóiriú sna Socruithe).
+currency	Airgeadra
+backup	Cúltaca
+use	Bain úsáid as
+dont_use	Ná húsáid
+add_branch	Cuir brainse leis
+add_conversion	Cuir tiontú leis
+add_dishes_items	Cuir míreanna leis
+add_item_plain	Suimigh Comhad
+add_note	Cuir nóta leis
+add_opening_balance	Cuir i gcrích an t-aiseolas tosaigh
+add_staff	Cuir daoine léi
+add_unit	Cuir aonaid leis
+add_use_name	Cuir leis / bain úsáid as an ainm seo
+allow_extra_tills	Ceadaigh tilleacha breise
+amend	Leasú
+apply_country_pack	Cuir pacáiste tíre i bhfeidhm
+datetime_appearance	Cuma dáta agus ama
+datetime_appearance_help	Coinníonn leabhair an chéad bhliain RFC3339 taobh istigh. Ní athraíonn siad seo ach conas a bhreathnaíonn dátaí agus cloig ar bhillí, tuarascálacha, agus an scáileán.
+datetime_example	Sampla anois: {ex}
+date_order	Ord dáta
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Clog
+time_format_24h	24 uair an chloig
+time_format_12h	12-uair
+attach_bill_photo	Ceangail grianghraf den bhille
+attach_pdf	Ceangail PDF
+attach_photo	Ceangail grianghraf
+attachments_last_expense	Ceangaltáin (an costais dheireanacha)
+bank	Bainc
+bank_in	Banc isteach
+bank_out	Bain as an bhanc
+bank_reconciliation	Aontú bainc
+bank_to_till	Banc → tille
+book_add_dish	Leabhar — cuir mír leis
+book_opening_credit	Leabhar — creidmheasanna oscailte
+branch_name_sell_ph	Ainmbrainse le díol as
+bring_my_book	Tóg mo leabhar
+business_tax_id_ph	Aitheantas cánach gnó
+caption_bank	Bainc
+caption_bills	Billí
+caption_outstanding	SÁSTA LEIS
+caption_payments_today	ÍOCAIS INNÉ
+caption_today	Inniu
+card_amount_ph	Méid cárta
+cash_amount_ph	Méid airgid
+cash_memo	Míoicíní airgid
+choose_icon	Roghnaigh deilbhín
+choose_logo	Roghnaigh lógó
+clear_icon	Deilbhín soiléir
+clear_photo	Grianghraf soiléir
+copy_day_book_csv	Cóip leabhar lae CSV
+copy_day_close	Cóipeáil lá dún
+copy_items_csv	Cóipeáil míreanna CSV
+copy_outstanding_csv	Cóipeáil CSV aschurtha
+copy_parties_csv	Cóipeáil páirtithe CSV
+copy_party_ledger_csv	Cóipeáil leabhar cuntas cóiste CSV
+copy_receipt	Cóip den fháisce
+share_whatsapp	Roinn WhatsApp
+lan_pages_heading	Leathanaigh custaiméirí ar Wi-Fi
+lan_pages_help	Ar Wi-Fi an tsiopa seo, oibríonn leathanaigh na gcustaiméirí don chlár taispeána agus aiseolas. Teastaíonn Cloud ó dhaoine ar shonraí soghluaiste níos déanaí. Tá críochfort cárta nó nasc íocaíochta roghnach agus ní chuireann sé bac ar an gcuntar riamh.
+diag_send_heading	Roinn as an bhfeiste seo
+crm_heading	Custaiméirí & teachtaireachtaí
+crm_help	Breithlá, dílseacht, neamhghníomhach agus na haíonna is fearr — cuir in ord SMS nó WhatsApp d’intinní. Úsáid {name} agus {points} sa teachtaireacht. Brúigh an t-úinéir an cnaipe seol; ní sheoltar rud ar bith as a riocht féin.
+crm_queue_sms	Cíochán SMS
+crm_queue_wa	Sraith WhatsApp
+crm_seg_bday_week	Seachtain breithe
+crm_seg_bday_month	Mí breithe
+crm_seg_phone	Le fón
+crm_seg_loyalty	Dílseacht
+crm_seg_inactive	Neamhghníomhach
+crm_seg_top	Na daoine is mó a chaitheann
+birthday_ph	Breithlá (MM-DD nó YYYY-MM-DD)
+crm_message_ph	Lá breithe sona duit {name}! Tá {points} pointe agat.
+till_apply_redeem	Cuir i bhfeidhm ar an mbille
+till_clear_redeem	Glan a léiriú
+till_wallet_topup	Líon suas sparán
+till_issue_voucher	Eisiúint vochr
+till_points_ph	Pointí le aisíoct
+till_wallet_ph	Méid sparán le caitheamh
+till_voucher_code_ph	Cód veíocháin
+till_voucher_amt_ph	Méid an vása (folamh = uile)
+till_wallet_topup_ph	Méid sparán a líonadh suas
+till_voucher_issue_amt_ph	Méid vótálacha a eisiúint
+till_voucher_issue_code_ph	Cód vouchair nua
+bulk_price_apply	Cuir praghas iomlán i bhfeidhm
+copy_report	Cóipeáil tuairisc
+counted_cash_ph	Airgead tirim comhaireamh sa tarscnán
+country_tax	Tír & cáin
+create_backup	Cruthaigh cúltaca
+credit_limit_heading	Teorainn creidmheasa (páirtí roghnaithe / ainmnithe)
+delete_party	Scrios an páirtí roghnaithe
+done_open_books	Déanta — leabhair oscailte
+drawer_count	Comhaireamh tarraiceán (roghnach)
+expense_heading	Costas
+export_day	Lá easpórtála
+extra_note_bill_ph	Nóta breise faoin mbille / díolachán seo
+extra_tills_heading	Tilleacha breise
+other_devices_help_heading	Socraigh gléasanna eile
+other_devices_help	Ar an ngléas seo (Freastalaí): Gléasanna eile → Ceadaigh tilleacha breise. Tabhair faoi deara an cód péireála agus an seoladh Wi-Fi. Tapáil Ceadaigh gléasanna eile chun nascadh má dhealraíonn sé. Ar ríomhaire, tapáil Tosaigh leis an ríomhaire seo. Ar gach feiste eile: shuiteáil an app, roghnaigh Mód Cliant, Faigh freastalaí an tsiopa (nó clóscríobh an seoladh), cuir isteach an cód péireála, Péireáil anois. Fanann orduithe ar an ngléas má thiteann Wi-Fi agus má théann sé nuair a fhreagraíonn an Freastalaí arís. Socraítear clódóirí breise ar an bhFreastalaí (Socruithe → Printéirí) - seolann tilleanna breise billí ansin.
+forget_shop	Déan dearmad ar an siopa seo
+goods_received	Earraí faighte
+import_day	Lá allmhairithe
+import_items_csv_plain	Importáil earraí CSV…
+import_parties_csv	Áirithigh páirtithe CSV…
+item_name	Ainm an mhíre
+login_id_ph	Ainm Úsáideora
+mark_cleared	Glanadh Marc
+new_party_clear	Páirtí nua (foirm shoiléir)
+new_party_kind_supplier_ph	Cineál páirtí nua (Soláthraí)
+next_order	An chéad ordú eile (deasc glan)
+note_gstin_ph	Nóta / "GST IN" / meabhrúchán comhaontaithe
+notes_attach_party	Nótaí & ceangaltáin (páirtí roghnaithe)
+notes_attach_sale	Nótaí & ceangaltáin (díol roghnaithe)
+on_account_ap	Ar chúis (AP)
+org_optional_ph	Eagraíocht (roghnach)
+paid_by	Íocta ag
+paid_now	Íocta anois
+pair_now	Péireáil anois
+pairing_code_ph	Cód péireála
+party_name_selected_ph	Ainm pháirtí (nó bain úsáid as an gceann roghnaithe)
+password_ph	Pasfhocal
+pay_ap_card	Íoc cárta AP
+pay_ap_cash	Íoc airgead AP
+pay_ap_heading	Íoc cad atá againn orthu (AP)
+pay_ap_upi	Íoc AP UPI
+pay_selected_heading	Íoc roghnaithe (le híocaíocht a dhéanamh / réamhíocaíocht a fháil)
+print_open	Priontáil / oscail
+reason_amend_ph	Cúis le leasú / neamhbhailí / aisíocaíocht
+reason_note_ph	Cúis / nóta (caiteachas, comhaireamh, …)
+record_day_close	Dúnadh lae taifead
+business_day	Cathain a thosaíonn «Inniu» as an nua?
+business_day_help	Le «Go dtí dúnadh an lae», leanann «Leabhar lae» ar aghaidh tar éis meán oíche go dtí go dtaifeadann tú dúnadh an lae. Le «Meán oíche an fhéilire», gearrtar an lá ag 00:00, am áitiúil.
+biz_day_until_close	Go dtí dúnadh an lae
+biz_day_midnight	Meán oíche an fhéilire
+business_day_saved	Socrú an lae gnó sábháilte
+report_day_lens	Taispeáin «Inniu» mar
+report_day_lens_help	Amharc amháin — ní athraíonn sé cathain a thosaíonn «Dún an lae» «Inniu» as an nua. Leanann «De réir dhúnadh an lae» an dúnadh lae is déanaí; gearrann «De réir meán oíche» ag 00:00, am áitiúil.
+report_lens_day_close	De réir dhúnadh an lae
+report_lens_midnight	De réir meán oíche
+refresh_from_shop	Athnuaigh ón siopa
+refund	Aisíocaíocht
+remove_selected	Bain an roghnaithe
+request_bill	Iarraidh an bille
+restaurant_name_ph	Ainm siopa (roghnach)
+restore_backup	Athbhunú cúltaca
+role_both	An dá
+role_admin	Admin
+role_cashier	Airgeadóir
+role_customer	Custaiméir
+role_manager	Bainisteoir
+history_retention	Stair trádála
+history_retention_help	Auto-ghlanadh d'aois díolacháin agus ticéid d'aois. Fanann cógais, foireann agus suíomhanna. Glanann Glan anois na sraitheanna trádála go léir agus coinníonn sé an socrú.
+history_off	Coinnigh
+history_day_close	Ar an lá deiridh
+history_after_hours	Tar éis uaireanta
+history_hours_ph	Uaireanta (1–168, réamhshocrú 4)
+history_hours_save	Sábháil uaireanta
+history_clear_now	Glan stair anois
+history_hours_saved	Uaireanta staire sábháilte
+rollup	Preabadh suas
+save_brand	Sábháil branda
+save_business_id	Sábháil ID gnó
+save_features	Sábháil
+save_features_named	Sábháil {name}
+save_features_ok	Socrú sábháilte do {name}
+save_names	Sábháil ainmneacha
+second_way	An dara slí
+server_ip_ph	IP an "Server" (m.sh. 192.168.1.10)
+set_credit_limit	Cuir teorainn ar pháirtí
+set_login_selected	Cuir logáil isteach i bhfeidhm ar an roghnaithe
+set_login_named	Cuir isteach logáil isteach le {name}
+shop	Siopa
+show	Taispeáin
+spreadsheet_csv	Scarbhileog (CSV)
+start_fresh	Tosaigh úr
+stop_extra_tills	Stop breiseáin bhreise
+backup_auto	Tá cúltaca uathoibríoch déanta gach lá · {when} deireanach · coinnítear na 14 lá deireanacha i {dir}.
+backup_auto_none	Cúltaca déanta go huathoibríoch gach lá — rithfidh an chéad cheann i gceann nóiméad.
+backup_copy_to	Téann cóipeanna freisin go {dir}.
+backup_copy_btn	Cóipeáil cóipeanna cúltaca freisin chuig fillteán…
+autostart_off	Tosaigh leis an ríomhaire seo
+autostart_on	Tosaíonn le ríomhaire seo ✓ — sconna chun stad a chur air
+autostart_done_on	Osclaíonn an ríomhaire seo an aip anois nuair a thosaíonn sé — tá freastalaí an tsiopa ar ais tar éis gearradh cumhachta.
+autostart_done_off	Ní osclaíonn an ríomhaire seo an aip níos mó nuair a thosaíonn sé.
+device_forgotten	Rinne an siopa dearmad ar an bhfeiste seo — péireáil é arís leis an gcód reatha atá ag an siopa. Coinnítear na horduithe atá ag fanacht air.
+lan_offline	Freastalaí siopa nach féidir a bhaint amach
+forget_device	Gloine formhéadúcháin
+last_seen	feicthe
+copy_pair_code	Cóipeáil cód péireála
+new_pair_code	Cód péireála nua
+pair_finishing	Ag críochnú péire… ag cur leabhar na siopa i bhfeidhm
+pair_opening	Ag oscailt an tsála…
+lan_offline_waiting	Freastalaí an tsiopa gan rochtain · ag fanacht le {n}
+lan_connecting	Ag nascadh leis an siopa…
+lan_live	Beo
+lan_sending	{n} ag seoladh
+lan_sign_in_to_send	Sín isteach arís chun {n} a sheoladh
+lan_pair_again	Cúpláil an gléas seo arís
+lan_update_app	Nuashonraigh an aip — tá leaganacha éagsúla ar an bhfeiste seo agus ar fhreastalaí an tsiopa
+allow_firewall	Lig do ghléasanna eile nascadh
+firewall_blocked	Tá balla dóiteáin an ríomhaire seo ag blocáil gléasanna eile — sconna ar Ceadaigh gléasanna eile chun nascadh.
+firewall_waiting	Ag fanacht leis an gcéadmhúinteoir riarthóra…
+lan_join_help	Ar an ngléas eile: Mód “Client” → Faigh freastalaí an tsiopa (nó clóscríobh {addr}) → cód péireála {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Ceangail an gléas seo le Wi‑Fi chun seoladh a fháil.
+lan_not_listening	Ní cheadaítear gléasanna (port {port} gnóthach). Atosaigh an aip.
+lan_tills_off	Tá bainc bhreise as oifig. Lig dóibh go dtabharfaidh siad deis do ghléas eile dul isteach.
+paired_with	Péireáilte · {url}
+not_paired	Níor péireáilte
+choose_device_use	Roghnaigh "Server" nó "Client".
+paired_note	Péireáilte. Díscríobh chun díol, nó Athnuaigh don ceann is déanaí.
+last_update_at	Nuashonrú deireanach: {time}.
+pair_intro	Faigh an freastalaí, nó clóscríobh a sheoladh agus a chód péireála.
+queue_waiting	Ag fanacht le teacht chuig an siopa ({n}):
+queue_tries	Iarracht {n} uair · freagra deireanach: {e}
+save_backup_copy	Sábháil cóip chúltaca…
+backup_copy_saved	Cóip chúltaca sábháilte — coinnigh é as an bhfeiste seo (stioc USB nó feiste eile)
+backup_copy_overdue	Níor fhág aon chóip cúltaca an ghléis seo le {n} lá — Socruithe → Cúltaca
+backup_copy_failed	Níorbh fhéidir cóip chúltaca a shábháil ansin — roghnaigh áit eile
+clock_off	Tá clog an ghléis seo {min} nóiméad as am ó fhreastalaí an siopa — socraigh an t-am ceart ar an ngléas seo
+printers_heading	Printéirí
+printers_help	Aimsigh printéirí, tapáil ceann amháin chun é a roghnú, ansin Priontáil leathanach tástála ar an ngléas sin amháin. Printéirí bille: Formáid Bill & Duillín → Bill.
+printers_host_only	Socraítear printéirí ar an ngléas siopa (Freastalaí). Seolann go dtí seo billí agus sean-ticéid ann - Aimsigh / cuir leis / sann fanacht ar an Freastalaí. Téann an leathanach tástála agus méid priontála bille chuig an bhFreastalaí.
+printers_find_heading	Faigh priontálaithe
+printers_find_tip	Déanann Find scagadh ar an bhfeiste seo agus coinníonn sé an liosta suas chun dáta.
+printers_pool_empty	(níl aon cheann fós — sconna Faigh)
+printer_assign_dd	Clódóir fíor: {place}
+printer_assign_pick	Roghnaigh priontála fíor
+printer_profile_heading	Leagan amach
+vp_delivery_heading	Seachadadh
+vp_delivery_help	An chaoi a seolann an printéir fíorúil seo jabanna - doiciméad OS, bearta amh, nó ESC/POS. Is é an fhormáid bhille / duillín a chinneann ábhar duillín (méid cineál, fillte, corrlaigh), ní anseo.
+vp_delivery_spooler	Doiciméad OS (spúiler córas)
+vp_delivery_escpos	Orduithe teirmeacha ESC/POS
+virtual_printer_new	Printéir fíorúil nua
+virtual_printer_selected	Ag eagarthóireacht ar “{name}” — sconna ar cheann eile sa liosta chun athrú
+config_layout_portrait	Póirtráid
+config_layout_landscape	Tírdhreach
+config_send_os	Spúiléir an chórais
+config_send_escpos	ESC/POS
+virtual_printers_heading	Printéirí fíorúla
+virtual_printers_empty	Níl aon printéirí fíorúla fós — socraigh na luachanna thíos, ansin Sábháil. Tar éis duit roinnt a bheith agat, sconna ceann sa liosta chun eagarthóireacht a dhéanamh.
+virtual_printer_name_ph	Ainm printéir fíorúil (roghnach)
+virtual_printer_create	Cruthaigh printéir fhíorúil
+virtual_printer_save	Sábháil printéir fhíorúil
+virtual_printer_delete	Scrios priontálaí fíorúil
+virtual_printer_created	Cruthaíodh priontálaí fíorúil “{name}”
+virtual_printer_deleted	Scriosadh priontálaí fíorúil “{name}”
+virtual_printer_updated	Printéir fíorúil nuashonraithe
+virtual_printer_updated_named	Nuashonraíodh printéir fhíorúil “{name}”
+virtual_draft_layout	Luachanna socraithe don printéir fhíorúil eile
+virtual_need_real	Roghnaigh priontálaí fíor ar dtús
+virtual_need_select	Roghnaigh priontálaí fíorúil le scriosadh
+real_printer_selected	Roghnaithe: {name}
+route_editing	Ag eagarthóireacht: {name}
+route_cleared	Scaoileadh {name}
+route_tap_selected	roghnaithe
+printer_target_ph	Ainm printéara an chórais nó óstach:9100
+printer_target_default	priontálaí rialta an ríomhaire seo (seoladh folamh)
+route_bill	Bille
+station_print_pick_first	Roghnaigh rannóg íoclainne ar dtús
+bill_printers_dd	Printéirí don bhille
+bill_printers_dd_n	{n} printéir(í) don bhille · sconna chun athrú
+printer_mode_first	Ar dtús sin a oibríonn
+printer_mode_all	Clóigh ar gach rud
+station_vp_attached	Clódóir ceangailte
+station_vp_detached	Priontálaí bainte den stáisiún
+print_test_page	Clóigh leathanach tástála
+no_printer_assigned	Gan printéir
+test_page_pick_first	Roghnaigh clódóir(í) le haghaidh leathanach tástála ar dtús — ansin Clóigh leathanach tástála
+test_printers_dd	Printéirí le haghaidh leathanach tástála
+test_printers_dd_n	{n} printéir(í) le haghaidh leathanach tástála · tapáil chun athrú
+test_printer_picked	Tástáil ar: {name}
+test_printer_cleared	Ní ag tástáil ar: {name}
+test_page_sent_n	Leathanach tástála seolta chuig clódóir(í) {n}
+printers_saved	Sábháilte
+test_page_sent_one	Leathanach tástála seolta chuig {name} — seiceáil go bhfuil an printéir
+printers_found	Tá {n} aimsithe: {list}
+printers_find_synced	Fuarthas {n} — {new} nua
+printer_already_added	curtha isteach cheana
+printer_already_saved	Sábháilte cheana: {name}
+find_printers	Faigh priontálaithe
+printers_looking	Ag féachaint…
+saving_printer	Ag cur priontálaí leis…
+cancelled	Cealaithe
+press_back_again_exit	Brúigh Ar ais arís chun scoir
+printers_tap_find	Tapaigh Faigh chun liosta a fháil de na printéirí is féidir leis an bhfeiste seo a úsáid.
+printers_none_found	Níor aimsíodh aon cheann — clóscríbhneoir córais nó IP a chlóscríobh (m.sh. 192.168.1.50).
+printer_from_find	Cuirtear {name}
+queue_refused	Ní ghlactar leis sa siopa ({n}) — seiceáil gach ceann ag an gcoimeádaí:
+clear_not_accepted	Seiceáladh — glan an liosta seo
+device_name_ph	Ainm an ghléis seo
+lan_last_update	nuashonrú deireanach {time}
+lan_not_accepted	{n} ní glactar leis
+connected_now	ceangailte anois
+backup_failed	Theip ar an gcúltaca uathoibríoch deireanach: {e}
+backup_overdue	Níl cúltaca déanta le {n} lá — coinnigh an aip oscailte ar an bhfeiste seo ionas gur féidir leis cúltaca a dhéanamh.
+disk_low	Níl ach {mb} MB saor ar an bhfeiste seo — beidh na cúltacaí ag teip go luath. Déan spás a shaoradh.
+connection_to_shop	Ceangal leis an siopa
+supplier_name_ph	Ainm soláthraí (nó páirtí)
+supplier_ph	Soláthraí
+switch_device	Athraigh an gléas seo
+take_payment	Glac íocaíocht
+tax_added_till	{tax} eisiach
+tax_inside_price	{tax} san áireamh
+tax_invoice	Sonras cánach
+till_to_bank	Go dtí → banc
+units_heading	Aonaid
+unlock_after_pairing	Cuir isteach PIN
+unlock_with_login	Díghlasáil le logáil isteach
+unmark	Bain an marc
+update_my_password	Nuashonraigh mo phasfhocal
+update_my_pin	Nuashonraigh mo shíniú isteach
+duress_heading	Díghlasáil éigeandála PIN (Úinéir amháin)
+duress_help	Roghnach. Má tá an UAP seo clóscríofa ag an díghlasáil seachas mise, scriostar gach iontráil leabhair (díolacháin, mórleabhair, stair) agus osclaíonn an t-úinéir mar Úinéir ag breathnú go gnáth - fanann leigheasanna, praghsanna, cuntair, foireann agus socruithe. Ní scriostar scéimre agus cumraíocht. Bain úsáid as ach amháin má tá tú éigean a dhíghlasáil. Fág bán agus sábháil chun é a mhúchadh. Ná mar a chéile le PIN aon duine.
+duress_pin_ph	Paindéal Éigeandála (4–12 dhigit)
+duress_confirm_ph	Cineál arís chun a dhearbhú
+save_duress_pin	Sábháil PIN éigeandála
+clear_duress_pin	Cas amach PIN éigeandála
+duress_on	Tá PIN díghlasáil éigeandála ar siúl
+duress_off	Tá díghlasáil éigeandála PIN as
+duress_saved	Éigeandála dhíghlasáil PIN sábháilte
+duress_cleared	Tá PIN díghlasáil éigeandála dífheistithe
+upi_amount_ph	Méid UPI
+void	Neamhnithe
+write_off_ap	Scrios AP
+write_off_heading	Scrios amach (glan gan íocaíocht)
+write_off_nil	Scrios / meánchothrom náid
+your_brand	Do bhranda (in-aip)
+your_categories	Do chatagóirí
+account_kind	Cineál cuntais (beartaigh ceann amháin)
+actual_total_cap	IOMLÁN FÍORCHNEASTA
+amend_help	Roghnaigh díol chun leasú, cealú, nó aisíocaíocht. Coinníonn leasuithe an stair iomlán. Tosaíonn Iomlán Cruinn ag dul cothrom le cur i bhfeidhm — déan eagarthóireacht ach chun dronuilleachán a dhéanamh. B’fhéidir go mbeidh PIN an Úinéara nó Bainisteora ag teastáil don chealú agus don aisíocaíocht (clóscríofa thuas; taifeadta le do ainm).
+applied_total_cap	IOMLÁN FEIDHMEALLTA
+bank_balance	Cothrom airgid bainc
+bank_net_today	Glanbhanc inniu
+branch_export_help	Scríobhann Easpórtáil branch_snapshot_CODE_DATE.json isteach sa fillteán cúltaca agus cóipeálann sí é chuig an gclóbhord. Chun lá duine eile a iompórtáil, sábháil a chomhad mar import_branch_snapshot.json sa fillteán céanna, ansin sconna Iompórtáil.
+brand_shown_help	Léirítear ar scáileáin laistigh den aip. Fanann ainm agus siombail an aip suiteáilte ar an bhfeiste seo mar an t-ainmliosta ardáin.
+app_icon	Deilbhín aip
+logo_help	Marc siopa roghnach ar na scáileáin san aip.
+onboard_layout	An rud a fhaigheann tú
+item_photo_help	Roghnach. Gan grianghraf taispeánfaimid consain ó ainm an mhír.
+stamp_heading	Stampa
+stamp_image_help	Íomhá stampa roghnach ar bhillí clóite agus taispeáint an chustaiméara.
+payment_qr_heading	Íocaíocht QR
+payment_qr_image_help	QR statach ar bhillí agus taispeáint custaiméirí; ar shlí eile úsáideann íoc UPI QR dinimiciúil ón VPA thuas.
+cash_in_hand	Airgead ar láimh (caiséad)
+change_my_pin_heading	Mo logáil isteach
+connect_to_server	Ceangail leis an "Server"
+counter_locked	Cuntar 01 · Dúnta
+country_pack_help	Socraíonn pacáiste tíre ainm an cháin agus na matamaiticí, an traein íocaíochta láithreach, agus an ID gnó atá priontáilte ar bhileoga. Ní chuireann Kumkaj cáin isteach ná ní eisiúnaíonn sé r-pháipéir rialtais in áit ar bith.
+currency_use_help	Sleamhnaigh agus tapáil Úsáid do aon airgeadra atá tacaithe.
+day_close_help	Sábháilíonn taifead lae gar don chomhlacht suim thugtais seo (agus éagsúlacht tarracóra más comhaireamh) chuig an log iniúchta. Ní stopann sé ag díol.
+expenses_word	Costais
+feature_access_help	Cad is féidir leo a oscailt — roghnach; socraíonn an post thuas réamhshocraíocht cheana féin
+fresh_book_tabiyat	Úr = catalóg folamh (cuir míreanna leis níos déanaí). Leabhar = clóscríobh stoc tosaigh agus cé atá dlite duit thíos.
+fresh_selected	Nua roghnaithe — fanann an catalóg folamh. Brúigh Déanta nuair atá tú réidh.
+gross_word	An-olc
+how_start	Conas ar mhaith leat tosú?
+later_country_pack	Níos déanaí: Socruithe → cuir i bhfeidhm do phacáiste tíre le haghaidh cánach agus lipéid íocaíochta.
+local_badge	ÁITIÚIL
+mix_type_hint_tabiyat	Roinn idir airgead tirim / UPI / cárta / creidmheas má bheidh gá. Tá creidmheas ag teastáil ó chustaiméir os cionn.
+money_in_sales	Airgead isteach (díolacháin)
+net_word	Líon
+offline_badge	AS LÍNE
+optional_login_help	Logáil isteach roghnach (aitheantas + pasfhocal). Socraíonn úinéir é uair amháin; is é an t-úsáideoir amháin is féidir pasfhocal a athrú níos déanaí.
+or_unlock_login	Nó díghlasáil le haitheantas logála + pasfhocal
+or_unlock_shop_login	Nó díghlasáil le logáil isteach siopa
+shop_login_help	Roghnach: díghlasáil le hainm úsáideora agus pasfhocal foirne an tsiopa seo seachas PIN (oibreacha as líne).
+cloud_account_title	Cuntas Tabiyat
+cloud_account_help	Cláraigh nó sínigh isteach leis an gcuntas céanna le tabiyat.shop/account. Cruthaíonn sé d’aitheantas scamall agus plean saor in aisce.
+cloud_name_ph	Ainm (roghnach)
+cloud_email_ph	Ríomhphost
+cloud_password_ph	Pasfhocal
+cloud_continue	Lean ort
+cloud_forgot	Focal faire dearmadta?
+cloud_web_methods	Google agus modhanna eile ar an láithreán gréasáin
+cloud_signing_in	Ag síniú isteach…
+cloud_sending_reset	Nasc athshocraithe á sheoladh…
+cloud_forgot_sent	Má tá cuntas ag an ríomhphost sin, tá nasc athshocraithe ar an mbealach.
+cloud_welcome	Sínithe isteach mar {user} · {plan}
+cloud_created	Cuntas cruthaithe. Seiceáil do ríomhphost chun a fhíorú nuair is féidir leat.
+cloud_cancel	Cealaigh
+permission_preset	Post
+product_only_tabiyat	Is é Tabiyat an córas oibriúcháin chógaisíochta: díolachán cógas, leabharchoimeád baisc/éaga, creidmheas agus leabhair - as líne ar do ghléasanna. Is nótaí úinéara iad bratacha Sceideal H / Rx, ní comhlíonadh.
+purchases_cogs	Ceannaíochtaí (“COSTAÍ DÍOLTA”)
+restore_help	Aisghabh: roghnaigh cúltaca. Osclaítear na leabhair mar a bhí siad ansin; coimeádtar na leabhair mar atá siad anois ar dtús, ionas gur féidir é seo a dhíchur.
+wipe_data_heading	Scrios sonraí áitiúla
+wipe_data_help	Úinéir amháin - roghanna céanna le díshuiteáil Windows. Glanann taifid ghnó stair trádála ach coinníonn siad míreanna agus socruithe (cosúil leis an PIN díghlasáil éigeandála). Baintear bunachar sonraí na leabhar de bharr socruithe siopa. Glanann roghanna scáileáin an fhuinneog/teanga. Deimhnigh leis an UAP Úinéir. Tá an PIN díghlasála éigeandála ar Fhoireann ar leithligh (cuimilt faoi cheilt ag an scaoilfeadh glas).
+wipe_trading	Taifid ghnó
+wipe_schema	Socrú siopa
+wipe_ui	Roghanna scáileáin
+wipe_owner_pin_ph	Úinéir PIN le scriosadh
+wipe_delete_selected	Scrios an roghnaithe
+wipe_owner_only	Ní féidir ach leis an Úinéir sonraí áitiúla a scriosadh.
+restore_owner_only	Ní féidir ach leis an Úinéir cúltaca a athshlánú.
+wipe_owner_pin_needed	Iontráil an PIN Úinéara chun sonraí áitiúla a scriosadh.
+wipe_nothing_selected	Roghnaigh cad is le scriosadh ar dtús.
+wipe_done	Scriosta sonraí áitiúla roghnaithe.
+wipe_schema_done	Scriosadh socrú an tsiopa — roghnaigh “Server” nó “Client” chun leanúint ar aghaidh.
+rounded_total	Iomlán Druileáilte
+setup_app_tabiyat	Socraigh Tabiyat
+shop_logo_optional	Lógó siopa (roghnach)
+stock_type_help	Clóscríobh ainm an mhóra (go leor cuid de), méid, ansin coigeartaigh. Ní mór tús áite a thabhairt do na míreanna nach bhfuil comhaireamh déanta orthu fós uair amháin.
+team_owner_help	Fág an duine bán chun duine a chur leis: ainm, post, ainm úsáideora, PIN, agus pasfhocal roghnach, ansin Cuir Leis. Roghnigh duine chun an cineál céanna foirme a chur in eagar — ainm, ainm úsáideora, pasfhocal, scáileáin, agus cearta — ansin Sábháil. Tá do PIN féin agus pasfhocal ar leith signáil ag an mbun. Ní athraíonn an tÚinéir PIN duine eile.
+staff_name_ph	Ainm an fhoireann
+staff_copy_hire_ph	Cóipeáil an socrú ó (roghnach)
+staff_copy_hire	Úsáid socrú an duine seo
+staff_edit_name_ph	Ainm taispeána
+staff_rename	Sábháil ainm
+staff_copy_edit_ph	Cóipeáil socrú ó dhuine eile
+staff_copy_edit	Cóipeáil a socrúchán chuig an gceann roghnaithe
+staff_copy_edit_onto	Cóipeáil a gcumraíocht go {name}
+staff_deactivate_named	Bain {name}
+staff_renamed	Ainm sábháilte
+staff_setup_copied_hire	Socrú cóipeáilte ó {name} — socraigh ainm nua agus PIN, ansin Cuir foireann leis
+staff_setup_copied_edit	Cóipeáil socrú {from} go {to}
+staff_copy_need_selected	Roghnaigh cé atá le heagarthóireacht ar dtús
+staff_copy_same	Is é sin an duine céanna — roghnaigh duine eile
+staff_rename_need_selected	Roghnaigh cé atá le athainmniú ar dtús
+team_pick_hint	Roghnaigh cé atá le cur in eagar - is don duine sin amháin a bhíonn scáileáin, cearta airgid agus stáisiúin le feiceáil.
+team_features_changed	Athraíodh na scáileáin — Sábháil an socrú do dhuine seo
+team_rights_changed	Athraíodh cearta — Sábháil an socrú do dhuine seo
+they_owe_us	Tá fiach acu orainn
+unit_at_cap	Aonad @
+units_help	Cóid le haghaidh lipéid earraí (kg, píosa, mála). Caithfidh gach aonad nascadh — go díreach nó trí aonaid eile — le caighdeán (kg · cm · ml · pc), m.sh. 1 cráitéar = 2 bhosca agus 1 bosca = 20 cm. Tiontuithe: 1 ó = fachtóir go. Ní aonaid riamh iad airgeadraí.
+units_picker_help	Tapáil Ar/As chun aonad a thaispeáint i mbailitheoirí Ceannach agus Míreanna. As aonaid fós a thiontú.
+unit_picker_on	Air
+unit_picker_off	As
+we_owe_them	Tá fiach againn leo
+who_unlocking	Cé atá ag díghlasáil?
+locked_word	Dúnta
+set_owner_pin	SOCRAIGH ÚINEACH PIN
+enter_owner_passcode	CUIR PASCHÓID ÚINAÍLE I LÉIGHE
+enter_staff_passcode	CUIR PASCHÓID FOIRNE
+pin_hint_choose	Roghnaigh 4–12 n-uimhir · Cuir isteach nó Díoscaigh chun sábháil
+pin_hint_new	Úsáideoir Nua 4–12 dígite PIN · Cuir isteach nó Dílíon
+pin_hint_shop_code	Gléas siopa · cód péireála {}
+pin_hint_books	Coinníonn an gléas seo na leabhair
+pin_hint_paired	Táille bhreise péireáilte — díthaispeáint chun a dhíol
+pin_hint_pair_first	Breise go dtí — péire le dtí an gléas siopa ar dtús
+unlock_to_continue	Díghlasáil chun leanúint ar aghaidh
+no_staff_yet	Níl aon fhoireann fós — díghlasáil mar Úinéir, ansin Foireann
+icon_new_selected	Deilbhín: comhad nua roghnaithe — sconna Sábháil branda
+icon_custom	Deilbhín: marc áite saincheaptha
+icon_default	Deilbhín: Marc Kumkaj (réamhshocrú) — roghnaigh ceann saincheaptha
+logo_yours	Lógó: lógó do shiopa — taispeáinte ar scáileáin agus ar admhálacha
+logo_default	Lógó: Mharc Kumkaj (réamhshocraithe) — roghnaigh ceann féin má tá ceann agat
+setup_complete	Socraithe críochnaithe
+onboard_fresh_tmpl	Nua · {} — tosaíonn an catalóg folamh; cuir míreanna le Míreanna, ansin Déanta.
+onboard_book_tmpl	Leabhar · {} — cuir míreanna agus creidmheas tosaigh, ansin Déanta.
+tmpl_blurb	Cuntar cógaisíochta: cógais, baisce/éag, khata, leabhair.
+reports_facet_title	Tuairiscí
+reports_facet_help	Leabhair lae, aois pháirtí, postálacha bainc, agus P&L tréimhse.
+against_bill_ph	I gcoinne bille # thuas (roghnach)
+aliases_ph	Ailiasanna, ainmneacha gearra - camóg scartha
+amount_blank_full_ph	Méid (folamh = iomlán cothrom)
+amount_owed_ph	Méid atá i bhfiacha
+amount_ph	Suim
+amount_received_ph	Méid faighte
+amount_we_pay_ph	Méid a íocaimid
+business_name_ph	Ainm gnó
+code_bag_ph	Cód (mála)
+conv_factor_ph	Fachtóir (25 = 1 mála → 25 kg)
+country_code_ph	Cód Tíre m.sh. IN, GB, US, AE, BR
+credit_khata_amount_ph	Creidmheas / méid khata
+credit_limit_ph	Teorainn creidmheasa (0 = níl aon cheann)
+from_code_ph	Ó chód (mála)
+login_id_opt_ph	Ainm úsáideora (ríthábhachtach, uathúil)
+manager_pin_ph	Bainisteoir PIN le ceadú (amháin má tá sé dodhéanta duit é a chealú)
+new_branch_name_ph	Ainm brainse nua
+new_password_ph	Pasfhocal nua (roghnach)
+new_pin_ph	PIN nua (4–12 d’uimhreacha)
+note_bank_ph	Nóta (talamhú, aistarraingt, ...)
+note_buy_expense_ph	Nóta (bailtean, cíosa, …)
+options_tabiyat_ph	Roghanna — Méid*: Beag=199, Mór=399…
+phone_ph	Fón
+place_name_ph	Ainm an áit seo
+qty_example_ph	Cainmh (m.sh. 1.5 do kg)
+quantity_ph	Cainníocht
+reason_required_ph	Cúis (riachtanach)
+service_pct_ph	Seirbhís % roghnach 0/10/12
+short_code_ph	Ghearrchód (MG02)
+starting_password_ph	Pasfhocal tosaigh (roghnach)
+starting_pin_ph	Ag tosú PIN (4-12 dhigit)
+tax_rate_ph	Ainm ráta cánach nó % — Caighdeánach, Laghdaithe, 0, 5, 12, 18, 20
+to_code_ph	Chun códáil (kg)
+uncleared_no_ph	# nár glanadh thuas
+unit_cost_ph	Costas aonaid
+unit_name_bag_ph	Ainm (Mála)
+unit_plate_ph	Aonad (folamh = gach)
+pay_credit	Creidmheas
+book_kind_today	Leabhair inniu
+book_kind_month	Leabhair na míosa seo
+book_kind_aging	Ascalaithe / fiach-aistarraingt
+book_kind_balance	Clár comhardaithe
+order_help	Bain úsáid as mír chun í a chur leis.
+categories_help	Tapáil «Bain úsáid as» chun an mhír thuas a chur faoin gcatagóir sin. Tugann grianghraf pictiúr don chatagóir; gan é taispeánann sé na ceannlitreacha.
+dish_search_ph	Cuardaigh ainm, salann nó barrachóid…
+sizes_as_items_ph	Méideanna mar earraí ar leith (roghnach) — Leath=120, Iomlán=200
+dish_group_ph	Grúpa neart / paca (roghnach) — m.sh. stiall 500mg
+discount	Lascaine
+remove_discount	Bain an lascaine
+apply_discount	Cuir lascaine i bhfeidhm
+save_opening_cash	Sábháil airgead tosaigh
+close_shift_print	Dún aistriú agus priontáil sleamhnán
+discount_ph	10% nó 50
+discount_reason_ph	Cúis (m.sh. aoi rialta, bia déanach)
+opening_float_ph	Airgead tirim curtha sa tarraiceán inniu ar maidin
+shift_counted_ph	Airgead tirim a chomhaireamh ag an aistriú
+opening_float	Airgead tosaigh (scaipeadh)
+shift_handover	Aistriú laistigh den athrú
+shift_since	An tslí seo ó shin
+expected_in_drawer	Sábháilte sa tarraiceán
+right_discount	Tabhair lascaine
+new_category_row	Catagóir nua — cruthaithe nuair a shábhálann tú an mír
+your_category	Do chatagóir
+suggested_category	Molta - ónár míreanna
+category_search_ph	Catagóir — cuardaigh d’chatagóir féin nó clóscríobh ceann nua
+cancel_item_short	Cealaigh
+return_to_customer	Fill ar ais chuig custaiméir
+short_by	Gearr ar
+tip_not_sale	Síneadh láimhe (don fhoireann, ní díolachán)
+right_settle	Glac íocaíocht
+right_allowed	Ceadaithe
+right_with_approval	Le cead
+right_denied	Ní cheadaítear
+editing_staff	Eagarthóireacht
+finding_server	Ag lorg freastalaí an tsiopa ar an Wi‑Fi seo…
+no_server_found	Níor aimsíodh aon rud. Ar an "Server": Socruithe → Fearais eile → Ceadaigh tilleanna breise (an Wi‑Fi céanna). Nó clóscríobh an IP atá le feiceáil ansin.
+servers_found_pick	Buaigh ar an siopa ar mhaith leat a nascadh.
+server_host_selected	Ag úsáid {host} — cuir isteach an cód péireála, ansin Péireáil anois.
+approval_pin_ph	Bainisteoir PIN (má iarrtar amháin)
+menu_search_ph	Cuardaigh mír nó cód gearr
+customer_paid_ph	Íoc an custaiméir
+tip_ph	Síneadh láimhe
+find_server	Faigh freastalaí an tsiopa
+bill_format	Formáid bhille
+bill_header_ph	Seoladh | fón
+fssai_ph	Ceadúnas drugaí uimh. (roghnach - d'fhoclaíocht)
+bill_footer_ph	Bunleathanach (m.sh. Go raibh maith agat, tabhair cuairt arís)
+kot_field_on	taispeáin
+kot_field_off	folú
+kot_field_show	Taispeáin
+kot_field_hide	Folaigh
+bill_line_shop	Siopa
+bill_line_address	Seoladh
+bill_line_fssai	FSSAI
+bill_line_title	Teideal
+bill_line_customer	Custaiméir
+bill_line_bill_no	Uimh. an bhille
+bill_line_time	Am
+bill_line_cashier	Airgeadóir
+bill_line_items	Míreanna
+bill_line_total	Iomlán
+bill_line_footer	Bunleathanach
+bill_line_upi	UPI
+kot_weight_light	Solas
+bill_kot_panel_help	Leagan amach an bhille agus leithead an ábhair. Is é airgeadóir a d'eisigh nó a shocraigh an bille - fanann an scéal iomlán díola sna leabhair.
+std_size_ph	m.sh. 18, 20, 26…
+kot_weight_regular	Rialta
+kot_weight_bold	Láidir
+kot_align_start	Tús
+kot_align_center	Lár
+kot_align_end	Deireadh
+content_width_bill	Leithead ábhair an bhille (mm)
+content_width_ph	Nó clóscríobh leithead an ábhair, 40–210 mm
+content_width_bill_help	Cé chomh leathan is atá an bille custaiméara a phriontáil. Réamhshocrú 210 mm (leathanach). Duillín caol 58 mm, duillín 80 mm ar leithead, 112 mm 4-orlach, 210 mm ar leithead A4. Clóscríobh aon luach ó 40 go 210. Tá a leithead féin ag ticéid ar an gcluaisín duillín.
+vp_paper_width	Leithead ábhair (mm)
+vp_paper_width_ph	Nó clóscríobh leithead an ábhair, 40–210 mm
+vp_paper_width_help	Socraítear leithead an ábhair faoi fhormáid Bhille & Duillín - ar leithligh don bhille (réamhshocraithe 210 mm) agus don ticéad (80 mm réamhshocraithe).
+std_size	Méid cló
+kot_copies	Cóip
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Bille tástála
+test_bill_sent	Réamhamharc an bhille seolta
+test_print_no_printer	Níl printer ar fáil don jab sin — roghnaigh ceann ar an scáileán seo
+std_print	Méid cló bhille
+std_print_help	Clómhéid do jabanna bille Caighdeánach Portráidíochta agus Tírdhreacha ar OS / printéirí doiciméad (cuir isteach pointí — ní Beag/Gnáth/Mór). Méid chéanna ar an dá threoshuíomh.
+save_std_print	Sábháil méid priontála an bhille
+std_print_saved	Méid priontála bille sábháilte
+print_brand_kit	Cló léiriú branda
+print_brand_kit_help	Íomhánna roghnacha stampála agus íocaíochta QR ar aghaidheanna bille agus taispeáint an chustaiméara LAN. Oibríonn UPI QR dinimiciúil ón VPA thuas fós nuair nach bhfuil aon íomhá QR íocaíochta socraithe.
+choose_stamp	Roghnaigh stampa
+clear_stamp	Stampa soiléir
+stamp_set	Stampa: ar chomhad — léirithe ar thaispeántas an chustaiméara agus ainmnithe ar bhillí clóite
+stamp_none	Séal: níl aon cheann
+choose_payment_qr	Roghnaigh íocaíocht QR
+clear_payment_qr	Íocaíocht shoiléir QR
+payment_qr_set	Íocaíocht QR: i gcomhad - léirithe ar thaispeántas an chustaiméara (in ionad an méid UPI QR ann)
+payment_qr_none	Íocaíocht QR: gan — méid QR ó ID UPI nuair a íocann tú
+team_pick_ph	Foireann le eagarthóireacht — ainm, ainm úsáideora, nó roghnaigh
+select_staff	Roghnaigh an fhoireann seo
+rights_help	Gníomhartha airgid don duine seo — tapáil chun rothaíochta: Ceadaithe → Tá PIN an bhainiste ag teastáil → Ní cheadaítear. Is billí amháin atá i bille priontála arís; tá rannóga sa seicliosta thíos.
+own_item_name	Úsáid é seo mar ainm d’earra féin
+on_your_menu	Sa liosta leigheasanna
+edit	Cuir in eagar
+schemes	Scéimeanna / tairiscintí
+schemes_help	Ceannaigh-aon-fháil-amháin, faoin gcéad de thalamh, agus babhtaí seasta. Sampla: Ceannaigh 2 paraicéiteamól faigh 1 vitimín.
+scheme_bogo_ph	Ceannaigh 2 paraicéiteamól faigh 1 vitimín
+add_scheme	Cuir BOGO leis
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	Ainm íocaí UPI (roghnach)
+show_upi_qr	Taispeáin UPI QR
+close_upi_qr	Dún
+upi_qr_help	Déanann an custaiméir scanadh agus íocann sé. Beartaíonn Glac íocaíocht tar éis dóibh íoc. An dara scáileán: oscailte URL Freastalaí / taispeáint ar LAN.
+role_help_customer	Ról: Custaiméir — khata (tá siad éigeantach dúinn). Is féidir leis an bpáirtí céanna stoc a sholáthar freisin.
+role_help_both	Róil: Custaiméir + Soláthraí — páirt amháin, leabhair khata agus íoctha, glan i dTuairiscí.
+role_help_supplier	Ról: Soláthraí — tá fiacha againn dóibh as ceannacháin.
+price_ph	Praghas
+price_ph_gst_inside	Praghas ({tax} san áireamh)
+taxable_value	Luach inchomhdaithe
+gst_inside_price_note	({tax} san áireamh)
+template_heading	Míreanna tosaithe
+template_info	Catagóirí {c} agus míreanna {d} le grianghraif, réidh le cur leis. Tosaíonn praghsanna ag ₹0 — socraigh do cheann féin ina dhiaidh.
+template_import	Allmhairigh teimpléad iomlán
+template_confirm	Cuir míreanna {d} lena gcatagóirí? Fanann na míreanna atá agat cheana féin mar atá siad.
+template_yes	Sea, allmhairiú
+template_importing	Cógais á n-iompórtáil…
+template_import_progress	Ag allmhairiú… {d}/{t}
+template_done	Tá gach mír ónár dteimpléad ar do chuid míreanna.
+template_imported	Míreanna {d} agus catagóirí {c} curtha leis - socraigh a gcuid praghsanna ar an scáileán seo
+client_template_heading	Catalóg allmhairithe
+client_template_info	{title}: Catagóirí {c}, míreanna {d} le praghsanna, grianghraif agus ailiasanna. Míreanna ar iarraidh amháin - ainmneacha atá agat cheana féin.
+client_template_import	Iompórtáil na cógais seo
+client_template_confirm	Cuir míreanna {d} ó {title} leis? Fanann na míreanna atá agat cheana féin mar atá siad.
+client_template_importing	Ag iompórtáil {title}…
+client_template_done	Tá gach earra ó {title} ar do chuid míreanna.
+client_template_imported	Cuireadh míreanna {d} agus catagóirí {c} ó {title} leis
+app_template_heading	Teimpléid siopa
+app_template_blurb	Roghnaigh catalóg tosaithe agus socruithe siopa. Fágann «Sicíl anois» an tseilf folamh.
+app_template_skip	Sicíl anois
+app_template_status	Freastalaí réidh — iompórtáil teimpléad, nó scipeáil
+app_template_importing	Ag cur i bhfeidhm {title}…
+app_template_import_selected	Iompórtáil an rogha
+app_template_wipe_warn	Glanann sé seo na sonraí trádála sna cuntais (díolacháin, mórleabhair) agus cuireann sé socruithe siopa an teimpléid i bhfeidhm. Ar mhaith leat leanúint ar aghaidh?
+app_template_wipe_continue	Lean ar aghaidh
+app_template_wipe_cancel	Cealaigh
+app_template_from_device	Iompórtáil ón ngléas seo
+app_template_from_device_help	Roghnaigh fillteán ina bhfuil template.json (agus, de rogha, shop_defaults.json).
+settings_app_tmpl_note	Pacáistí iomlána siopa: catalóg agus socruithe siopa. Má iompórtálann tú ceann arís, glantar díolacháin agus mórleabhair, ansin cuirtear socruithe siopa an phacáiste i bhfeidhm.
+app_tmpl_named	Teimpléad siopa {name}
+cancel	Cealaigh
+removing	Á bhaint…
+removed	Bainte
+updating_order	Á nuashonrú…
+order_updated	Ordú nuashonraithe
+opening_client	Ag oscailt an chliaint…
+preparing_desk	Ag ullmhú deasc…
+opening_server	Ag oscailt freastalaí…
+creating_server	Ag cruthú freastalaí…
+setup_restoring	Cúltaca á athchóiriú…
+setup_restored	Athchóirithe — díghlasáil le PIN an Úinéara ón gcúltaca sin.
+add_dishes	Cuir cógais leis
+order_so_far	Ar an ordú seo: {n} · {total}
+no_dish_match	Ní mheaitseálann aon mhír “{q}”
+pick_done	Déanta
+dishes_n	Míreanna {n}
+reorder_ph	Ceannaigh tuilleadh ag
+set_reorder	Socraigh leibhéal athordaithe
+low_stock_alert	Ag rith íseal — ceannaigh go luath: {items}
+unpriced_note	Níl aon phraghas ag míreanna {n} ar do chuid earraí fós - billeálann siad ag 0 go dtí go socróidh tú ceann.
+show_unpriced	Taispeáin ach míreanna gan phraghas
+show_all_dishes	Taispeáin gach mír
+role_title_rest_ph	Teideal ról (m.sh. Ceannaire, Príomhchócaire)
+preset_help_rest	Cóiré: díol. Bainisteoir: díol + míreanna + neamhní/cor.
+kind_resale	Cheannaigh leigheas
+kind_dish	Ná comhair stoc
+buy_unit_ph	Aonad (kg, lítear, phíosaí)
+add_another_way	+ Cuir bealach eile leis
+parts_status	Iontráladh {a} de {b} · {c} fágtha
+save_expense	Sábháil costas
+rest_ph	Chuid eile
+low_badge	Íseal
+stock_empty	Níl tada in stoc go fóill — taispeánann an méid a thaifeadtar tú ar Cheannach anseo.
+recent_changes	Athruithe le déanaí
+lane_declared_label	Sonras cánach
+lane_owner_label	Míoicíní airgid
+money_lane_bill	Billi: {lane}
+sel_copy	Cóipeáil
+sel_select_all	Roghnaigh gach rud
+sel_copied	Cóipeáilte
+nav_loading	Á lódáil…
+bill_line_logo	Lógó
+bill_logo_picture	Pictiúr
+bill_logo_help	Leithead agus airde i px. Leanann bán an pictiúr: coimeádann ceann bán an cruth, úsáideann an dá cheann bána a mhéid féin; nuair a shocraítear an dá cheann cuirtear isteach é, gan síneadh riamh. Gan pictiúr: coimeádann lógó taispeánta a airde mar spás bán; baineann Folaigh é.
+bill_logo_choose	Roghnaigh pictiúr
+bill_logo_remove	Bain an pictiúr
+bill_logo_none	Gan pictiúr
+bill_logo_unreadable	Ní pictiúr é ar féidir leis an aip a léamh
+bill_logo_width	Leithead (px)
+bill_logo_height	Airde (px)
+bill_logo_tones	Liathanna
+bill_logo_tones_help	Soladach: gach ponc dubh nó bán, do lógónna glana. Scáthaithe: éiríonn na liathanna ina bpatrúin poncanna míne, do ghrianghraif agus scáthú bog.
+bill_logo_solid	Soladach
+bill_logo_shaded	Scáthaithe
+print_head_dots	Leithead an chinn priontála (poncanna)
+print_head_dots_help	Poncanna trasna an chinn teirmigh — 384 ar fhormhór na bpriontéirí 58 mm, 576 ar fhormhór na gceann 80 mm, 832 ar chuid de na cinn 104 mm (féach an lámhleabhar). Do ESC/POS amháin. Gearrtar sleamhnán níos leithne ag imeall an chinn in ionad é a fhillt ar an chéad líne eile. Folamh: seoltar mar a tarraingíodh é.
+settings_sec_sms	SMS áitiúil
+sms_local_help	Ar an bhfón: oscail SMS Gateway, ceadaigh aip nua, clóscríobh an cód 6 dhigit. An Wi-Fi céanna. Gan fón, fanann an SMS sa scuaine agus leanann an cuntair.
+sms_local_code_ph	Cód ceada 6 dhigit
+sms_local_pair	Péireáil an fón
+sms_local_forget	Déan dearmad ar an bhfón
+sms_local_unpaired	Níl fón péireáilte — fanann an SMS sa scuaine
+sms_local_paired	Péireáilte: {url}
+sms_local_server_only	Péireáil fón SMS ar ghléas na siopa
+sms_local_pairing	Ag lorg an fhóin ar Wi-Fi...
+sms_local_paired_ok	Fón péireáilte. Rachaidh an SMS sa scuaine.
+sms_local_forgotten	Fón SMS dearmadta. Fanann teachtaireachtaí sa scuaine.
+sms_local_bad_code	Cuir isteach an cód 6 dhigit ó SMS Gateway
+sms_local_busy	Tá an fón á lorg cheana
+sms_local_not_allowed	Níl cead an phéireáil SMS a athrú

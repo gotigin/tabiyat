@@ -1,0 +1,951 @@
+# Hebrew — עברית (he). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	ברקוד / EAN
+composition_ph	מלח / הרכב (ניתן לחיפוש)
+schedule_h_off	לוח זמנים H - כבוי (דגל הבעלים)
+schedule_h_on	לוח זמנים H - על (דגל הבעלים)
+rx_expected_off	Rx צפוי - כבוי (דגל הבעלים)
+rx_expected_on	Rx צפוי - על (דגל הבעלים)
+rx_note_ph	הערת מרשם (אופציונלי - הניסוח שלך)
+batch_ph	מס' אצווה.
+expiry_ph	תפוגה (YYYY-MM-DD)
+expiry_alerts	התראות תפוגה (ב-7 הימים הבאים)
+expiry_none	אין אצוות שיפוגו ב-7 הימים הבאים.
+rx_nudge	בעלים מסומן Rx / לוח זמנים H - הוסף הערה במידת הצורך.
+unlock	פתח
+sell	מְכִירָה
+buy	קנייה
+books	ספר היום
+books_help	העמדה של היום. מכירה = כסף פנימה. קנייה = רכישות והוצאות. צדדים = לקוחות וספקים אשראי.
+buy_help	שוברים להוצאות וחשבוניות ספק (כסף יוצא). מה שנשאר בחשבון נשאר בספר הצד.
+sell_money_in	למכור תרופות
+buy_money_out	הוצאה / חשבונית ספק
+record_purchase	רשום רכישה
+add_expense	שובר הוצאה
+bank_book	ספר הבנק
+credit_help	מזהה הצד ייחודי (שמות יכולים לחזור). לקוח מנהל כרטיס khata (חייב לנו); ספק מוכר לנו מלאי (אנחנו חייבים לו); שניהם בסדר. הספרים נשארים נפרדים; הדוחות מראים נטו.
+party_kind_ph	תפקידים: לקוח, ספק, שניהם…
+reports_help	ספר היום, חייבים וזכאים, ספר הבנק, שוברים להוצאות, רווח והפסד.
+reports_today	ספר היום (היום)
+reports_month	רווח והפסד (חודש)
+reports_aging	פתוח / חובה-זכות
+reports_balance_sheet	מאזן
+reports	ספר הבנק ורווח והפסד
+undo	בטל
+stock_minus	− מלאי
+stock_plus	+ מלאי
+settle_cash	סגור במזומן
+settle_card	סגור בכרטיס
+items	תרופות
+nav_items	תרופות
+items_help	הקש על פריט כדי לערוך אותו. פריט חדש מנקה את הטופס. חפש לפי שם או קוד קצר, הגדר מחיר (0 זה בסדר), ואז הוסף. מכירות שכבר נרשמו שומרות על השם שבו הואשמו.
+add_item	הוסף פריט
+new_item	פריט חדש
+adding_item	מוסיפים פריט חדש
+editing_item	בעריכה
+save	שמור
+remove	הסר
+removed_items	פריטים שהוסרו
+removed_help	שחזור מחזיר את הפריט לפריטים בדיוק כפי שהיה - מחיר, תמונה וקטגוריה.
+restore_item	שחזר
+empty_catalog	עדיין אין תרופות.
+total	סה״כ
+cash	מזומן
+upi	UPI
+card	כרטיס
+credit	צדדים
+clear	נקה
+today_prefix	היום
+owed	פתוח
+back	חזרה
+sold_out	לא זמין
+restock	מלא מחדש
+not_tracked	בלי מעקב
+in_stock	במלאי
+marked_sold_out	סומן כלא זמין
+qty	משקל/כמות
+actual	בפועל
+applied	הוחל
+note_ph	הערה (לא חובה)
+rounded	מעוגל
+split	פצל
+bill_item_layout	פריסת פריט
+bill_item_layout_columns	עמודות
+bill_item_layout_stacked	מוערם
+bill_item_header	כותרות עמודות
+bill_item_name	שם רפואה
+bill_item_qty	כמות
+bill_item_price	מחיר
+bill_item_amount	סכום
+bill_item_note	Rx / הערת מכירה
+bill_item_col_sep	קווי עמודות
+slip_col_width	רוחב (mm)
+paper_heading	נייר וירטואלי
+paper_size	{w} × {h} mm
+paper_roll	גליל {w} מ״מ
+paper_not_set	הנייר עדיין לא ידוע
+na	לא רלוונטי
+virtual_width_mm	רוחב וירטואלי (mm)
+virtual_length_mm	אורך וירטואלי (mm)
+reported_width_mm	רוחב מדווח (mm)
+reported_length_mm	אורך מדווח (mm)
+reported_paper	מדווח: {paper}
+virtual_paper	וירטואלי: {paper}
+printer_paper_help	מדווח הוא הנייר שמנהל ההתקן של המדפסת הזו מוגדר אליו; היישום רק קורא אותו, ו־“לא רלוונטי” פירושו שאין מנהל התקן שאפשר לשאול. וירטואלי הוא הנייר שלדבריך נמצא באמת במדפסת, במ"מ; אורך ריק הוא גליל. המדפסת מדפיסה על הנייר שלה; הנייר הווירטואלי אומר ליישום כמה ממנו הוא נייר אמיתי, עבור התצוגה המקדימה, אורך העמוד ומיקום הקבלה. מצא מדפסות ממלא נייר וירטואלי ריק ולעולם אינו משנה נייר שהגדרת.
+preview_help	הקבלה הזו כפי שהיא מודפסת במדפסת שנבחרה למטה, בגודל אמיתי על הנייר הווירטואלי שלה. לבן הוא המקום שבו מודפס, נייר אפור נמצא מחוץ להישג המדפסת, ודיו דהוי נחתך. תשעת הריבועים הם הנייר: הקש במקום שבו הקבלה צריכה לשבת. קבלה ארוכה ממשיכה לעמודים נוספים. בחירת מדפסת משנה רק את התצוגה המקדימה.
+slip_col_start	רווח התחלה (px)
+slip_col_end	רווח סיום (px)
+slip_columns	עמודות
+slip_col_header	כותרת
+slip_columns_help	רוחב כל עמודה כולל את רווח ההתחלה והסיום שלה. הטקסט נשבר בתוך העמודה שלו; מה שחורג מרוחב התוכן נחתך – על הנייר ובתצוגה המקדימה.
+bill_total_qty_label	תווית כמות כוללת
+bill_total_subtotal_label	תווית ביניים
+bill_total_grand_label	תווית סה״כ
+bill_total_paid_label	תווית סה״כ ששולם
+bill_meta_pair	שתף שורה עם
+bill_pair_alone	לבד
+bill_item_piece_on	פועל
+bill_item_piece_off	כבוי
+bill_total_qty	כמות כוללת
+bill_total_subtotal	ביניים
+bill_total_grand	סה״כ
+bill_total_number_under	המספר מתחת ל
+bill_total_caption_under	התווית מתחת ל
+bill_total_own_line	שורה משלו
+bill_total_caption_with	עם המספר
+bill_total_caption_none	ללא תווית
+bill_total_place_help	„שורה משלו“ מדפיס את הסכום הזה לבדו. מתחת לעמודה, המספר שלו מודפס באותה עמודת פריטים, בגודל ובעובי של השורה הזו; סכומים חולקים שורה אחת עד שעמודה נתפסת, ואז מתחילה שורה חדשה. התווית באה עם המספר, מתחת לעמודה אחרת, או מושמטת. שורות המס, השירות, העיגול והתשלום הולכות אחרי „ביניים“.
+kot_unassigned	לא הוקצה
+settings_hub_help	פתחו אזור אחד בכל פעם — פחות גלילה, בחירות ברורות יותר.
+settings_sec_language	שפה ומטבע
+settings_sec_country	מדינה ומס
+settings_sec_tills	מכשירים אחרים
+settings_sec_brand	המותג שלכם
+settings_sec_units	יחידות והמרות
+settings_sec_pickers	שערי מס
+settings_sec_printers	מדפסות
+settings_sec_bill	פורמט Bill & Slip
+settings_sec_selling	מבצעים ומכירות
+settings_sec_alerts	התראות
+alerts_help	כמה זמן הודעות מצב נשארות על המסך עבורכם (הכניסה הזו).
+snack_secs_ph	שניות (3–60, ברירת מחדל 10)
+snack_secs_save	שמור זמן התראה
+snack_secs_saved	זמן ההתראה נשמר — {n} שניות
+settings_sec_backup	גיבוי ושחזור
+settings_sec_diag	אבחון
+diag_privacy_help	היומנים נשארים במכשיר הזה. סודות (PIN, סיסמאות) לא נשמרים אף פעם. שיתוף חבילה מחוץ למכשיר דורש את האישור המפורש שלכם בכל פעם — לא נמכר ולא ניתן לצדדים שלישיים.
+diag_level	רמת פירוט
+diag_level_error	שגיאות
+diag_level_warn	אזהרות
+diag_level_info	Info
+diag_level_debug	Debug
+diag_support_start	התחל מפגש תמיכה של 30 דקות
+diag_support_stop	סיים מפגש תמיכה
+diag_support_started	מפגש התמיכה פועל — פירוט Debug ל־30 דקות
+diag_support_ended	מפגש התמיכה הסתיים
+diag_export_local	ייצא עותק מקומי
+diag_export_local_done	אבחון מקומי מוכן ב־{path} — בחרו איפה לשמור עותק
+diag_approve_send	אשר שיתוף מחוץ למכשיר הזה
+diag_send_help	האישור הוא לחבילה אחת, ואז פג. זמני — משמש רק לתיקון או שיפור המוצר. לא משותף עם צדדים שלישיים. עובד ב־Linux, Windows, macOS ו־Android.
+diag_send_approved	השיתוף אושר לחבילה אחת (פג בקרוב)
+diag_export_send	צור חבילת שיתוף (דורש אישור)
+diag_export_send_done	חבילת השיתוף מוכנה ב־{path} — בחרו איפה לשמור, ואז שלחו רק לתמיכת Kumkaj
+diag_save_bundle	שמור עותק אבחון
+diag_bundle_saved	עותק האבחון נשמר אל {path}
+diag_bundle_failed	לא ניתן לשמור את עותק האבחון — נסו שוב
+diag_clear	נקה יומני אבחון
+diag_cleared	יומני האבחון נוקו
+sidebar_settings	סרגל צד
+sidebar_settings_help	אותם סמלים כמו במסילה הצדדית. גררו שורה כדי לשנות סדר. הפכו את המתג כדי להציג או להסתיר. הגדרות ונעילה נשארים תמיד בסרגל.
+sidebar_always_on_short	תמיד פועל
+sidebar_menu_items	פריטים
+sidebar_enable_all	הפעל הכול
+sidebar_disable_all	כבה הכול
+sidebar_order_saved	סדר סרגל הצד נשמר
+sidebar_visibility_saved	נראות סרגל הצד נשמרה
+sales	מכירות
+day_close	סגירת יום
+reports_expenses	ספר הבנק ורווח והפסד
+nav_reports	דוחות
+nav_settings	הגדרות
+nav_lock	נעל
+all_items	כל הפריטים
+frequent	נפוצים
+added_items	פריט/ים שנוספו
+added_items_empty	עדיין אין שום דבר על הצעת החוק הזו - הוסף פריט מכל הפריטים או קטגוריה.
+frequent_config_help	רוב הפריטים שנמכרו מחשבונות שהושלמו. הגדר כמה ימים להסתכל וכמה פריטים להציג.
+frequent_days_ph	ימים (1)
+frequent_limit_ph	פריטים (24)
+frequent_apply	החל
+frequent_saved	תכופים: ימים אחרונים {d}, פריטי {n} מובילים - {c}
+frequent_empty	עדיין אין מכירות שנסגרו בתקופה הזו — סגרו חשבון (₹0 מותר כשההגדרות אומרות כך) והן יופיעו כאן.
+zero_sales	מכירות בערך אפס
+zero_sales_help	אפשר פריטים במחיר ₹0 וחשבונות מסופקים ב- ₹0 (ללא תשלום / רצון הבעלים). פועל כברירת מחדל, כך שעטיפות חינמיות עדיין מופיעות בספרי Frequent ו-day.
+zero_sales_on	אפשר ₹0
+zero_sales_off	דרוש מחיר
+zero_sales_saved_on	מכירות בערך אפס מותרות
+zero_sales_saved_off	למכירות חייב להיות מחיר מעל ₹0
+added	נוסף
+owes_word	חייב
+selected_word	נבחר
+chip_clear_credit	נקה — אשראי או קח מקדמה
+chip_missing_customer	הלקוח שנבחר חסר — בחרו שוב
+chip_no_customer	עדיין אין לקוח — הקלידו שם, ואז הקישו אשראי
+credit_summary_fmt	{} לקוחות · אשראי פתוח {} · מקדמות שנשמרו {}
+recent_label	אחרונים:
+inventory	מלאי
+branches	סניפים
+credit_customers	צדדים (khata וספקים)
+customer_name_ph	שם הצד
+new_customer_ph	שם צד חדש
+item_price_ph	מחיר
+start_template	מוצר
+team	צוות
+team_pins	צוות וקודי PIN
+my_pin_settings	ה־PIN שלי
+settings_hub_help_my_pin	שנו את קוד הפתיחה של האדם שמחובר במכשיר הזה.
+team_self_help	כניסה אחת: PIN חדש, סיסמה חדשה, או שניהם. השאירו תיבה ריקה כדי לשמור מה שיש. בקשו מהבעלים אם צריך מסכים או הרשאות אחרות.
+pick	בחר
+advance	מקדמה
+owner	בעלים
+staff	צוות
+photo	תמונה
+ok	OK
+this_shop	שרת
+extra_till	מסוף
+off	כבוי
+server	שרת
+client	מסוף
+language_currency	שפה ומטבע
+language	שפה
+language_setup_hint	עקבו אחרי שפת המכשיר, או בחרו אחת בעצמכם.
+lang_follow_platform	שפת המכשיר
+lang_pick_user	בחר שפה
+lang_platform_now	שפת המכשיר עכשיו
+selected_language	נבחר
+this_device	המכשיר הזה
+device_use_q	איך ישמש המכשיר הזה?
+choose_server	בחרו שרת
+choose_server_hint	פתחו שרת קיים, או צרו אחד לעסק אחר.
+create_new_server	צור שרת חדש
+open_server	פתח
+new_server_name_ph	שם שרת חדש (לא חובה)
+server_remove_pin_ph	PIN הבעלים להסרת שרת
+only_owner_remove_server	רק הבעלים יכול להסיר שרת
+owner_pin_remove_server	נדרש PIN הבעלים כדי להסיר את השרת הזה
+device_setup_help	המכשיר הזה יכול להיות החנות (שרת) או קופה נוספת (לקוח). פתיחת אחד לא מוחקת את השני. לקוח מצומד זוכר את החנות — בלי קוד צימוד בכל הפעלה מחדש. בלי שרת עדיין, «שחזר גיבוי» פותח את הספרים מקובץ שתבחרו (אותן בדיקות כמו שחזור בהגדרות).
+currency	מטבע
+backup	גיבוי
+use	השתמש
+dont_use	אל תשתמש
+add_branch	הוסף סניף
+add_conversion	הוסף המרה
+add_dishes_items	הוסף פריטים
+add_item_plain	הוסף פריט
+add_note	הוסף הערה
+add_opening_balance	הוסף יתרת פתיחה
+add_staff	הוסף איש צוות
+add_unit	הוסף יחידה
+add_use_name	הוסף / השתמש בשם הזה
+allow_extra_tills	אפשר קופות נוספות
+amend	תקן
+apply_country_pack	החל חבילת מדינה
+datetime_appearance	מראה תאריך ושעה
+datetime_appearance_help	ספרים שומרים את RFC3339 של השנה הראשונה בפנים. אלה רק משנים את מראה התאריכים והשעונים בחשבונות, בדוחות ובמסך.
+datetime_example	דוגמה עכשיו: {ex}
+date_order	סדר התאריך
+date_order_dmy	י/ח/ש
+date_order_mdy	ח/י/ש
+date_order_ymd	ש-ח-י
+time_format	שעון
+time_format_24h	24 שעות
+time_format_12h	12 שעות
+attach_bill_photo	צרף תמונת חשבון
+attach_pdf	צרף PDF
+attach_photo	צרף תמונה
+attachments_last_expense	קבצים מצורפים (ההוצאה האחרונה)
+bank	בנק
+bank_in	כניסה לבנק
+bank_out	יציאה מהבנק
+bank_reconciliation	התאמת בנק
+bank_to_till	בנק → קופה
+book_add_dish	ספר — הוסף פריט
+book_opening_credit	ספר — אשראי פתיחה
+branch_name_sell_ph	שם הסניף שממנו מוכרים
+bring_my_book	הבא את הספר שלי
+business_tax_id_ph	מזהה מס של העסק
+caption_bank	בנק
+caption_bills	חשבונות
+caption_outstanding	פתוח
+caption_payments_today	תשלומים היום
+caption_today	היום
+card_amount_ph	סכום בכרטיס
+cash_amount_ph	סכום במזומן
+cash_memo	תזכיר מזומן
+choose_icon	בחר סמל
+choose_logo	בחר לוגו
+clear_icon	נקה סמל
+clear_photo	נקה תמונה
+copy_day_book_csv	העתק CSV של ספר היום
+copy_day_close	העתק סגירת יום
+copy_items_csv	העתק CSV של פריטים
+copy_outstanding_csv	העתק CSV של הפתוח
+copy_parties_csv	העתק CSV של צדדים
+copy_party_ledger_csv	העתק CSV של ספר הצד
+copy_receipt	העתק קבלה
+share_whatsapp	שתף ב־WhatsApp
+lan_pages_heading	דפי לקוחות ב-Wi-Fi
+lan_pages_help	ב-Wi-Fi של החנות הזו, דפי לקוחות עובדים עבור לוח התצוגה והמשוב. אנשים בנתונים ניידים זקוקים לענן מאוחר יותר. מסוף כרטיס או קישור תשלום הם אופציונליים ולעולם אינם חוסמים את הדלפק.
+diag_send_heading	שתף מחוץ למכשיר הזה
+crm_heading	לקוחות והודעות
+crm_help	יום הולדת, נאמנות, אורחים לא פעילים ומובילים — תור SMS או כוונות WhatsApp. השתמשו ב־{name} וב־{points} בהודעה. הבעלים מקיש שלח; שום דבר לא נשלח לבד.
+crm_queue_sms	תור SMS
+crm_queue_wa	תור WhatsApp
+crm_seg_bday_week	שבוע יום ההולדת
+crm_seg_bday_month	חודש יום ההולדת
+crm_seg_phone	עם טלפון
+crm_seg_loyalty	נאמנות
+crm_seg_inactive	לא פעילים
+crm_seg_top	המוציאים המובילים
+birthday_ph	יום הולדת (MM-DD או YYYY-MM-DD)
+crm_message_ph	יום הולדת שמח {name}! יש לכם {points} נקודות.
+till_apply_redeem	החל על החשבון
+till_clear_redeem	נקה מימוש
+till_wallet_topup	טען ארנק
+till_issue_voucher	הנפק שובר
+till_points_ph	נקודות למימוש
+till_wallet_ph	סכום ארנק להוצאה
+till_voucher_code_ph	קוד שובר
+till_voucher_amt_ph	סכום השובר (ריק = הכול)
+till_wallet_topup_ph	סכום טעינת הארנק
+till_voucher_issue_amt_ph	סכום שובר להנפקה
+till_voucher_issue_code_ph	קוד שובר חדש
+bulk_price_apply	החל מחיר מרוכז
+copy_report	העתק דוח
+counted_cash_ph	מזומן שנספר במגירה
+country_tax	מדינה ומס
+create_backup	צור גיבוי
+credit_limit_heading	תקרת אשראי (הצד שנבחר / שנקרא בשם)
+delete_party	מחק את הצד שנבחר
+done_open_books	בוצע — פתח ספרים
+drawer_count	ספירת מגירה (לא חובה)
+expense_heading	הוצאה
+export_day	ייצא יום
+extra_note_bill_ph	הערה נוספת בחשבון / במכירה הזו
+extra_tills_heading	קופות נוספות
+other_devices_help_heading	הגדר מכשירים אחרים
+other_devices_help	במכשיר זה (שרת): מכשירים אחרים ← אפשר קופות נוספות. שימו לב לקוד ההתאמה וכתובת ה-Wi-Fi. הקש על אפשר למכשירים אחרים להתחבר אם זה מופיע. במחשב, הקש על התחל עם מחשב זה. בכל מכשיר אחר: התקן את האפליקציה, בחר מצב לקוח, מצא את שרת החנות (או הקלד את הכתובת), הזן את קוד ההתאמה, בצע התאמה כעת. הזמנות ממתינות במכשיר אם ה-Wi-Fi נופל ויוצאות כשהשרת עונה שוב. מדפסות נוספות מוגדרות בשרת (הגדרות → מדפסות) - קופות נוספות שולחות לשם חשבונות.
+forget_shop	שכח את החנות הזו
+goods_received	סחורה שהתקבלה
+import_day	ייבא יום
+import_items_csv_plain	ייבא CSV של פריטים…
+import_parties_csv	ייבא CSV של צדדים…
+item_name	שם הפריט
+login_id_ph	שם משתמש
+mark_cleared	סמן כמותאם
+new_party_clear	צד חדש (נקה טופס)
+new_party_kind_supplier_ph	סוג צד חדש (ספק)
+next_order	ההזמנה הבאה (נקה שולחן)
+note_gstin_ph	הערה / GSTIN / תזכורת הסכם
+notes_attach_party	הערות וקבצים (הצד שנבחר)
+notes_attach_sale	הערות וקבצים (המכירה שנבחרה)
+on_account_ap	בחשבון (AP)
+org_optional_ph	ארגון (לא חובה)
+paid_by	שולם על ידי
+paid_now	שולם עכשיו
+pair_now	זווג עכשיו
+pairing_code_ph	קוד זיווג
+party_name_selected_ph	שם הצד (או השתמש בנבחר)
+password_ph	סיסמה
+pay_ap_card	שלם AP בכרטיס
+pay_ap_cash	שלם AP במזומן
+pay_ap_heading	שלם מה שאנחנו חייבים להם (AP)
+pay_ap_upi	שלם AP ב־UPI
+pay_selected_heading	שלם את הנבחר (סגור חוב / קח מקדמה)
+print_open	הדפס / פתח
+reason_amend_ph	סיבה לתיקון / ביטול / החזר
+reason_note_ph	סיבה / הערה (פחת, ספירה, …)
+record_day_close	רשום סגירת יום
+business_day	מתי «היום» מתחיל מחדש?
+business_day_help	עם «עד סגירת היום», «ספר היום» ממשיך גם אחרי חצות, עד שתרשמו סגירת יום. עם «חצות לפי לוח השנה», היום נחתך בשעה 00:00 לפי השעון המקומי.
+biz_day_until_close	עד סגירת היום
+biz_day_midnight	חצות לפי לוח השנה
+business_day_saved	יום העסקים נשמר
+report_day_lens	הצגת «היום» לפי
+report_day_lens_help	תצוגה בלבד — אינה משנה מתי «סגירת יום» מתחיל את «היום» מחדש. «לפי סגירת יום» סופר מסגירת היום האחרונה; «לפי חצות» חותך בשעה 00:00 לפי השעון המקומי.
+report_lens_day_close	לפי סגירת יום
+report_lens_midnight	לפי חצות
+refresh_from_shop	רענן מהחנות
+refund	החזר
+remove_selected	הסר את הנבחר
+request_bill	בקש חשבון
+restaurant_name_ph	שם החנות (אופציונלי)
+restore_backup	שחזר גיבוי
+role_both	שניהם
+role_admin	מנהל
+role_cashier	קופאי
+role_customer	לקוח
+role_manager	מנהל משמרת
+history_retention	היסטוריית מסחר
+history_retention_help	נקה אוטומטית מכירות ישנות וכרטיסים ישנים. התרופות, הצוות וההגדרות נשארים. Clear עכשיו מוחק את כל שורות המסחר ושומר על ההגדרה.
+history_off	שמור
+history_day_close	בסגירת יום
+history_after_hours	אחרי שעות
+history_hours_ph	שעות (1–168, ברירת מחדל 4)
+history_hours_save	שמור שעות
+history_clear_now	נקה היסטוריה עכשיו
+history_hours_saved	שעות ההיסטוריה נשמרו
+rollup	סיכום
+save_brand	שמור מותג
+save_business_id	שמור מזהה עסק
+save_features	שמור
+save_features_named	שמור {name}
+save_features_ok	ההגדרה נשמרה עבור {name}
+save_names	שמור שמות
+second_way	דרך שנייה
+server_ip_ph	IP של השרת (למשל 192.168.1.10)
+set_credit_limit	החל תקרה על הצד
+set_login_selected	החל כניסה על הנבחר
+set_login_named	החל כניסה על {name}
+shop	חנות
+show	הצג
+spreadsheet_csv	גיליון (CSV)
+start_fresh	התחל מחדש
+stop_extra_tills	עצור קופות נוספות
+backup_auto	גיבוי אוטומטי כל יום · האחרון {when} · 14 הימים האחרונים נשמרים ב־{dir}.
+backup_auto_none	גיבוי אוטומטי כל יום — הראשון רץ בעוד רגע.
+backup_copy_to	עותקים הולכים גם אל {dir}.
+backup_copy_btn	העתק גיבויים גם לתיקייה…
+autostart_off	התחל עם המחשב הזה
+autostart_on	מתחיל עם המחשב הזה ✓ — הקישו כדי לעצור
+autostart_done_on	המחשב הזה פותח עכשיו את היישום כשהוא עולה — שרת החנות חוזר אחרי הפסקת חשמל.
+autostart_done_off	המחשב הזה כבר לא פותח את היישום כשהוא עולה.
+device_forgotten	החנות שכחה את המכשיר הזה — זווגו שוב עם הקוד הנוכחי של החנות. הזמנות שממתינות בו נשמרות.
+lan_offline	שרת החנות לא נגיש
+forget_device	שכח
+last_seen	נראה
+copy_pair_code	העתק קוד זיווג
+new_pair_code	קוד זיווג חדש
+pair_finishing	מסיים זיווג… מחיל את ספרי החנות
+pair_opening	פותח את הקופה…
+lan_offline_waiting	שרת החנות לא נגיש · {n} ממתינים
+lan_connecting	מתחבר לחנות…
+lan_live	חי
+lan_sending	{n} נשלחים
+lan_sign_in_to_send	היכנסו שוב כדי לשלוח {n}
+lan_pair_again	זווג שוב את המכשיר הזה
+lan_update_app	עדכן את היישום — למכשיר הזה ולשרת החנות יש גרסאות שונות
+allow_firewall	אפשר למכשירים אחרים להתחבר
+firewall_blocked	חומת האש של המחשב הזה חוסמת מכשירים אחרים — הקישו אפשר למכשירים אחרים להתחבר.
+firewall_waiting	ממתין להנחיית המנהל…
+lan_join_help	במכשיר האחר: מצב מסוף → מצאו את שרת החנות (או הקלידו {addr}) → קוד זיווג {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	חברו את המכשיר הזה ל־Wi‑Fi כדי לקבל כתובת.
+lan_not_listening	לא מקבל מכשירים (יציאה {port} תפוסה). הפעילו מחדש את היישום.
+lan_tills_off	קופות נוספות כבויות. אפשרו אותן כדי שמכשיר אחר יצטרף.
+paired_with	מזווג · {url}
+not_paired	לא מזווג
+choose_device_use	בחרו שרת או מסוף.
+paired_note	מזווג. פתחו כדי למכור, או רעננו לעדכני.
+last_update_at	עדכון אחרון: {time}.
+pair_intro	מצאו את השרת, או הקלידו את הכתובת ואת קוד הזיווג.
+queue_waiting	ממתין להגיע לחנות ({n}):
+queue_tries	נוסה {n} פעמים · תשובה אחרונה: {e}
+save_backup_copy	שמור עותק גיבוי…
+backup_copy_saved	עותק הגיבוי נשמר — שמרו אותו מחוץ למכשיר הזה (דיסק און קי או מכשיר אחר)
+backup_copy_overdue	אף עותק גיבוי לא יצא מהמכשיר הזה כבר {n} ימים — הגדרות → גיבוי
+backup_copy_failed	לא ניתן לשמור את עותק הגיבוי שם — בחרו מקום אחר
+clock_off	השעון של המכשיר הזה סוטה ב־{min} דק׳ משרת החנות — קבעו את השעה הנכונה במכשיר הזה
+printers_heading	מדפסות
+printers_help	מצא מדפסות, הקש על אחת כדי לבחור בה, ולאחר מכן הדפס דף ניסיון במכשיר זה בלבד. מדפסות שטר: פורמט Bill & Slip → Bill.
+printers_host_only	מדפסות מוגדרות במכשיר החנות (שרת). עד זה שולח חשבונות וכרטיסים ישנים לשם - מצא / הוסף / הקצה שהייה בשרת. דף בדיקה וגודל הדפסת חשבונות עוברים לשרת.
+printers_find_heading	מצא מדפסות
+printers_find_tip	מצא סורק את המכשיר הזה ושומר את הרשימה מעודכנת.
+printers_pool_empty	(עדיין אין — הקישו מצא)
+printer_assign_dd	מדפסת אמיתית: {place}
+printer_assign_pick	בחר מדפסת אמיתית
+printer_profile_heading	פריסה
+vp_delivery_heading	משלוח
+vp_delivery_help	כיצד מדפסת וירטואלית זו שולחת עבודות - מסמך מערכת הפעלה, בייטים גולמיים או ESC/POS. תוכן ההחלקה (גודל סוג, גלישה, שוליים) נקבע לפי פורמט החשבון / הסליק, לא כאן.
+vp_delivery_spooler	מסמך OS (תור המערכת)
+vp_delivery_escpos	פקודות תרמיות ESC/POS
+virtual_printer_new	מדפסת וירטואלית חדשה
+virtual_printer_selected	עורכים את “{name}” — הקישו על אחרת ברשימה כדי לעבור
+config_layout_portrait	לאורך
+config_layout_landscape	לרוחב
+config_send_os	תור המערכת
+config_send_escpos	ESC/POS
+virtual_printers_heading	מדפסות וירטואליות
+virtual_printers_empty	עדיין אין מדפסות וירטואליות — קבעו ערכים למטה, ואז שמור. אחרי שיש כמה, הקישו על אחת ברשימה כדי לערוך.
+virtual_printer_name_ph	שם מדפסת וירטואלית (לא חובה)
+virtual_printer_create	צור מדפסת וירטואלית
+virtual_printer_save	שמור מדפסת וירטואלית
+virtual_printer_delete	מחק מדפסת וירטואלית
+virtual_printer_created	המדפסת הווירטואלית “{name}” נוצרה
+virtual_printer_deleted	נמחקה המדפסת הווירטואלית “{name}”
+virtual_printer_updated	המדפסת הווירטואלית עודכנה
+virtual_printer_updated_named	המדפסת הווירטואלית “{name}” עודכנה
+virtual_draft_layout	הערכים נקבעו למדפסת הווירטואלית הבאה
+virtual_need_real	בחרו קודם מדפסת אמיתית
+virtual_need_select	בחרו מדפסת וירטואלית למחיקה
+real_printer_selected	נבחר: {name}
+route_editing	עורכים: {name}
+route_cleared	נוקה {name}
+route_tap_selected	נבחר
+printer_target_ph	שם מדפסת המערכת או host:9100
+printer_target_default	המדפסת הרגילה של המחשב הזה (כתובת ריקה)
+route_bill	חשבון
+station_print_pick_first	תחילה בחר מדור מרפא
+bill_printers_dd	מדפסות לחשבון
+bill_printers_dd_n	{n} מדפסות לחשבון · הקישו לשינוי
+printer_mode_first	הראשונה שעובדת
+printer_mode_all	הדפס בכולן
+station_vp_attached	המדפסת צורפה
+station_vp_detached	המדפסת הוסרה מהעמדה
+print_test_page	הדפס דף בדיקה
+no_printer_assigned	בלי מדפסת
+test_page_pick_first	בחרו קודם מדפסת/ות לדף בדיקה — ואז הדפס דף בדיקה
+test_printers_dd	מדפסות לדף בדיקה
+test_printers_dd_n	{n} מדפסות לדף בדיקה · הקישו לשינוי
+test_printer_picked	בדיקה ב: {name}
+test_printer_cleared	לא בודקים ב: {name}
+test_page_sent_n	דף הבדיקה נשלח אל {n} מדפסות
+printers_saved	נשמר
+test_page_sent_one	דף הבדיקה נשלח אל {name} — בדקו את המדפסת הזו
+printers_found	נמצאו {n}: {list}
+printers_find_synced	נמצאו {n} — {new} חדשות
+printer_already_added	כבר נוספה
+printer_already_saved	כבר נשמר: {name}
+find_printers	מצא מדפסות
+printers_looking	מחפש…
+saving_printer	מוסיף מדפסת…
+cancelled	בוטל
+press_back_again_exit	לחצו שוב על חזרה כדי לצאת
+printers_tap_find	הקישו מצא כדי לרשום מדפסות שהמכשיר הזה יכול להשתמש בהן.
+printers_none_found	לא נמצא כלום — הקלידו שם מדפסת מערכת או IP (למשל 192.168.1.50).
+printer_from_find	נוסף {name}
+queue_refused	לא התקבל על ידי החנות ({n}) — בדקו כל אחד בדלפק:
+clear_not_accepted	נבדק — נקה את הרשימה הזו
+device_name_ph	שם המכשיר הזה
+lan_last_update	עדכון אחרון {time}
+lan_not_accepted	{n} לא התקבלו
+connected_now	מחובר עכשיו
+backup_failed	הגיבוי האוטומטי האחרון נכשל: {e}
+backup_overdue	אין גיבוי כבר {n} ימים — השאירו את היישום פתוח במכשיר הזה כדי שיוכל לגבות.
+disk_low	רק {mb} MB פנויים במכשיר הזה — הגיבויים ייכשלו בקרוב. פנו קצת מקום.
+connection_to_shop	חיבור לחנות
+supplier_name_ph	שם הספק (או הצד)
+supplier_ph	ספק
+switch_device	החלף את המכשיר הזה
+take_payment	גבה תשלום
+tax_added_till	{tax} נוסף
+tax_inside_price	{tax} כלול
+tax_invoice	חשבונית מס
+till_to_bank	קופה → בנק
+units_heading	יחידות
+unlock_after_pairing	הזינו PIN
+unlock_with_login	פתח עם כניסה
+unmark	בטל סימון
+update_my_password	עדכן את הסיסמה שלי
+update_my_pin	עדכן את הכניסה שלי
+duress_heading	PIN פתיחת חירום (בעלים בלבד)
+duress_help	אופציונלי. אם ה-PIN הזה יוקלד בזמן ביטול הנעילה במקום שלך, כל רשומות הספרים יימחקו (מכירות, ספרי חשבונות, היסטוריה) והקופה נפתחת כשהבעלים נראה רגיל - תרופות, מחירים, מונים, צוות והגדרות נשארים. סכימה ותצורה לא נמחקות. השתמש רק אם נאלצת לבטל את הנעילה. השאר ריק ושמור כדי לכבות. לעולם לא זהה ל-PIN של מישהו.
+duress_pin_ph	PIN חירום (4–12 ספרות)
+duress_confirm_ph	הקלידו שוב לאישור
+save_duress_pin	שמור PIN חירום
+clear_duress_pin	כבה PIN חירום
+duress_on	PIN פתיחת החירום פועל
+duress_off	PIN פתיחת החירום כבוי
+duress_saved	PIN פתיחת החירום נשמר
+duress_cleared	PIN פתיחת החירום כובה
+upi_amount_ph	סכום UPI
+void	בטל
+write_off_ap	מחק AP
+write_off_heading	מחיקה (נקה בלי תשלום)
+write_off_nil	מחיקה / יתרה אפס
+your_brand	המותג שלכם (ביישום)
+your_categories	הקטגוריות שלכם
+account_kind	סוג חשבון (הקישו על אחד)
+actual_total_cap	סה״כ בפועל
+amend_help	בחרו מכירה לתיקון, ביטול או החזר. תיקונים שומרים היסטוריה מלאה. הסה״כ המעוגל מתחיל שווה למה שהוחל — ערכו רק כדי לעגל. ביטול והחזר עשויים לדרוש PIN של בעלים או מנהל משמרת (מוקלד למעלה; נרשם עם השם שלכם).
+applied_total_cap	סה״כ שהוחל
+bank_balance	יתרת בנק
+bank_net_today	נטו בנק היום
+branch_export_help	הייצוא כותב branch_snapshot_CODE_DATE.json לתיקיית הגיבויים ומעתיק אותו ללוח. כדי לייבא יום של נקודה אחרת, שמרו את הקובץ כ־import_branch_snapshot.json באותה תיקייה, ואז הקישו ייבא.
+brand_shown_help	מוצג במסכים בתוך היישום. שם היישום והסמל המותקנים במכשיר הזה נשארים כמו ברישום הפלטפורמה.
+app_icon	סמל היישום
+logo_help	סימן חנות אופציונלי במסכי היישום.
+onboard_layout	מה מקבלים
+item_photo_help	לא חובה. בלי תמונה אנחנו מציגים ראשי תיבות משם הפריט.
+stamp_heading	חותמת
+stamp_image_help	תמונת חותמת אופציונלית על גבי שטרות מודפסים ותצוגת הלקוח.
+payment_qr_heading	QR תשלום
+payment_qr_image_help	QR סטטי על חשבונות ותצוגת לקוחות; אחרת התשלום משתמש ב-UPI QR דינמי מה-VPA שלמעלה.
+cash_in_hand	מזומן ביד (קופה)
+change_my_pin_heading	הכניסה שלי
+connect_to_server	התחבר לשרת
+counter_locked	דלפק 01 · נעול
+country_pack_help	חבילת מדינה קובעת את שם המס והחשבון, את מסילת התשלום המיידי, ואת מזהה העסק המודפס בחשבונות. Kumkaj לא מגיש מסים ולא מנפיק חשבוניות ממשלתיות בשום מקום.
+currency_use_help	גללו והקישו השתמש לכל מטבע נתמך.
+day_close_help	רישום סגירת יום שומר את הסיכום הזה (ואת הפרש המגירה אם נספר) ביומן הביקורת. זה לא עוצר מכירה.
+expenses_word	הוצאות
+feature_access_help	מה הם יכולים לפתוח — לא חובה; התפקיד למעלה כבר קובע ברירת מחדל
+fresh_book_tabiyat	טרי = קטלוג ריק (הוסף פריטים מאוחר יותר). ספר = סוג מלאי פתיחה ומי חייב לך למטה.
+fresh_selected	חדש נבחר — הקטלוג נשאר ריק. הקישו בוצע כשמוכנים.
+gross_word	ברוטו
+how_start	איך אתם רוצים להתחיל?
+later_country_pack	אחר כך: הגדרות → החילו את חבילת המדינה שלכם לתוויות מס ותשלום.
+local_badge	מקומי
+mix_type_hint_tabiyat	פצלו בין מזומן / UPI / כרטיס / אשראי אם צריך. אשראי דורש לקוח למעלה.
+money_in_sales	כסף נכנס (מכירות)
+net_word	נטו
+offline_badge	לא מקוון
+optional_login_help	כניסה אופציונלית (מזהה + סיסמה). הבעלים קובע פעם אחת; רק המשתמש יכול לשנות סיסמה אחר כך.
+or_unlock_login	או פתחו עם מזהה כניסה + סיסמה
+or_unlock_shop_login	תונחל הסינכ תועצמאב הליענה תא לטב וא
+shop_login_help	.(ןווקמ אל בצמב דבוע) PIN םוקמב תונחה תווצ לש המסיסהו שמתשמה םש םע הליענה תא ל
+cloud_account_title	Tabiyat ןובשח
+cloud_account_help	.ךלש תימניחה תינכותהו ןנעה ההזמ תא רצוי .tabiyat.shop/account ומכ ןובשח ותוא ם
+cloud_name_ph	(ילנויצפוא) םש
+cloud_email_ph	יִנֹורטקֶלֶא
+cloud_password_ph	הָמסיִס
+cloud_continue	ךיִׁשמַהְל
+cloud_forgot	?המסיס תחכש
+cloud_web_methods	רתאב תופסונ תוטישו לגוג
+cloud_signing_in	...סנכנ
+cloud_sending_reset	...סופיאל רושיק חלוש
+cloud_forgot_sent	.ךרדב סופיאל רושיק ,ןובשח שי הזה ליימיאל םא
+cloud_welcome	{user} · {plan} רותב רבוחמ
+cloud_created	.לוכי התא יתמ תמאל ידכ ךלש ליימיאה תא קודב .רצונ ןובשח
+cloud_cancel	לֵטַבְל
+permission_preset	תפקיד
+product_only_tabiyat	טביאט היא מערכת ההפעלה של בית המרקחת: מכירת תרופות, הנהלת חשבונות אצווה/תפוגה, אשראי וספרים - במצב לא מקוון במכשירים שלך. דגלי לוח זמנים H / Rx הם הערות בעלים, לא תאימות.
+purchases_cogs	רכישות (COGS)
+restore_help	שחזור: בחרו גיבוי. הספרים נפתחים כפי שהיו אז; הספרים כפי שהם עכשיו נשמרים קודם, כך שאפשר לבטל את זה.
+wipe_data_heading	מחק נתונים מקומיים
+wipe_data_help	בעלים בלבד - אותן אפשרויות כמו הסרת ההתקנה של Windows. רישומים עסקיים מנקים את היסטוריית המסחר אך שומרים פריטים והגדרות (כמו קוד זיהוי חירום לביטול הנעילה). הגדרת החנות מסירה את מסד הנתונים של הספרים. העדפות מסך מנקות חלון/שפה. אשר באמצעות ה-PIN של הבעלים. ה-PIN לשחרור חירום בצוות הוא נפרד (מחיקה סמויה בעת ביטול הנעילה).
+wipe_trading	רשומות העסק
+wipe_schema	הגדרת החנות
+wipe_ui	העדפות מסך
+wipe_owner_pin_ph	PIN בעלים למחיקה
+wipe_delete_selected	מחק את הנבחר
+wipe_owner_only	רק הבעלים יכול למחוק נתונים מקומיים.
+restore_owner_only	רק הבעלים יכול לשחזר גיבוי.
+wipe_owner_pin_needed	הזינו את PIN הבעלים כדי למחוק נתונים מקומיים.
+wipe_nothing_selected	בחרו קודם מה למחוק.
+wipe_done	הנתונים המקומיים שנבחרו נמחקו.
+wipe_schema_done	הגדרת החנות נמחקה — בחרו שרת או מסוף כדי להמשיך.
+rounded_total	סה״כ מעוגל
+setup_app_tabiyat	הגדר את טביאת
+shop_logo_optional	לוגו החנות (לא חובה)
+stock_type_help	הקלידו את שם הפריט (חלק ממנו מספיק), כמות, ואז התאימו. פריטים שעדיין לא נספרים צריכים התחל מעקב פעם אחת.
+team_owner_help	השאירו את האדם ריק כדי להוסיף מישהו: שם, תפקיד, שם משתמש, PIN וסיסמה אופציונלית, ואז הוסף. בחרו אדם כדי לערוך טופס מאותו סוג — שם, שם משתמש, סיסמה, מסכים והרשאות — ואז שמור. ה־PIN והסיסמה שלכם הם כניסה אחת למטה. הבעלים לא משנה את ה־PIN של אף אחד אחר.
+staff_name_ph	שם איש צוות
+staff_copy_hire_ph	העתק הגדרה מ־(לא חובה)
+staff_copy_hire	השתמש בהגדרה של האדם הזה
+staff_edit_name_ph	שם תצוגה
+staff_rename	שמור שם
+staff_copy_edit_ph	העתק הגדרה מאדם אחר
+staff_copy_edit	העתק את ההגדרה שלהם אל הנבחר
+staff_copy_edit_onto	העתק את ההגדרה שלהם אל {name}
+staff_deactivate_named	הסר {name}
+staff_renamed	השם נשמר
+staff_setup_copied_hire	ההגדרה הועתקה מ־{name} — קבעו שם ו־PIN חדשים, ואז הוסף איש צוות
+staff_setup_copied_edit	הועתקה ההגדרה של {from} אל {to}
+staff_copy_need_selected	בחרו קודם את מי לערוך
+staff_copy_same	זה אותו אדם — בחרו מישהו אחר
+staff_rename_need_selected	בחרו קודם את מי לשנות לו שם
+team_pick_hint	בחר את מי לערוך - מסכים, זכויות כסף ותחנות יופיעו עבור אותו אדם בלבד.
+team_features_changed	המסכים השתנו — שמרו הגדרה לאדם הזה
+team_rights_changed	ההרשאות השתנו — שמרו הגדרה לאדם הזה
+they_owe_us	הם חייבים לנו
+unit_at_cap	יחידה @
+units_help	קודים לתוויות פריט (ק״ג, יחידה, שק). כל יחידה חייבת להתקשר — ישירות או דרך יחידות אחרות — לתקן (kg · cm · ml · pc), למשל 1 crate = 2 box ו־1 box = 20 cm. המרות: 1 from = factor to. מטבעות אף פעם לא יחידות.
+units_picker_help	הקש על הפעלה/כיבוי כדי להציג יחידה בבוחר קניות ופריטים. יחידות כבויות עדיין ממירות.
+unit_picker_on	פועל
+unit_picker_off	כבוי
+we_owe_them	אנחנו חייבים להם
+who_unlocking	מי פותח?
+locked_word	נעול
+set_owner_pin	קבעו PIN בעלים
+enter_owner_passcode	הזינו קוד בעלים
+enter_staff_passcode	הזינו קוד צוות
+pin_hint_choose	בחרו 4–12 ספרות · Enter או פתח כדי לשמור
+pin_hint_new	PIN בעלים חדש בן 4–12 ספרות · Enter או פתח
+pin_hint_shop_code	מכשיר החנות · קוד זיווג {}
+pin_hint_books	המכשיר הזה מחזיק את הספרים
+pin_hint_paired	קופה נוספת מזווגת — פתחו כדי למכור
+pin_hint_pair_first	קופה נוספת — זווגו קודם למכשיר החנות
+unlock_to_continue	פתחו כדי להמשיך
+no_staff_yet	עדיין אין צוות — פתחו כבעלים, ואז צוות
+icon_new_selected	סמל: נבחר קובץ חדש — הקישו שמור מותג
+icon_custom	סמל: סימן מקום מותאם
+icon_default	סמל: סימן Kumkaj (ברירת מחדל) — בחרו אחד מותאם
+logo_yours	לוגו: לוגו החנות שלכם — מוצג במסכים ובקבלות
+logo_default	לוגו: סימן Kumkaj (ברירת מחדל) — בחרו שלכם אם יש
+setup_complete	ההגדרה הושלמה
+onboard_fresh_tmpl	חדש · {} — הקטלוג מתחיל ריק; הוסיפו פריטים בפריטים, ואז בוצע.
+onboard_book_tmpl	ספר · {} — הוסיפו פריטים ואשראי פתיחה, ואז בוצע.
+tmpl_blurb	דלפק בית מרקחת: תרופות, אצווה/תפוגה, חאטה, ספרים.
+reports_facet_title	דוחות
+reports_facet_help	ספרי יום, גיול צדדים, תנועות בנק, ורווח והפסד לתקופה.
+against_bill_ph	מול חשבון # למעלה (לא חובה)
+aliases_ph	כינויים, שמות קצרים - מופרדים בפסיקים
+amount_blank_full_ph	סכום (ריק = כל היתרה)
+amount_owed_ph	סכום החוב
+amount_ph	סכום
+amount_received_ph	סכום שהתקבל
+amount_we_pay_ph	סכום שאנחנו משלמים
+business_name_ph	שם העסק
+code_bag_ph	קוד (שק)
+conv_factor_ph	מקדם (25 = 1 שק → 25 ק״ג)
+country_code_ph	קוד מדינה למשל IN, GB, US, AE, BR
+credit_khata_amount_ph	סכום אשראי / khata
+credit_limit_ph	תקרת אשראי (0 = אין)
+from_code_ph	מקוד (שק)
+login_id_opt_ph	שם משתמש (חובה, ייחודי)
+manager_pin_ph	PIN מנהל משמרת לאישור (רק אם אינכם יכולים לבטל)
+new_branch_name_ph	שם סניף חדש
+new_password_ph	סיסמה חדשה (לא חובה)
+new_pin_ph	PIN חדש (4–12 ספרות)
+note_bank_ph	הערה (הפקדה, משיכה, …)
+note_buy_expense_ph	הערה (דלק, שכירות, …)
+options_tabiyat_ph	אפשרויות — גודל*: קטן=199, גדול=399…
+phone_ph	טלפון
+place_name_ph	שם המקום הזה
+qty_example_ph	כמות (למשל 1.5 לק״ג)
+quantity_ph	כמות
+reason_required_ph	סיבה (חובה)
+service_pct_ph	שירות % לא חובה 0/10/12
+short_code_ph	קוד קצר (MG02)
+starting_password_ph	סיסמת התחלה (לא חובה)
+starting_pin_ph	PIN התחלה (4–12 ספרות)
+tax_rate_ph	שם שער מס או % — רגיל, מופחת, 0, 5, 12, 18, 20
+to_code_ph	לקוד (ק״ג)
+uncleared_no_ph	לא מותאם # למעלה
+unit_cost_ph	עלות ליחידה
+unit_name_bag_ph	שם (שק)
+unit_plate_ph	יחידה (ריק = כל אחד)
+pay_credit	אשראי
+book_kind_today	ספרי היום
+book_kind_month	ספרי החודש
+book_kind_aging	פתוח / חובה-זכות
+book_kind_balance	מאזן
+order_help	הקישו על פריט כדי להוסיף אותו.
+categories_help	הקישו «השתמש» כדי לשייך את הפריט למעלה לקטגוריה הזו. תמונה נותנת לקטגוריה תמונה; בלעדיה מוצגות האותיות הראשונות.
+dish_search_ph	חפש שם, מלח או ברקוד...
+sizes_as_items_ph	גדלים כפריטים נפרדים (לא חובה) — חצי=120, מלא=200
+dish_group_ph	קבוצת כוח / חבילה (אופציונלי) - למשל. רצועה של 500 מ"ג
+discount	הנחה
+remove_discount	הסר הנחה
+apply_discount	החל הנחה
+save_opening_cash	שמור מזומן פתיחה
+close_shift_print	סגור משמרת והדפס פתק
+discount_ph	10% או 50
+discount_reason_ph	סיבה (למשל אורח קבוע, אוכל מאוחר)
+opening_float_ph	מזומן שהוכנס למגירה הבוקר
+shift_counted_ph	מזומן שנספר במסירה
+opening_float	מזומן פתיחה (קופה)
+shift_handover	מסירת משמרת
+shift_since	המשמרת הזו מאז
+expected_in_drawer	צפוי במגירה
+right_discount	תנו הנחה
+new_category_row	קטגוריה חדשה — נוצרת כששומרים את הפריט
+your_category	הקטגוריה שלכם
+suggested_category	מוצע - מהפריטים שלנו
+category_search_ph	קטגוריה — חפשו את שלכם או הקלידו חדשה
+cancel_item_short	בטל
+return_to_customer	החזירו ללקוח
+short_by	חסר
+tip_not_sale	טיפ (של הצוות, לא מכירה)
+right_settle	גבה תשלום
+right_allowed	מותר
+right_with_approval	עם אישור
+right_denied	לא מותר
+editing_staff	בעריכה
+finding_server	מחפש את שרת החנות ב־Wi‑Fi הזה…
+no_server_found	לא נמצא. בשרת: הגדרות → מכשירים אחרים → אפשר קופות נוספות (אותו Wi‑Fi). או הקלידו את ה־IP שמוצג שם.
+servers_found_pick	הקישו על החנות שאליה אתם רוצים להתחבר.
+server_host_selected	משתמשים ב־{host} — הזינו את קוד הזיווג, ואז זווג עכשיו.
+approval_pin_ph	PIN מנהל משמרת (רק אם מבקשים)
+menu_search_ph	חפש פריט או קוד קצר
+customer_paid_ph	הלקוח שילם
+tip_ph	טיפ
+find_server	מצא את שרת החנות
+bill_format	פורמט חשבון
+bill_header_ph	כתובת | טלפון
+fssai_ph	רישיון סמים מס. (אופציונלי - הניסוח שלך)
+bill_footer_ph	כותרת תחתונה (למשל תודה, בואו שוב)
+kot_field_on	הצג
+kot_field_off	הסתר
+kot_field_show	הצג
+kot_field_hide	הסתר
+bill_line_shop	חנות
+bill_line_address	כתובת
+bill_line_fssai	FSSAI
+bill_line_title	כותרת
+bill_line_customer	לקוח
+bill_line_bill_no	מס׳ חשבון
+bill_line_time	שעה
+bill_line_cashier	קופאי
+bill_line_items	פריטים
+bill_line_total	סה״כ
+bill_line_footer	כותרת תחתונה
+bill_line_upi	UPI
+kot_weight_light	דק
+bill_kot_panel_help	פריסת חשבונות ורוחב תוכן. הקופאי הוא מי שהנפיק או סילק את החשבון - סיפור המכירה המלא נשאר בספרים.
+std_size_ph	למשל 18, 20, 26…
+kot_weight_regular	רגיל
+kot_weight_bold	מודגש
+kot_align_start	התחל
+kot_align_center	מרכז
+kot_align_end	סוף
+content_width_bill	רוחב תוכן החשבון (מ״מ)
+content_width_ph	או הקלידו רוחב תוכן, 40–210 מ״מ
+content_width_bill_help	כמה רחב מודפס חשבון הלקוח. ברירת מחדל 210 מ"מ (עמוד). החלקה צרה 58 מ"מ, החלקה ברוחב 80 מ"מ, 112 מ"מ 4 אינץ', רוחב A4 210 מ"מ. הקלד כל ערך מ-40 עד 210. לכרטיסים יש רוחב משלהם בלשונית ההחלקה.
+vp_paper_width	רוחב תוכן (מ״מ)
+vp_paper_width_ph	או הקלידו רוחב תוכן, 40–210 מ״מ
+vp_paper_width_help	רוחב התוכן נקבע בפורמט Bill & Slip - בנפרד עבור החשבון (ברירת מחדל 210 מ"מ) והכרטיס (ברירת מחדל 80 מ"מ).
+std_size	גודל גופן
+kot_copies	עותקים
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	חשבון בדיקה
+test_bill_sent	תצוגה מקדימה של החשבון נשלחה
+test_print_no_printer	אין מדפסת לעבודה הזו — בחרו אחת במסך הזה
+std_print	גודל הדפסת חשבון
+std_print_help	גודל גופן עבור עבודות חשבונות סטנדרטיות לאורך ולרוחב במדפסות מערכת הפעלה / מסמכים (הזן נקודות - לא קטן/רגיל/גדול). אותו גודל בשני הכיוונים.
+save_std_print	שמור גודל הדפסת חשבון
+std_print_saved	גודל הדפסת החשבון נשמר
+print_brand_kit	ערכת מותג להדפסה
+print_brand_kit_help	תמונות QR ותשלום אופציונליות על פני החשבון ותצוגת הלקוח LAN. דינמי UPI QR מה-VPA לעיל עדיין עובד כאשר לא מוגדרת תמונת QR לתשלום.
+choose_stamp	בחר חותמת
+clear_stamp	נקה חותמת
+stamp_set	חותמת: על הקובץ - מוצגת על תצוגת הלקוח ונקראת על השטרות המודפסים
+stamp_none	חותמת: אין
+choose_payment_qr	בחר QR תשלום
+clear_payment_qr	נקה QR תשלום
+payment_qr_set	QR תשלום: בקובץ - מוצג בתצוגת הלקוח (מחליף שם את כמות UPI QR)
+payment_qr_none	QR תשלום: אין — QR של הסכום ממזהה UPI בעת תשלום
+team_pick_ph	איש צוות לעריכה — שם, שם משתמש, או בחירה
+select_staff	בחר את איש הצוות הזה
+rights_help	פעולות כספיות עבור אדם זה - הקש כדי לעבור במחזוריות: מותר ← צריך PIN של הבוס ← אסור. הדפס שוב שטר הוא שטרות בלבד; הסעיפים הם רשימת הבדיקה שלהלן.
+own_item_name	השתמשו בזה כשם הפריט שלכם
+on_your_menu	ברשימת התרופות
+edit	ערוך
+schemes	מבצעים / הצעות
+schemes_help	קנה אחד-קבל אחד, אחוז הנחה וחבילות קבועות. דוגמה: קנה 2 אקמול קבל ויטמין 1.
+scheme_bogo_ph	קנה 2 אקמול קבל ויטמין 1
+add_scheme	הוסף BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	מזהה UPI (VPA)
+upi_payee_ph	שם מוטב UPI (לא חובה)
+show_upi_qr	הצג UPI QR
+close_upi_qr	סגור
+upi_qr_help	הלקוח סורק ומשלם. הקש על קח תשלום לאחר שהם משלמים. מסך שני: פתח את כתובת השרת/הצג ב-LAN.
+role_help_customer	תפקיד: לקוח — khata (הם חייבים לנו). אותו צד יכול גם לספק מלאי.
+role_help_both	תפקידים: לקוח + ספק — צד אחד, ספרי khata ותשלומים, נטו בדוחות.
+role_help_supplier	תפקיד: ספק — אנחנו חייבים להם על רכישות.
+price_ph	מחיר
+price_ph_gst_inside	מחיר ({tax} כלול)
+taxable_value	ערך חייב במס
+gst_inside_price_note	({tax} כלול)
+template_heading	פריטי התחלה
+template_info	קטגוריות {c} ופריטי {d} עם תמונות, מוכנים להוספה. המחירים מתחילים ב-$0 - הגדר את שלך לאחר.
+template_import	ייבא תבנית מלאה
+template_confirm	האם להוסיף פריטי {d} עם הקטגוריות שלהם? פריטים שכבר יש לך נשארים כפי שהם.
+template_yes	כן, ייבא
+template_importing	מייבא תרופות...
+template_import_progress	מייבא… {d}/{t}
+template_done	כל פריט מהתבנית שלנו נמצא על הפריטים שלך.
+template_imported	נוספו פריטי {d} וקטגוריות {c} - הגדר את המחירים שלהם במסך זה
+client_template_heading	ייבוא ​​קטלוג
+client_template_info	{title}: קטגוריות {c}, פריטי {d} עם מחירים, תמונות וכינויים. פריטים חסרים בלבד - שמות שכבר יש לך נשארים.
+client_template_import	לייבא תרופות אלו
+client_template_confirm	האם להוסיף פריטי {d} מ-{title}? פריטים שכבר יש לך נשארים כפי שהם.
+client_template_importing	מייבא את {title}…
+client_template_done	כל פריט מ-{title} נמצא על הפריטים שלך.
+client_template_imported	נוספו פריטי {d} וקטגוריות {c} מ-{title}
+app_template_heading	תבניות חנות
+app_template_blurb	בחרו קטלוג התחלתי והגדרות חנות. «דלג לעכשיו» משאיר את המדף ריק.
+app_template_skip	דלג לעכשיו
+app_template_status	השרת מוכן — ייבאו תבנית או דלגו
+app_template_importing	מחילים את {title}…
+app_template_import_selected	ייבוא הנבחר
+app_template_wipe_warn	פעולה זו מנקה את נתוני המסחר בספרים (מכירות, כרטסות) ומחילה את הגדרות החנות של התבנית. להמשיך?
+app_template_wipe_continue	המשך
+app_template_wipe_cancel	בטל
+app_template_from_device	ייבוא ממכשיר זה
+app_template_from_device_help	בחרו תיקייה שמכילה את template.json (ואפשר גם את shop_defaults.json).
+settings_app_tmpl_note	חבילות חנות מלאות: קטלוג והגדרות חנות. ייבוא חוזר של חבילה מנקה מכירות וכרטסות, ואז מחיל את הגדרות החנות של החבילה.
+app_tmpl_named	תבנית חנות {name}
+cancel	בטל
+removing	מסיר…
+removed	הוסר
+updating_order	מעדכן…
+order_updated	ההזמנה עודכנה
+opening_client	פותח מסוף…
+preparing_desk	מכין שולחן…
+opening_server	פותח שרת…
+creating_server	יוצר שרת…
+setup_restoring	משחזרים גיבוי…
+setup_restored	שוחזר — בטל נעילה עם PIN הבעלים מאותו גיבוי.
+add_dishes	הוסף תרופות
+order_so_far	בהזמנה הזו: {n} · {total}
+no_dish_match	אין פריט תואם "{q}"
+pick_done	בוצע
+dishes_n	פריטי {n}
+reorder_ph	קנו עוד ב־
+set_reorder	קבע רמת הזמנה מחדש
+low_stock_alert	המלאי יורד — קנו בקרוב: {items}
+unpriced_note	לפריטים {n} על הפריטים שלך אין עדיין מחיר - הם מחויבים ב-0 עד שתגדיר אחד.
+show_unpriced	הצג רק פריטים ללא מחיר
+show_all_dishes	הצג את כל הפריטים
+role_title_rest_ph	כותרת תפקיד (למשל קפטן, טבח ראשי)
+preset_help_rest	קופאי: מוכר. מנהל משמרת: מוכר + פריטים + ביטול/תיקון.
+kind_resale	קנה תרופה
+kind_dish	אל תספור מלאי
+buy_unit_ph	יחידה (ק״ג, ליטר, יח׳)
+add_another_way	+ הוסף דרך נוספת
+parts_status	הוזנו {a} מתוך {b} · נשארו {c}
+save_expense	שמור הוצאה
+rest_ph	יתרה
+low_badge	נמוך
+stock_empty	עדיין אין כלום במלאי — מה שרושמים בקנייה מופיע כאן.
+recent_changes	שינויים אחרונים
+lane_declared_label	חשבונית מס
+lane_owner_label	תזכיר מזומן
+money_lane_bill	חשבון: {lane}
+sel_copy	העתק
+sel_select_all	בחר הכול
+sel_copied	הועתק
+nav_loading	טוען…
+bill_line_logo	לוגו
+bill_logo_picture	תמונה
+bill_logo_help	רוחב וגובה ב‑px. ריק עוקב אחר התמונה: אחד ריק שומר על הצורה, שניהם ריקים משתמשים בגודל שלה; שניהם מוגדרים מתאימים אותה בפנים, לעולם לא מתוחה. בלי תמונה: לוגו מוצג שומר את הגובה שלו כרווח ריק; הסתרה מסירה אותו.
+bill_logo_choose	בחירת תמונה
+bill_logo_remove	הסרת תמונה
+bill_logo_none	אין תמונה
+bill_logo_unreadable	זו לא תמונה שהאפליקציה יכולה לקרוא
+bill_logo_width	רוחב (px)
+bill_logo_height	גובה (px)
+bill_logo_tones	גוני אפור
+bill_logo_tones_help	מלא: כל נקודה שחורה או לבנה, ללוגואים חדים. מוצלל: גוני האפור הופכים לדפוסי נקודות עדינים, לתמונות ולהצללה רכה.
+bill_logo_solid	מלא
+bill_logo_shaded	מוצלל
+print_head_dots	רוחב ראש ההדפסה (נקודות)
+print_head_dots_help	מספר הנקודות לרוחב הראש התרמי — 384 ברוב המדפסות בנות 58 מ״מ, 576 ברוב בנות 80 מ״מ, 832 בחלק מבנות 104 מ״מ (ראו במדריך). ל-ESC/POS בלבד. קבלה רחבה יותר נחתכת בקצה הראש ואינה עוברת לשורה הבאה. ריק: נשלח כפי שצויר.
+settings_sec_sms	SMS מקומי
+sms_local_help	בטלפון: פתחו את SMS Gateway, אשרו אפליקציה חדשה והקלידו קוד בן 6 ספרות. אותו Wi-Fi. בלי טלפון משויך ה-SMS נשאר בתור והקופה ממשיכה.
+sms_local_code_ph	קוד אישור בן 6 ספרות
+sms_local_pair	שייך טלפון
+sms_local_forget	שכח טלפון
+sms_local_unpaired	אין טלפון משויך — ה-SMS נשאר בתור
+sms_local_paired	משויך: {url}
+sms_local_server_only	שייכו את טלפון ה-SMS במכשיר החנות
+sms_local_pairing	מחפש את הטלפון ב-Wi-Fi...
+sms_local_paired_ok	הטלפון שויך. SMS בתור יישלח.
+sms_local_forgotten	טלפון ה-SMS נשכח. ההודעות נשארות בתור.
+sms_local_bad_code	הקלידו את הקוד בן 6 הספרות מ-SMS Gateway
+sms_local_busy	הטלפון כבר בחיפוש
+sms_local_not_allowed	אין הרשאה לשנות שיוך SMS

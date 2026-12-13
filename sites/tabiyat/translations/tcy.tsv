@@ -1,0 +1,237 @@
+# Tulu — ತುಳು (tcy). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ಉದಾಹರಣೆ
+download_free	ಉಚಿತವಾದ್ ಡೌನ್‌ಲೋಡ್ ಮಲ್ಪುಲೆ
+whatsapp_for_a_demo	ಡೆಮೋಗಾದ್ WhatsApp ಮಲ್ಪುಲೆ
+free_on_android_windows_and	Android, Windows ಬೊಕ್ಕ Linux ಡ್ ಉಚಿತ.
+the_pharmacy_counter	ಫಾರ್ಮಸಿದ ಕೌಂಟರ್
+pharmacy_counter	ಫಾರ್ಮಸಿ ಕೌಂಟರ್
+tabiyat_the_pharmacy_counter	TABIYAT · ಫಾರ್ಮಸಿದ ಕೌಂಟರ್
+pharmacy_counter_offline_your_books	ಫಾರ್ಮಸಿ ಕೌಂಟರ್. ಆಫ್‌ಲೈನ್. ಇರೆನ ಲೆಕ್ಕ ಪುಸ್ತಕೊಲು.
+medicines_barcode_and_salt_search	ಮರ್ದ್‌ಲು, ಬಾರ್‌ಕೋಡ್ ಬೊಕ್ಕ ಸಾಲ್ಟ್‌ಡ್ ನಾಡುನವು, ಇರೆನ ಸ್ವಂತ ಲೆಕ್ಕೊಗು ಬ್ಯಾಚ್ ಬೊಕ್ಕ ಎಕ್ಸ್‌ಪೈರಿ — ಇರೆನ ಡಿವೈಸ್‌ಡ್. ಮಾಲಕೆರೆನ ಗುರುತುಲು ಮಾತ್ರ; ಡ್ರಗ್ಸ್ ಆ್ಯಕ್ಟ್ ಪಾಲನೆದ ಸುಳ್ಳು ಹೇಳಿಕೆ ಏಪಲಾ ಇಜ್ಜಿ.
+tap_the_bill_to_walk	ಕೌಂಟರ್‌ದ ಒಂಜಿ ಮಾರಾಟ ತೂಯೆರೆ ಬಿಲ್‌ಡ್ ಟ್ಯಾಪ್ ಮಲ್ಪುಲೆ
+cash_memo	ಕ್ಯಾಶ್ ಮೆಮೊ
+ready	ತಯಾರ್
+total	ಒಟ್ಟು
+tap_to_add_the_first	ಸುರುತ ಮರ್ದ್ ಸೇರಾಯೆರೆ ಟ್ಯಾಪ್ ಮಲ್ಪುಲೆ
+example_pharmacy_lines_not_a	ಉದಾಹರಣೆ ಫಾರ್ಮಸಿ ಸಾಲ್‌ಲು, ನಿಜವಾಯಿನ ಕೌಂಟರ್ ಅತ್ತ್. Tabiyat ಅವೇ ದಾರಿನ್ ಪಾಲಿಸುಂಡು: ಮಾರಾಟ → ಲೆಕ್ಕ → ದಿನ ಪುಸ್ತಕ.
+n_2_counter_sell	2 · ಕೌಂಟರ್ ಮಾರಾಟ
+medicine_quantity_pay_three_taps	ಮರ್ದ್, ಪ್ರಮಾಣ, ಪಾವತಿ — ಮೂಜಿ ಟ್ಯಾಪ್.
+upi_qr_ready	UPI QR ತಯಾರ್
+example_bill	ಉದಾಹರಣೆ ಬಿಲ್
+fast_counter_billing	ಬೇಗದ ಕೌಂಟರ್ ಬಿಲ್ಲಿಂಗ್
+add_the_line_set_the	ಸಾಲ್ ಸೇರಾಲೆ, ಪ್ರಮಾಣ ಬರೆಲೆ, ಲೆಕ್ಕ ಮುಗಿಪುಲೆ — ನಗದು, UPI ಅತ್ತಂಡ ಪಾಲ್ ಮಲ್ತ್‌ದ್.
+gst_tax_invoice_or_cash	GST ಟ್ಯಾಕ್ಸ್ ಇನ್‌ವಾಯ್ಸ್ ಅತ್ತಂಡ ಕ್ಯಾಶ್ ಮೆಮೊ
+the_bill_lane_you_need	ಮಾರಾಟೊಗು ಬೋಡಾಯಿನ ಬಿಲ್‌ದ ಬಗೆ.
+day_book_follows	ದಿನ ಪುಸ್ತಕ ಒಟ್ಟುಗೇ ಬರ್ಪುಂಡು
+every_tender_lands_in_books	ಮಾರಾಟ ಮುಗಿಪುನ ಒಟ್ಟುಗೇ ಪ್ರತಿ ಪಾವತಿ ಲೆಕ್ಕ ಪುಸ್ತಕೊಗು ಮುಟ್ಟುಂಡು.
+n_3_barcode_salt	3 · ಬಾರ್‌ಕೋಡ್ ಬೊಕ್ಕ ಸಾಲ್ಟ್
+scan_the_barcode_or_find	ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಲ್ಪುಲೆ — ಅತ್ತಂಡ ಸಾಲ್ಟ್‌ಡ್ ನಾಡ್ಲೆ.
+search	ನಾಡ್ಲೆ
+composition_paracetamol_strip_of_10	ಸಂಯೋಜನೆ: Paracetamol · 10 ದ ಸ್ಟ್ರಿಪ್
+salt_amoxicillin	ಸಾಲ್ಟ್: amoxicillin
+ranks_barcode_name_and_composition	ಬಾರ್‌ಕೋಡ್, ಪುದರ್ ಬೊಕ್ಕ ಸಂಯೋಜನೆನ್ ಒಟ್ಟುಗು ಕ್ರಮ ಮಲ್ಪುಂಡು.
+wedge_scanner_or_type_enter	ವೆಜ್ ಸ್ಕ್ಯಾನರ್ ಅತ್ತಂಡ Enter ಒತ್ತುಲೆ — ಸಾಲ್ ಬಿಲ್‌ಗ್ ಬರ್ಪುಂಡು.
+barcode_first	ಸುರುಕು ಬಾರ್‌ಕೋಡ್
+scan_or_paste_the_code	ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಅತ್ತಂಡ ಪೇಸ್ಟ್ ಮಲ್ಪುಲೆ; ಕ್ಯಾಟಲಾಗ್‌ಡ್ ಸರಿಯಾಪುನ ಮರ್ದ್ ತೋಜುಂಡು.
+salt_composition	ಸಾಲ್ಟ್ / ಸಂಯೋಜನೆ
+type_the_salt_when_the	ಗ್ರಾಹಕೆರ್ ಬ್ರ್ಯಾಂಡ್ ಪುದರ್ ಪನಂದಿನಗ ಸಾಲ್ಟ್ ಬರೆಲೆ.
+owner_rx_schedule_h_flags	ಮಾಲಕೆರೆನ Rx / Schedule H ಗುರುತುಲು
+reminders_you_set_not_a	ಈರ್ ದೀಯಿನ ನೆನಪುದ ಸಂದೇಶೊಲು — ಕಾನೂನುದ ರಿಜಿಸ್ಟರ್ ಅತ್ತ್, ವೈದ್ಯಕೀಯ ಸಲಹೆ ಅತ್ತ್.
+n_4_batch_expiry	4 · ಬ್ಯಾಚ್ ಬೊಕ್ಕ ಎಕ್ಸ್‌ಪೈರಿ
+batch_and_expiry_on_your	ಇರೆನ ಲೆಕ್ಕೊಡು ಬ್ಯಾಚ್ ಬೊಕ್ಕ ಎಕ್ಸ್‌ಪೈರಿ — ಮಾಲಕೆರೆಗ್ ಎಚ್ಚರಿಕೆಲು.
+buy_batch_a12	ಖರೀದಿ · ಬ್ಯಾಚ್ A12
+expires_2027_03_alert_in	ಎಕ್ಸ್‌ಪೈರಿ 2027-03 · 7 ದಿನೊಡು ಎಚ್ಚರಿಕೆ
+ors_sachets_batch_b04	ORS ಪ್ಯಾಕೆಟ್ · ಬ್ಯಾಚ್ B04
+expires_2026_11_near_expiry	ಎಕ್ಸ್‌ಪೈರಿ 2026-11 · ಲೆಕ್ಕ ಪುಸ್ತಕೊಡು ಎಕ್ಸ್‌ಪೈರಿ ಕೈತಲ್ದ ಪಟ್ಟಿ
+shop_bookkeeping_only_not_drugs	ಅಂಗಡಿದ ಲೆಕ್ಕ ಮಾತ್ರ — ಡ್ರಗ್ಸ್ ಆ್ಯಕ್ಟ್ ಪಾಲನೆ ಅತ್ತ್.
+batch_on_buy	ಖರೀದಿಡ್ ಬ್ಯಾಚ್
+record_batch_and_expiry_when	ಸ್ಟಾಕ್ ಬರ್ಪುನಗ ಬ್ಯಾಚ್ ಬೊಕ್ಕ ಎಕ್ಸ್‌ಪೈರಿ ದಾಖಲ್ ಮಲ್ಪುಲೆ.
+near_expiry_alerts	ಎಕ್ಸ್‌ಪೈರಿ ಕೈತಲ್ದ ಎಚ್ಚರಿಕೆಲು
+books_and_sell_can_hint	ದಿನಾಂಕ ಪೋಪುನ ದುಂಬು ಲೆಕ್ಕ ಬೊಕ್ಕ ಮಾರಾಟ ಸೂಚನೆ ಕೊರೊಲಿ.
+owner_practice	ಮಾಲಕೆರೆನ ಪದ್ಧತಿ
+fefo_hints_and_rx_notes	FEFO ಸೂಚನೆಲು ಬೊಕ್ಕ Rx ನೋಟ್‌ಲೆನ್ ಪಾಲಿಸುನವು ಇರೆನ ಬೇಲೆ — Tabiyat ಈರ್ ಬರೆಪುನವನ್ ಮಾತ್ರ ದಾಖಲ್ ಮಲ್ಪುಂಡು.
+n_5_khata	5 · ಖಾತೆ
+customer_credit_and_supplier_dues	ಗ್ರಾಹಕೆರೆನ ಸಾಲ ಬೊಕ್ಕ ಸಪ್ಲೈಯರ್‌ದ ಬಾಕಿ ಒಂಜೇ ಪಾರ್ಟಿ ಪುಸ್ತಕೊಡು.
+mehta_clinic_customer	Mehta Clinic · ಗ್ರಾಹಕೆರ್
+due_from_earlier	ದುಂಬುದ ಬಾಕಿ
+today_s_sale_due	+ ಇನಿತ ಮಾರಾಟ (ಬಾಕಿ)
+balance	ಒಟ್ಟು ಬಾಕಿ
+settle_later_part_cash_part	ಬುಕ್ಕ ಲೆಕ್ಕ ಮುಗಿಪುಲೆ — ಕೊಂಚ ನಗದು, ಕೊಂಚ UPI. ಸಪ್ಲೈಯರ್‌ದ AP ಅವೇ ಪಾರ್ಟಿ ಸ್ಕ್ರೀನ್‌ಡ್ ಉಪ್ಪುಂಡು.
+due_on_the_bill	ಬಿಲ್‌ಡ್ ಬಾಕಿ
+leave_a_balance_on_khata	ಬೇತೆ ಲೆಡ್ಜರ್ ಆ್ಯಪ್ ಇಜ್ಜಂದೆ ಖಾತೆಡ್ ಬಾಕಿ ಬುಡ್ಲೆ.
+supplier_buys_too	ಸಪ್ಲೈಯರ್‌ಡ್ದ್ ಖರೀದಿಲಾ
+who_you_owe_updates_when	ಸ್ಟಾಕ್ ಬರ್ಪುನಗ ಏರೆಗ್ ಕೊರೊಡು ಪನ್ಪಿನವು ಅಪ್‌ಡೇಟ್ ಆಪುಂಡು.
+auditable	ಪರಿಶೀಲನೆ ಮಲ್ಪೊಲಿಯಿನ
+who_when_and_how_much	ಏರ್, ಏಪ ಬೊಕ್ಕ ಎಚ್ಚ — ದಿನ ಪುಸ್ತಕೊಡು ಉಪ್ಪುಂಡು.
+n_6_internet_down	6 · ಇಂಟರ್ನೆಟ್ ಇಜ್ಜಾ?
+the_internet_drops_the_counter	ಇಂಟರ್ನೆಟ್ ಪೋಂಡು. ಕೌಂಟರ್ ಮಾರೊಂದೇ ಉಪ್ಪುಂಡು.
+router_no_internet	ರೂಟರ್: ಇಂಟರ್ನೆಟ್ ಇಜ್ಜಿ
+main_counter_selling_and_settling	ಮುಖ್ಯ ಕೌಂಟರ್: ಮಾರಾಟ ಬೊಕ್ಕ ಲೆಕ್ಕ ನಡತೊಂದುಂಡು
+second_till_joined_on_your	ರಡ್ಡನೇ ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್: ಇರೆನ ಸ್ವಂತ Wi-Fi ಡ್ ಜೋಡಿಸಾದ್ ಉಂಡು
+books_live_on_the_shop	ಲೆಕ್ಕ ಪುಸ್ತಕೊಲು ಅಂಗಡಿದ ಡಿವೈಸ್‌ಡ್ ಉಪ್ಪುಂಡು
+when_the_internet_drops_nothing	ಇಂಟರ್ನೆಟ್ ಪೋಂಡಲಾ ಫಾರ್ಮಸಿ ಕೌಂಟರ್‌ಡ್ ಒವ್ವೇ ಅಯಿಕ್ ಕಾಪುಜಿ.
+one_server_lan_clients	ಒಂಜಿ ಸರ್ವರ್, LAN ಕ್ಲೈಂಟ್‌ಲು
+extra_tills_share_the_same	ಜಾಸ್ತಿ ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್‌ಲು ಅಂಗಡಿದ ನೆಟ್‌ವರ್ಕ್‌ಡ್ ಅವೇ ಲೆಕ್ಕ ಪುಸ್ತಕೊಲೆಡ್ ಒಟ್ಟುಗು ಬೇಲೆ ಮಲ್ಪುಂಡು.
+n_7_free_forever_locally	7 · ಲೋಕಲ್‌ಡ್ ಏಪಲಾ ಉಚಿತ
+free_forever_on_your_devices	ಇರೆನ ಡಿವೈಸ್‌ಡ್ ಏಪಲಾ ಉಚಿತ.
+no_per_bill_charge	ಪ್ರತಿ ಬಿಲ್‌ಗ್ ಶುಲ್ಕ ಇಜ್ಜಿ
+no_fee_per_sale_medicine	ಲೋಕಲ್ ಇನ್‌ಸ್ಟಾಲ್‌ಡ್ ಮಾರಾಟ, ಮರ್ದ್, ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್ ಅತ್ತಂಡ ಸಿಬ್ಬಂದಿ PIN ಗ್ ಶುಲ್ಕ ಇಜ್ಜಿ.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	ಫೋನ್‌ಡ್ ಬೊಕ್ಕ ಡೆಸ್ಕ್‌ಟಾಪ್ ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್‌ಡ್ ಅವೇ Tabiyat.
+optional_kumkaj_cloud	ಐಚ್ಛಿಕ Kumkaj Cloud
+yearly_steady_6k_swift_12k	ವರ್ಷೊದ Steady ₹6k · Swift ₹14k · Priority ₹28k, ತೆರಿಗೆ ಬುಡ್ದು (ಅತ್ತಂಡ ಕಸ್ಟಮ್ ಕೋಟೇಶನ್). /shop ಡ್ ಕೊಂಡೊಲೆ.
+n_8_start	8 · ಸುರು ಮಲ್ಪುಲೆ
+put_tabiyat_on_the_counter	Tabiyat ನ್ ಕೌಂಟರ್‌ಡ್ ದೀಲೆ.
+download_free_or_whatsapp_for	ಉಚಿತವಾದ್ ಡೌನ್‌ಲೋಡ್ ಮಲ್ಪುಲೆ, ಅತ್ತಂಡ ಇರೆನ ಫಾರ್ಮಸಿ ಬೊಕ್ಕ ಊರುದ ಪುದರ್ ಪಂಡ್ದ್ ಡೆಮೋಗಾದ್ WhatsApp ಮಲ್ಪುಲೆ.
+privacy	ಗೌಪ್ಯತೆ
+terms	ನಿಯಮೊಲು
+cancellation	ರದ್ದತಿ ನೀತಿ
+cloud_shop	ಕ್ಲೌಡ್ ಅಂಗಡಿ
+account	ಖಾತೆ
+chapter_counter_sell	ಕೌಂಟರ್ ಮಾರಾಟ
+chapter_barcode_salt	ಬಾರ್‌ಕೋಡ್ ಬೊಕ್ಕ ಸಾಲ್ಟ್
+chapter_batch_expiry	ಬ್ಯಾಚ್ ಬೊಕ್ಕ ಎಕ್ಸ್‌ಪೈರಿ
+chapter_khata	ಖಾತೆ
+chapter_extra_till	ಜಾಸ್ತಿ ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್
+chapter_offline	ಆಫ್‌ಲೈನ್
+chapter_start	ಸುರು ಮಲ್ಪುಲೆ
+bill_selling	ಮಾರಾಟ ನಡತೊಂದುಂಡು
+bill_settle	ಪಾವತಿ
+bill_paid	ಪಾವತಿ ಮಲ್ತೆರ್
+bill_next_line	ಬೊಕ್ಕದ ಸಾಲ್ ಸೇರಾಯೆರೆ ಟ್ಯಾಪ್ ಮಲ್ಪುಲೆ
+bill_settle_hint	ಪಾವತಿಗಾದ್ ಟ್ಯಾಪ್ ಮಲ್ಪುಲೆ — ನಗದು ಅತ್ತಂಡ UPI
+bill_upi_paid	UPI ₹ 162 · ಪಾವತಿ ಮಲ್ತೆರ್
+bill_paid_line	ಪಾವತಿ ಮಲ್ತೆರ್ · ದಿನ ಪುಸ್ತಕ ಅಪ್‌ಡೇಟ್ ಆಂಡ್
+lan_eyebrow	6 · ಜಾಸ್ತಿ ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್
+lan_title	ಅಂಗಡಿದ Wi-Fi ಡ್ ಬೇತೆ ಒಂಜಿ ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್.
+cta_installers_note	ಪ್ರತಿ ಇನ್‌ಸ್ಟಾಲರ್ ಸ್ವಚ್ಛ ಮೆಷಿನ್‌ಡ್ ಇನ್‌ಸ್ಟಾಲ್ ಪರೀಕ್ಷೆ ಪಾಸ್ ಆಯಿ ಬುಕ್ಕ ಮುಲ್ಪ ಬರ್ಪುಂಡು. ಅಲ್ಪುಮುಟ್ಟ WhatsApp ಡ್ ಡೆಮೋ ಕೇನುಲೆ.
+cta_whatsapp_soon	WhatsApp ಡೆಮೋ ಲೈನ್ ಬೇಗ ಓಪನ್ ಆಪುಂಡು. ಇರೆನ ಮೆಸೇಜ್ ಇಂಚ ಉಪ್ಪುಂಡು: “{message}”.
+acct_page_title	ಖಾತೆ — Tabiyat
+acct_lede	ಸೈಟ್ ಬೊಕ್ಕ ಆ್ಯಪ್‌ಲೆಗ್ ಒಂಜೇ ಖಾತೆ — ಪೊಸಬೆರಾದುಪ್ಪಡ್ಲಾ ಪಿರ ಬತ್ತಿನಕುಲಾದುಪ್ಪಡ್ಲಾ, ಅವೇ ಫಾರ್ಮ್.
+acct_email	ಇಮೇಲ್
+acct_name_optional	ಪುದರ್ (ಐಚ್ಛಿಕ)
+acct_password	ಗುಪ್ತಪದ
+acct_continue	ಮುಂದುವರಿಸಲೆ
+acct_forgot	ಗುಪ್ತಪದ ಮದತ್ತರಾ?
+acct_reset_hint	ಎಂಕುಲು ರೀಸೆಟ್ ಲಿಂಕ್ ಇಮೇಲ್ ಮಲ್ಪುವ. ಸೈನ್ ಅಪ್ ಮಲ್ತಿನ ಅವೇ ವಿಳಾಸನ್ ಬಳಸಲೆ.
+acct_send_reset	ರೀಸೆಟ್ ಲಿಂಕ್ ಕಡಪುಡ್ಲೆ
+acct_cancel	ರದ್ದು ಮಲ್ಪುಲೆ
+acct_or_continue	ಅತ್ತಂಡ ಉಂದೆಡ್ ಮುಂದುವರಿಸಲೆ
+acct_phone	ಫೋನ್
+acct_mobile	ಮೊಬೈಲ್ ನಂಬರ್
+acct_send_sms	SMS ಕೋಡ್ ಕಡಪುಡ್ಲೆ
+acct_sms_code	SMS ಕೋಡ್
+acct_sms_expired	ಎಸ್ಸೆಮ್ಮೆಸ್ ಸೆಶನ್ ಮುಗಿತ್ ಪೋಯಿ — ಪೊಸ ಕೋಡ್ ಕೇಳ್ಲೆ.
+acct_auth_timeout	ಸೈನ್-ಇನ್ ಸೇವೆಲೆನ ಸಂಪರ್ಕ ತಿಕ್ಕಿಜಿ. ಇರೆನ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕೊನು ಒರ ತೂಲೆ, ಬುಕ್ಕ ಪುಟೊನು ಪೊಸ ಮಲ್ಪುಲೆ.
+acct_confirm_code	ಕೋಡ್ ಖಚಿತ ಮಲ್ಪುಲೆ
+acct_signed_in	ಸೈನ್ ಇನ್ ಆಂಡ್
+acct_signed_in_as	ಸೈನ್ ಇನ್ ಆಯಿನ ಖಾತೆ
+acct_status	ಸ್ಥಿತಿ
+acct_sign_in_methods	ಸೈನ್-ಇನ್ ವಿಧಾನೊಲು
+acct_cloud_username	ಕ್ಲೌಡ್ ಯೂಸರ್‌ನೇಮ್
+acct_plan	ಪ್ಲಾನ್
+acct_resend_verify	ಪರಿಶೀಲನೆ ಇಮೇಲ್ ಕುಡ ಕಡಪುಡ್ಲೆ
+acct_sign_out	ಸೈನ್ ಔಟ್
+acct_current_password	ಇತ್ತೆದ ಗುಪ್ತಪದ
+acct_email_for_password	ಗುಪ್ತಪದ ಸೈನ್-ಇನ್‌ಗ್ ಇಮೇಲ್
+acct_new_password	ಪೊಸ ಗುಪ್ತಪದ
+acct_confirm_new_password	ಪೊಸ ಗುಪ್ತಪದ ಖಚಿತ ಮಲ್ಪುಲೆ
+acct_add_way	ಸೈನ್ ಇನ್ ಮಲ್ಪೆರೆ ಬೇತೆ ಒಂಜಿ ವಿಧಾನ ಸೇರಾಲೆ
+acct_link_hint	ವಿಧಾನೊಲೆನ್ ಒಂಜೇ ಖಾತೆಗ್ ಜೋಡಿಸಲೆ, ಒಂಜಿ ಫೇಲ್ ಆಂಡಲಾ ಪ್ರವೇಶ ಪಿರ ಪಡೆಯೊಲಿ.
+acct_link_google	Google ಜೋಡಿಸಲೆ
+acct_link_microsoft	Microsoft ಜೋಡಿಸಲೆ
+acct_link_github	GitHub ಜೋಡಿಸಲೆ
+acct_link_phone	ಫೋನ್ ಜೋಡಿಸಲೆ
+acct_send_sms_link	ಜೋಡಿಸೆರೆ SMS ಕಡಪುಡ್ಲೆ
+acct_confirm_link_phone	ಖಚಿತ ಮಲ್ತ್‌ದ್ ಫೋನ್ ಜೋಡಿಸಲೆ
+shop_page_title	ಅಂಗಡಿ — Tabiyat
+shop_lede	ವರ್ಷೊದ ಕ್ಲೌಡ್ ಪ್ಲಾನ್‌ಲು — ತೆರಿಗೆ ಚೆಕ್‌ಔಟ್‌ಡ್ ಸೇರುಂಡು. ಇರೆನ ಸ್ವಂತ ಡಿವೈಸ್‌ಡ್ ಮಾತ Tabiyat ಆ್ಯಪ್ ಏಪಲಾ ಉಚಿತ, ಜಾಹೀರಾತು ಇಜ್ಜಂದೆ.
+shop_cart	ಕಾರ್ಟ್
+shop_cart_empty_hint	ಇರೆನ ಕಾರ್ಟ್ ಖಾಲಿ ಉಂಡು. Steady, Swift ಅತ್ತಂಡ Priority ಸೇರಾಲೆ.
+shop_checkout	ಚೆಕ್‌ಔಟ್
+shop_clear	ಮಾಜಾಲೆ
+shop_checkout_hint	ಚೆಕ್‌ಔಟ್ ಇರೆನ್ ಖಾತೆಡ್ ಸೈನ್ ಇನ್ ಮಲ್ಪಾಪುಂಡು, ಬುಕ್ಕ ಪಾವತಿ ಸುರು ಮಲ್ಪುಂಡು.
+acct_billing_hint	ವರ್ಷೊದ ಪ್ಲಾನ್‌ಲು — ಚೆಕ್‌ಔಟ್‌ಡ್ ಗೇಟ್‌ವೇ ತೆರಿಗೆ ಸೇರಾಪುಂಡು. ಲೋಕಲ್ ಬಳಕೆ ಏಪಲಾ ಉಚಿತ. ಕಸ್ಟಮ್ ಒಂಜಿ ಕೋಟೇಶನ್ (Steady ಡ್ದ್ ಕಮ್ಮಿ ಅತ್ತಂಡ Priority ಡ್ದ್ ಜಾಸ್ತಿ ಆವೊಲಿ).
+shop_cloud_plans	ಕ್ಲೌಡ್ ಪ್ಲಾನ್‌ಲು
+acct_federated	ಫೆಡರೇಟೆಡ್ ಸೈನ್-ಇನ್
+acct_err_invalid_email	ಸರಿಯಾಯಿನ ಇಮೇಲ್ ವಿಳಾಸ ಬರೆಲೆ.
+acct_err_weak_password	ಕನಿಷ್ಠ 6 ಅಕ್ಷರೊದ ಗುಪ್ತಪದ ಬಳಸಲೆ.
+acct_err_wrong_password	ತಪ್ಪು ಗುಪ್ತಪದ.
+acct_err_invalid_credential	ಇಮೇಲ್ ಅತ್ತಂಡ ಗುಪ್ತಪದ ತಪ್ಪು.
+acct_err_popup_closed	ಸೈನ್-ಇನ್ ವಿಂಡೋ ಮುಚ್ಚಿಂಡ್.
+acct_err_popup_cancelled	ಸೈನ್-ಇನ್ ರದ್ದ್ ಆಂಡ್.
+acct_err_unauthorized_domain	ಈ ಡೊಮೇನ್ Firebase Auth ಗ್ ಅಧಿಕೃತ ಅತ್ತ್.
+acct_err_method_disabled	ಈ ಸೈನ್-ಇನ್ ವಿಧಾನ ಇಂಚಿಪ್ಪ ಸಕ್ರಿಯ ಆತಿಜಿ.
+acct_err_too_many	ಮಸ್ತ್ ಪ್ರಯತ್ನ ಆಂಡ್. ಬುಕ್ಕ ಕುಡ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ.
+acct_err_phone_format	ದೇಶೊದ ಕೋಡ್‌ದೊಟ್ಟುಗು ಮಾತ ಫೋನ್ ನಂಬರ್ ಬಳಸಲೆ (ಉದಾ. +91…).
+acct_err_sms_code	ಆ SMS ಕೋಡ್ ತಪ್ಪು ಅತ್ತಂಡ ಅವಧಿ ಮುಗಿಂಡ್.
+acct_err_no_account	ಆ ಇಮೇಲ್‌ಡ್ ಒವ್ವೇ ಖಾತೆ ಇಜ್ಜಿ. ಪೊಸತ್ ಮಲ್ಪೆರೆ ಮುಂದುವರಿಸಲೆ, ಅತ್ತಂಡ ಬೇತೆ ವಿಧಾನ ಬಳಸಲೆ.
+acct_err_recent_login	ಭದ್ರತೆಗಾದ್ ಕುಡ ಸೈನ್ ಇನ್ ಮಲ್ಪುಲೆ, ಬುಕ್ಕ ಈ ಬದಲಾವಣೆನ್ ಕುಡ ಮಲ್ಪುಲೆ.
+acct_err_credential_in_use	ಆ ಸೈನ್-ಇನ್ ವಿಧಾನನ್ ದುಂಬೇ ಬೇತೆ ಖಾತೆ ಬಳಸೊಂದುಂಡು.
+acct_err_email_in_use	ಆ ಇಮೇಲ್‌ನ್ ದುಂಬೇ ಬೇತೆ ಖಾತೆ ಬಳಸೊಂದುಂಡು.
+acct_err_already_linked	ಆ ವಿಧಾನ ದುಂಬೇ ಈ ಖಾತೆಗ್ ಜೋಡಿಸಾದ್ ಉಂಡು.
+acct_err_exists_other_method	ಈ ಇಮೇಲ್‌ದ ಖಾತೆ ದುಂಬೇ ಬೇತೆ ಸೈನ್-ಇನ್ ವಿಧಾನೊಡು ಉಂಡು. ಸುರುಕು ಆ ವಿಧಾನೊಡು ಸೈನ್ ಇನ್ ಮಲ್ಪುಲೆ, ಬುಕ್ಕ ಇರೆನ ಖಾತೆ ಪುಟೊಡ್ದ್ ಉಂದೆನ್ ಜೋಡಿಸಲೆ.
+acct_err_generic	ದಾದೋ ತಪ್ಪಾಂಡ್.
+acct_method_password	ಇಮೇಲ್ ಬೊಕ್ಕ ಗುಪ್ತಪದ
+acct_pw_hint_change	ಇರೆನ ಗುಪ್ತಪದ ಬದಲ್ ಮಲ್ಪುಲೆ. ಇತ್ತೆದ ಗುಪ್ತಪದೊಡು ಖಚಿತ ಮಲ್ಪೊಡು.
+acct_pw_hint_add	ಇಮೇಲ್‌ಡ್ಲಾ ಸೈನ್ ಇನ್ ಮಲ್ಪೊಲಿಯೆರೆ ಒಂಜಿ ಗುಪ್ತಪದ ಸೇರಾಲೆ (ಒವ್ವೇ ಪ್ರೊವೈಡರ್ ತಿಕ್ಕಂದಿನಗ ಉಪಯೋಗ ಆಪುಂಡು).
+acct_pw_change	ಗುಪ್ತಪದ ಬದಲ್ ಮಲ್ಪುಲೆ
+acct_pw_add	ಗುಪ್ತಪದ ಸೇರಾಲೆ
+acct_billing_off	ಕ್ಲೌಡ್ API ಡ್ ಬಿಲ್ಲಿಂಗ್ ಇಂಚಿಪ್ಪ ಸಕ್ರಿಯ ಆತಿಜಿ.
+price_quote	ಕೋಟೇಶನ್
+price_per_year	₹{amount}/ವರ್ಷ, ತೆರಿಗೆ ಬುಡ್ದು
+acct_pay_received	ಪಾವತಿ ತಿಕ್ಕ್ಂಡ್ — ಇರೆನ ಪ್ಲಾನ್ ಪೊಸ ಆವೊಂದುಂಡು…
+acct_pay_declined	ಪಾವತಿ ನಿರಾಕರಿಸಾಂಡ್ ಅತ್ತಂಡ ಫೇಲ್ ಆಂಡ್
+acct_pay_failed_detail	{detail}. ಇರೆನ ಪ್ಲಾನ್ ಬದಲ್ ಆಯಿಜಿ.
+acct_checkout_closed	ಚೆಕ್‌ಔಟ್ ಮುಚ್ಚಿಂಡ್ — ಒವ್ವೇ ಪಾವತಿ ಪೂರ್ಣ ಆಯಿಜಿ. ಇರೆನ ಪ್ಲಾನ್ ಅಂಚನೇ ಉಂಡು.
+acct_checkout_failed	ಚೆಕ್‌ಔಟ್ ಫೇಲ್ ಆಂಡ್
+acct_pay_with	{provider} ಡ್ ಪಾವತಿ ಮಲ್ಪುಲೆ
+acct_plan_until	{plan} · {date} ಮುಟ್ಟ
+acct_unavailable	ಲಭ್ಯ ಇಜ್ಜಿ
+acct_continue_hint	ಇಮೇಲ್, ಪ್ರೊವೈಡರ್ ಅತ್ತಂಡ ಫೋನ್‌ಡ್ ಮುಂದುವರಿಸಲೆ.
+acct_signed_in_fallback	(ಸೈನ್ ಇನ್ ಆಂಡ್)
+acct_email_verified	ಇಮೇಲ್ ಪರಿಶೀಲನೆ ಆಂಡ್
+acct_email_unverified	ಇಮೇಲ್ ಇಂಚಿಪ್ಪ ಪರಿಶೀಲನೆ ಆತಿಜಿ — ಇರೆನ ಇನ್‌ಬಾಕ್ಸ್ ತೂಲೆ
+acct_signed_in_phone	ಫೋನ್‌ಡ್ ಸೈನ್ ಇನ್ ಆಂಡ್
+acct_none_listed	ಇಂಚಿಪ್ಪ ಒವ್ವೇ ಪಟ್ಟಿಡ್ ಇಜ್ಜಿ
+acct_signed_in_status	ಈರ್ ಸೈನ್ ಇನ್ ಆದುಲ್ಲರ್.
+acct_created	ಖಾತೆ ಆಂಡ್. ಆಂಡಿನಗ ಪರಿಶೀಲನೆಗಾದ್ ಇರೆನ ಇಮೇಲ್ ತೂಲೆ.
+acct_reset_sent	ಆ ಇಮೇಲ್‌ದ ಖಾತೆ ಉಂಡಂಡ, ರೀಸೆಟ್ ಲಿಂಕ್ ಬರೊಂದುಂಡು. ಇರೆನ ಇನ್‌ಬಾಕ್ಸ್ ತೂಲೆ.
+acct_another_method	ಬೇತೆ ವಿಧಾನ
+acct_exists_via	{email} ದ ಖಾತೆ ದುಂಬೇ {method} ಡ್ ಉಂಡು. ಸುರುಕು ಅಂಚನೇ ಸೈನ್ ಇನ್ ಮಲ್ಪುಲೆ, ಬುಕ್ಕ ಇರೆನ ಖಾತೆ ಪುಟೊಡ್ದ್ ಈ ಪ್ರೊವೈಡರ್‌ನ್ ಜೋಡಿಸಲೆ.
+acct_enter_current_pw	ಇರೆನ ಇತ್ತೆದ ಗುಪ್ತಪದ ಬರೆಲೆ.
+acct_relogin_retry	ಸೈನ್ ಔಟ್ ಮಲ್ತ್‌ದ್ ಕುಡ ಸೈನ್ ಇನ್ ಮಲ್ಪುಲೆ, ಬುಕ್ಕ ಕುಡ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ.
+acct_pw_mismatch	ಪೊಸ ಗುಪ್ತಪದ ಬೊಕ್ಕ ಖಚಿತತೆ ಸರಿ ಆಪುಜಿ.
+acct_pw_updated	ಗುಪ್ತಪದ ಅಪ್‌ಡೇಟ್ ಆಂಡ್.
+acct_enter_email_pw	ಗುಪ್ತಪದ ಸೈನ್-ಇನ್‌ಗ್ ಒಂಜಿ ಇಮೇಲ್ ಬರೆಲೆ.
+acct_pw_added	ಗುಪ್ತಪದ ಸೇರ್ಂಡ್. ಇತ್ತೆ ಇಮೇಲ್‌ಡ್ಲಾ ಸೈನ್ ಇನ್ ಮಲ್ಪೊಲಿ.
+acct_method_linked	ಸೈನ್-ಇನ್ ವಿಧಾನ ಜೋಡಿಸಾಂಡ್.
+acct_phone_linked	ಫೋನ್ ಈ ಖಾತೆಗ್ ಜೋಡಿಸಾಂಡ್.
+acct_verify_sent	ಪರಿಶೀಲನೆ ಇಮೇಲ್ ಕಡಪುಡ್ದ್ಂಡ್ — ಇರೆನ ಇನ್‌ಬಾಕ್ಸ್ ತೂಲೆ.
+shop_pricing_soon	ಬೆಲೆ ಬೇಗ ಬರ್ಪುಂಡು
+shop_request_quote	ಕೋಟೇಶನ್ ಕೇನುಲೆ
+shop_add_to_cart	ಕಾರ್ಟ್‌ಗ್ ಸೇರಾಲೆ
+shop_notify_later	ಬುಕ್ಕ ಎಂಕ್ ತಿಳಿಸಲೆ
+shop_included	ಸೇರ್ದ್ ಉಂಡು
+shop_in_cart	{plan} ಇರೆನ ಕಾರ್ಟ್‌ಡ್ ಉಂಡು.
+shop_remove	ದೆಪ್ಪುಲೆ
+shop_cart_is_empty	ಕಾರ್ಟ್ ಖಾಲಿ ಉಂಡು.
+shop_prices_unpublished	ಈ ಪ್ರಾಡಕ್ಟ್‌ಗ್ ತನ್ನಾತೆನೇ ಕೊಂಡೊಪುನ ಬೆಲೆಲು ಇಂಚಿಪ್ಪ ಪ್ರಕಟ ಆತಿಜಿ. ಕಸ್ಟಮ್ ಕೋಟೇಶನ್ ಕೇನುಲೆ ಅತ್ತಂಡ ಬುಕ್ಕ ಕುಡ ತೂಲೆ.
+shop_cart_cleared	ಕಾರ್ಟ್ ಖಾಲಿ ಆಂಡ್.
+plan_free_title	ಏಪಲಾ ಉಚಿತ
+plan_free_blurb	ಇರೆನ ಡಿವೈಸ್‌ಡ್ ಮಾತ ಲೋಕಲ್ ಪ್ರಾಡಕ್ಟ್. ಕ್ಲೌಡ್ ಶುಲ್ಕ ಇಜ್ಜಿ.
+plan_steady_blurb	ಲೈವ್ ಕ್ಲೌಡ್ · 10 GB · ಕಮ್ಮಿ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್
+plan_swift_blurb	ಲೈವ್ ಕ್ಲೌಡ್ · 25 GB · ನಡುತ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್
+plan_priority_blurb	ಲೈವ್ ಕ್ಲೌಡ್ · 50 GB · ಮಾತೆರೆಡ್ದ್ ಜಾಸ್ತಿ ಪ್ರಮಾಣಿತ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್
+plan_custom_title	ಕಸ್ಟಮ್
+plan_custom_blurb	ಒಪ್ಪಿನ ಕೋಟಾ ಬೊಕ್ಕ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್. ಕೋಟೇಶನ್ Steady ಡ್ದ್ ಕಮ್ಮಿ ಅತ್ತಂಡ Priority ಡ್ದ್ ಜಾಸ್ತಿ ಆವೊಲಿ.
+boot_loading	ಲೋಡ್ ಆವೊಂದುಂಡು…
+boot_starting	ಸುರು ಆವೊಂದುಂಡು…
+boot_reload	ಕುಡ ಲೋಡ್ ಮಲ್ಪುಲೆ
+boot_slow	ಸಂಪರ್ಕ ನಿಧಾನ ಉಂಡಂಡ ಒಂತೆ ಜಾಸ್ತಿ ಸಮಯ ಬೋಡಾವೊಲಿ.
+boot_load_failed	ಈ ಪುಟೊನು ಲೋಡ್ ಮಲ್ಪೆರೆ ಆಯಿಜಿ. ಸಂಪರ್ಕೊನು ಒರ ತೂಲೆ.
+boot_start_failed	ಈ ಪುಟೊನು ಸುರು ಮಲ್ಪೆರೆ ಆಯಿಜಿ.
+boot_no_webgl	ಈ ಪುಟೊಗು WebGL ಬೋಡು, ಆಂಡ ಈ ಬ್ರೌಸರ್‌ಡ್ ಅವು ಆಫ್ ಉಂಡು.
+lang_search_placeholder	{n} ಬಾಸೆಲೆಡ್ ನಾಡ್ಲೆ…
+lang_search_label	ಬಾಸೆಲೆನ್ ನಾಡ್ಲೆ
+lang_no_match	ಒವ್ವೇ ಬಾಸೆ ಸರಿ ಆಪುಜಿ

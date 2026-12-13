@@ -1,0 +1,237 @@
+# Quechua — Runa Simi (qu). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Rikch’anachiy
+download_free	Qasilla urachiy
+whatsapp_for_a_demo	WhatsApp-pi qhawachiy
+free_on_android_windows_and	Android, Windows, Linux-pi qasilla.
+the_pharmacy_counter	hampi qhatup mesan
+pharmacy_counter	Hampi qhatup mesan
+tabiyat_the_pharmacy_counter	TABIYAT · HAMPI QHATUP MESAN
+pharmacy_counter_offline_your_books	Hampi qhatup mesan. Mana internetniyuq. Yupay qillqaykikuna.
+medicines_barcode_and_salt_search	Hampikuna, siq’i unanchawan hampip sunqunwanpas maskay, huñu tukukuy p’unchawpas yupay qillqaykikunapaq — llamk’anaykikunapi. Dueñop unanchankunalla; manan hayk’aqpas Hampikunap Kamachikuyninta yanqamanta hunt’asqa hinachu.
+tap_the_bill_to_walk	Pagana qillqata ñit’iy qhatuna mesapi huk qhatuyta qatinaykipaq
+cash_memo	Makipi qullqi qillqacha
+ready	Wakichisqa
+total	Llapan
+tap_to_add_the_first	Ñawpaq hampita yapanaykipaq ñit’iy
+example_pharmacy_lines_not_a	Hampi qhatup rikch’anachiy siq’inkuna, manan chiqap qullqi waqaychanachu. Tabiyat-pas kikin ñanta qatin: rantikuy → pagachiy → p’unchaw hatun qillqa.
+n_2_counter_sell	2 · QHATUNA MESAPI RANTIKUY
+medicine_quantity_pay_three_taps	Hampi, hayk’a, pagay — kimsa ñit’iy.
+upi_qr_ready	UPI QR wakichisqa
+example_bill	Pagana qillqa rikch’anachiy
+fast_counter_billing	Qhatuna mesapi utqaylla pagana qillqa
+add_the_line_set_the	Siq’ita yapay, hayk’ata churay, pagachiy — makipi qullqi, UPI utaq rakisqa.
+gst_tax_invoice_or_cash	GST impuesto qillqa utaq makipi qullqi qillqacha
+the_bill_lane_you_need	Qhatuypaq munasqayki pagana qillqa laya.
+day_book_follows	P’unchaw hatun qillqa qatin
+every_tender_lands_in_books	Qhatuyta wichq’aqtiyki sapa pagay ñan P’unchaw hatun qillqaman yaykun.
+n_3_barcode_salt	3 · SIQ’I UNANCHA HAMPIP SUNQUNPAS
+scan_the_barcode_or_find	Siq’i unanchata ñawinchay — utaq hampip sunqunwan tariy.
+search	Maskay
+composition_paracetamol_strip_of_10	Ima ukhuyuq: Paracetamol · 10 rumichayuq
+salt_amoxicillin	Hampip sunqun: amoxicillin
+ranks_barcode_name_and_composition	Siq’i unanchata, sutinta, ima ukhuyuq kasqantapas kuskata churan.
+wedge_scanner_or_type_enter	Teclado ñawinchaqwan utaq Enter-ta ñit’ispa — siq’iqa pagana qillqaman urmamun.
+barcode_first	Ñawpaqta siq’i unancha
+scan_or_paste_the_code	Unanchata ñawinchay utaq k’askachiy; qhatu siq’ipi tupaqninmi rikhurin.
+salt_composition	Hampip sunqun / ima ukhuyuq
+type_the_salt_when_the	Rantiq nisqanqa marcap sutin mana kaqtinqa hampip sunqunta qillqay.
+owner_rx_schedule_h_flags	Dueñop unanchankuna hampiq qillqanpaq / Schedule H
+reminders_you_set_not_a	Churasqayki yuyarichiykuna — manan kamachikuy qillqachu, nitaq hampiy yuyaychaychu.
+n_4_batch_expiry	4 · HUÑU TUKUKUY P’UNCHAWPAS
+batch_and_expiry_on_your	Yupay qillqaykikunapi huñu tukukuy p’unchawpas — dueñopaq willakuykuna.
+buy_batch_a12	Rantiy · huñu A12
+expires_2027_03_alert_in	2027-03-pi tukukun · 7 p’unchawpi willakuy
+ors_sachets_batch_b04	ORS paquetekuna · huñu B04
+expires_2026_11_near_expiry	2026-11-pi tukukun · P’unchaw hatun qillqapi “tukukunanpaqña” siq’i
+shop_bookkeeping_only_not_drugs	Qhatup yupay qillqallan — manan Hampikunap Kamachikuyninta hunt’aychu.
+batch_on_buy	Rantiypi huñu
+record_batch_and_expiry_when	Waqaychasqa chayamuqtin huñuta tukukuy p’unchawtapas qillqay.
+near_expiry_alerts	Tukukunanpaqña willakuykuna
+books_and_sell_can_hint	P’unchaw hatun qillqa Rantikuypas p’unchaw manaraq pasaqtin willankuman.
+owner_practice	Dueñop ruwaynin
+fefo_hints_and_rx_notes	FEFO yuyaychaykuna hampiq qillqa willakuykunapas qampam qatinaykipaq — Tabiyat-qa churasqaykitam qillqan.
+n_5_khata	5 · MANU QILLQA
+customer_credit_and_supplier_dues	Rantiqkunap manunku apamuqkunap manunkupas huk rantinakuq qillqallapi.
+mehta_clinic_customer	Mehta hampina wasi · Rantiq
+due_from_earlier	Ñawpaq manu
+today_s_sale_due	+ kunan p’unchaw qhatusqa (manu)
+balance	Puchuq
+settle_later_part_cash_part	Qhipaman pagay — huk kuchun makipi qullqiwan, huk kuchun UPI-wan. Apamuqkunap manunkuqa kikin Rantinakuqkuna rikunallapim kan.
+due_on_the_bill	Pagana qillqapi manu
+leave_a_balance_on_khata	Manu qillqapi puchuqta saqiy, mana huk yupay qillqa app-niyuq.
+supplier_buys_too	Apamuqkunamanta rantiypas
+who_you_owe_updates_when	Waqaychasqa chayamuqtin manuyki kaqkunaqa musuqyan.
+auditable	Qhawarinalla
+who_when_and_how_much	Pi, hayk’aq, hayk’apas p’unchaw hatun qillqapim qhipan.
+n_6_internet_down	6 · INTERNET CHINKARQANCHU?
+the_internet_drops_the_counter	Internet chinkan. Qhatuna mesaqa rantikushallanmi.
+router_no_internet	Router: mana internet
+main_counter_selling_and_settling	Hatun qhatuna mesa: rantikun, pagachintaq
+second_till_joined_on_your	Iskay kaq qullqi waqaychana: Wi-Fi-ykipi t’inkisqa
+books_live_on_the_shop	Yupay qillqakunaqa qhatup llamk’ananpim kanku
+when_the_internet_drops_nothing	Internet chinkaqtinqa, hampi qhatup mesanpi manan imapas suyanchu.
+one_server_lan_clients	Huk servidor, LAN llamk’anakuna
+extra_tills_share_the_same	Yapa qullqi waqaychanakunaqa kikin yupay qillqakunata qhatup llikanta rakinakunku.
+n_7_free_forever_locally	7 · LLAMK’ANAYKIKUNAPI WIÑAYPAQ QASILLA
+free_forever_on_your_devices	Llamk’anaykikunapi wiñaypaq qasilla.
+no_per_bill_charge	Sapa pagana qillqapaq mana pagay
+no_fee_per_sale_medicine	Llamk’anaykipi churasqapi sapa qhatuypaq, hampipaq, qullqi waqaychanapaq utaq llamk’aqpa PIN-ninpaq mana pagay.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Kikin Tabiyat teléfonopi, computadorap qullqi waqaychananpipas.
+optional_kumkaj_cloud	Akllana Kumkaj Cloud
+yearly_steady_6k_swift_12k	Sapa wata: Steady ₹6k · Swift ₹14k · Priority ₹28k mana impuestoyuq (utaq sapaq chanin yuyay). /shop-pi rantiy.
+n_8_start	8 · QALLARIY
+put_tabiyat_on_the_counter	Tabiyat-ta qhatuna mesaman churay.
+download_free_or_whatsapp_for	Qasilla urachiy, utaq WhatsApp-pi qillqamuwayku hampi qhatuykiman llaqtaykimanpas hina qhawachinaykupaq.
+privacy	Pakasqa kay
+terms	Kamachikuykuna
+cancellation	Chinkachiy
+cloud_shop	Phuyu qhatu
+account	Cuenta
+chapter_counter_sell	Qhatuna mesapi rantikuy
+chapter_barcode_salt	Siq’i unancha hampip sunqunpas
+chapter_batch_expiry	Huñu tukukuypas
+chapter_khata	Manu qillqa
+chapter_extra_till	Yapa qullqi waqaychana
+chapter_offline	Mana internetniyuq
+chapter_start	Qallariy
+bill_selling	Rantikushan
+bill_settle	Pagachiy
+bill_paid	Pagasqa
+bill_next_line	Hamuq siq’ita yapanaykipaq ñit’iy
+bill_settle_hint	Pagachinaykipaq ñit’iy — makipi qullqi utaq UPI
+bill_upi_paid	UPI ₹ 162 · pagasqa
+bill_paid_line	Pagasqa · p’unchaw hatun qillqa musuqyachisqa
+lan_eyebrow	6 · YAPA QULLQI WAQAYCHANA
+lan_title	Qhatup Wi-Fi-ninpi huk qullqi waqaychana.
+cta_installers_note	Churanakunaqa kaypi churakunqa sapankanku musuq llamk’anapi allinta churakuqtin. Chaykama, WhatsApp-pi qhawachiyta mañakuy.
+cta_whatsapp_soon	WhatsApp-pi qhawachiyqa pisi pachallamanta qallarinqa. Willakuyniyki kayhina kanqa: “{message}”.
+acct_page_title	Cuenta — Tabiyat
+acct_lede	Huk cuentalla web-paq app-kunapaqpas — kikin formulario musuq kaqtiykipas kutimuqtiykipas.
+acct_email	Correo
+acct_name_optional	Suti (akllana)
+acct_password	Yaykuna rimay
+acct_continue	Hinallayá ruway
+acct_forgot	Yaykuna rimayta qunqarqankichu?
+acct_reset_hint	Musuqmanta churana t’inkita correoykiman kachasaqku. Sutiyki qillqachisqayki kikin correota llamk’achiy.
+acct_send_reset	Musuqmanta churana t’inkita kachay
+acct_cancel	Chinkachiy
+acct_or_continue	utaq kaywan qatiy
+acct_phone	Teléfono
+acct_mobile	Celular yupay
+acct_send_sms	SMS unanchata kachay
+acct_sms_code	SMS unancha
+acct_sms_expired	SMS tiyay tukukurqa — musuq código mañakuy.
+acct_auth_timeout	Yaykuna yanapakuykunaman mana chayayta atikurqanchu. Internet t’inkiyniykita qhaway, chaymanta kay p’anqata musuqyachiy.
+acct_confirm_code	Unanchata takyachiy
+acct_signed_in	Yaykusqaña
+acct_signed_in_as	Kay cuentawan yaykusqa
+acct_status	Imayna kasqan
+acct_sign_in_methods	Yaykuna ñankuna
+acct_cloud_username	Phuyupi llamk’achiqpa sutin
+acct_plan	Plan
+acct_resend_verify	Takyachina correota yapamanta kachay
+acct_sign_out	Lluqsiy
+acct_current_password	Kunan yaykuna rimay
+acct_email_for_password	Yaykuna rimaywan yaykunapaq correo
+acct_new_password	Musuq yaykuna rimay
+acct_confirm_new_password	Musuq yaykuna rimayta takyachiy
+acct_add_way	Huk yaykuna ñanta yapay
+acct_link_hint	Ñankunata kikin cuentaman t’inkiy, huknin mana llamk’aqtin yaykuyta kutichinaykipaq.
+acct_link_google	Google-ta t’inkiy
+acct_link_microsoft	Microsoft-ta t’inkiy
+acct_link_github	GitHub-ta t’inkiy
+acct_link_phone	Teléfonota t’inkiy
+acct_send_sms_link	T’inkinapaq SMS-ta kachay
+acct_confirm_link_phone	Takyachiy, teléfonotataq t’inkiy
+shop_page_title	Qhatu — Tabiyat
+shop_lede	Sapa wata phuyu plankuna — impuestoqa pagay pachapi yapakun. Llamk’anaykikunapi hunt’asqa Tabiyat app-qa wiñaypaq qasillam qhipan, mana rantichiy willakuykunayuq.
+shop_cart	Rantina wayaqa
+shop_cart_empty_hint	Rantina wayaqayki ch’usaqmi. Steady, Swift utaq Priority-ta yapay.
+shop_checkout	Pagay
+shop_clear	Pichay
+shop_checkout_hint	Pagayqa Cuenta nisqapi yaykuchisunki, chaymanta pagayta qallarin.
+acct_billing_hint	Sapa wata plankuna — pagana punkuqa pagay pachapi impuestota yapan. Llamk’anaykipi llamk’achiyqa wiñaypaq qasillam qhipan. Sapaq ruwasqaqa chanin yuyaymi (Steady-manta urapi utaq Priority-manta hanaqpi kanman).
+shop_cloud_plans	Phuyu plankuna
+acct_federated	Huk cuentawan yaykuy
+acct_err_invalid_email	Allin correota qillqay.
+acct_err_weak_password	Aswan pisimanta 6 sananchayuq yaykuna rimayta llamk’achiy.
+acct_err_wrong_password	Yaykuna rimayqa pantasqam.
+acct_err_invalid_credential	Correo utaq yaykuna rimayqa pantasqam.
+acct_err_popup_closed	Yaykuna t’uqu wichq’asqa.
+acct_err_popup_cancelled	Yaykuyqa chinkachisqa.
+acct_err_unauthorized_domain	Kay dominioqa manan Firebase Auth-paq saqisqachu.
+acct_err_method_disabled	Chay yaykuna ñanqa manaraq kicharisqachu.
+acct_err_too_many	Ancha askha kuti malliykuna. Qhipaman yapamanta malliy.
+acct_err_phone_format	Suyup unanchanwan hunt’asqa teléfono yupayta llamk’achiy (kayhina +91…).
+acct_err_sms_code	Chay SMS unanchaqa pantasqam utaq tukukapunña.
+acct_err_no_account	Chay correowan manan cuenta kanchu. Hukta ruwanaykipaq qatiy, utaq huk ñanta llamk’achiy.
+acct_err_recent_login	Allin waqaychasqa kananpaq, yapamanta yaykuy, chaymanta kay t’ikrayta yapamanta malliy.
+acct_err_credential_in_use	Chay yaykuna ñantaqa huk cuentañam llamk’achin.
+acct_err_email_in_use	Chay correotaqa huk cuentañam llamk’achin.
+acct_err_already_linked	Chay ñanqa kay cuentawanña t’inkisqa.
+acct_err_exists_other_method	Kay correowan huk cuenta kanña, huk yaykuna ñanta llamk’achispa. Ñawpaqta chay ñanwan yaykuy, chaymanta kayta cuentayki p’anqamanta t’inkiy.
+acct_err_generic	Imapas mana allinchu karqan.
+acct_method_password	Correo yaykuna rimaypas
+acct_pw_hint_change	Yaykuna rimayniykita t’ikray. Kunan kaqwan takyachinki.
+acct_pw_hint_add	Yaykuna rimayta yapay correowanpas yaykunaykipaq (yanapan huk yaykuchiq mana kaqtin).
+acct_pw_change	Yaykuna rimayta t’ikray
+acct_pw_add	Yaykuna rimayta yapay
+acct_billing_off	Pagayqa manaraq phuyu API-pi kicharisqachu.
+price_quote	Chanin yuyay
+price_per_year	₹{amount}/wata mana impuestoyuq
+acct_pay_received	Pagayqa chaskisqañam — planniyki musuqyachikushan…
+acct_pay_declined	Pagayqa mana chaskisqachu utaq mana atikurqanchu
+acct_pay_failed_detail	{detail}. Planniykiqa manan t’ikrasqachu.
+acct_checkout_closed	Pagayqa wichq’asqa — manan ima pagaypas tukurqanchu. Planniykiqa kikillanmi.
+acct_checkout_failed	Pagay mana atikurqanchu
+acct_pay_with	{provider}-wan pagay
+acct_plan_until	{plan} · {date}-kama
+acct_unavailable	Mana kanchu
+acct_continue_hint	Correowan, yaykuchiqwan, utaq teléfonowan qatiy.
+acct_signed_in_fallback	(yaykusqa)
+acct_email_verified	Correo takyachisqa
+acct_email_unverified	Correoqa manaraq takyachisqachu — willakuy waqaychanaykita qhaway
+acct_signed_in_phone	Teléfonowan yaykusqa
+acct_none_listed	Manaraq imapas qillqasqachu
+acct_signed_in_status	Yaykusqañam kanki.
+acct_created	Cuenta ruwasqa. Atispaqa correoykita qhaway takyachinaykipaq.
+acct_reset_sent	Chay correopaq cuenta kaqtinqa, musuqmanta churana t’inkiqa ñanpiñam. Willakuy waqaychanaykita qhaway.
+acct_another_method	huk ñan
+acct_exists_via	{email}-paq cuentaqa {method}-wan kanña. Ñawpaqta chay ñanwan yaykuy, chaymanta kay yaykuchiqta cuentayki p’anqamanta t’inkiy.
+acct_enter_current_pw	Kunan yaykuna rimayniykita qillqay.
+acct_relogin_retry	Lluqsiy, yapamanta yaykuy, chaymanta yapamanta malliy.
+acct_pw_mismatch	Musuq yaykuna rimayqa takyachiywan manan tupanchu.
+acct_pw_updated	Yaykuna rimayqa musuqyachisqa.
+acct_enter_email_pw	Yaykuna rimaywan yaykunapaq llamk’achinayki correota qillqay.
+acct_pw_added	Yaykuna rimayqa yapasqa. Kunanqa correowanpas yaykuyta atinkiñam.
+acct_method_linked	Yaykuna ñanqa t’inkisqa.
+acct_phone_linked	Teléfonoqa kay cuentaman t’inkisqa.
+acct_verify_sent	Takyachina correoqa kachasqa — willakuy waqaychanaykita qhaway.
+shop_pricing_soon	Chaninkunaqa pisi pachallamanta hamunqa
+shop_request_quote	Chanin yuyayta mañakuy
+shop_add_to_cart	Rantina wayaqaman churay
+shop_notify_later	Qhipaman willaway
+shop_included	Ukhupi kan
+shop_in_cart	{plan}-qa rantina wayaqaykipim kashan.
+shop_remove	Hurquy
+shop_cart_is_empty	Rantina wayaqaqa ch’usaqmi.
+shop_prices_unpublished	Kikillan rantinapaq chaninkunaqa manaraq kay ruruypaq rikuchisqachu. Sapaq chanin yuyayta mañakuy utaq qhipaman kutimuy.
+shop_cart_cleared	Rantina wayaqaqa pichasqa.
+plan_free_title	Wiñaypaq qasilla
+plan_free_blurb	Llamk’anaykikunapi hunt’asqa ruruy. Mana phuyu pagayniyuq.
+plan_steady_blurb	Kawsaq phuyu · 10 GB · pisi apachiy utqay
+plan_swift_blurb	Kawsaq phuyu · 25 GB · chawpi apachiy utqay
+plan_priority_blurb	Kawsaq phuyu · 50 GB · aswan hatun apachiy utqay
+plan_custom_title	Sapaq ruwasqa
+plan_custom_blurb	Rimanakusqa hunt’ay apachiy utqaypas. Chanin yuyayqa Steady-manta urapi utaq Priority-manta hanaqpi kanman.
+boot_loading	Apamushan…
+boot_starting	Qallarishan…
+boot_reload	Musuqyachiy
+boot_slow	Allillamanta puriq t’inkiywanqa, as aswan unaymi kanman.
+boot_load_failed	Kay p’anqata mana apamuyta atikurqanchu. Internet t’inkiyniykita qhaway.
+boot_start_failed	Kay p’anqa mana qallariyta atirqanchu.
+boot_no_webgl	Kay p’anqaqa WebGL-ta munan, kay llika wamp’unachiqtaq chayta wichq’arqan.
+lang_search_placeholder	{n} simikunapi maskay…
+lang_search_label	Simikunata maskay
+lang_no_match	Manan imapas tupanchu

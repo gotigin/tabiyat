@@ -1,0 +1,951 @@
+# Mongolian — Монгол (mn). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Бар код / ​​EAN
+composition_ph	Давс / найрлага (хайж болно)
+schedule_h_off	H хуваарь - унтраалттай (эзэмшигч туг)
+schedule_h_on	H хуваарь - асаалттай (эзэмшигч туг)
+rx_expected_off	Rx хүлээгдэж буй - унтраалттай (эзэмшигчийн туг)
+rx_expected_on	Rx хүлээгдэж буй - асаалттай (эзэмшигчийн туг)
+rx_note_ph	Эмийн жорын тэмдэглэл (заавал биш - таны үг)
+batch_ph	Багцын дугаар.
+expiry_ph	Дуусах хугацаа (YYYY-MM-DD)
+expiry_alerts	Хугацаа дуусах дохио (дараагийн 7 хоног)
+expiry_none	Дараагийн 7 хоногт хугацаа нь дуусч байгаа багц байхгүй.
+rx_nudge	Эзэмшигч нь Rx / Schedule H гэж тэмдэглэгдсэн - шаардлагатай бол тэмдэглэл нэмнэ үү.
+unlock	Түгжээ тайлах
+sell	Зарна
+buy	Худалдан авалт
+books	Өдрийн дэвтэр
+books_help	Өнөөдрийн байр суурь. Худалдах = мөнгө. Худалдан авах = худалдан авалт & зардал. Талууд = зээлийн үйлчлүүлэгч, ханган нийлүүлэгчид.
+buy_help	Зарлагын баримт ба нийлүүлэгчийн нэхэмжлэл (мөнгө гарах). Дансанд үлдсэн нь харилцагчийн дэвтэрт үлдэнэ.
+sell_money_in	Эм зарах
+buy_money_out	Зарлага / нийлүүлэгчийн нэхэмжлэл
+record_purchase	Худалдан авалт бүртгэх
+add_expense	Зарлагын баримт
+bank_book	Банкны дэвтэр
+credit_help	Харилцагчийн id давтагдашгүй (нэр давтагдаж болно). Үйлчлүүлэгч зээлийн данс хөтөлнө (бидэнд өртэй); нийлүүлэгч бидэнд бараа зардаг (бид өртэй); хоёулаа болно. Дэвтэр тусдаа үлдэнэ; тайлан цэвэр дүнг харуулна.
+party_kind_ph	Үүрэг: Үйлчлүүлэгч, Нийлүүлэгч, хоёулаа…
+reports_help	Өдрийн дэвтэр, авлага ба өглөг, банкны дэвтэр, зарлагын баримт, ашиг ба алдагдал.
+reports_today	Өдрийн дэвтэр (өнөөдөр)
+reports_month	Ашиг ба алдагдал (сар)
+reports_aging	Төлөгдөөгүй / Дт-Кт
+reports_balance_sheet	Баланс
+reports	Банкны дэвтэр ба ашиг/алдагдал
+undo	Буцаах
+stock_minus	− Нөөц
+stock_plus	+ Нөөц
+settle_cash	Бэлнээр хаах
+settle_card	Картаар хаах
+items	Эм
+nav_items	Эм
+items_help	Зүйлийг засахын тулд товшино уу. Шинэ зүйл нь маягтыг арилгана. Нэр эсвэл богино кодоор хайж, үнийг тохируулна уу (0 зүгээр), дараа нь нэмнэ үү. Борлуулалт нь аль хэдийн бүртгэгдсэн нэрээ хадгалдаг.
+add_item	Бараа нэмэх
+new_item	Шинэ бараа
+adding_item	Шинэ бараа нэмж байна
+editing_item	Засварлаж байна
+save	Хадгалах
+remove	Хасах
+removed_items	Хасагдсан бараа
+removed_help	Сэргээх нь тухайн зүйлийг үнэ, зураг, ангилалд яг байгаагаар нь буцааж оруулдаг.
+restore_item	Сэргээх
+empty_catalog	Одоогоор эм байхгүй.
+total	Нийт
+cash	Бэлэн
+upi	UPI
+card	Карт
+credit	Харилцагчид
+clear	Цэвэрлэх
+today_prefix	Өнөөдөр
+owed	төлөгдөөгүй
+back	Буцах
+sold_out	Байхгүй
+restock	Дахин нөөцлөх
+not_tracked	Бүртгэдэггүй
+in_stock	нөөцөд
+marked_sold_out	Байхгүй гэж тэмдэглэсэн
+qty	Жин/Тоо
+actual	Бодит
+applied	Хэрэглэсэн
+note_ph	Тэмдэглэл (заавал биш)
+rounded	БӨӨРӨНХИЙЛСӨН
+split	Хуваах
+bill_item_layout	Барааны байрлал
+bill_item_layout_columns	Багана
+bill_item_layout_stacked	Мөрөөр
+bill_item_header	Баганын гарчиг
+bill_item_name	Эмийн нэр
+bill_item_qty	Тоо
+bill_item_price	Үнэ
+bill_item_amount	Дүн
+bill_item_note	Rx / борлуулалтын тэмдэглэл
+bill_item_col_sep	Баганын шугам
+slip_col_width	Өргөн (mm)
+paper_heading	Виртуал цаас
+paper_size	{w} × {h} mm
+paper_roll	{w} мм ороомог
+paper_not_set	цаас хараахан тодорхойгүй
+na	байхгүй
+virtual_width_mm	Виртуал өргөн (mm)
+virtual_length_mm	Виртуал урт (mm)
+reported_width_mm	Мэдээлсэн өргөн (mm)
+reported_length_mm	Мэдээлсэн урт (mm)
+reported_paper	Мэдээлсэн: {paper}
+virtual_paper	Виртуал: {paper}
+printer_paper_help	Мэдээлсэн гэдэг нь энэ принтерийн драйвер тохируулагдсан цаас юм; апп үүнийг зөвхөн уншдаг бөгөөд «байхгүй» нь асуух драйвер байхгүй гэсэн үг. Виртуал гэдэг нь принтерт үнэхээр байгаа гэж таны хэлж буй цаас, mm-ээр; хоосон урт нь ороомог гэсэн үг. Принтер өөрийн цаасан дээр хэвлэнэ; виртуал цаас нь түүний хэдэн хэсэг нь жинхэнэ цаас болохыг аппад хэлдэг: урьдчилан харах, хуудасны урт, баримтын байрлалд зориулж. «Принтер олох» нь хоосон виртуал цаасыг бөглөх бөгөөд таны тохируулсныг хэзээ ч өөрчлөхгүй.
+preview_help	Энэ баримт доор сонгосон принтер дээр хэрхэн хэвлэгдэхийг, түүний виртуал цаасан дээр бодит хэмжээгээр харуулна. Цагаан нь хэвлэгдэх газар, саарал цаасанд принтер хүрэхгүй, бүдэг бэх тасарна. Есөн дөрвөлжин бол цаас: баримт байх ёстой газрыг товшино уу. Урт баримт дараагийн хуудсанд үргэлжилнэ. Принтер сонгох нь зөвхөн урьдчилан харахыг өөрчилнө.
+slip_col_start	Эхлэлийн зай (px)
+slip_col_end	Төгсгөлийн зай (px)
+slip_columns	Баганууд
+slip_col_header	Гарчиг
+slip_columns_help	Багана бүрийн өргөнд түүний эхлэл ба төгсгөлийн зай багтана. Текст өөрийн баганын дотор мөр шилжинэ; агуулгын өргөнөөс хэтэрсэн хэсэг цаасан дээр болон урьдчилан харахад тасарна.
+bill_total_qty_label	Нийт тооны шошго
+bill_total_subtotal_label	Дэд дүнгийн шошго
+bill_total_grand_label	Эцсийн дүнгийн шошго
+bill_total_paid_label	Төлсөн дүнгийн шошго
+bill_meta_pair	Мөрийг хамт
+bill_pair_alone	Ганцаараа
+bill_item_piece_on	Асаалттай
+bill_item_piece_off	Унтраалттай
+bill_total_qty	Нийт тоо
+bill_total_subtotal	Дэд дүн
+bill_total_grand	Эцсийн дүн
+bill_total_number_under	Тоо доор нь
+bill_total_caption_under	Шошго доор нь
+bill_total_own_line	Өөрийн мөр
+bill_total_caption_with	Тоотой хамт
+bill_total_caption_none	Шошгогүй
+bill_total_place_help	«Өөрийн мөр» нь энэ дүнг дангаар нь хэвлэнэ. Баганын доор бол тоо нь тухайн барааны баганад, энэ мөрийн хэмжээ, зузаанаар хэвлэгдэнэ; нэг багана дүүртэл дүнгүүд нэг эгнээг хуваалцаж, дараа нь шинэ эгнээ эхэлнэ. Шошго нь тоотой хамт, өөр баганын доор байрлах эсвэл хэвлэгдэхгүй. Татвар, үйлчилгээ, тоймлолт, төлбөрийн мөрүүд «Дэд дүн»-г дагана.
+kot_unassigned	Оноогоогүй
+settings_hub_help	Нэг хэсгийг нэг нэгээр нээнэ — бага гүйлгэлт, тодорхой сонголт.
+settings_sec_language	Хэл ба валют
+settings_sec_country	Улс ба татвар
+settings_sec_tills	Бусад төхөөрөмж
+settings_sec_brand	Таны брэнд
+settings_sec_units	Нэгж ба хөрвүүлэлт
+settings_sec_pickers	Татварын хувь
+settings_sec_printers	Принтерүүд
+settings_sec_bill	Билл & Слип формат
+settings_sec_selling	Схем ба борлуулалт
+settings_sec_alerts	Мэдэгдэл
+alerts_help	Төлөвийн мэдээ танд дэлгэц дээр хэр удаан үлдэх вэ (энэ нэвтрэлт).
+snack_secs_ph	Секунд (3–60, анхдагч 10)
+snack_secs_save	Мэдэгдлийн хугацааг хадгалах
+snack_secs_saved	Мэдэгдлийн хугацаа хадгалагдлаа — {n} секунд
+settings_sec_backup	Нөөц хуулбар ба сэргээх
+settings_sec_diag	Оношлогоо
+diag_privacy_help	Бүртгэл энэ төхөөрөмж дээр үлдэнэ. Нууц (PIN, нууц үг) хэзээ ч хадгалагдахгүй. Төхөөрөмжөөс гадуур багц хуваалцах бүрд таны тодорхой зөвшөөрөл хэрэгтэй — хэзээ ч зарж, гуравдагч этгээдэд өгөхгүй.
+diag_level	Дэлгэрэнгүйн түвшин
+diag_level_error	Алдаа
+diag_level_warn	Анхааруулга
+diag_level_info	Мэдээлэл
+diag_level_debug	Дибаг
+diag_support_start	30 мин дэмжлэгийн сесс эхлүүлэх
+diag_support_stop	Дэмжлэгийн сессийг дуусгах
+diag_support_started	Дэмжлэгийн сесс ассан — 30 минут Дибаг дэлгэрэнгүй
+diag_support_ended	Дэмжлэгийн сесс дууссан
+diag_export_local	Дотоод хуулбар экспортлох
+diag_export_local_done	Дотоод оношлогоо бэлэн: {path} — хуулбарыг хаана хадгалахыг сонгоно
+diag_approve_send	Төхөөрөмжөөс гадуур хуваалцахыг зөвшөөрөх
+diag_send_help	Зөвшөөрөл нэг багцад, дараа нь дуусна. Түр — зөвхөн бүтээгдэхүүнийг засах, сайжруулахад. Гуравдагч этгээдэд өгөхгүй. Linux, Windows, macOS, Android дээр ажиллана.
+diag_send_approved	Хуваалцах нэг багцад зөвшөөрөгдлөө (удахгүй дуусна)
+diag_export_send	Хуваалцах багц үүсгэх (зөвшөөрөл хэрэгтэй)
+diag_export_send_done	Хуваалцах багц бэлэн: {path} — хаана хадгалахыг сонгоод зөвхөн Kumkaj дэмжлэгт илгээнэ
+diag_save_bundle	Оношлогооны хуулбар хадгалах
+diag_bundle_saved	Оношлогооны хуулбар хадгалагдлаа: {path}
+diag_bundle_failed	Оношлогооны хуулбар тэнд хадгалагдсангүй — дахин оролдоно
+diag_clear	Оношлогооны бүртгэлийг цэвэрлэх
+diag_cleared	Оношлогооны бүртгэл цэвэрлэгдлээ
+sidebar_settings	Хажуугийн самбар
+sidebar_settings_help	Хажуугийн төмөртэй ижил дүрс. Дарааллыг өөрчлөхийн тулд мөрийг чирнэ. Харуулах эсвэл нуухын тулд унтраалгыг эргүүлнэ. Тохиргоо ба Түгжээ үргэлж самбар дээр үлдэнэ.
+sidebar_always_on_short	Үргэлж асаалттай
+sidebar_menu_items	Бараа
+sidebar_enable_all	Бүгдийг идэвхжүүлэх
+sidebar_disable_all	Бүгдийг унтраах
+sidebar_order_saved	Хажуугийн самбарын дараалал хадгалагдлаа
+sidebar_visibility_saved	Хажуугийн самбарын харагдац хадгалагдлаа
+sales	Борлуулалт
+day_close	Өдөр хаах
+reports_expenses	Банкны дэвтэр ба ашиг/алдагдал
+nav_reports	Тайлан
+nav_settings	Тохиргоо
+nav_lock	Түгжих
+all_items	Бүх бараа
+frequent	Олон давтамжтай
+added_items	Нэмсэн бараа
+added_items_empty	Энэ тооцоонд хараахан юу ч байхгүй — Бүх зүйл эсвэл ангиллаас нэг зүйл нэмнэ үү.
+frequent_config_help	Дууссан үнэт цаасны ихэнх зарагдсан зүйлс. Хэдэн өдөр үзэх, хэдэн зүйлийг харуулахыг тохируул.
+frequent_days_ph	Өдөр (1)
+frequent_limit_ph	Бараа (24)
+frequent_apply	Хэрэглэх
+frequent_saved	Байнгын: сүүлийн {d} өдөр(үүд), шилдэг {n} — {c} зүйлс
+frequent_empty	Энэ хугацаанд дууссан борлуулалт одоогоор алга — тооцоог хаана (Тохиргоо зөвшөөрвөл ₹0 болно), энд гарна.
+zero_sales	Тэг борлуулалт
+zero_sales_help	₹0 үнэтэй бараа, ₹0-р тооцоог хийхийг зөвшөөрөх (үнэгүй / эзэмшигчийн хүсэл). Өгөгдмөлөөр асаалттай тул байнгын болон өдрийн номонд үнэ төлбөргүй хавтастай хэвээр байна.
+zero_sales_on	₹0 зөвшөөрөх
+zero_sales_off	Үнэ шаардах
+zero_sales_saved_on	Тэг борлуулалт зөвшөөрөгдлөө
+zero_sales_saved_off	Борлуулалтын үнэ ₹0-өөс дээш байх ёстой
+added	Нэмэгдсэн
+owes_word	өртэй
+selected_word	Сонгосон
+chip_clear_credit	цэвэрлэх — Зээл эсвэл урьдчилгаа авах
+chip_missing_customer	Сонгосон үйлчлүүлэгч алга — дахин сонгоно
+chip_no_customer	Үйлчлүүлэгч одоогоор алга — нэр бичээд Зээл дээр товшино
+credit_summary_fmt	{} үйлчлүүлэгч · нээлттэй зээл {} · барьсан урьдчилгаа {}
+recent_label	Сүүлийн:
+inventory	Нөөц
+branches	Салбарууд
+credit_customers	Харилцагчид (зээл ба нийлүүлэгч)
+customer_name_ph	Харилцагчийн нэр
+new_customer_ph	Шинэ харилцагчийн нэр
+item_price_ph	Үнэ
+start_template	Бүтээгдэхүүн
+team	Баг
+team_pins	Баг ба PIN
+my_pin_settings	Миний PIN
+settings_hub_help_my_pin	Энэ төхөөрөмж дээр нэвтэрсэн хүний түгжээ тайлах PIN-г солино.
+team_self_help	Нэг нэвтрэлт: шинэ PIN, шинэ нууц үг эсвэл хоёулаа. Одоо байгааг хадгалахын тулд нүдийг хоосон үлдээнэ. Өөр дэлгэц, эрх хэрэгтэй бол Эзэмшигчээс асууна.
+pick	Сонгох
+advance	Урьдчилгаа
+owner	Эзэмшигч
+staff	Ажилтнууд
+photo	Зураг
+ok	OK
+this_shop	Сервер
+extra_till	Клиент
+off	Унтраалттай
+server	Сервер
+client	Клиент
+language_currency	Хэл ба валют
+language	Хэл
+language_setup_hint	Энэ төхөөрөмжийн хэлийг дагах эсвэл өөрөө сонгоно.
+lang_follow_platform	Төхөөрөмжийн хэл
+lang_pick_user	Хэл сонгох
+lang_platform_now	Одоо төхөөрөмжийн хэл
+selected_language	Сонгосон
+this_device	ЭНЭ ТӨХӨӨРӨМЖ
+device_use_q	Энэ төхөөрөмжийг хэрхэн ашиглах вэ?
+choose_server	Сервер сонгоно
+choose_server_hint	Байгаа серверийг нээх эсвэл өөр бизнест шинийг үүсгэнэ.
+create_new_server	Шинэ сервер үүсгэх
+open_server	Нээх
+new_server_name_ph	Шинэ серверийн нэр (заавал биш)
+server_remove_pin_ph	Сервер хасахад эзэмшигчийн PIN
+only_owner_remove_server	Серверийг зөвхөн Эзэмшигч хасна
+owner_pin_remove_server	Энэ серверийг хасахад эзэмшигчийн PIN хэрэгтэй
+device_setup_help	Энэ төхөөрөмж дэлгүүр (Сервер) эсвэл нэмэлт касс (Клиент) байж болно. Нэгийг нээх нь нөгөөг устгахгүй. Хослосон Клиент дэлгүүрийг санана — дахин асаах бүрд хослох код хэрэггүй. Сервер хараахан байхгүй бол «Нөөц хуулбараас сэргээх» таны сонгосон файлаас номыг нээнэ (Тохиргоо дахь Сэргээхтэй ижил шалгалт).
+currency	Валют
+backup	Нөөц хуулбар
+use	Ашиглах
+dont_use	Бүү ашигла
+add_branch	Салбар нэмэх
+add_conversion	Хөрвүүлэлт нэмэх
+add_dishes_items	Зүйлс нэмэх
+add_item_plain	Бараа нэмэх
+add_note	Тэмдэглэл нэмэх
+add_opening_balance	Эхний үлдэгдэл нэмэх
+add_staff	Ажилтан нэмэх
+add_unit	Нэгж нэмэх
+add_use_name	Энэ нэрийг нэмэх / ашиглах
+allow_extra_tills	Нэмэлт касс зөвшөөрөх
+amend	Засах
+apply_country_pack	Улсын багцыг хэрэглэх
+datetime_appearance	Огноо ба цагийн харагдац
+datetime_appearance_help	Номууд нь жилийн эхний RFC3339-ийг дотроо хадгалдаг. Эдгээр нь зөвхөн тооцоо, тайлан, дэлгэцэн дээр огноо, цаг хэрхэн харагдахыг өөрчилдөг.
+datetime_example	Одоогийн жишээ: {ex}
+date_order	Огнооны дараалал
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Цаг
+time_format_24h	24 цаг
+time_format_12h	12 цаг
+attach_bill_photo	Тооцооны зураг хавсаргах
+attach_pdf	PDF хавсаргах
+attach_photo	Зураг хавсаргах
+attachments_last_expense	Хавсралт (сүүлийн зарлага)
+bank	Банк
+bank_in	Банк руу
+bank_out	Банкнаас
+bank_reconciliation	Банк тулгалт
+bank_to_till	Банк → касс
+book_add_dish	Ном — зүйл нэмэх
+book_opening_credit	Дэвтэр — эхний зээл
+branch_name_sell_ph	Борлуулах салбарын нэр
+bring_my_book	Миний дэвтрийг авчрах
+business_tax_id_ph	Бизнесийн татварын дугаар
+caption_bank	БАНК
+caption_bills	ТООЦОО
+caption_outstanding	ТӨЛӨГДӨӨГҮЙ
+caption_payments_today	ТӨЛБӨР ӨНӨӨДӨР
+caption_today	ӨНӨӨДӨР
+card_amount_ph	Картын дүн
+cash_amount_ph	Бэлэн дүн
+cash_memo	Бэлэн тэмдэглэл
+choose_icon	Дүрс сонгох
+choose_logo	Лого сонгох
+clear_icon	Дүрсийг цэвэрлэх
+clear_photo	Зургийг цэвэрлэх
+copy_day_book_csv	Өдрийн дэвтрийг CSV хуулах
+copy_day_close	Өдөр хаалтыг хуулах
+copy_items_csv	Барааг CSV хуулах
+copy_outstanding_csv	Төлөгдөөгүйг CSV хуулах
+copy_parties_csv	Харилцагчдыг CSV хуулах
+copy_party_ledger_csv	Харилцагчийн дэвтрийг CSV хуулах
+copy_receipt	Баримтыг хуулах
+share_whatsapp	WhatsApp хуваалцах
+lan_pages_heading	Wi‑Fi дээрх хэрэглэгчийн хуудас
+lan_pages_help	Энэ дэлгүүрийн Wi‑Fi дээр хэрэглэгчийн хуудаснууд нь дэлгэцийн самбар болон санал хүсэлтийн хувьд ажилладаг. Мобайл дата дээрх хүмүүст дараа нь Cloud хэрэгтэй болно. Картын терминал эсвэл төлбөрийн холбоос нь сонголттой бөгөөд хэзээ ч тоолуурыг хаадаггүй.
+diag_send_heading	Төхөөрөмжөөс гадуур хуваалцах
+crm_heading	Үйлчлүүлэгчид ба мессеж
+crm_help	Төрсөн өдөр, үнэнч байдал, идэвхгүй ба шилдэг зочид — SMS эсвэл WhatsApp дараалал. Зурваст {name} ба {points} ашиглана. Эзэмшигч илгээхийг дарна; юу ч өөрөө явахгүй.
+crm_queue_sms	SMS дараалалд тавих
+crm_queue_wa	WhatsApp дараалалд тавих
+crm_seg_bday_week	Төрсөн өдрийн долоо хоног
+crm_seg_bday_month	Төрсөн өдрийн сар
+crm_seg_phone	Утастай
+crm_seg_loyalty	Үнэнч байдал
+crm_seg_inactive	Идэвхгүй
+crm_seg_top	Хамгийн их зарцуулагч
+birthday_ph	Төрсөн өдөр (MM-DD эсвэл YYYY-MM-DD)
+crm_message_ph	Төрсөн өдрийн мэнд, {name}! Танд {points} оноо байна.
+till_apply_redeem	Тооцоонд хэрэглэх
+till_clear_redeem	Зарцуулалтыг цэвэрлэх
+till_wallet_topup	Түрийвчийг цэнэглэх
+till_issue_voucher	Ваучер олгох
+till_points_ph	Зарцуулах оноо
+till_wallet_ph	Түрийвчнээс зарцуулах дүн
+till_voucher_code_ph	Ваучерын код
+till_voucher_amt_ph	Ваучерын дүн (хоосон = бүгд)
+till_wallet_topup_ph	Түрийвч цэнэглэх дүн
+till_voucher_issue_amt_ph	Олгох ваучерын дүн
+till_voucher_issue_code_ph	Шинэ ваучерын код
+bulk_price_apply	Бөөн үнэ хэрэглэх
+copy_report	Тайланг хуулах
+counted_cash_ph	Шүүгээнд тоолсон бэлэн
+country_tax	Улс ба татвар
+create_backup	Нөөц хуулбар үүсгэх
+credit_limit_heading	Зээлийн хязгаар (сонгосон / нэрлэсэн харилцагч)
+delete_party	Сонгосон харилцагчийг устгах
+done_open_books	Дууссан — дэвтэр нээх
+drawer_count	Шүүгээний тооллого (заавал биш)
+expense_heading	Зарлага
+export_day	Өдрийг экспортлох
+extra_note_bill_ph	Энэ тооцоо / борлуулалтын нэмэлт тэмдэглэл
+extra_tills_heading	Нэмэлт касс
+other_devices_help_heading	Бусад төхөөрөмжийг тохируулах
+other_devices_help	Энэ төхөөрөмж дээр (Сервер): Бусад төхөөрөмжүүд → Нэмэлт тооцоог зөвшөөрөх. Хослуулах код болон Wi‑Fi хаягийг анхаарна уу. Хэрэв гарч ирвэл бусад төхөөрөмжийг холбохыг зөвшөөрөх гэснийг товшино уу. Компьютер дээр "Энэ компьютерээр эхлүүлэх" гэснийг товшино уу. Өөр төхөөрөмж дээр: програмыг суулгаж, Үйлчлүүлэгчийн горимыг сонго, Дэлгүүрийн серверийг хайж олоорой (эсвэл хаягийг бичнэ үү), хослуулах кодыг оруулна уу, Одоо хослуул. Wi‑Fi тасарсан тохиолдолд захиалга төхөөрөмж дээр хүлээгдэж, сервер дахин хариулах үед алга болно. Нэмэлт принтерүүдийг Сервер дээр суулгасан (Тохиргоо → Принтер) - нэмэлт төлбөр нь төлбөрийг тэнд илгээдэг.
+forget_shop	Энэ дэлгүүрийг мартах
+goods_received	Хүлээн авсан бараа
+import_day	Өдөр импортлох
+import_items_csv_plain	Барааг CSV импортлох…
+import_parties_csv	Харилцагчдыг CSV импортлох…
+item_name	Барааны нэр
+login_id_ph	Хэрэглэгчийн нэр
+mark_cleared	Цэвэрлэгдсэн гэж тэмдэглэх
+new_party_clear	Шинэ харилцагч (маягтыг цэвэрлэх)
+new_party_kind_supplier_ph	Шинэ харилцагчийн төрөл (Нийлүүлэгч)
+next_order	Дараагийн захиалга (ширээг цэвэрлэх)
+note_gstin_ph	Тэмдэглэл / GSTIN / гэрээний сануулга
+notes_attach_party	Тэмдэглэл ба хавсралт (сонгосон харилцагч)
+notes_attach_sale	Тэмдэглэл ба хавсралт (сонгосон борлуулалт)
+on_account_ap	Дансанд (AP)
+org_optional_ph	Байгууллага (заавал биш)
+paid_by	Төлсөн
+paid_now	Одоо төлсөн
+pair_now	Одоо хослуул
+pairing_code_ph	Хослуулах код
+party_name_selected_ph	Харилцагчийн нэр (эсвэл сонгосныг ашиглах)
+password_ph	Нууц үг
+pay_ap_card	AP картаар төлех
+pay_ap_cash	AP бэлнээр төлех
+pay_ap_heading	Тэдэнд өртэйгээ төлех (AP)
+pay_ap_upi	AP UPI-аар төлех
+pay_selected_heading	Сонгосныг төлех (өр барагдуулах / урьдчилгаа авах)
+print_open	Хэвлэх / нээх
+reason_amend_ph	Засах / хүчингүй болгох / буцаах шалтгаан
+reason_note_ph	Шалтгаан / тэмдэглэл (хорогдол, тооллого, …)
+record_day_close	Өдөр хаалтыг бүртгэх
+business_day	«Өнөөдөр» хэзээ шинээр эхлэх вэ?
+business_day_help	«Өдөр хаах хүртэл»-г сонговол таныг өдрийн хаалтыг бүртгэх хүртэл «Өдрийн дэвтэр» шөнө дундаас хойш ч үргэлжилнэ. «Календарийн шөнө дунд»-г сонговол өдөр орон нутгийн цагаар 00:00 цагт дуусна.
+biz_day_until_close	Өдөр хаах хүртэл
+biz_day_midnight	Календарийн шөнө дунд
+business_day_saved	Ажлын өдрийн тохиргоог хадгалсан
+report_day_lens	«Өнөөдөр»-г ингэж харуулах
+report_day_lens_help	Зөвхөн харагдац — «Өдөр хаах» хэзээ «Өнөөдөр»-г шинээр эхлүүлэхийг өөрчлөхгүй. «Өдрийн хаалтаар» нь сүүлийн өдрийн хаалтаас тооцно; «Шөнө дундаар» нь орон нутгийн цагаар 00:00 цагт тасална.
+report_lens_day_close	Өдрийн хаалтаар
+report_lens_midnight	Шөнө дундаар
+refresh_from_shop	Дэлгүүрээс шинэчлэх
+refund	Буцаалт
+remove_selected	Сонгосныг хасах
+request_bill	Тооцоо хүсэх
+restaurant_name_ph	Дэлгүүрийн нэр (заавал биш)
+restore_backup	Нөөц хуулбараас сэргээх
+role_both	Хоёулаа
+role_admin	Админ
+role_cashier	Кассчин
+role_customer	Үйлчлүүлэгч
+role_manager	Менежер
+history_retention	Худалдааны түүх
+history_retention_help	Хуучин борлуулалт болон хуучин тасалбарыг автоматаар арилгана. Эм, ажилтнууд, тохиргоонууд хэвээр үлдэнэ. Clear одоо бүх арилжааны мөрүүдийг арчиж, тохиргоог үргэлжлүүлнэ.
+history_off	Хадгалах
+history_day_close	Өдөр хаахад
+history_after_hours	Цагийн дараа
+history_hours_ph	Цаг (1–168, анхдагч 4)
+history_hours_save	Цагийг хадгалах
+history_clear_now	Түүхийг одоо цэвэрлэх
+history_hours_saved	Түүхийн цаг хадгалагдлаа
+rollup	Нэгтгэл
+save_brand	Брэндийг хадгалах
+save_business_id	Бизнес дугаарыг хадгалах
+save_features	Хадгалах
+save_features_named	{name} хадгалах
+save_features_ok	{name} тохиргоо хадгалагдлаа
+save_names	Нэрсийг хадгалах
+second_way	Хоёр дахь арга
+server_ip_ph	Серверийн IP (ж.нь 192.168.1.10)
+set_credit_limit	Харилцагчид хязгаар хэрэглэх
+set_login_selected	Нэвтрэлтийг сонгосонд хэрэглэх
+set_login_named	Нэвтрэлтийг {name}-д хэрэглэх
+shop	Дэлгүүр
+show	Харуулах
+spreadsheet_csv	Хүснэгт (CSV)
+start_fresh	Шинээр эхлэх
+stop_extra_tills	Нэмэлт кассыг зогсоох
+backup_auto	Өдөр бүр автоматаар нөөц хуулбар · сүүлд {when} · сүүлийн 14 өдөр {dir} дотор хадгалагдана.
+backup_auto_none	Өдөр бүр автоматаар нөөц хуулбар — эхнийх нь удахгүй ажиллана.
+backup_copy_to	Хуулбар мөн {dir} руу явна.
+backup_copy_btn	Нөөц хуулбарыг хавтас руу бас хуулах…
+autostart_off	Энэ компьютертэй эхлүүлэх
+autostart_on	Энэ компьютертэй эхэлнэ ✓ — зогсоохын тулд товшино
+autostart_done_on	Энэ компьютер асахад аппыг нээнэ — цахилгаан тасарсан дараа дэлгүүрийн сервер буцаж ирнэ.
+autostart_done_off	Энэ компьютер асахад аппыг нээхээ больсон.
+device_forgotten	Дэлгүүр энэ төхөөрөмжийг мартсан — дэлгүүрийн одоогийн кодоор дахин хослуулна. Дээр нь хүлээж буй захиалга хадгалагдана.
+lan_offline	Дэлгүүрийн серверт хүрэхгүй
+forget_device	Мартах
+last_seen	харагдсан
+copy_pair_code	Хослуулах кодыг хуулах
+new_pair_code	Шинэ хослуулах код
+pair_finishing	Хослуулалт дуусаж байна… дэлгүүрийн дэвтэр хэрэглэж байна
+pair_opening	Касс нээгдэж байна…
+lan_offline_waiting	Серверт хүрэхгүй · {n} хүлээж байна
+lan_connecting	Дэлгүүрт холбогдож байна…
+lan_live	Шууд
+lan_sending	{n} илгээж байна
+lan_sign_in_to_send	{n} илгээхийн тулд дахин нэвтэрнэ
+lan_pair_again	Энэ төхөөрөмжийг дахин хослуул
+lan_update_app	Аппыг шинэчилнэ — энэ төхөөрөмж ба дэлгүүрийн серверийн хувилбар өөр
+allow_firewall	Бусад төхөөрөмж холбогдохыг зөвшөөр
+firewall_blocked	Энэ компьютерийн галт хана бусад төхөөрөмжийг хааж байна — Бусад төхөөрөмж холбогдохыг зөвшөөр дээр товшино.
+firewall_waiting	Админы асуултыг хүлээж байна…
+lan_join_help	Нөгөө төхөөрөмж дээр: Клиент горим → Дэлгүүрийн серверийг олох (эсвэл {addr} бичих) → хослуулах код {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Хаяг авахын тулд энэ төхөөрөмжийг Wi‑Fi-д холбоно.
+lan_not_listening	Төхөөрөмж хүлээж авахгүй ({port} порт завгүй). Аппыг дахин эхлүүлнэ.
+lan_tills_off	Нэмэлт касс унтраалттай. Өөр төхөөрөмж нэгдэхийн тулд зөвшөөрнө.
+paired_with	Хослуулсан · {url}
+not_paired	Хослоогүй
+choose_device_use	Сервер эсвэл Клиент сонгоно.
+paired_note	Хослуулсан. Зарахын тулд түгжээ тайлах эсвэл сүүлийнхийг Шинэчлэх.
+last_update_at	Сүүлийн шинэчлэл: {time}.
+pair_intro	Серверийг олох эсвэл хаяг, хослуулах кодыг бичнэ.
+queue_waiting	Дэлгүүрт хүрэхийг хүлээж байна ({n}):
+queue_tries	{n} удаа оролдсон · сүүлийн хариу: {e}
+save_backup_copy	Нөөц хуулбар хадгалах…
+backup_copy_saved	Нөөц хуулбар хадгалагдлаа — үүнийг энэ төхөөрөмжөөс гадна хадгална (USB эсвэл өөр төхөөрөмж)
+backup_copy_overdue	{n} өдөр нөөц хуулбар энэ төхөөрөмжөөс гараагүй — Тохиргоо → Нөөц хуулбар
+backup_copy_failed	Нөөц хуулбар тэнд хадгалагдсангүй — өөр газар сонгоно
+clock_off	Энэ төхөөрөмжийн цаг дэлгүүрийн серверээс {min} мин зөрүүтэй — зөв цагийг тохируулна
+printers_heading	Принтерүүд
+printers_help	Принтерүүдийг олоод нэгийг нь сонгоод, дараа нь зөвхөн тухайн төхөөрөмж дээр туршилтын хуудсыг хэвлэ. Билл хэвлэгч: Билл & Слип формат → Билл.
+printers_host_only	Принтерүүдийг дэлгүүрийн төхөөрөмж (Сервер) дээр суулгасан. Энэ нь төлбөр болон хуучин тасалбаруудыг илгээх хүртэл - Сервер дээр үлдэхийг олох / нэмэх / оноох. Туршилтын хуудас болон төлбөрийн хуудасны хэвлэх хэмжээ нь Сервер рүү очно.
+printers_find_heading	Принтер олох
+printers_find_tip	Хайлт энэ төхөөрөмжийг шалгаад жагсаалтыг шинэчлэнэ.
+printers_pool_empty	(одоогоор алга — Хайлт дээр товшино)
+printer_assign_dd	Бодит принтер: {place}
+printer_assign_pick	Бодит принтер сонгох
+printer_profile_heading	Байрлал
+vp_delivery_heading	Хүргэлт
+vp_delivery_help	Энэ виртуал хэвлэгч нь үйлдлийн системийн баримт бичиг, түүхий байт эсвэл ESC/POS зэрэг ажлуудыг хэрхэн илгээдэг вэ. Слипийн агуулгыг (төрлийн хэмжээ, боодол, захын зай) энд биш, тооцоо / Slip форматаар шийддэг.
+vp_delivery_spooler	ОС баримт (системийн түр хадгалагч)
+vp_delivery_escpos	ESC/POS дулааны команд
+virtual_printer_new	Шинэ виртуал принтер
+virtual_printer_selected	„{name}“ засварлаж байна — солихын тулд жагсаалтын нөгөөг товшино
+config_layout_portrait	Босоо
+config_layout_landscape	Хэвтээ
+config_send_os	Системийн түр хадгалагч
+config_send_escpos	ESC/POS
+virtual_printers_heading	Виртуал принтерүүд
+virtual_printers_empty	Виртуал принтер одоогоор алга — доор утгыг тохируулаад Хадгалах. Болсон хойно жагсаалтын нэгийг товшиж засна.
+virtual_printer_name_ph	Виртуал принтерийн нэр (заавал биш)
+virtual_printer_create	Виртуал принтер үүсгэх
+virtual_printer_save	Виртуал принтерийг хадгалах
+virtual_printer_delete	Виртуал принтерийг устгах
+virtual_printer_created	„{name}“ виртуал принтер үүслээ
+virtual_printer_deleted	„{name}“ виртуал принтер устгагдлаа
+virtual_printer_updated	Виртуал принтер шинэчлэгдлээ
+virtual_printer_updated_named	„{name}“ виртуал принтер шинэчлэгдлээ
+virtual_draft_layout	Дараагийн виртуал принтерт утга тохируулав
+virtual_need_real	Эхлээд бодит принтер сонгоно
+virtual_need_select	Устгах виртуал принтерээ сонгоно
+real_printer_selected	Сонгосон: {name}
+route_editing	Засварлаж байна: {name}
+route_cleared	{name} цэвэрлэгдлээ
+route_tap_selected	сонгосон
+printer_target_ph	Системийн принтерийн нэр эсвэл host:9100
+printer_target_default	энэ компьютерийн ердийн принтер (хоосон хаяг)
+route_bill	Тооцоо
+station_print_pick_first	Эхлээд диспансерийн хэсгийг сонго
+bill_printers_dd	Тооцооны принтерүүд
+bill_printers_dd_n	тооцоонд {n} принтер · өөрчлөхийн тулд товшино
+printer_mode_first	Эхний ажилладаг нь
+printer_mode_all	Бүгдэд хэвлэх
+station_vp_attached	Принтер холбогдлоо
+station_vp_detached	Принтер станцаас хасагдлаа
+print_test_page	Туршилтын хуудас хэвлэх
+no_printer_assigned	Принтер алга
+test_page_pick_first	Эхлээд туршилтын хуудсанд принтер сонгоно — дараа нь Туршилтын хуудас хэвлэх
+test_printers_dd	Туршилтын хуудасны принтерүүд
+test_printers_dd_n	туршилтын хуудсанд {n} принтер · өөрчлөхийн тулд товшино
+test_printer_picked	Туршилт: {name}
+test_printer_cleared	Туршихгүй: {name}
+test_page_sent_n	Туршилтын хуудас {n} принтер рүү илгээгдлээ
+printers_saved	Хадгалагдсан
+test_page_sent_one	Туршилтын хуудас {name} руу илгээгдлээ — тэр принтерийг шалгана
+printers_found	Олдсон {n}: {list}
+printers_find_synced	Олдсон {n} — {new} шинэ
+printer_already_added	аль хэдийн нэмсэн
+printer_already_saved	Хадгалсан: {name}
+find_printers	Принтер олох
+printers_looking	Хайж байна…
+saving_printer	Принтер нэмж байна…
+cancelled	Цуцлагдсан
+press_back_again_exit	Гарахын тулд «Буцах» товчийг дахин дарна уу
+printers_tap_find	Энэ төхөөрөмж ашиглах принтерийн жагсаалтад Хайлт дээр товшино.
+printers_none_found	Юу ч олдсонгүй — системийн принтерийн нэр эсвэл IP бичнэ (ж. 192.168.1.50).
+printer_from_find	{name} нэмэгдлээ
+queue_refused	Дэлгүүр хүлээж аваагүй ({n}) — бүрийг кассан дээр шалгана:
+clear_not_accepted	Шалгасан — энэ жагсаалтыг цэвэрлэнэ
+device_name_ph	Энэ төхөөрөмжийн нэр
+lan_last_update	сүүлийн шинэчлэл {time}
+lan_not_accepted	{n} хүлээж аваагүй
+connected_now	одоо холбогдсон
+backup_failed	Сүүлийн автомат нөөц хуулбар амжилтгүй: {e}
+backup_overdue	{n} өдөр нөөц хуулбар алга — нөөцлөхийн тулд аппыг энэ төхөөрөмж дээр нээлттэй үлдээнэ.
+disk_low	Энэ төхөөрөмж дээр зөвхөн {mb} MB сул — нөөц хуулбар удахгүй амжилтгүй болно. Зай чөлөөлнө.
+connection_to_shop	Дэлгүүрт холболт
+supplier_name_ph	Нийлүүлэгчийн нэр (эсвэл харилцагч)
+supplier_ph	Нийлүүлэгч
+switch_device	Энэ төхөөрөмжийг солих
+take_payment	Төлбөр авах
+tax_added_till	{tax} дээр нэмэгдэх
+tax_inside_price	{tax} үнэд багтсан
+tax_invoice	Татварын нэхэмжлэл
+till_to_bank	Касс → банк
+units_heading	Нэгжүүд
+unlock_after_pairing	PIN оруулна
+unlock_with_login	Нэвтрэлтээр түгжээ тайлах
+unmark	Тэмдэглэгээг авах
+update_my_password	Нууц үгээ шинэчлэх
+update_my_pin	Нэвтрэлтээ шинэчлэх
+duress_heading	Яаралтай түгжээ тайлах PIN (зөвхөн Эзэмшигч)
+duress_help	Сонголттой. Хэрэв энэ ПИН кодыг таныхын оронд онгойлгох үед оруулсан бол бүх номын оруулгуудыг (борлуулалт, дэвтэр, түүх) арчиж, цонх нь Эм, үнэ, лангуу, ажилтнууд болон тохиргоонууд хэвээр үлдэнэ. Схем болон тохиргоог устгаагүй. Түгжээг нь албадан тайлах тохиолдолд л хэрэглээрэй. Унтраахын тулд хоосон орхиод хадгална уу. Хэзээ ч хэн нэгний ПИН кодтой адилгүй.
+duress_pin_ph	Яаралтай PIN (4–12 орон)
+duress_confirm_ph	Баталгаажуулахын тулд дахин бичнэ
+save_duress_pin	Яаралтай PIN хадгалах
+clear_duress_pin	Яаралтай PIN унтраах
+duress_on	Яаралтай түгжээ тайлах PIN асаалттай
+duress_off	Яаралтай түгжээ тайлах PIN унтраалттай
+duress_saved	Яаралтай түгжээ тайлах PIN хадгалагдлаа
+duress_cleared	Яаралтай түгжээ тайлах PIN унтраагдлаа
+upi_amount_ph	UPI дүн
+void	Хүчингүй болгох
+write_off_ap	AP хасалт
+write_off_heading	Хасалт (төлбөргүй цэвэрлэх)
+write_off_nil	Хасалт / тэг үлдэгдэл
+your_brand	Таны брэнд (апп дотор)
+your_categories	Таны ангилал
+account_kind	Дансны төрөл (нэгийг товшино)
+actual_total_cap	БОДИТ НИЙТ
+amend_help	Засах, хүчингүй болгох эсвэл буцаан олгох борлуулалтаа сонгоно. Засвар бүтэн түүхийг хадгална. Бүхэлчилсэн Нийт Хэрэглэсэнтэй тэнцүү эхэлнэ — зөвхөн бүхэлчлэхийн тулд засна. Хүчингүй болгох ба буцаалт Эзэмшигч эсвэл Менежерийн PIN шаардаж болно (дээр бичнэ; таны нэрээр бүртгэгдэнэ).
+applied_total_cap	ХЭРЭГЛЭСЭН НИЙТ
+bank_balance	Банкны үлдэгдэл
+bank_net_today	Өнөөдрийн банк цэвэр
+branch_export_help	Экспорт branch_snapshot_CODE_DATE.json файлыг нөөц хавтсанд бичиж, санах ой руу хуулна. Өөр салбарын өдрийг импортлохын тулд файлыг мөн хавтсанд import_branch_snapshot.json гэж хадгалаад Импорт дээр товшино.
+brand_shown_help	Апп доторх дэлгэц дээр харагдана. Энэ төхөөрөмж дээр суулгасан аппын нэр ба дүрс платформын жагсаалт дахь хэвээр үлдэнэ.
+app_icon	Аппын дүрс
+logo_help	Апп дэлгэц дээрх дэлгүүрийн тэмдэг (заавал биш).
+onboard_layout	Та юу авах вэ
+item_photo_help	Заавал биш. Зураггүй бол барааны нэрийн эхний үсгийг харуулна.
+stamp_heading	Тамга
+stamp_image_help	Хэвлэсэн үнэт цаас болон хэрэглэгчийн дэлгэцэн дээрх нэмэлт тамганы зураг.
+payment_qr_heading	Төлбөрийн QR
+payment_qr_image_help	Үнэт цаас болон хэрэглэгчийн дэлгэц дээрх статик QR; Үгүй бол төлбөр хийхдээ дээрх VPA-ийн динамик UPI QR ашигладаг.
+cash_in_hand	Касс дахь бэлэн
+change_my_pin_heading	Миний нэвтрэлт
+connect_to_server	Серверт холбогдох
+counter_locked	Касс 01 · Түгжээтэй
+country_pack_help	Улсын багц татварын нэр ба тооцоо, шууд төлбөрийн суваг, тооцоонд хэвлэгдэх бизнес дугаарыг тохируулна. Kumkaj хаана ч татвар мэдүүлэхгүй, төрийн цахим нэхэмжлэл гаргахгүй.
+currency_use_help	Дэмжигдсэн аль ч валютад гүйлгээд Ашиглах дээр товшино.
+day_close_help	Өдөр хаахыг бүртгэх нь энэ хураангуйг (мөн тоолсон бол шургуулгын зөрүүг) аудитын тэмдэглэлд хадгална. Борлуулалтыг зогсоохгүй.
+expenses_word	Зардал
+feature_access_help	Юу нээж болох вэ — заавал биш; дээрх ажил аль хэдийн анхдагчийг тохируулна
+fresh_book_tabiyat	Шинэ = хоосон каталог (дараа нэмэх). Ном = нээх хувьцааг бичээд хэн танд өртэй болохыг доор бичнэ үү.
+fresh_selected	Fresh сонгогдлоо — каталог хоосон үлдэнэ. Бэлэн болоод Дууссан дээр товшино.
+gross_word	Нийт
+how_start	Яаж эхлэмээр байна?
+later_country_pack	Дараа: Тохиргоо → татвар ба төлбөрийн шошгонд улсын багцаа хэрэглэнэ.
+local_badge	ОРОН НУТГИЙН
+mix_type_hint_tabiyat	Шаардлагатай бол бэлэн / UPI / карт / зээлээр хуваана. Зээлд дээр харилцагч хэрэгтэй.
+money_in_sales	Мөнгө орлого (борлуулалт)
+net_word	Цэвэр
+offline_badge	ОФЛАЙН
+optional_login_help	Заавал биш нэвтрэлт (id + нууц үг). Эзэмшигч нэг удаа тохируулна; нууц үгийг дараа нь зөвхөн хэрэглэгч өөрчилнө.
+or_unlock_login	Эсвэл нэвтрэх id + нууц үгээр түгжээ тайлна
+or_unlock_shop_login	Эсвэл дэлгүүрт нэвтрэх замаар түгжээг тайлаарай
+shop_login_help	Нэмэлт: PIN кодын оронд энэ дэлгүүрийн ажилтнуудын хэрэглэгчийн нэр, нууц үгээр түгжээг тайлна (офлайнаар ажилладаг).
+cloud_account_title	Tabiyat бүртгэл
+cloud_account_help	tabiyat.shop/account-тай ижил бүртгэлээр бүртгүүлэх эсвэл нэвтэрнэ үү. Таны cloud id болон үнэгүй төлөвлөгөөг үүсгэнэ.
+cloud_name_ph	Нэр (заавал биш)
+cloud_email_ph	Имэйл
+cloud_password_ph	Нууц үг
+cloud_continue	Үргэлжлүүлэх
+cloud_forgot	Нууц үгээ мартсан уу?
+cloud_web_methods	Google болон вэбсайт дээрх бусад аргууд
+cloud_signing_in	Нэвтэрч байна…
+cloud_sending_reset	Дахин тохируулах холбоосыг илгээж байна…
+cloud_forgot_sent	Тэр имэйлд бүртгэл байвал дахин тохируулах холбоос илгээгдэнэ.
+cloud_welcome	{user} · {plan} болж нэвтэрсэн
+cloud_created	Бүртгэл үүсгэсэн. Боломжтой үедээ баталгаажуулахын тулд имэйлээ шалгана уу.
+cloud_cancel	Цуцлах
+permission_preset	Ажил
+product_only_tabiyat	Табият бол эмийн сангийн үйлдлийн систем юм: эм зарах, багц/хугацаа дууссан нягтлан бодох бүртгэл, кредит болон ном - таны төхөөрөмж дээр офлайн. Хуваарийн H / Rx тугууд нь эзэмшигчийн тэмдэглэл бөгөөд дагаж мөрдөхгүй.
+purchases_cogs	Худалдан авалт (өртөг)
+restore_help	Сэргээх: нөөц хуулбар сонгоно. Ном тухайн үеийнхээр нээгдэнэ; одоогийн ном эхлээд хадгалагдах тул үүнийг буцааж болно.
+wipe_data_heading	Орон нутгийн өгөгдлийг устгах
+wipe_data_help	Зөвхөн эзэмшигчид - Windows-ыг устгахтай ижил сонголтууд. Бизнесийн бүртгэл нь арилжааны түүхийг арилгадаг боловч эд зүйлс болон тохиргоог (яаралтай үед тайлах ПИН гэх мэт) хадгалдаг. Дэлгүүрийн тохиргоо нь номын мэдээллийн санг устгадаг. Дэлгэцийн тохиргоо нь цонх/хэлийг арилгадаг. Эзэмшигчийн ПИН кодоор баталгаажуулна уу. Багийн яаралтай түгжээг тайлах ПИН код тусдаа байна (түгжээг тайлах үед нууцаар арчих).
+wipe_trading	Бизнесийн бүртгэл
+wipe_schema	Дэлгүүрийн тохиргоо
+wipe_ui	Дэлгэцийн тохиргоо
+wipe_owner_pin_ph	Устгах Эзэмшигчийн PIN
+wipe_delete_selected	Сонгосонг устгах
+wipe_owner_only	Орон нутгийн өгөгдлийг зөвхөн Эзэмшигч устгана.
+restore_owner_only	Нөөц хуулбарыг зөвхөн Эзэмшигч сэргээнэ.
+wipe_owner_pin_needed	Орон нутгийн өгөгдөл устгахын тулд Эзэмшигчийн PIN оруулна.
+wipe_nothing_selected	Эхлээд юу устгахаа сонгоно.
+wipe_done	Сонгосон орон нутгийн өгөгдөл устгагдлаа.
+wipe_schema_done	Дэлгүүрийн тохиргоо арилгагдлаа — үргэлжлүүлэхийн тулд Сервер эсвэл Клиент сонгоно.
+rounded_total	Бүхэлчилсэн нийт
+setup_app_tabiyat	Табиятыг тохируулна уу
+shop_logo_optional	Дэлгүүрийн лого (заавал биш)
+stock_type_help	Барааны нэрийг бичнэ (хэсэг нь хангалттай), тоо хэмжээ, дараа нь засна. Хараахан тоологдоогүй бараанд нэг удаа Хяналт эхлүүлэх хэрэгтэй.
+team_owner_help	Хүн нэмэхийн тулд хүнийг хоосон үлдээнэ: нэр, ажил, хэрэглэгчийн нэр, PIN ба заавал биш нууц үг, дараа нь Нэмэх. Хүн сонгоод мөн төрлийн маягтыг засна — нэр, хэрэглэгчийн нэр, нууц үг, дэлгэц, эрх — дараа нь Хадгалах. Таны PIN ба нууц үг доор нэг нэвтрэлт. Эзэмшигч өөр хүний PIN өөрчлөхгүй.
+staff_name_ph	Ажилтны нэр
+staff_copy_hire_ph	Тохиргоог хуулах (заавал биш)
+staff_copy_hire	Энэ хүний тохиргоог ашиглах
+staff_edit_name_ph	Харуулах нэр
+staff_rename	Нэрийг хадгалах
+staff_copy_edit_ph	Өөр хүнээс тохиргоо хуулах
+staff_copy_edit	Тэдний тохиргоог сонгосон дээр хуулах
+staff_copy_edit_onto	Тэдний тохиргоог {name} дээр хуулах
+staff_deactivate_named	{name} хасах
+staff_renamed	Нэр хадгалагдлаа
+staff_setup_copied_hire	Тохиргоо {name}-аас хуулагдлаа — шинэ нэр ба PIN тавиад Ажилтан нэмэх
+staff_setup_copied_edit	{from}-ийн тохиргоо {to} дээр хуулагдлаа
+staff_copy_need_selected	Эхлээд хэнийг засахаа сонгоно
+staff_copy_same	Энэ мөн хүн — өөр хүн сонгоно
+staff_rename_need_selected	Эхлээд хэний нэрийг солихоо сонгоно
+team_pick_hint	Хэнийг засахаа сонгоно уу - дэлгэц, мөнгөний эрх, станцууд зөвхөн тухайн хүнд харагдана.
+team_features_changed	Дэлгэц өөрчлөгдлөө — энэ хүний тохиргоог Хадгалах
+team_rights_changed	Эрх өөрчлөгдлөө — энэ хүний тохиргоог Хадгалах
+they_owe_us	Тэд бидэнд өртэй
+unit_at_cap	Нэгж @
+units_help	Барааны шошгын код (kg, ширхэг, уут). Нэгж бүр стандарттай холбогдох ёстой — шууд эсвэл өөр нэгжээр — (kg · cm · ml · pc), ж. 1 том хайрцаг = 2 жижиг хайрцаг ба 1 жижиг хайрцаг = 20 cm. Хөрвүүлэг: 1 ээс = итгэлцүүр рүү. Валют хэзээ ч нэгж биш.
+units_picker_help	Худалдан авах болон бараа сонгогчид нэгжийг харуулахын тулд Асаах/Унтраах товшино уу. Унтраах нэгжүүд хөрвүүлсээр байна.
+unit_picker_on	Асаалттай
+unit_picker_off	Унтраалттай
+we_owe_them	Бид тэдэнд өртэй
+who_unlocking	Хэн түгжээ тайлаад байна?
+locked_word	Түгжээтэй
+set_owner_pin	ЭЗЭМШИГЧИЙН PIN ТОХИРУУЛАХ
+enter_owner_passcode	ЭЗЭМШИГЧИЙН КОД ОРУУЛНА
+enter_staff_passcode	АЖИЛТНЫ КОД ОРУУЛНА
+pin_hint_choose	4–12 орон сонгоно · хадгалахын тулд Enter эсвэл Түгжээ тайлах
+pin_hint_new	Шинэ 4–12 оронтой Эзэмшигчийн PIN · Enter эсвэл Түгжээ тайлах
+pin_hint_shop_code	Дэлгүүрийн төхөөрөмж · хослуулах код {}
+pin_hint_books	Энэ төхөөрөмж номыг хадгална
+pin_hint_paired	Нэмэлт касс хослуулсан — зарахын тулд түгжээ тайлна
+pin_hint_pair_first	Нэмэлт касс — эхлээд дэлгүүрийн төхөөрөмжтэй хослуулна
+unlock_to_continue	Үргэлжлүүлэхийн тулд түгжээ тайлна
+no_staff_yet	Ажилтан одоогоор алга — Эзэмшигчээр түгжээ тайлаад Баг
+icon_new_selected	Дүрс: шинэ файл сонгогдлоо — Брэнд хадгалах дээр товшино
+icon_custom	Дүрс: өөрийн газрын тэмдэг
+icon_default	Дүрс: Kumkaj тэмдэг (анхдагч) — өөрийнхийг сонгоно
+logo_yours	Лого: таны дэлгүүрийн лого — дэлгэц ба баримт дээр харагдана
+logo_default	Лого: Kumkaj тэмдэг (анхдагч) — байвал өөрийнхийг сонгоно
+setup_complete	Тохиргоо дууслаа
+onboard_fresh_tmpl	Шинэ · {} — каталог хоосон эхэлнэ; барааг Бараанд нэмээд Дууссан.
+onboard_book_tmpl	Ном · {} — бараа ба эхлэх зээл нэмээд Дууссан.
+tmpl_blurb	Эмийн сангийн лангуу: эм, багц/хугацаа дууссан, хат, ном.
+reports_facet_title	Тайлан
+reports_facet_help	Өдрийн дэвтэр, харилцагчийн насжилт, банкны бичилт ба хугацааны ашиг ба алдагдал.
+against_bill_ph	Дээрх тооцооны №-д (заавал биш)
+aliases_ph	Алдаа, богино нэрс - таслалаар тусгаарлагдсан
+amount_blank_full_ph	Дүн (хоосон = бүтэн үлдэгдэл)
+amount_owed_ph	Өртэй дүн
+amount_ph	Дүн
+amount_received_ph	Хүлээн авсан дүн
+amount_we_pay_ph	Бидний төлөх дүн
+business_name_ph	Бизнесийн нэр
+code_bag_ph	Код (уут)
+conv_factor_ph	Итгэлцүүр (25 = 1 уут → 25 kg)
+country_code_ph	Улсын код ж. IN, GB, US, AE, BR
+credit_khata_amount_ph	Зээл / дансны дүн
+credit_limit_ph	Зээлийн хязгаар (0 = байхгүй)
+from_code_ph	Эх код (уут)
+login_id_opt_ph	Хэрэглэгчийн нэр (заавал, давтагдашгүй)
+manager_pin_ph	Батлах менежерийн PIN (зөвхөн хүчингүй болгож чадахгүй бол)
+new_branch_name_ph	Шинэ салбарын нэр
+new_password_ph	Шинэ нууц үг (заавал биш)
+new_pin_ph	Шинэ PIN (4–12 орон)
+note_bank_ph	Тэмдэглэл (орлого, зарлага, …)
+note_buy_expense_ph	Тэмдэглэл (түлш, түрээс, …)
+options_tabiyat_ph	Сонголт — Хэмжээ*: Жижиг=199, Том=399…
+phone_ph	Утас
+place_name_ph	Энэ газрын нэр
+qty_example_ph	Тоо (ж. kg-д 1.5)
+quantity_ph	Тоо хэмжээ
+reason_required_ph	Шалтгаан (заавал)
+service_pct_ph	Үйлчилгээ % заавал биш 0/10/12
+short_code_ph	Богино код (MG02)
+starting_password_ph	Эхлэх нууц үг (заавал биш)
+starting_pin_ph	Эхлэх PIN (4–12 орон)
+tax_rate_ph	Татварын хувь нэр эсвэл % — Стандарт, Бууруулсан, 0, 5, 12, 18, 20
+to_code_ph	Хүрэх код (kg)
+uncleared_no_ph	Дээрх цэвэрлэгдээгүй №
+unit_cost_ph	Нэгж өртөг
+unit_name_bag_ph	Нэр (Уут)
+unit_plate_ph	Нэгж (хоосон = тус бүр)
+pay_credit	Зээл
+book_kind_today	Өнөөдрийн ном
+book_kind_month	Энэ сарын ном
+book_kind_aging	Төлөгдөөгүй / дебет-кредит
+book_kind_balance	Баланс
+order_help	Нэмэхийн тулд бараан дээр товшино.
+categories_help	Дээрх барааг тухайн ангилалд оруулахын тулд «Ашиглах» дээр дарна уу. Зураг ангилалд зураг өгнө; байхгүй бол эхний үсгүүдийг харуулна.
+dish_search_ph	Нэр, давс эсвэл бар код хайх...
+sizes_as_items_ph	Хэмжээ тусдаа бараа (заавал биш) — Хагас=120, Бүтэн=200
+dish_group_ph	Хүч чадал / багц бүлэг (заавал биш) - жишээ нь. 500 мг тууз
+discount	Хөнгөлөлт
+remove_discount	Хөнгөлөлтийг хасах
+apply_discount	Хөнгөлөлт хэрэглэх
+save_opening_cash	Эхлэх бэлэнг хадгалах
+close_shift_print	Ээлж хааж хуудас хэвлэх
+discount_ph	10% эсвэл 50
+discount_reason_ph	Шалтгаан (ж. байнгын зочин, хоцорсон хоол)
+opening_float_ph	Өнөө өглөө шургуулганд хийсэн мөнгө
+shift_counted_ph	Хүлээлгэн өгөхөд тоолсон мөнгө
+opening_float	Эхлэх бэлэн (урьдчилгаа)
+shift_handover	Ээлж хүлээлгэн өгөх
+shift_since	Энэ ээлж эхэлснээс
+expected_in_drawer	Шургуулганд хүлээгдэж буй
+right_discount	Хөнгөлөлт өгөх
+new_category_row	Шинэ ангилал — барааг хадгалахад үүснэ
+your_category	Таны ангилал
+suggested_category	Санал болгож буй - манай зүйлсээс
+category_search_ph	Ангилал — өөрийнхийг хайх эсвэл шинийг бичнэ
+cancel_item_short	Цуцлах
+return_to_customer	Харилцагчид буцаах
+short_by	Дутуу
+tip_not_sale	Цайны мөнгө (ажилтны, борлуулалт биш)
+right_settle	Төлбөр авах
+right_allowed	Зөвшөөрсөн
+right_with_approval	Баталгаатай
+right_denied	Зөвшөөрөгдөөгүй
+editing_staff	Засварлаж байна
+finding_server	Энэ Wi‑Fi дээр дэлгүүрийн серверийг хайж байна…
+no_server_found	Юу ч олдсонгүй. Сервер дээр: Тохиргоо → Бусад төхөөрөмж → Нэмэлт касс зөвшөөрөх (ижил Wi‑Fi). Эсвэл тэнд харагдах IP-г бичнэ.
+servers_found_pick	Холбогдохыг хүссэн дэлгүүрээ товшино.
+server_host_selected	{host} ашиглаж байна — хослуулах кодыг оруулаад Одоо хослуулах.
+approval_pin_ph	Менежерийн PIN (асуувал л)
+menu_search_ph	Бараа эсвэл богино код хайх
+customer_paid_ph	Харилцагч төлсөн
+tip_ph	Цайны мөнгө
+find_server	Дэлгүүрийн серверийг олох
+bill_format	Тооцооны хэлбэр
+bill_header_ph	Хаяг | утас
+fssai_ph	Эмийн лицензийн дугаар. (заавал биш - таны үг хэллэг)
+bill_footer_ph	Доод хэсэг (ж. Баярлалаа, дахин ирээрэй)
+kot_field_on	харуулах
+kot_field_off	нуух
+kot_field_show	Харуулах
+kot_field_hide	Нуух
+bill_line_shop	Дэлгүүр
+bill_line_address	Хаяг
+bill_line_fssai	FSSAI
+bill_line_title	Гарчиг
+bill_line_customer	Үйлчлүүлэгч
+bill_line_bill_no	Тооцоо №
+bill_line_time	Цаг
+bill_line_cashier	Кассчин
+bill_line_items	Бараа
+bill_line_total	Нийт
+bill_line_footer	Доод хэсэг
+bill_line_upi	UPI
+kot_weight_light	Нарийн
+bill_kot_panel_help	Тооцооны бүдүүвч ба агуулгын өргөн. Кассчин бол төлбөрийг гаргасан эсвэл барагдуулсан хүн юм - борлуулалтын түүх номонд үлддэг.
+std_size_ph	ж. 18, 20, 26…
+kot_weight_regular	Энгийн
+kot_weight_bold	Бүдүүн
+kot_align_start	Эхлэх
+kot_align_center	Төв
+kot_align_end	Төгсгөл
+content_width_bill	Тооцооны агуулгын өргөн (mm)
+content_width_ph	Эсвэл агуулгын өргөн бичнэ, 40–210 mm
+content_width_bill_help	Үйлчлүүлэгчийн тооцоо хэр өргөн байна вэ. Өгөгдмөл 210 мм (хуудас). 58 мм нарийн гулсуур, 80 мм өргөн гулсах, 112 мм 4 инч, 210 мм А4 өргөн. 40-өөс 210 хүртэл ямар ч утгыг бичнэ үү. Тасалбарууд нь өөрийн гэсэн өргөнтэй байдаг.
+vp_paper_width	Агуулгын өргөн (mm)
+vp_paper_width_ph	Эсвэл агуулгын өргөн бичнэ, 40–210 mm
+vp_paper_width_help	Агуулгын өргөнийг Билл & Слип форматын дагуу тооцооны (өгөгдмөл 210 мм) болон тасалбарын хувьд (өгөгдмөл 80 мм) тус тусад нь тохируулна.
+std_size	Үсгийн хэмжээ
+kot_copies	Хуулбар
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Туршилтын тооцоо
+test_bill_sent	Тооцооны урьдчилсан харагдац илгээгдлээ
+test_print_no_printer	Тэр ажилд принтер алга — энэ дэлгэц дээр нэгийг сонгоно
+std_print	Тооцоо хэвлэх хэмжээ
+std_print_help	Үйлдлийн систем/баримт бичгийн хэвлэгч дээрх Стандарт хөрөг болон ландшафтын тооцооны ажлын фонтын хэмжээ (Цэгүүдийг жижиг/Ердийн/Том биш) оруулна уу. Хоёр чиглэлд ижил хэмжээтэй.
+save_std_print	Тооцоо хэвлэх хэмжээг хадгалах
+std_print_saved	Тооцоо хэвлэх хэмжээ хадгалагдлаа
+print_brand_kit	Хэвлэх брэндийн багц
+print_brand_kit_help	Нэмэлт тамга, төлбөрийн QR дүрс нь төлбөрийн нүүр болон LAN хэрэглэгчийн дэлгэц дээр. Дээрх VPA-ийн динамик UPI QR нь төлбөрийн QR дүрсийг тохируулаагүй үед ажилласаар байна.
+choose_stamp	Тамга сонгох
+clear_stamp	Тамгыг цэвэрлэх
+stamp_set	Тамга: файл дээр — хэрэглэгчийн дэлгэц дээр гарч, хэвлэсэн дэвсгэрт дээр нэрлэгдсэн
+stamp_none	Тамга: алга
+choose_payment_qr	Төлбөрийн QR сонгох
+clear_payment_qr	Төлбөрийн QR цэвэрлэх
+payment_qr_set	Төлбөрийн QR: файл дээр — харилцагчийн дэлгэц дээр харагдана (тэнд UPI QR хэмжээг орлоно)
+payment_qr_none	Төлбөрийн QR: алга — төлөхөд UPI ID-аас дүнгийн QR
+team_pick_ph	Засах ажилтан — нэр, хэрэглэгчийн нэр эсвэл сонголт
+select_staff	Энэ ажилтныг сонгох
+rights_help	Энэ хүнд зориулсан мөнгөний үйлдэл — эргэлдэхийн тулд товшино уу: Зөвшөөрөгдсөн → Даргын PIN код хэрэгтэй → Зөвшөөрөгдөөгүй. Зөвхөн үнэт цаасыг дахин хэвлэх болно; хэсгүүд нь доорх шалгах хуудас юм.
+own_item_name	Үүнийг өөрийн барааны нэр болгох
+on_your_menu	Эмийн жагсаалтад
+edit	Засах
+schemes	Схем / санал
+schemes_help	Нэгийг нь аваарай, хувийн хямдралтай, тогтмол багцууд. Жишээ нь: 2 парацетамол аваад 1 витамин аваарай.
+scheme_bogo_ph	2 парацетамол худалдаж аваад 1 витамин аваарай
+add_scheme	BOGO нэмэх
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI танигч (VPA)
+upi_payee_ph	UPI хүлээн авагчийн нэр (заавал биш)
+show_upi_qr	UPI QR харуулах
+close_upi_qr	Хаах
+upi_qr_help	Үйлчлүүлэгч сканнердаж, төлбөр төлдөг. Тэд төлсний дараа төлбөр авах гэснийг товшино уу. Хоёр дахь дэлгэц: Серверийн URL-г нээх /LAN дээр харуулах.
+role_help_customer	Үүрэг: Харилцагч — данс (тэд бидэнд өртэй). Мөн тал нөөц нийлүүлж болно.
+role_help_both	Үүрэг: Харилцагч + Нийлүүлэгч — нэг тал, данс ба өглөгийн дэвтэр, цэвэр нь Тайланд.
+role_help_supplier	Үүрэг: Нийлүүлэгч — худалдан авалтын төлөө тэдэнд өртэй.
+price_ph	Үнэ
+price_ph_gst_inside	Үнэ ({tax} багтсан)
+taxable_value	Татвар ногдох дүн
+gst_inside_price_note	({tax} багтсан)
+template_heading	Эхлэх зүйлс
+template_info	{c} категори болон зураг бүхий {d} зүйлс нэмэхэд бэлэн. Үнэ нь ₹0-аас эхэлдэг бөгөөд таны үнийг дараа нь тохируулна уу.
+template_import	Бүтэн загвар импортлох
+template_confirm	{d} зүйлсийг категоритой нь нэмэх үү? Танд байгаа зүйлс байгаагаараа үлдэнэ.
+template_yes	Тийм, импортлох
+template_importing	Эм импортлож байна...
+template_import_progress	Импортлож байна… {d}/{t}
+template_done	Манай загварын бүх зүйл таны эд зүйлс дээр байна.
+template_imported	{d} зүйлс болон {c} ангиллыг нэмсэн — энэ дэлгэц дээр үнийг тохируулна уу
+client_template_heading	Импортын каталог
+client_template_info	{title}: {c} ангилал, үнэ, зураг, бусад нэр бүхий {d} зүйлс. Зөвхөн дутуу зүйлс — таны аль хэдийн байгаа нэрс үлдэнэ.
+client_template_import	Эдгээр эмүүдийг импортлох
+client_template_confirm	{title}-с {d} зүйлсийг нэмэх үү? Танд байгаа зүйлс байгаагаараа үлдэнэ.
+client_template_importing	{title} импортлож байна…
+client_template_done	{title}-н бүх зүйл таны зүйлс дээр байна.
+client_template_imported	{title}-ээс {d} зүйлс болон {c} ангиллыг нэмсэн
+app_template_heading	Дэлгүүрийн загварууд
+app_template_blurb	Эхлэх каталог болон дэлгүүрийн тохиргоог сонгоно уу. «Одоогоор алгасах» нь тавиурыг хоосон үлдээнэ.
+app_template_skip	Одоогоор алгасах
+app_template_status	Сервер бэлэн — загвар импортлох эсвэл алгасна уу
+app_template_importing	{title} хэрэглэж байна…
+app_template_import_selected	Сонгосныг импортлох
+app_template_wipe_warn	Энэ нь дансны арилжааны өгөгдлийг (борлуулалт, дэвтэр) цэвэрлэж, загварын дэлгүүрийн тохиргоог ашиглана. Та үргэлжлүүлэхийг хүсч байна уу?
+app_template_wipe_continue	Үргэлжлүүлэх
+app_template_wipe_cancel	Цуцлах
+app_template_from_device	Энэ төхөөрөмжөөс импортлох
+app_template_from_device_help	template.json (мөн сонголтоор shop_defaults.json) агуулсан фолдерыг сонгоно уу.
+settings_app_tmpl_note	Дэлгүүрийн бүрэн багцууд: каталог, дэлгүүрийн тохиргоо. Багцыг дахин импортловол борлуулалт болон дэвтэр арилж, дараа нь багцын дэлгүүрийн тохиргоог хэрэгжүүлнэ.
+app_tmpl_named	{name} дэлгүүрийн загвар
+cancel	Цуцлах
+removing	Хасаж байна…
+removed	Хасагдлаа
+updating_order	Шинэчилж байна…
+order_updated	Захиалга шинэчлэгдлээ
+opening_client	Клиент нээгдэж байна…
+preparing_desk	Ширээ бэлтгэж байна…
+opening_server	Сервер нээгдэж байна…
+creating_server	Сервер үүсгэж байна…
+setup_restoring	Нөөц сэргээж байна…
+setup_restored	Сэргээгдлээ — тэр нөөцийн Эзний PIN-ээр нээнэ үү.
+add_dishes	Эм нэмнэ
+order_so_far	Энэ захиалгад: {n} · {total}
+no_dish_match	"{q}"-д тохирох зүйл алга
+pick_done	Дууссан
+dishes_n	{n} зүйл
+reorder_ph	Дахин авах
+set_reorder	Дахин захиалах түвшин тохируулах
+low_stock_alert	Дуусаж байна — удахгүй аваарай: {items}
+unpriced_note	Таны эд зүйлс дээрх {n} зүйлсийн үнэ хараахан гараагүй байна. Таныг тохируулах хүртэл үнэ нь 0-ээр тооцогдоно.
+show_unpriced	Зөвхөн үнэгүйгээр барааг харуулах
+show_all_dishes	Бүх зүйлийг харуулах
+role_title_rest_ph	Албан тушаал (ж. Ахлагч, Тэргүүн тогооч)
+preset_help_rest	Кассчин: зарна. Менежер: борлуулалт + бараа + хүчингүй/засвар.
+kind_resale	Эм худалдаж авсан
+kind_dish	Хувьцааг бүү тоо
+buy_unit_ph	Нэгж (kg, литр, ширхэг)
+add_another_way	+ Өөр арга нэмэх
+parts_status	Оруулсан {a} / {b} · {c} үлдсэн
+save_expense	Зардлыг хадгалах
+rest_ph	Үлдэгдэл
+low_badge	Бага
+stock_empty	Нөөц одоогоор алга — Худалдан авалтад бичсэн зүйл энд гарна.
+recent_changes	Сүүлийн өөрчлөлт
+lane_declared_label	Татварын нэхэмжлэл
+lane_owner_label	Бэлэн тэмдэглэл
+money_lane_bill	Тооцоо: {lane}
+sel_copy	Хуулах
+sel_select_all	Бүгдийг сонгох
+sel_copied	Хуулагдлаа
+nav_loading	Ачаалж байна…
+bill_line_logo	Лого
+bill_logo_picture	Зураг
+bill_logo_help	Өргөн, өндрийг px-ээр. Хоосон бол зургийг дагана: нэг нь хоосон бол хэлбэрээ хадгална, хоёулаа хоосон бол өөрийн хэмжээг; хоёулааг өгвөл дотор нь багтаана, хэзээ ч сунгахгүй. Зураггүй: харагдаж буй лого өндрөө хоосон зай болгон хадгална; Нуух нь арилгана.
+bill_logo_choose	Зураг сонгох
+bill_logo_remove	Зураг арилгах
+bill_logo_none	Зураг байхгүй
+bill_logo_unreadable	Энэ апп уншиж чадах зураг биш
+bill_logo_width	Өргөн (px)
+bill_logo_height	Өндөр (px)
+bill_logo_tones	Саарал өнгө
+bill_logo_tones_help	Битүү: цэг бүр хар эсвэл цагаан, тод логонд. Сүүдэртэй: саарал нарийн цэгэн хээ болно, зураг болон зөөлөн сүүдэрт.
+bill_logo_solid	Битүү
+bill_logo_shaded	Сүүдэртэй
+print_head_dots	Хэвлэх толгойн өргөн (цэг)
+print_head_dots_help	Дулааны толгойн дагуух цэгийн тоо — ихэнх 58 мм принтерт 384, ихэнх 80 мм-д 576, зарим 104 мм-д 832 (гарын авлагыг үзнэ үү). Зөвхөн ESC/POS-д. Үүнээс өргөн баримт толгойн ирмэг дээр тасарч, дараагийн мөр рүү шилжихгүй. Хоосон: зурсан хэвээр нь илгээнэ.
+settings_sec_sms	Орон нутгийн SMS
+sms_local_help	Утсан дээр: SMS Gateway нээгээд шинэ аппад зөвшөөрөл өгч 6 оронтой код оруулна. Нэг Wi-Fi. Утас холбоогүй бол SMS дараалалд үлдэнэ, касс үргэлжилнэ.
+sms_local_code_ph	6 оронтой зөвшөөрлийн код
+sms_local_pair	Утас холбох
+sms_local_forget	Утсыг мартах
+sms_local_unpaired	Утас холбоогүй — SMS дараалалд
+sms_local_paired	Холбогдсон: {url}
+sms_local_server_only	Дэлгүүрийн төхөөрөмж дээр SMS утсыг холбоно
+sms_local_pairing	Wi-Fi дээр утас хайж байна...
+sms_local_paired_ok	Утас холбогдлоо. Дарааллын SMS явна.
+sms_local_forgotten	SMS утсыг мартлаа. Зурвас дараалалд үлдэнэ.
+sms_local_bad_code	SMS Gateway-ийн 6 оронтой кодыг оруулна
+sms_local_busy	Утсыг аль хэдийн хайж байна
+sms_local_not_allowed	SMS холболтыг өөрчлөх эрхгүй

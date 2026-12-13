@@ -1,0 +1,951 @@
+# Uzbek — Oʻzbekcha (uz). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Shtrix-kod / EAN
+composition_ph	Tuz / tarkibi (qidirish mumkin)
+schedule_h_off	H jadvali - o'chirilgan (egasi bayrog'i)
+schedule_h_on	Jadval H - yoqilgan (egasi bayrog'i)
+rx_expected_off	Rx kutilmoqda - o'chirilgan (egasi bayrog'i)
+rx_expected_on	Rx kutilmoqda - yoqilgan (egasi bayrog'i)
+rx_note_ph	Retsept bo'yicha eslatma (ixtiyoriy - sizning so'zlaringiz)
+batch_ph	Partiya raqami.
+expiry_ph	Muddati (YYYY-AA-DD)
+expiry_alerts	Muddati tugashi haqida ogohlantirishlar (keyingi 7 kun)
+expiry_none	Keyingi 7 kun ichida hech qanday partiyalar muddati tugamaydi.
+rx_nudge	Egasi Rx / Schedule H bilan belgilandi - agar kerak bo'lsa, eslatma qo'shing.
+unlock	Qulfni ochish
+sell	Sotish
+buy	Xarid
+books	Kunlik daftar
+books_help	Bugungi pozitsiya. Sotish = pul. Sotib olish = xaridlar va xarajatlar. Tomonlar = kredit mijozlari va yetkazib beruvchilar.
+buy_help	Xarajat orderlari va yetkazib beruvchi hisoblari (pul chiqishi). Hisobda qolgani kontragent daftarida qoladi.
+sell_money_in	Dori-darmonlarni sotish
+buy_money_out	Xarajat / yetkazib beruvchi hisobi
+record_purchase	Xaridni yozish
+add_expense	Xarajat orderi
+bank_book	Bank daftari
+credit_help	Kontragent identifikatori yagona (ismlar takrorlanishi mumkin). Mijoz nasiya hisobini yuritadi (bizga qarzdor); yetkazib beruvchi bizga tovar sotadi (biz qarzdormiz); ikkalasi ham boʻladi. Daftarlar alohida qoladi; hisobotlar sofni koʻrsatadi.
+party_kind_ph	Rollar: Mijoz, Yetkazib beruvchi, ikkalasi…
+reports_help	Kunlik daftar, qarzdorlar va haqdorlar, bank daftari, xarajat orderlari, foyda va zarar.
+reports_today	Kunlik daftar (bugun)
+reports_month	Foyda va zarar (oy)
+reports_aging	Toʻlanmagan / Dt-Kt
+reports_balance_sheet	Balans
+reports	Bank daftari va F&Z
+undo	Bekor qilish
+stock_minus	− Zaxira
+stock_plus	+ Zaxira
+settle_cash	Naqd yopish
+settle_card	Karta bilan yopish
+items	Dorilar
+nav_items	Dorilar
+items_help	Elementni tahrirlash uchun ustiga bosing. Yangi element shaklni tozalaydi. Ism yoki qisqa kod bo'yicha qidiring, narxni belgilang (0 yaxshi), keyin Qo'shing. Allaqachon qayd etilgan savdolar o'z nomini saqlab qoladi.
+add_item	Mahsulot qoʻshish
+new_item	Yangi mahsulot
+adding_item	Yangi mahsulot qoʻshilmoqda
+editing_item	Tahrirlash
+save	Saqlash
+remove	Olib tashlash
+removed_items	Olib tashlangan mahsulotlar
+removed_help	Qayta tiklash ob'ektni xuddi avvalgidek - narx, fotosurat va toifaga qaytaradi.
+restore_item	Tiklash
+empty_catalog	Hali dori-darmonlar yo'q.
+total	Jami
+cash	Naqd
+upi	UPI
+card	Karta
+credit	Kontragentlar
+clear	Tozalash
+today_prefix	Bugun
+owed	toʻlanmagan
+back	Orqaga
+sold_out	Mavjud emas
+restock	Qayta toʻldirish
+not_tracked	Kuzatilmaydi
+in_stock	zaxirada
+marked_sold_out	Mavjud emas deb belgilangan
+qty	Vazn/Miq.
+actual	Haqiqiy
+applied	Qoʻllangan
+note_ph	Izoh (ixtiyoriy)
+rounded	YAXLITLANGAN
+split	Boʻlish
+bill_item_layout	Mahsulot joylashuvi
+bill_item_layout_columns	Ustunlar
+bill_item_layout_stacked	Qatorlab
+bill_item_header	Ustun sarlavhalari
+bill_item_name	Tibbiyot nomi
+bill_item_qty	Miqdor
+bill_item_price	Narx
+bill_item_amount	Summa
+bill_item_note	Rx / savdo eslatmasi
+bill_item_col_sep	Ustun chiziqlari
+slip_col_width	Kenglik (mm)
+paper_heading	Virtual qogʻoz
+paper_size	{w} × {h} mm
+paper_roll	{w} mm rulon
+paper_not_set	qogʻoz hali nomaʼlum
+na	yoʻq
+virtual_width_mm	Virtual kenglik (mm)
+virtual_length_mm	Virtual uzunlik (mm)
+reported_width_mm	Xabar qilingan kenglik (mm)
+reported_length_mm	Xabar qilingan uzunlik (mm)
+reported_paper	Xabar qilingan: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Xabar qilingan — bu printer drayveri sozlangan qogʻoz; ilova uni faqat oʻqiydi, „yoʻq“ esa soʻraladigan drayver yoʻqligini bildiradi. Virtual — printerda haqiqatan bor deb siz aytgan qogʻoz, mm da; boʻsh uzunlik — rulon. Printer oʻz qogʻoziga chop etadi; virtual qogʻoz ilovaga uning qancha qismi haqiqiy qogʻoz ekanini aytadi: oldindan koʻrish, sahifa uzunligi va chek joyi uchun. Printerlarni topish boʻsh virtual qogʻozni toʻldiradi va siz belgilaganini hech qachon oʻzgartirmaydi.
+preview_help	Bu chek pastda tanlangan printerda qanday chop etilsa shunday, uning virtual qogʻozida haqiqiy oʻlchamda. Oq joy — chop etiladigan joy, kulrang qogʻozga printer yetmaydi, xira siyoh esa kesiladi. Toʻqqizta katak — qogʻoz: chek turishi kerak boʻlgan joyni bosing. Uzun chek keyingi sahifalarga oʻtadi. Printer tanlash faqat oldindan koʻrishni oʻzgartiradi.
+slip_col_start	Boshlanish oralig‘i (px)
+slip_col_end	Oxirgi oraliq (px)
+slip_columns	Ustunlar
+slip_col_header	Sarlavha
+slip_columns_help	Har bir ustunning kengligi uning boshlanish va oxirgi oralig‘ini o‘z ichiga oladi. Matn o‘z ustuni ichida qatorga o‘tadi; kontent kengligidan oshgan qism qog‘ozda ham, oldindan ko‘rishda ham kesiladi.
+bill_total_qty_label	Jami miqdor yorligʻi
+bill_total_subtotal_label	Oraliq summa yorligʻi
+bill_total_grand_label	Yakuniy summa yorligʻi
+bill_total_paid_label	Toʻlangan yorligʻi
+bill_meta_pair	Qatorni birga
+bill_pair_alone	Yolgʻiz
+bill_item_piece_on	Yoniq
+bill_item_piece_off	Oʻchiq
+bill_total_qty	Jami miqdor
+bill_total_subtotal	Oraliq summa
+bill_total_grand	Yakuniy summa
+bill_total_number_under	Son shuning ostida
+bill_total_caption_under	Yorliq shuning ostida
+bill_total_own_line	Oʻz qatori
+bill_total_caption_with	Son bilan birga
+bill_total_caption_none	Yorliqsiz
+bill_total_place_help	Oʻz qatori bu jamini alohida chop etadi. Ustun ostida boʻlsa, uning soni oʻsha tovar ustunida, shu qatorning oʻlchami va qalinligida chop etiladi; bir ustun band boʻlguncha jamilar bitta safni boʻlishadi, soʻng yangi saf boshlanadi. Yorliq son bilan birga, boshqa ustun ostida turadi yoki tushirib qoldiriladi. Soliq, xizmat, yaxlitlash va toʻlov qatorlari Oraliq summa oʻrniga ergashadi.
+kot_unassigned	Tayinlanmagan
+settings_hub_help	Bir vaqtda bitta boʻlimni oching — kamroq aylantirish, aniqroq tanlov.
+settings_sec_language	Til va valyuta
+settings_sec_country	Mamlakat va soliq
+settings_sec_tills	Boshqa qurilmalar
+settings_sec_brand	Sizning brendingiz
+settings_sec_units	Birliklar va aylantirish
+settings_sec_pickers	Soliq stavkalari
+settings_sec_printers	Printerlar
+settings_sec_bill	Bill & Slip formati
+settings_sec_selling	Sxemalar va savdo
+settings_sec_alerts	Ogohlantirishlar
+alerts_help	Holat xabarlari siz uchun ekranda qancha turadi (shu kirish).
+snack_secs_ph	Soniya (3–60, odatiy 10)
+snack_secs_save	Ogohlantirish vaqtini saqlash
+snack_secs_saved	Ogohlantirish vaqti saqlandi — {n} soniya
+settings_sec_backup	Zaxira nusxa va tiklash
+settings_sec_diag	Diagnostika
+diag_privacy_help	Jurnallar shu qurilmada qoladi. Sirlar (PIN, parollar) hech qachon saqlanmaydi. Qurilmadan tashqariga paket ulashish har safar sizning aniq ruxsatingizni talab qiladi — hech qachon sotilmaydi va uchinchi tomonga berilmaydi.
+diag_level	Batafsillik darajasi
+diag_level_error	Xatolar
+diag_level_warn	Ogohlantirishlar
+diag_level_info	Maʼlumot
+diag_level_debug	Nosozlik
+diag_support_start	30 daqiqalik yordam seansini boshlash
+diag_support_stop	Yordam seansini tugatish
+diag_support_started	Yordam seansi yoniq — 30 daqiqa Nosozlik batafsili
+diag_support_ended	Yordam seansi tugadi
+diag_export_local	Mahalliy nusxani eksport qilish
+diag_export_local_done	Mahalliy diagnostika tayyor: {path} — nusxani qayerga saqlashni tanlang
+diag_approve_send	Qurilmadan tashqariga ulashishni tasdiqlash
+diag_send_help	Tasdiq bitta paket uchun, keyin muddati tugaydi. Vaqtinchalik — faqat mahsulotni tuzatish yoki yaxshilash uchun. Uchinchi tomonga berilmaydi. Linux, Windows, macOS va Androidda ishlaydi.
+diag_send_approved	Ulashish bitta paket uchun tasdiqlandi (tez orada tugaydi)
+diag_export_send	Ulashish paketini yaratish (tasdiq kerak)
+diag_export_send_done	Ulashish paketi tayyor: {path} — qayerga saqlashni tanlang, soʻng faqat Kumkaj yordamiga yuboring
+diag_save_bundle	Diagnostika nusxasini saqlash
+diag_bundle_saved	Diagnostika nusxasi saqlandi: {path}
+diag_bundle_failed	Diagnostika nusxasi u yerda saqlanmadi — qayta urinib koʻring
+diag_clear	Diagnostika jurnallarini tozalash
+diag_cleared	Diagnostika jurnallari tozalandi
+sidebar_settings	Yon panel
+sidebar_settings_help	Yon relsdagi kabi belgilar. Tartibni oʻzgartirish uchun qatorni sudrang. Koʻrsatish yoki yashirish uchun tugmani aylantiring. Sozlamalar va Qulf har doim panelda qoladi.
+sidebar_always_on_short	Har doim yoniq
+sidebar_menu_items	Mahsulotlar
+sidebar_enable_all	Hammasini yoqish
+sidebar_disable_all	Hammasini oʻchirish
+sidebar_order_saved	Yon panel tartibi saqlandi
+sidebar_visibility_saved	Yon panel koʻrinishi saqlandi
+sales	Savdo
+day_close	Kunni yopish
+reports_expenses	Bank daftari va F&Z
+nav_reports	Hisobotlar
+nav_settings	Sozlamalar
+nav_lock	Qulflash
+all_items	Barcha mahsulot
+frequent	Tez-tez
+added_items	Qoʻshilgan mahsulot(lar)
+added_items_empty	Bu hisobda hali hech narsa yoʻq — “Barcha” bandidan yoki toifadan element qoʻshing.
+frequent_config_help	Tugallangan hisob-kitoblardan eng ko'p sotilgan narsalar. Qancha kun ko'rish va qancha narsalarni ko'rsatishni belgilang.
+frequent_days_ph	Kunlar (1)
+frequent_limit_ph	Mahsulotlar (24)
+frequent_apply	Qoʻllash
+frequent_saved	Tez-tez: ​​oxirgi {d} kun(lar), eng yaxshi {n} — {c} elementlari
+frequent_empty	Bu davrda hali yopilgan savdo yoʻq — hisobni yoping (Sozlamalar ruxsat bersa ₹0 boʻladi) va shu yerda chiqadi.
+zero_sales	Nol qiymatli savdo
+zero_sales_help	Narxi ₹0 bo‘lgan mahsulotlarga va ₹0 dan hisob-kitob qilishga ruxsat bering (bepul / egasining xohishi). Sukut bo'yicha yoqilgan, shuning uchun bepul muqovalar tez-tez va kunlik kitoblarda ko'rinadi.
+zero_sales_on	₹0 ga ruxsat
+zero_sales_off	Narx talab qilish
+zero_sales_saved_on	Nol qiymatli savdoga ruxsat
+zero_sales_saved_off	Savdo narxi ₹0 dan yuqori boʻlishi kerak
+added	Qoʻshildi
+owes_word	qarzdor
+selected_word	Tanlangan
+chip_clear_credit	tozalash — Nasiya yoki avans olish
+chip_missing_customer	Tanlangan mijoz yoʻq — qayta tanlang
+chip_no_customer	Hali mijoz yoʻq — ism yozing, soʻng Nasiyani bosing
+credit_summary_fmt	{} mijoz · ochiq nasiya {} · ushlab turilgan avans {}
+recent_label	Yaqinda:
+inventory	Ombor
+branches	Filiallar
+credit_customers	Kontragentlar (nasiya va yetkazib beruvchilar)
+customer_name_ph	Kontragent nomi
+new_customer_ph	Yangi kontragent nomi
+item_price_ph	Narx
+start_template	Mahsulot
+team	Jamoa
+team_pins	Jamoa va PIN
+my_pin_settings	Mening PIN kodim
+settings_hub_help_my_pin	Shu qurilmada kirgan odamning qulf ochish PIN kodini oʻzgartiring.
+team_self_help	Bitta kirish: yangi PIN, yangi parol yoki ikkalasi. Borini saqlash uchun katakni boʻsh qoldiring. Boshqa ekran yoki huquq kerak boʻlsa, Egadan soʻrang.
+pick	Tanlash
+advance	Avans
+owner	Egasi
+staff	Xodimlar
+photo	Rasm
+ok	OK
+this_shop	Server
+extra_till	Mijoz
+off	Oʻchiq
+server	Server
+client	Mijoz
+language_currency	Til va valyuta
+language	Til
+language_setup_hint	Shu qurilma tiliga ergashing yoki oʻzingiz tanlang.
+lang_follow_platform	Qurilma tili
+lang_pick_user	Til tanlash
+lang_platform_now	Hozir qurilma tili
+selected_language	Tanlangan
+this_device	SHU QURILMA
+device_use_q	Bu qurilma qanday ishlatiladi?
+choose_server	Server tanlang
+choose_server_hint	Mavjud serverni oching yoki boshqa biznes uchun yangisini yarating.
+create_new_server	Yangi server yaratish
+open_server	Ochish
+new_server_name_ph	Yangi server nomi (ixtiyoriy)
+server_remove_pin_ph	Serverni olib tashlash uchun eganing PIN kodi
+only_owner_remove_server	Serverni faqat Egasi olib tashlay oladi
+owner_pin_remove_server	Bu serverni olib tashlash uchun eganing PIN kodi kerak
+device_setup_help	Bu qurilma do‘kon (Server) yoki qo‘shimcha kassa (Mijoz) bo‘lishi mumkin. Birini ochish ikkinchisini o‘chirmaydi. Juftlangan Mijoz do‘konni eslaydi — har qayta ishga tushirishda juftlash kodi kerak emas. Hali Server yo‘q bo‘lsa, «Zaxira nusxadan tiklash» tanlagan fayldan kitoblarni ochadi (Sozlamalardagi Tiklash bilan bir xil tekshiruvlar).
+currency	Valyuta
+backup	Zaxira nusxa
+use	Foydalanish
+dont_use	Foydalanmang
+add_branch	Filial qoʻshish
+add_conversion	Aylantirish qoʻshish
+add_dishes_items	Elementlarni qo'shish
+add_item_plain	Mahsulot qoʻshish
+add_note	Izoh qoʻshish
+add_opening_balance	Boshlangʻich qoldiq qoʻshish
+add_staff	Xodim qoʻshish
+add_unit	Birlik qoʻshish
+add_use_name	Bu nomni qoʻshish / ishlatish
+allow_extra_tills	Qoʻshimcha kassalarga ruxsat
+amend	Tuzatish
+apply_country_pack	Mamlakat toʻplamini qoʻllash
+datetime_appearance	Sana va vaqt koʻrinishi
+datetime_appearance_help	Kitoblar yil birinchi RFC3339 ni ichida saqlaydi. Bu sanalar va soatlarning hisob-kitoblar, hisobotlar va ekrandagi ko'rinishini o'zgartiradi.
+datetime_example	Hozirgi misol: {ex}
+date_order	Sana tartibi
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Soat
+time_format_24h	24 soat
+time_format_12h	12 soat
+attach_bill_photo	Hisob rasmini biriktirish
+attach_pdf	PDF biriktirish
+attach_photo	Rasm biriktirish
+attachments_last_expense	Ilovalar (oxirgi xarajat)
+bank	Bank
+bank_in	Bankka kirim
+bank_out	Bankdan chiqim
+bank_reconciliation	Bank solishtiruvi
+bank_to_till	Bank → kassa
+book_add_dish	Kitob — element qo‘shing
+book_opening_credit	Daftar — boshlangʻich nasiya
+branch_name_sell_ph	Sotiladigan filial nomi
+bring_my_book	Daftarimni olib kelish
+business_tax_id_ph	Biznes soliq raqami
+caption_bank	BANK
+caption_bills	HISOBLAR
+caption_outstanding	TOʻLANMAGAN
+caption_payments_today	TOʻLOVLAR BUGUN
+caption_today	BUGUN
+card_amount_ph	Karta summasi
+cash_amount_ph	Naqd summa
+cash_memo	Naqd yozuv
+choose_icon	Belgi tanlash
+choose_logo	Logotip tanlash
+clear_icon	Belgini tozalash
+clear_photo	Rasmni tozalash
+copy_day_book_csv	Kunlik daftarni CSV nusxalash
+copy_day_close	Kun yopishni nusxalash
+copy_items_csv	Mahsulotlarni CSV nusxalash
+copy_outstanding_csv	Toʻlanmaganni CSV nusxalash
+copy_parties_csv	Kontragentlarni CSV nusxalash
+copy_party_ledger_csv	Kontragent daftarini CSV nusxalash
+copy_receipt	Kvitansiyani nusxalash
+share_whatsapp	WhatsApp ulashish
+lan_pages_heading	Wi‑Fi tarmog‘idagi mijozlar sahifalari
+lan_pages_help	Ushbu doʻkonning Wi‑Fi tarmogʻida mijozlar sahifalari displey va fikr-mulohaza uchun ishlaydi. Mobil internet foydalanuvchilari keyinroq bulutga muhtoj. Karta terminali yoki to'lov havolasi ixtiyoriy va hisoblagichni hech qachon bloklamaydi.
+diag_send_heading	Qurilmadan tashqariga ulashish
+crm_heading	Mijozlar va xabarlar
+crm_help	Tugʻilgan kun, sodiqlik, faol emas va eng yaxshi mehmonlar — SMS yoki WhatsApp navbati. Xabarda {name} va {points} ishlating. Egasi yuborishni bosadi; hech narsa oʻzi ketmaydi.
+crm_queue_sms	SMS navbatiga qoʻyish
+crm_queue_wa	WhatsApp navbatiga qoʻyish
+crm_seg_bday_week	Tugʻilgan kun haftasi
+crm_seg_bday_month	Tugʻilgan kun oyi
+crm_seg_phone	Telefonli
+crm_seg_loyalty	Sodiqlik
+crm_seg_inactive	Faol emas
+crm_seg_top	Eng koʻp sarflaganlar
+birthday_ph	Tugʻilgan kun (MM-DD yoki YYYY-MM-DD)
+crm_message_ph	Tugʻilgan kuningiz bilan, {name}! Sizda {points} ball bor.
+till_apply_redeem	Hisobga qoʻllash
+till_clear_redeem	Ishlatishni tozalash
+till_wallet_topup	Hamyonni toʻldirish
+till_issue_voucher	Vaucher berish
+till_points_ph	Ishlatiladigan ballar
+till_wallet_ph	Sarflash uchun hamyon summasi
+till_voucher_code_ph	Vaucher kodi
+till_voucher_amt_ph	Vaucher summasi (boʻsh = hammasi)
+till_wallet_topup_ph	Hamyon toʻldirish summasi
+till_voucher_issue_amt_ph	Beriladigan vaucher summasi
+till_voucher_issue_code_ph	Yangi vaucher kodi
+bulk_price_apply	Ommaviy narxni qoʻllash
+copy_report	Hisobotni nusxalash
+counted_cash_ph	Tortmadagi sanalgan naqd
+country_tax	Mamlakat va soliq
+create_backup	Zaxira nusxa yaratish
+credit_limit_heading	Nasiya limiti (tanlangan / nomlangan kontragent)
+delete_party	Tanlangan kontragentni oʻchirish
+done_open_books	Tayyor — daftarlarni ochish
+drawer_count	Tortma sanovi (ixtiyoriy)
+expense_heading	Xarajat
+export_day	Kunni eksport qilish
+extra_note_bill_ph	Bu hisob / savdoga qoʻshimcha izoh
+extra_tills_heading	Qoʻshimcha kassalar
+other_devices_help_heading	Boshqa qurilmalarni sozlash
+other_devices_help	Bu qurilmada (Server): Boshqa qurilmalar → Qo‘shimcha tilllarga ruxsat berish. Ulanish kodi va Wi‑Fi manziliga e'tibor bering. Agar paydo bo'lsa, Boshqa qurilmalarga ulanishga ruxsat berish ga teging. Kompyuterda “Ushbu kompyuterdan boshlash” tugmasini bosing. Boshqa qurilmalarda: ilovani o'rnating, Mijoz rejimini tanlang, do'kon serverini toping (yoki manzilni kiriting), juftlash kodini kiriting, Hozir juftlash. Agar Wi-Fi uzilib qolsa, buyurtmalar qurilmada kutiladi va Server yana javob berganida ketadi. Serverda qo‘shimcha printerlar o‘rnatilgan (Sozlamalar → Printerlar) — qo‘shimcha to‘lovlar u yerga hisob-kitoblarni yuboradi.
+forget_shop	Bu doʻkonni unutish
+goods_received	Qabul qilingan tovar
+import_day	Kunni import qilish
+import_items_csv_plain	Mahsulotlarni CSV import qilish…
+import_parties_csv	Kontragentlarni CSV import qilish…
+item_name	Mahsulot nomi
+login_id_ph	Foydalanuvchi nomi
+mark_cleared	Tozalangan deb belgilash
+new_party_clear	Yangi kontragent (shaklni tozalash)
+new_party_kind_supplier_ph	Yangi kontragent turi (Yetkazib beruvchi)
+next_order	Keyingi buyurtma (kassani tozalash)
+note_gstin_ph	Izoh / GSTIN / shartnoma eslatmasi
+notes_attach_party	Izohlar va ilovalar (tanlangan kontragent)
+notes_attach_sale	Izohlar va ilovalar (tanlangan savdo)
+on_account_ap	Hisobga (AP)
+org_optional_ph	Tashkilot (ixtiyoriy)
+paid_by	Toʻlagan
+paid_now	Hozir toʻlandi
+pair_now	Hozir juftlash
+pairing_code_ph	Juftlash kodi
+party_name_selected_ph	Kontragent nomi (yoki tanlanganni ishlatish)
+password_ph	Parol
+pay_ap_card	AP ni karta bilan toʻlash
+pay_ap_cash	AP ni naqd toʻlash
+pay_ap_heading	Ularga qarzdorligimizni toʻlash (AP)
+pay_ap_upi	AP ni UPI bilan toʻlash
+pay_selected_heading	Tanlanganni toʻlash (qarzni yopish / avans olish)
+print_open	Chop etish / ochish
+reason_amend_ph	Tuzatish / bekor / qaytarish sababi
+reason_note_ph	Sabab / izoh (isrof, sanoq, …)
+record_day_close	Kun yopishni yozish
+business_day	«Bugun» qachon yangidan boshlanadi?
+business_day_help	«Kun yopilguncha» tanlansa, kun yopilishini yozmaguningizcha «Kunlik daftar» yarim tundan keyin ham davom etadi. «Taqvim boʻyicha yarim tun» tanlansa, kun mahalliy vaqt bilan 00:00 da kesiladi.
+biz_day_until_close	Kun yopilguncha
+biz_day_midnight	Taqvim boʻyicha yarim tun
+business_day_saved	Ish kuni saqlandi
+report_day_lens	«Bugun» ni koʻrsatish tartibi
+report_day_lens_help	Faqat koʻrinish — «Kunni yopish» qachon «Bugun» ni yangidan boshlashini oʻzgartirmaydi. «Kun yopilishi boʻyicha» oxirgi kun yopilishidan hisoblaydi; «Yarim tun boʻyicha» mahalliy vaqt bilan 00:00 da kesadi.
+report_lens_day_close	Kun yopilishi boʻyicha
+report_lens_midnight	Yarim tun boʻyicha
+refresh_from_shop	Doʻkondan yangilash
+refund	Qaytarish
+remove_selected	Tanlanganni olib tashlash
+request_bill	Hisob soʻrash
+restaurant_name_ph	Do'kon nomi (ixtiyoriy)
+restore_backup	Zaxira nusxadan tiklash
+role_both	Ikkalasi
+role_admin	Maʼmur
+role_cashier	Kassir
+role_customer	Mijoz
+role_manager	Menejer
+history_retention	Savdo tarixi
+history_retention_help	Eski sotuvlar va eski chiptalarni avtomatik tozalash. Dori-darmonlar, xodimlar va sozlamalar qoladi. Clear endi barcha savdo qatorlarini oʻchiradi va sozlashni davom ettiradi.
+history_off	Saqlash
+history_day_close	Kun yopilganda
+history_after_hours	Soatlardan keyin
+history_hours_ph	Soat (1–168, odatiy 4)
+history_hours_save	Soatlarni saqlash
+history_clear_now	Tarixni hozir tozalash
+history_hours_saved	Tarix soatlari saqlandi
+rollup	Jamlama
+save_brand	Brendni saqlash
+save_business_id	Biznes raqamini saqlash
+save_features	Saqlash
+save_features_named	{name} saqlash
+save_features_ok	{name} sozlamasi saqlandi
+save_names	Nomlarni saqlash
+second_way	Ikkinchi yoʻl
+server_ip_ph	Server IP (mas. 192.168.1.10)
+set_credit_limit	Kontragentga limit qoʻllash
+set_login_selected	Kirishni tanlanganga qoʻllash
+set_login_named	Kirishni {name} ga qoʻllash
+shop	Doʻkon
+show	Koʻrsatish
+spreadsheet_csv	Jadval (CSV)
+start_fresh	Yangidan boshlash
+stop_extra_tills	Qoʻshimcha kassalarni toʻxtatish
+backup_auto	Har kuni avtomatik zaxira nusxa · oxirgisi {when} · oxirgi 14 kun {dir} da saqlanadi.
+backup_auto_none	Har kuni avtomatik zaxira nusxa — birinchisi birozdan ishga tushadi.
+backup_copy_to	Nusxa {dir} ga ham boradi.
+backup_copy_btn	Zaxira nusxalarni jildga ham nusxalash…
+autostart_off	Shu kompyuter bilan boshlash
+autostart_on	Shu kompyuter bilan ishga tushadi ✓ — toʻxtatish uchun bosing
+autostart_done_on	Bu kompyuter ishga tushganda ilovani ochadi — tok oʻchganidan keyin doʻkon serveri qaytadi.
+autostart_done_off	Bu kompyuter ishga tushganda ilovani endi ochmaydi.
+device_forgotten	Doʻkon bu qurilmani unutdi — doʻkonning joriy kodi bilan qayta juftlang. Unda kutayotgan buyurtmalar saqlanadi.
+lan_offline	Doʻkon serveriga ulanib boʻlmaydi
+forget_device	Unutish
+last_seen	koʻrilgan
+copy_pair_code	Juftlash kodini nusxalash
+new_pair_code	Yangi juftlash kodi
+pair_finishing	Juftlash yakunlanmoqda… doʻkon daftarlari qoʻllanilmoqda
+pair_opening	Kassa ochilmoqda…
+lan_offline_waiting	Serverga ulanib boʻlmaydi · {n} kutmoqda
+lan_connecting	Doʻkonga ulanmoqda…
+lan_live	Jonli
+lan_sending	{n} yuborilmoqda
+lan_sign_in_to_send	{n} yuborish uchun qayta kiring
+lan_pair_again	Bu qurilmani qayta juftlang
+lan_update_app	Ilovani yangilang — bu qurilma va doʻkon serverining versiyalari turlicha
+allow_firewall	Boshqa qurilmalarga ulanishga ruxsat berish
+firewall_blocked	Bu kompyuterning fayrvoll boshqa qurilmalarni toʻsmoqda — Boshqa qurilmalarga ulanishga ruxsat berishni bosing.
+firewall_waiting	Administrator soʻrovini kutmoqda…
+lan_join_help	Boshqa qurilmada: Mijoz rejimi → Doʻkon serverini topish (yoki {addr} yozish) → juftlash kodi {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Manzil olish uchun bu qurilmani Wi‑Fi ga ulang.
+lan_not_listening	Qurilmalarni qabul qilmaydi ({port} port band). Ilovani qayta ishga tushiring.
+lan_tills_off	Qoʻshimcha kassalar oʻchiq. Boshqa qurilma qoʻshilishi uchun ruxsat bering.
+paired_with	Juftlangan · {url}
+not_paired	Juftlanmagan
+choose_device_use	Server yoki Mijozni tanlang.
+paired_note	Juftlangan. Sotish uchun qulfni oching yoki oxirgisi uchun Yangilang.
+last_update_at	Oxirgi yangilanish: {time}.
+pair_intro	Serverni toping yoki manzil va juftlash kodini yozing.
+queue_waiting	Doʻkonga yetishni kutmoqda ({n}):
+queue_tries	{n} marta urinib koʻrildi · oxirgi javob: {e}
+save_backup_copy	Zaxira nusxa saqlash…
+backup_copy_saved	Zaxira nusxa saqlandi — uni shu qurilmadan tashqarida saqlang (USB yoki boshqa qurilma)
+backup_copy_overdue	{n} kundan beri zaxira nusxa bu qurilmadan chiqmadi — Sozlamalar → Zaxira nusxa
+backup_copy_failed	Zaxira nusxa u yerda saqlanmadi — boshqa joy tanlang
+clock_off	Bu qurilma soati doʻkon serveridan {min} daqiqa farq qiladi — toʻgʻri vaqtni qoʻying
+printers_heading	Printerlar
+printers_help	Printerlarni toping, uni tanlash uchun biriga teging, so‘ngra faqat shu qurilmada sinov sahifasini chop eting. Bill printerlari: Bill & Slip formati → Bill.
+printers_host_only	Printerlar do'kon qurilmasiga (Server) o'rnatiladi. Bu to'lovlar va eski chiptalarni u erga yubormaguncha - Serverda qolishni toping / qo'shing / tayinlang. Sinov sahifasi va hisobni chop etish hajmi Serverga o'tadi.
+printers_find_heading	Printerlarni topish
+printers_find_tip	Qidiruv shu qurilmani skanerlab, roʻyxatni yangilab turadi.
+printers_pool_empty	(hali yoʻq — Qidiruvni bosing)
+printer_assign_dd	Haqiqiy printer: {place}
+printer_assign_pick	Haqiqiy printerni tanlash
+printer_profile_heading	Joylashuv
+vp_delivery_heading	Yetkazib berish
+vp_delivery_help	Ushbu virtual printer vazifalarni qanday yuboradi - OS hujjati, xom baytlar yoki ESC/POS. Slip tarkibi (turi o'lchami, o'rami, chekkalari) bu erda emas, hisob-kitob / Slip formatiga qarab belgilanadi.
+vp_delivery_spooler	OT hujjati (tizim navbati)
+vp_delivery_escpos	ESC/POS termal buyruqlari
+virtual_printer_new	Yangi virtual printer
+virtual_printer_selected	„{name}“ tahrirlanmoqda — almashtirish uchun roʻyxatdagi boshqasini bosing
+config_layout_portrait	Tik
+config_layout_landscape	Yotiq
+config_send_os	Tizim navbati
+config_send_escpos	ESC/POS
+virtual_printers_heading	Virtual printerlar
+virtual_printers_empty	Hali virtual printer yoʻq — pastda qiymatlarni qoʻying, soʻng Saqlash. Boʻlgach, tahrirlash uchun roʻyxatdagi birini bosing.
+virtual_printer_name_ph	Virtual printer nomi (ixtiyoriy)
+virtual_printer_create	Virtual printer yaratish
+virtual_printer_save	Virtual printerni saqlash
+virtual_printer_delete	Virtual printerni oʻchirish
+virtual_printer_created	„{name}“ virtual printeri yaratildi
+virtual_printer_deleted	„{name}“ virtual printeri oʻchirildi
+virtual_printer_updated	Virtual printer yangilandi
+virtual_printer_updated_named	„{name}“ virtual printeri yangilandi
+virtual_draft_layout	Keyingi virtual printer uchun qiymatlar qoʻyildi
+virtual_need_real	Avval haqiqiy printerni tanlang
+virtual_need_select	Oʻchirish uchun virtual printerni tanlang
+real_printer_selected	Tanlandi: {name}
+route_editing	Tahrirlanmoqda: {name}
+route_cleared	{name} tozalandi
+route_tap_selected	tanlandi
+printer_target_ph	Tizim printeri nomi yoki host:9100
+printer_target_default	shu kompyuterning odatdagi printeri (boʻsh manzil)
+route_bill	Hisob
+station_print_pick_first	Avval dispanser bo'limini tanlang
+bill_printers_dd	Hisob printerlari
+bill_printers_dd_n	hisob uchun {n} printer · oʻzgartirish uchun bosing
+printer_mode_first	Birinchi ishlagani
+printer_mode_all	Hammasiga chop etish
+station_vp_attached	Printer ulandi
+station_vp_detached	Printer stansiyadan olib tashlandi
+print_test_page	Sinov sahifasini chop etish
+no_printer_assigned	Printer yoʻq
+test_page_pick_first	Avval sinov sahifasi uchun printer(lar)ni tanlang — soʻng Sinov sahifasini chop etish
+test_printers_dd	Sinov sahifasi printerlari
+test_printers_dd_n	sinov sahifasi uchun {n} printer · oʻzgartirish uchun bosing
+test_printer_picked	Sinov: {name}
+test_printer_cleared	Sinov yoʻq: {name}
+test_page_sent_n	Sinov sahifasi {n} printerga yuborildi
+printers_saved	Saqlandi
+test_page_sent_one	Sinov sahifasi {name} ga yuborildi — oʻsha printerni tekshiring
+printers_found	Topildi {n}: {list}
+printers_find_synced	Topildi {n} — {new} yangi
+printer_already_added	allaqachon qoʻshilgan
+printer_already_saved	Allaqachon saqlangan: {name}
+find_printers	Printerlarni topish
+printers_looking	Qidirilmoqda…
+saving_printer	Printer qoʻshilmoqda…
+cancelled	Bekor qilindi
+press_back_again_exit	Chiqish uchun Orqaga tugmasini yana bosing
+printers_tap_find	Bu qurilma ishlata oladigan printerlar roʻyxati uchun Qidiruvni bosing.
+printers_none_found	Hech narsa topilmadi — tizim printeri nomi yoki IP yozing (mas. 192.168.1.50).
+printer_from_find	{name} qoʻshildi
+queue_refused	Doʻkon qabul qilmadi ({n}) — har birini kassada tekshiring:
+clear_not_accepted	Tekshirildi — bu roʻyxatni tozalang
+device_name_ph	Bu qurilmaning nomi
+lan_last_update	oxirgi yangilanish {time}
+lan_not_accepted	{n} qabul qilinmadi
+connected_now	hozir ulangan
+backup_failed	Oxirgi avtomatik zaxira nusxa amalga oshmadi: {e}
+backup_overdue	{n} kundan beri zaxira yoʻq — nusxa olishi uchun ilovani shu qurilmada ochiq tuting.
+disk_low	Bu qurilmada faqat {mb} MB boʻsh — zaxira nusxalar tez orada amalga oshmaydi. Joy boʻshating.
+connection_to_shop	Doʻkonga ulanish
+supplier_name_ph	Yetkazib beruvchi nomi (yoki kontragent)
+supplier_ph	Yetkazib beruvchi
+switch_device	Bu qurilmani almashtirish
+take_payment	Toʻlov qabul qilish
+tax_added_till	{tax} tashqari
+tax_inside_price	{tax} ichida
+tax_invoice	Soliq hisob-fakturasi
+till_to_bank	Kassa → bank
+units_heading	Oʻlchov birliklari
+unlock_after_pairing	PIN kiriting
+unlock_with_login	Kirish bilan qulfni ochish
+unmark	Belgini olish
+update_my_password	Parolimni yangilash
+update_my_pin	Kirishimni yangilash
+duress_heading	Favqulodda qulf ochish PIN (faqat Egasi)
+duress_help	Ixtiyoriy. Agar bu PIN kod sizniki o‘rniga qulfni ochishda kiritilsa, barcha kitoblar yozuvlari o‘chiriladi (savdolar, daftarlar, tarix) va kassa Egasi ko‘rinishida ochiladi — dori-darmonlar, narxlar, hisoblagichlar, xodimlar va sozlamalar qoladi. Sxema va konfiguratsiya o'chirilmaydi. Agar siz qulfni ochishga majbur bo'lsangizgina foydalaning. Bo'sh qoldiring va o'chirish uchun saqlang. Hech kimning PIN-kodi bilan bir xil emas.
+duress_pin_ph	Favqulodda PIN (4–12 raqam)
+duress_confirm_ph	Tasdiqlash uchun qayta yozing
+save_duress_pin	Favqulodda PIN ni saqlash
+clear_duress_pin	Favqulodda PIN ni oʻchirish
+duress_on	Favqulodda qulf ochish PIN yoniq
+duress_off	Favqulodda qulf ochish PIN oʻchiq
+duress_saved	Favqulodda qulf ochish PIN saqlandi
+duress_cleared	Favqulodda qulf ochish PIN oʻchirildi
+upi_amount_ph	UPI summasi
+void	Bekor qilish
+write_off_ap	AP ni hisobdan chiqarish
+write_off_heading	Hisobdan chiqarish (toʻlovsiz tozalash)
+write_off_nil	Hisobdan chiqarish / nol qoldiq
+your_brand	Brendingiz (ilova ichida)
+your_categories	Toifalaringiz
+account_kind	Hisob turi (bittasini bosing)
+actual_total_cap	HAQIQIY JAMI
+amend_help	Tuzatish, bekor qilish yoki qaytarish uchun savdoni tanlang. Tuzatishlar toʻliq tarixni saqlaydi. Yaxlitlangan Jami Qoʻllanilganga teng boshlanadi — faqat yaxlitlash uchun tahrirlang. Bekor qilish va qaytarish Egasi yoki Menejer PIN ini soʻrashi mumkin (yuqorida kiritiladi; ismingiz bilan yoziladi).
+applied_total_cap	QOʻLLANILGAN JAMI
+bank_balance	Bank qoldigʻi
+bank_net_today	Bugungi bank sof
+branch_export_help	Eksport branch_snapshot_CODE_DATE.json faylini zaxira papkasiga yozib, almashish buferiga nusxalaydi. Boshqa nuqtaning kunini import qilish uchun faylini shu papkaga import_branch_snapshot.json deb saqlang, soʻng Importni bosing.
+brand_shown_help	Ilova ichidagi ekranlarda koʻrinadi. Bu qurilmadagi oʻrnatilgan ilova nomi va belgisi platforma roʻyxatidagidek qoladi.
+app_icon	Ilova belgisi
+logo_help	Ilova ekranlaridagi doʻkon belgisi (ixtiyoriy).
+onboard_layout	Nima olasiz
+item_photo_help	Ixtiyoriy. Surat boʻlmasa mahsulot nomining bosh harflarini koʻrsatamiz.
+stamp_heading	Muhr
+stamp_image_help	Chop etilgan veksellar va mijoz ekranidagi ixtiyoriy shtamp tasviri.
+payment_qr_heading	Toʻlov QR
+payment_qr_image_help	Xarajatlar va mijozlar ekranida statik QR; aks holda toʻlov yuqoridagi VPA dan dinamik UPI QR-dan foydalanadi.
+cash_in_hand	Kassadagi naqd
+change_my_pin_heading	Mening kirishim
+connect_to_server	Serverga ulanish
+counter_locked	Kassa 01 · Qulflangan
+country_pack_help	Mamlakat toʻplami soliq nomi va hisobini, tezkor toʻlov kanalini va hisobda chop etiladigan biznes identifikatorini qoʻyadi. Kumkaj hech qayerda soliq topshirmaydi va davlat elektron hisob-fakturasini bermaydi.
+currency_use_help	Qoʻllab-quvvatlanadigan har qanday valyuta uchun aylantirib Ishlatishni bosing.
+day_close_help	Kunni yopishni yozish ushbu xulosani (va sanalsa, tortma farqini) audit jurnaliga saqlaydi. Sotishni toʻxtatmaydi.
+expenses_word	Xarajatlar
+feature_access_help	Nimani ocha olishi — ixtiyoriy; yuqoridagi ish allaqachon andozani qoʻyadi
+fresh_book_tabiyat	Yangi = bo'sh katalog (keyinroq elementlarni qo'shing). Kitob = ochilish aktsiyasini yozing va quyida sizga kim qarzdor.
+fresh_selected	Fresh tanlandi — katalog boʻsh qoladi. Tayyor boʻlganingizda Tayyor ni bosing.
+gross_word	Yalpi
+how_start	Qanday boshlamoqchisiz?
+later_country_pack	Keyin: Sozlamalar → soliq va toʻlov yorliqlari uchun mamlakat toʻplamini qoʻllang.
+local_badge	MAHALLIY
+mix_type_hint_tabiyat	Kerak boʻlsa naqd / UPI / karta / kreditga boʻling. Kredit uchun yuqorida mijoz kerak.
+money_in_sales	Kirim pul (savdo)
+net_word	Sof
+offline_badge	OFLAYN
+optional_login_help	Ixtiyoriy kirish (id + parol). Egasi bir marta qoʻyadi; parolni keyin faqat foydalanuvchi oʻzgartira oladi.
+or_unlock_login	Yoki kirish id + parol bilan qulfni oching
+or_unlock_shop_login	Yoki do‘kon loginidan oching
+shop_login_help	Ixtiyoriy: PIN o‘rniga shu do‘kon xodimi foydalanuvchi nomi va paroli bilan oching (oflayn ishlaydi).
+cloud_account_title	Tabiyat hisobi
+cloud_account_help	tabiyat.shop/account dagi bilan bir xil hisob bilan ro‘yxatdan o‘ting yoki kiring. Bulut id va bepul rejangizni yaratadi.
+cloud_name_ph	Ism (ixtiyoriy)
+cloud_email_ph	Email
+cloud_password_ph	Parol
+cloud_continue	Davom etish
+cloud_forgot	Parolni unutdingizmi?
+cloud_web_methods	Vebsaytda Google va boshqa usullar
+cloud_signing_in	Kirilmoqda…
+cloud_sending_reset	Qayta o‘rnatish havolasi yuborilmoqda…
+cloud_forgot_sent	Agar o‘sha email hisobga ega bo‘lsa, qayta o‘rnatish havolasi yo‘lda.
+cloud_welcome	{user} · {plan} sifatida kirdingiz
+cloud_created	Hisob yaratildi. Imkoni bo‘lganda emailni tekshirib tasdiqlang.
+cloud_cancel	Bekor qilish
+permission_preset	Ish
+product_only_tabiyat	Tabiyat - bu dorixona operatsion tizimi: dori-darmonlarni sotish, partiyalar/yaroqlilik muddati tugagan buxgalteriya hisobi, kredit va kitoblar — qurilmalaringizda oflayn rejimda. Jadval H / Rx bayroqlari muvofiqlik emas, balki egasi eslatmalari.
+purchases_cogs	Xaridlar (tannarx)
+restore_help	Tiklash: zaxira nusxa tanlang. Kitoblar oʻshanda qanday boʻlsa shunday ochiladi; hozirgi kitoblar avval saqlanadi, shuning uchun buni bekor qilish mumkin.
+wipe_data_heading	Mahalliy maʼlumotlarni oʻchirish
+wipe_data_help	Faqat egasi - Windows o'chirish bilan bir xil tanlovlar. Biznes yozuvlari savdo tarixini tozalaydi, lekin elementlar va sozlamalarni saqlaydi (masalan, favqulodda qulfni ochish PIN-kodi). Do'konni sozlash kitoblar ma'lumotlar bazasini olib tashlaydi. Ekran sozlamalari oynani/tilni tozalaydi. Egasining PIN-kodi bilan tasdiqlang. Jamoada favqulodda qulfni ochish PIN-kodi alohida (qulfni ochishda yashirin oʻchirish).
+wipe_trading	Biznes yozuvlari
+wipe_schema	Doʻkon sozlamasi
+wipe_ui	Ekran sozlamalari
+wipe_owner_pin_ph	Oʻchirish uchun Egasi PIN
+wipe_delete_selected	Tanlanganni oʻchirish
+wipe_owner_only	Mahalliy maʼlumotlarni faqat Egasi oʻchira oladi.
+restore_owner_only	Zaxira nusxani faqat Egasi tiklay oladi.
+wipe_owner_pin_needed	Mahalliy maʼlumotni oʻchirish uchun Egasi PIN ini kiriting.
+wipe_nothing_selected	Avval nimani oʻchirishni tanlang.
+wipe_done	Tanlangan mahalliy maʼlumotlar oʻchirildi.
+wipe_schema_done	Doʻkon sozlamasi oʻchirildi — davom etish uchun Server yoki Mijozni tanlang.
+rounded_total	Yaxlitlangan jami
+setup_app_tabiyat	Tabiyatni o'rnating
+shop_logo_optional	Doʻkon logotipi (ixtiyoriy)
+stock_type_help	Mahsulot nomini yozing (bir qismi yetadi), miqdor, soʻng tuzating. Hali sanalmaydigan mahsulotlarga bir marta Kuzatuvni boshlash kerak.
+team_owner_help	Kimnidir qoʻshish uchun odamni boʻsh qoldiring: ism, ish, foydalanuvchi nomi, PIN va ixtiyoriy parol, soʻng Qoʻshish. Odamni tanlab xuddi shu turdagi shaklni tahrirlang — ism, foydalanuvchi nomi, parol, ekran va huquq — soʻng Saqlash. Oʻz PIN va parolingiz pastda bitta kirish. Egasi boshqaning PIN ini oʻzgartirmaydi.
+staff_name_ph	Xodim ismi
+staff_copy_hire_ph	Sozlamani nusxalash (ixtiyoriy)
+staff_copy_hire	Shu odamning sozlamasini ishlatish
+staff_edit_name_ph	Koʻrsatiladigan nom
+staff_rename	Ismni saqlash
+staff_copy_edit_ph	Boshqa odamdan sozlamani nusxalash
+staff_copy_edit	Ularning sozlamasini tanlangan ustiga nusxalash
+staff_copy_edit_onto	Ularning sozlamasini {name} ustiga nusxalash
+staff_deactivate_named	{name} ni olib tashlash
+staff_renamed	Ism saqlandi
+staff_setup_copied_hire	Sozlama {name} dan nusxalandi — yangi ism va PIN qoʻying, soʻng Xodim qoʻshish
+staff_setup_copied_edit	{from} sozlamasi {to} ustiga nusxalandi
+staff_copy_need_selected	Avval kimni tahrirlashni tanlang
+staff_copy_same	Bu oʻsha odam — boshqasini tanlang
+staff_rename_need_selected	Avval kimning ismini oʻzgartirishni tanlang
+team_pick_hint	Kimni tahrirlashni tanlang - ekranlar, pul huquqlari va stansiyalar faqat o'sha odam uchun ko'rinadi.
+team_features_changed	Ekranlar oʻzgardi — shu odamning sozlamasini Saqlash
+team_rights_changed	Huquqlar oʻzgardi — shu odamning sozlamasini Saqlash
+they_owe_us	Ular bizga qarzdor
+unit_at_cap	Birlik @
+units_help	Mahsulot yorliqlari kodlari (kg, dona, qop). Har bir birlik standartga bogʻlanishi kerak — toʻgʻridan-toʻgʻri yoki boshqa birliklar orqali — (kg · cm · ml · pc), mas. 1 yashik = 2 quti va 1 quti = 20 cm. Aylantirish: 1 dan = koeffitsient ga. Valyutalar hech qachon birlik emas.
+units_picker_help	Sotib olish va tovarlarni tanlashda birlikni ko‘rsatish uchun Yoqish/O‘chirish tugmasini bosing. O'chirilgan birliklar hali ham o'zgartiriladi.
+unit_picker_on	Yoniq
+unit_picker_off	Oʻchiq
+we_owe_them	Biz ularga qarzdormiz
+who_unlocking	Kim qulf ochyapti?
+locked_word	Qulflangan
+set_owner_pin	EGASI PIN INI QOʻYISH
+enter_owner_passcode	EGASI KODINI KIRITING
+enter_staff_passcode	XODIM KODINI KIRITING
+pin_hint_choose	4–12 raqam tanlang · saqlash uchun Enter yoki Qulfni ochish
+pin_hint_new	Yangi 4–12 raqamli Egasi PIN · Enter yoki Qulfni ochish
+pin_hint_shop_code	Doʻkon qurilmasi · juftlash kodi {}
+pin_hint_books	Bu qurilma kitoblarni saqlaydi
+pin_hint_paired	Qoʻshimcha kassa juftlangan — sotish uchun qulfni oching
+pin_hint_pair_first	Qoʻshimcha kassa — avval doʻkon qurilmasi bilan juftlang
+unlock_to_continue	Davom etish uchun qulfni oching
+no_staff_yet	Hali xodim yoʻq — Egasi sifatida qulfni oching, soʻng Jamoa
+icon_new_selected	Belgi: yangi fayl tanlandi — Brendni saqlashni bosing
+icon_custom	Belgi: oʻz joy belgisi
+icon_default	Belgi: Kumkaj belgisi (andoza) — oʻzingiznikini tanlang
+logo_yours	Logo: doʻkon logotipingiz — ekran va kvitansiyada koʻrinadi
+logo_default	Logo: Kumkaj belgisi (andoza) — boʻlsa oʻzingiznikini tanlang
+setup_complete	Sozlama tugadi
+onboard_fresh_tmpl	Yangi · {} — katalog boʻsh boshlanadi; mahsulotni Mahsulotlarga qoʻshing, soʻng Tayyor.
+onboard_book_tmpl	Kitob · {} — mahsulot va boshlangʻich kredit qoʻshing, soʻng Tayyor.
+tmpl_blurb	Dorixona hisoblagichi: dori-darmonlar, partiyalar / yaroqlilik muddati, xat, kitoblar.
+reports_facet_title	Hisobotlar
+reports_facet_help	Kunlik daftarlar, kontragent eskirishi, bank yozuvlari va davr foyda-zarari.
+against_bill_ph	Yuqoridagi hisob № ga (ixtiyoriy)
+aliases_ph	Taxalluslar, qisqa nomlar - vergul bilan ajratilgan
+amount_blank_full_ph	Summa (boʻsh = toʻliq qoldiq)
+amount_owed_ph	Qarzdor summa
+amount_ph	Summa
+amount_received_ph	Olingan summa
+amount_we_pay_ph	Biz toʻlaydigan summa
+business_name_ph	Biznes nomi
+code_bag_ph	Kod (qop)
+conv_factor_ph	Koeffitsient (25 = 1 qop → 25 kg)
+country_code_ph	Mamlakat kodi mas. IN, GB, US, AE, BR
+credit_khata_amount_ph	Kredit / hisob summasi
+credit_limit_ph	Kredit limiti (0 = yoʻq)
+from_code_ph	Qaysi koddan (qop)
+login_id_opt_ph	Foydalanuvchi nomi (majburiy, noyob)
+manager_pin_ph	Tasdiqlash uchun menejer PIN (faqat bekor qila olmasangiz)
+new_branch_name_ph	Yangi filial nomi
+new_password_ph	Yangi parol (ixtiyoriy)
+new_pin_ph	Yangi PIN (4–12 raqam)
+note_bank_ph	Eslatma (kiritish, yechish, …)
+note_buy_expense_ph	Eslatma (yoqilgʻi, ijara, …)
+options_tabiyat_ph	Variantlar — Oʻlcham*: Kichik=199, Katta=399…
+phone_ph	Telefon
+place_name_ph	Bu joyning nomi
+qty_example_ph	Miqdor (mas. kg uchun 1.5)
+quantity_ph	Miqdor
+reason_required_ph	Sabab (majburiy)
+service_pct_ph	Xizmat % ixtiyoriy 0/10/12
+short_code_ph	Qisqa kod (MG02)
+starting_password_ph	Boshlangʻich parol (ixtiyoriy)
+starting_pin_ph	Boshlangʻich PIN (4–12 raqam)
+tax_rate_ph	Soliq stavkasi nomi yoki % — Standart, Pasaytirilgan, 0, 5, 12, 18, 20
+to_code_ph	Qaysi kodga (kg)
+uncleared_no_ph	Yuqoridagi tozalanmagan №
+unit_cost_ph	Birlik tannarxi
+unit_name_bag_ph	Nom (Qop)
+unit_plate_ph	Birlik (boʻsh = har biri)
+pay_credit	Kredit
+book_kind_today	Bugungi kitoblar
+book_kind_month	Shu oyning kitoblari
+book_kind_aging	Toʻlanmagan / debet-kredit
+book_kind_balance	Balans
+order_help	Qoʻshish uchun mahsulotni bosing.
+categories_help	Yuqoridagi mahsulotni o‘sha turkumga qo‘yish uchun «Foydalanish» ni bosing. Foto turkumga rasm beradi; bo‘lmasa bosh harflarini ko‘rsatadi.
+dish_search_ph	Ism, tuz yoki shtrix kodini qidiring…
+sizes_as_items_ph	Oʻlchamlar alohida mahsulot (ixtiyoriy) — Yarim=120, Toʻliq=200
+dish_group_ph	Quvvat / to'plam guruhi (ixtiyoriy) - masalan. 500 mg tasma
+discount	Chegirma
+remove_discount	Chegirmani olib tashlash
+apply_discount	Chegirma qoʻllash
+save_opening_cash	Boshlangʻich naqdni saqlash
+close_shift_print	Smenani yopib varaq chop etish
+discount_ph	10% yoki 50
+discount_reason_ph	Sabab (mas. doimiy mehmon, kech ovqat)
+opening_float_ph	Bugun ertalab tortmaga solingan pul
+shift_counted_ph	Topshirishda sanalgan pul
+opening_float	Boshlangʻich naqd (avans)
+shift_handover	Smena topshirish
+shift_since	Bu smena beri
+expected_in_drawer	Tortmada kutilayotgani
+right_discount	Chegirma berish
+new_category_row	Yangi toifa — mahsulotni saqlaganda yaratiladi
+your_category	Sizning toifangiz
+suggested_category	Tavsiya etilgan - bizning mahsulotlarimizdan
+category_search_ph	Toifa — oʻzingiznikini qidiring yoki yangisini yozing
+cancel_item_short	Bekor qilish
+return_to_customer	Mijozga qaytarish
+short_by	Yetishmaydi
+tip_not_sale	Choychaqa (xodimniki, savdo emas)
+right_settle	Toʻlov qabul qilish
+right_allowed	Ruxsat etilgan
+right_with_approval	Tasdiq bilan
+right_denied	Ruxsat etilmagan
+editing_staff	Tahrirlash
+finding_server	Shu Wi‑Fi da doʻkon serverini qidirish…
+no_server_found	Hech narsa topilmadi. Serverda: Sozlamalar → Boshqa qurilmalar → Qoʻshimcha kassaga ruxsat (xuddi shu Wi‑Fi). Yoki u yerda koʻrsatilgan IP ni yozing.
+servers_found_pick	Ulanmoqchi boʻlgan doʻkonni bosing.
+server_host_selected	{host} ishlatilmoqda — juftlash kodini kiriting, soʻng Hozir juftlash.
+approval_pin_ph	Menejer PIN (soʻralsa)
+menu_search_ph	Mahsulot yoki qisqa kod qidirish
+customer_paid_ph	Mijoz toʻladi
+tip_ph	Choychaqa
+find_server	Doʻkon serverini topish
+bill_format	Hisob formati
+bill_header_ph	Manzil | telefon
+fssai_ph	Dori-darmonlarni qabul qilish uchun litsenziya raqami. (ixtiyoriy - sizning so'zlaringiz)
+bill_footer_ph	Pastki yozuv (mas. Rahmat, yana keling)
+kot_field_on	koʻrsatish
+kot_field_off	yashirish
+kot_field_show	Koʻrsatish
+kot_field_hide	Yashirish
+bill_line_shop	Doʻkon
+bill_line_address	Manzil
+bill_line_fssai	FSSAI
+bill_line_title	Sarlavha
+bill_line_customer	Mijoz
+bill_line_bill_no	Hisob №
+bill_line_time	Vaqt
+bill_line_cashier	Kassir
+bill_line_items	Mahsulotlar
+bill_line_total	Jami
+bill_line_footer	Pastki yozuv
+bill_line_upi	UPI
+kot_weight_light	Ingichka
+bill_kot_panel_help	Bill tartibi va kontent kengligi. Kassir hisobni kim chiqargan yoki hisob-kitob qilgan - to'liq savdo hikoyasi kitoblarda qoladi.
+std_size_ph	mas. 18, 20, 26…
+kot_weight_regular	Oddiy
+kot_weight_bold	Qalin
+kot_align_start	Boshlash
+kot_align_center	Markaz
+kot_align_end	Oxiri
+content_width_bill	Hisob mazmuni kengligi (mm)
+content_width_ph	Yoki mazmun kengligini yozing, 40–210 mm
+content_width_bill_help	Mijoz hisobi qanchalik keng bo'ladi. Standart 210 mm (sahifa). 58 mm tor slip, 80 mm kengligida slip, 112 mm 4 dyuym, 210 mm A4 kengligi. 40 dan 210 gacha bo'lgan istalgan qiymatni kiriting. Chiptalar yorlig'ida o'z kengligiga ega.
+vp_paper_width	Mazmun kengligi (mm)
+vp_paper_width_ph	Yoki mazmun kengligini yozing, 40–210 mm
+vp_paper_width_help	Kontent kengligi Bill & Slip formati ostida o'rnatiladi — hisob (standart 210 mm) va chipta (standart 80 mm) uchun alohida.
+std_size	Shrift oʻlchami
+kot_copies	Nusxalar
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Sinov hisobi
+test_bill_sent	Hisob koʻrinishi yuborildi
+test_print_no_printer	Oʻsha ish uchun printer yoʻq — shu ekranda birini tanlang
+std_print	Hisob chop etish oʻlchami
+std_print_help	OS / hujjat printerlarida standart portret va landshaft hisob-kitob ishlari uchun shrift hajmi (nuqtalarni kiriting - Kichik/Oddiy/Katta emas). Ikkala yo'nalishda ham bir xil o'lcham.
+save_std_print	Hisob chop etish oʻlchamini saqlash
+std_print_saved	Hisob chop etish oʻlchami saqlandi
+print_brand_kit	Chop etish brend toʻplami
+print_brand_kit_help	Ixtiyoriy muhr va to‘lov QR tasvirlar hisob yuzlari va LAN mijoz displey. Yuqoridagi VPA dan dinamik UPI QR toʻlov QR tasviri sozlanmagan boʻlsa ham ishlaydi.
+choose_stamp	Muhr tanlash
+clear_stamp	Muhrni tozalash
+stamp_set	Shtamp: faylda — mijoz displeyida ko'rsatiladi va bosilgan veksellarda nomlanadi
+stamp_none	Muhr: yoʻq
+choose_payment_qr	Toʻlov QR tanlash
+clear_payment_qr	Toʻlov QR ni tozalash
+payment_qr_set	Toʻlov QR: faylda — mijoz displeyida koʻrsatiladi (u yerdagi UPI QR miqdorini almashtiradi)
+payment_qr_none	Toʻlov QR: yoʻq — toʻlashda UPI ID dan summa QR
+team_pick_ph	Tahrirlash xodimi — ism, foydalanuvchi nomi yoki tanlov
+select_staff	Shu xodimni tanlash
+rights_help	Bu shaxs uchun pul harakatlari — aylanish uchun bosing: Ruxsat berilgan → Boss PIN-kodi kerak → Ruxsat berilmaydi. Hisobni yana chop etish faqat hisob-kitoblardir; bo'limlar quyidagi nazorat ro'yxatidir.
+own_item_name	Buni oʻz mahsulot nomingiz sifatida ishlating
+on_your_menu	Dori-darmonlar ro'yxatida
+edit	Tahrirlash
+schemes	Sxemalar / takliflar
+schemes_help	Bitta xarid, foiz chegirma va belgilangan to‘plamlar. Misol: 2 paratsetamol sotib oling, 1 vitamin oling.
+scheme_bogo_ph	2 paratsetamol sotib oling, 1 vitamin oling
+add_scheme	BOGO qoʻshish
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI identifikator (VPA)
+upi_payee_ph	UPI oluvchi nomi (ixtiyoriy)
+show_upi_qr	UPI QR koʻrsatish
+close_upi_qr	Yopish
+upi_qr_help	Mijoz skanerlaydi va to'laydi. Toʻlovdan keyin toʻlovni qabul qilish ga teging. Ikkinchi ekran: Server URL manzilini oching / LANda ko'rsatish.
+role_help_customer	Rol: Mijoz — hisob (ular bizga qarzdor). Oʻsha kontragent zaxira ham yetkazishi mumkin.
+role_help_both	Rollar: Mijoz + Yetkazib beruvchi — bitta kontragent, hisob va toʻlov daftarlari, sof Hisobotlarda.
+role_help_supplier	Rol: Yetkazib beruvchi — xaridlar uchun ularga qarzdormiz.
+price_ph	Narx
+price_ph_gst_inside	Narx ({tax} ichida)
+taxable_value	Soliqqa tortiladigan qiymat
+gst_inside_price_note	({tax} ichida)
+template_heading	Boshlang'ich elementlar
+template_info	{c} toifalari va fotosuratlar bilan {d} elementlari, qo'shishga tayyor. Narxlar ₹0 dan boshlanadi - o'zingiznikidan keyin belgilang.
+template_import	Toʻliq andozani import qilish
+template_confirm	{d} elementlarini ularning toifalari bilan qo'shingmi? Sizda mavjud bo'lgan narsalar avvalgidek qoladi.
+template_yes	Ha, import qilish
+template_importing	Dorilar import qilinmoqda…
+template_import_progress	Import… {d}/{t}
+template_done	Bizning shablonimizdagi har bir element sizning narsalaringizda.
+template_imported	{d} elementlari va {c} toifalari qo‘shildi — ularning narxlarini ushbu ekranda o‘rnating
+client_template_heading	Import katalogi
+client_template_info	{title}: {c} toifalari, narxlari, fotosuratlari va taxalluslari bilan {d} elementlari. Faqat etishmayotgan elementlar — sizda mavjud bo'lgan nomlar qoladi.
+client_template_import	Ushbu dorilarni import qiling
+client_template_confirm	{title}dan {d} elementlari qo‘shilsinmi? Sizda mavjud bo'lgan narsalar avvalgidek qoladi.
+client_template_importing	{title} import qilinmoqda…
+client_template_done	{title} dan har bir element sizning narsalaringizda.
+client_template_imported	{title}-dan {d} elementlari va {c} toifalari qo'shildi
+app_template_heading	Do'kon shablonlari
+app_template_blurb	Boshlangʻich katalog va doʻkon sozlamalarini tanlang. «Hozircha oʻtkazib yuborish» bosilsa, javon boʻsh qoladi.
+app_template_skip	Hozircha oʻtkazib yuborish
+app_template_status	Server tayyor — shablon import qiling yoki o'tkazib yuboring
+app_template_importing	{title} qoʻllanilmoqda…
+app_template_import_selected	Tanlanganni import qilish
+app_template_wipe_warn	Bu daftarlardagi savdo maʼlumotlarini (savdo, hisob-kitob daftarlari) tozalaydi va shablonning doʻkon sozlamalarini qoʻllaydi. Davom etilsinmi?
+app_template_wipe_continue	Davom etish
+app_template_wipe_cancel	Bekor qilish
+app_template_from_device	Shu qurilmadan import qilish
+app_template_from_device_help	template.json bor jildni tanlang (shop_defaults.json boʻlsa, uni ham).
+settings_app_tmpl_note	Toʻliq doʻkon paketlari: katalog va doʻkon sozlamalari. Paketni qayta import qilish savdo va hisob-kitob daftarlarini tozalaydi, soʻng paketning doʻkon sozlamalarini qoʻllaydi.
+app_tmpl_named	{name} doʻkon shabloni
+cancel	Bekor qilish
+removing	Olib tashlanmoqda…
+removed	Olib tashlandi
+updating_order	Yangilanmoqda…
+order_updated	Buyurtma yangilandi
+opening_client	Mijoz ochilmoqda…
+preparing_desk	Kassa tayyorlanmoqda…
+opening_server	Server ochilmoqda…
+creating_server	Server yaratilmoqda…
+setup_restoring	Zaxira tiklanmoqda…
+setup_restored	Tiklandi — o‘sha zaxiradagi Egasi PIN bilan oching.
+add_dishes	Dori-darmonlarni qo'shing
+order_so_far	Shu buyurtmada: {n} · {total}
+no_dish_match	Hech qanday element “{q}”ga mos kelmaydi
+pick_done	Tayyor
+dishes_n	{n} elementlar
+reorder_ph	Yana sotib olish
+set_reorder	Qayta buyurtma darajasini qoʻyish
+low_stock_alert	Tugab bormoqda — tez orada sotib oling: {items}
+unpriced_note	Elementlaringizdagi {n} mahsulotlarining narxi hali yo‘q — siz belgilamaguningizcha ular 0 dan to‘lanadi.
+show_unpriced	Faqat narxsiz narsalarni ko'rsatish
+show_all_dishes	Barcha elementlarni ko'rsatish
+role_title_rest_ph	Lavozim (mas. Kapitan, Bosh oshpaz)
+preset_help_rest	Kassir: sotadi. Menejer: savdo + mahsulot + bekor/tuzatish.
+kind_resale	Dori sotib oldi
+kind_dish	Aktsiyalarni hisoblamang
+buy_unit_ph	Birlik (kg, litr, dona)
+add_another_way	+ Boshqa yoʻl qoʻshish
+parts_status	Kiritildi {a} / {b} · {c} qoldi
+save_expense	Xarajatni saqlash
+rest_ph	Qoldiq
+low_badge	Kam
+stock_empty	Hali zaxira yoʻq — Xaridda yozganingiz shu yerda chiqadi.
+recent_changes	Soʻnggi oʻzgarishlar
+lane_declared_label	Soliq hisob-fakturasi
+lane_owner_label	Naqd yozuv
+money_lane_bill	Hisob: {lane}
+sel_copy	Nusxalash
+sel_select_all	Hammasini tanlash
+sel_copied	Nusxalandi
+nav_loading	Yuklanmoqda…
+bill_line_logo	Logotip
+bill_logo_picture	Rasm
+bill_logo_help	Kenglik va balandlik px’da. Boʻsh rasmga ergashadi: bittasi boʻsh boʻlsa shakli saqlanadi, ikkalasi boʻsh boʻlsa oʻz oʻlchami; ikkalasi berilsa ichiga sigʻdiriladi, hech qachon choʻzilmaydi. Rasm yoʻq: koʻrsatilgan logotip balandligini boʻsh joy sifatida saqlaydi; Yashirish uni olib tashlaydi.
+bill_logo_choose	Rasm tanlash
+bill_logo_remove	Rasmni olib tashlash
+bill_logo_none	Rasm yoʻq
+bill_logo_unreadable	Bu ilova oʻqiy oladigan rasm emas
+bill_logo_width	Kenglik (px)
+bill_logo_height	Balandlik (px)
+bill_logo_tones	Kulrang tuslar
+bill_logo_tones_help	Yaxlit: har bir nuqta qora yoki oq, aniq logotiplar uchun. Soyali: kulrang mayda nuqtali naqshga aylanadi, suratlar va yumshoq soya uchun.
+bill_logo_solid	Yaxlit
+bill_logo_shaded	Soyali
+print_head_dots	Chop etish kallagining kengligi (nuqta)
+print_head_dots_help	Termokallak bo'ylab nuqtalar soni — 58 mm printerlarning ko'pida 384, 80 mm ning ko'pida 576, ba'zi 104 mm da 832 (qo'llanmaga qarang). Faqat ESC/POS uchun. Kengroq chek kallak chetida kesiladi, keyingi qatorga o'tmaydi. Bo'sh: chizilganidek yuboriladi.
+settings_sec_sms	Mahalliy SMS
+sms_local_help	Telefonda: SMS Gateway ni oching, yangi ilovaga ruxsat bering, 6 raqamli kodni yozing. Shu Wi-Fi. Telefon ulanmasa SMS navbatda qoladi, kassa ishlayveradi.
+sms_local_code_ph	6 raqamli ruxsat kodi
+sms_local_pair	Telefonni ulash
+sms_local_forget	Telefonni unutish
+sms_local_unpaired	Telefon ulanmagan — SMS navbatda
+sms_local_paired	Ulandi: {url}
+sms_local_server_only	SMS telefonini do'kon qurilmasida ulang
+sms_local_pairing	Telefon Wi-Fi da qidirilmoqda...
+sms_local_paired_ok	Telefon ulandi. Navbatdagi SMS ketadi.
+sms_local_forgotten	SMS telefoni unutildi. Xabarlar navbatda qoladi.
+sms_local_bad_code	SMS Gateway dagi 6 raqamli kodni yozing
+sms_local_busy	Telefon allaqachon qidirilmoqda
+sms_local_not_allowed	SMS ulanishini o'zgartirish mumkin emas

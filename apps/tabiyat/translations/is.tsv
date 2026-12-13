@@ -1,0 +1,951 @@
+# Icelandic — Íslenska (is). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Strikamerki / EAN
+composition_ph	Salt (efnafræði) / samsetning (leitanlegt)
+schedule_h_off	Dagskrá H — slökkt (eigandafáni)
+schedule_h_on	Dagskrá H — á (fáni eiganda)
+rx_expected_off	Rx væntanleg - slökkt (fáni eiganda)
+rx_expected_on	Rx væntanleg - á (fáni eiganda)
+rx_note_ph	Lyfseðilsskylt (valfrjálst - orðalag þitt)
+batch_ph	Lotanr.
+expiry_ph	Rennur út (ÁÁÁÁ-MM-DD)
+expiry_alerts	Lokatilkynningar (næstu 7 dagar)
+expiry_none	Engar lotur renna út á næstu 7 dögum.
+rx_nudge	Eigandi merktur Rx / Dagskrá H - bættu við athugasemd ef þörf krefur.
+unlock	Opnaðu
+sell	Selja
+buy	Kaupa
+books	Dagbók
+books_help	Staðan í dag. Selja = peningar inn. Kaup = innkaup og útgjöld. Aðilar = lánaviðskiptavinir & birgjar.
+buy_help	Kostnaðarkvittanir og birgjareikningar (peningar út). Inneign er áfram á viðskiptamanna- eða birgðabók.
+sell_money_in	Selja lyf
+buy_money_out	Kostnaðar-/birgjareikningur
+record_purchase	Vistaðu kaupin
+add_expense	Kostnaðarkvittun
+bank_book	Bankabók
+credit_help	Auðkenni viðskiptavinar eða birgja er einstakt (nöfn geta endurtekið sig). Viðskiptavinur rekur lánabók (skuldar okkur); Birgir selur okkur hlutabréf (við skuldum þeim); bæði er í lagi. Fjárhagsbækur haldast aðskildar; skýrslur sýna nettó.
+party_kind_ph	Hlutverk: Viðskiptavinur, birgir, bæði…
+reports_help	Dagbók, skuldara og kröfuhafa, bankabók, kostnaðarkvittanir, hagnaður og tap.
+reports_today	Dagbók (í dag)
+reports_month	Hagnaður og tap (mánuður)
+reports_aging	Útistandandi / debet-kredit
+reports_balance_sheet	Efnahagsreikningur
+reports	Bankabók & P&L
+undo	Afturkalla
+stock_minus	- Stock
+stock_plus	+ Lager
+settle_cash	Gera upp reiðufé
+settle_card	Uppgjör kort
+items	Lyf
+nav_items	Lyf
+items_help	Pikkaðu á atriði til að breyta því. Nýr liður hreinsar eyðublaðið. Leitaðu eftir nafni eða stuttkóða, stilltu verð (0 er í lagi), síðan Bæta við. Sala sem þegar hefur verið skráð geymir nafnið sem þeir voru ákærðir fyrir.
+add_item	Bæta við valmyndaratriði
+new_item	Nýtt valmyndaratriði
+adding_item	Bætir við nýju valmyndaratriði
+editing_item	Klippingu
+save	Vista
+remove	Fjarlægja
+removed_items	Fjarlægt valmyndaratriði
+removed_help	Restore setur hlutinn aftur í Items nákvæmlega eins og hann var — verð, mynd og flokkur.
+restore_item	Endurheimta
+empty_catalog	Engin lyf ennþá.
+total	Samtals
+cash	Reiðufé
+upi	UPI
+card	Kort
+credit	Aðilar
+clear	Hreinsa
+today_prefix	Í dag
+owed	framúrskarandi
+back	Til baka
+sold_out	Ekki tiltækt
+restock	Endurbirgðahald
+not_tracked	Ekki rakið
+in_stock	á lager
+marked_sold_out	Merkt ófáanleg
+qty	Wt/Magn
+actual	Raunverulegt
+applied	Beitt
+note_ph	Athugið (valfrjálst)
+rounded	RÚTTUR
+split	Skipta
+bill_item_layout	Uppsetning valmyndaratriðis
+bill_item_layout_columns	Dálkar
+bill_item_layout_stacked	Staflað
+bill_item_header	Dálkahausar
+bill_item_name	Nafn lyfs
+bill_item_qty	Magn
+bill_item_price	Verð
+bill_item_amount	Upphæð
+bill_item_note	Rx / sölunótur
+bill_item_col_sep	Dálkareglur
+slip_col_width	Breidd (mm)
+paper_heading	Sýndarpappír
+paper_size	{w} × {h} mm
+paper_roll	{w} mm rúlla
+paper_not_set	pappír enn óþekktur
+na	N/A
+virtual_width_mm	Sýndarbreidd (mm)
+virtual_length_mm	Sýndarlengd (mm)
+reported_width_mm	Tilkynnt breidd (mm)
+reported_length_mm	Tilkynnt lengd (mm)
+reported_paper	Tilkynnt: {paper}
+virtual_paper	Sýndar: {paper}
+printer_paper_help	Tilkynnt er pappírinn sem rekill þessa prentara er stilltur á; appið les hann aðeins, og N/A þýðir að enginn rekill sé til að spyrja. Sýndar er pappírinn sem þú segir að sé í raun í prentaranum, í mm; auð lengd er rúlla. Prentarinn prentar á sinn eigin pappír; sýndarpappírinn segir appinu hve mikið af honum er raunverulegur pappír, fyrir forskoðun, síðulengd og staðsetningu kvittunar. Finndu prentara fyllir út auðan sýndarpappír og breytir aldrei þeim sem þú hefur stillt.
+preview_help	Þessi kvittun eins og hún prentast á prentaranum sem valinn er hér að neðan, í raunstærð á sýndarpappír hans. Hvítt er þar sem prentað er, grár pappír er utan seilingar prentarans og fölt blek er skorið af. Reitirnir níu eru pappírinn: ýttu þar sem kvittunin á að sitja. Löng kvittun heldur áfram á fleiri síðum. Val á prentara breytir aðeins forskoðuninni.
+slip_col_start	Upphafsbil (px)
+slip_col_end	Lokabil (px)
+slip_columns	Dálkar
+slip_col_header	Haus
+slip_columns_help	Breidd hvers dálks inniheldur upphafs- og lokabil hans. Texti brotnar innan síns dálks; það sem nær út fyrir breidd efnisins er skorið af, á pappír og í forskoðun.
+bill_total_qty_label	Heildarmagn merki
+bill_total_subtotal_label	Undir heildarmerki
+bill_total_grand_label	Stórt heildarmerki
+bill_total_paid_label	Greitt heildarmerki
+bill_meta_pair	Deila línu með
+bill_pair_alone	Einn
+bill_item_piece_on	Á
+bill_item_piece_off	Slökkt
+bill_total_qty	Samtals magn
+bill_total_subtotal	Undir heild
+bill_total_grand	Heildarsamtal
+bill_total_number_under	Tala undir
+bill_total_caption_under	Merki undir
+bill_total_own_line	Eigin lína
+bill_total_caption_with	Með tölunni
+bill_total_caption_none	Ekkert merki
+bill_total_place_help	Eigin lína prentar þessa heild eina og sér. Undir dálki er talan prentuð í þeim vörudálki, í stærð og þykkt þessarar línu; heildir deila röð þar til dálkur er upptekinn, þá byrjar ný röð. Merkið fer með tölunni, undir annan dálk eða er sleppt. Línur fyrir skatt, þjónustu, námundun og greiðslu fylgja Undir heild.
+kot_unassigned	Óúthlutað
+settings_hub_help	Opnaðu eitt svæði í einu - minna fletta, skýrari valkostir.
+settings_sec_language	Tungumál og gjaldmiðill
+settings_sec_country	Land & skattur
+settings_sec_tills	Önnur tæki
+settings_sec_brand	Vörumerkið þitt
+settings_sec_units	Einingar og umreikningar
+settings_sec_pickers	Skatthlutföll
+settings_sec_printers	Prentarar
+settings_sec_bill	Bill & Slip snið
+settings_sec_selling	Skipur & sala
+settings_sec_alerts	Viðvaranir
+alerts_help	Hversu lengi stöðuskilaboð eru á skjánum fyrir þig (þessi innskráning).
+snack_secs_ph	Sekúndur (3–60, sjálfgefið 10)
+snack_secs_save	Sparaðu viðvörunartíma
+snack_secs_saved	Viðvörunartími vistaður — {n} sekúndur
+settings_sec_backup	Afrita og endurheimta
+settings_sec_diag	Greining
+diag_privacy_help	Skrár verða áfram á þessu tæki. Leyndarmál (PIN, lykilorð) eru aldrei geymd. Til að deila pakka utan tækisins þarf skýrt samþykki þitt í hvert skipti - aldrei selt eða gefið þriðja aðila.
+diag_level	Smáatriði stig
+diag_level_error	Villur
+diag_level_warn	Viðvaranir
+diag_level_info	Upplýsingar
+diag_level_debug	Villuleit
+diag_support_start	Byrjaðu 30 mínútna stuðningstíma
+diag_support_stop	Ljúktu stuðningsfundi
+diag_support_started	Stuðningsfundur á - Kembi upplýsingar í 30 mínútur
+diag_support_ended	Stuðningsfundi lokið
+diag_export_local	Flytja út staðbundið eintak
+diag_export_local_done	Staðbundin greining tilbúin á {path} — veldu hvar á að vista afrit
+diag_approve_send	Samþykkja deilingu af þessu tæki
+diag_send_help	Samþykki er einn pakki, rennur síðan út. Tímabundið - aðeins notað til að laga eða bæta vöruna. Ekki deilt með þriðja aðila. Virkar á Linux, Windows, macOS og Android.
+diag_send_approved	Deild samþykkt fyrir einn pakka (rennur út fljótlega)
+diag_export_send	Búa til deilingarpakka (þarf samþykki)
+diag_export_send_done	Deildu pakka tilbúinn á {path} — veldu hvar á að vista, sendu síðan aðeins til Kumkaj stuðningsaðila
+diag_save_bundle	Vista greiningarafrit
+diag_bundle_saved	Greiningarafrit vistað í {path}
+diag_bundle_failed	Ekki tókst að vista greiningarafritið — reyndu aftur
+diag_clear	Hreinsaðu greiningarskrár
+diag_cleared	Greiningarskrár hreinsaðar
+sidebar_settings	Hliðarstika
+sidebar_settings_help	Sömu tákn og hliðargrind. Dragðu röð til að endurraða. Snúðu rofanum til að sýna eða fela. Stillingar og læsing eru alltaf á stikunni.
+sidebar_always_on_short	Alltaf á
+sidebar_menu_items	Vörur
+sidebar_enable_all	Virkja allt
+sidebar_disable_all	Slökktu á öllum
+sidebar_order_saved	Pöntun hliðarstikunnar vistuð
+sidebar_visibility_saved	Sýnileiki hliðarstikunnar vistað
+sales	Sala
+day_close	Dagslok
+reports_expenses	Bankabók & P&L
+nav_reports	Skýrslur
+nav_settings	Stillingar
+nav_lock	Læsa
+all_items	Allir valmyndir
+frequent	Tíðar
+added_items	Bætt við valmyndaratriði í valmyndinni
+added_items_empty	Ekkert á þessu frumvarpi ennþá - bættu við atriði úr Öllum hlutum eða flokki.
+frequent_config_help	Flestir seldir hlutir af fullgerðum víxlum. Stilltu hversu marga daga á að skoða og hversu mörg atriði á að sýna.
+frequent_days_ph	Dagar (1)
+frequent_limit_ph	Valmyndaratriði (24)
+frequent_apply	Sækja um
+frequent_saved	Tíð: síðustu {d} dag(ar), efstu {n} — {c} hlutir
+frequent_empty	Engin sala hefur verið lokið á þessu tímabili enn – gerðu upp reikning (₹0 leyfilegt þegar stillingar segja það) og þær birtast hér.
+zero_sales	Núllsala
+zero_sales_help	Leyfa hluti sem eru verðlagðir 0 INR og reikninga greiddir á ₹ 0 (ókeypis / ósk eiganda). Sjálfgefið er kveikt þannig að ókeypis forsíður birtast enn í tíðar- og dagbókum.
+zero_sales_on	Leyfa 0 £
+zero_sales_off	Krefjast verð
+zero_sales_saved_on	Núllsala leyfð
+zero_sales_saved_off	Sala verður að hafa verð yfir 0 INR
+added	Bætt við
+owes_word	skuldar
+selected_word	Valið
+chip_clear_credit	hreinsa — Kredit eða taka fyrirfram
+chip_missing_customer	Valinn viðskiptavin vantar – veldu aftur
+chip_no_customer	Enginn viðskiptavinur ennþá — sláðu inn nafn og pikkaðu svo á Kredit
+credit_summary_fmt	{} viðskiptavinir · opið inneign {} · fyrirframgreiðslur haldið {}
+recent_label	Nýlegar:
+inventory	Birgðir
+branches	Útibú
+credit_customers	Viðskiptavinir og birgjar (kreditreikningar)
+customer_name_ph	Nafn viðskiptavinar eða birgja
+new_customer_ph	Nýr viðskiptavinur eða birgir nafn
+item_price_ph	Verð
+start_template	Vara
+team	Lið
+team_pins	Lið & PINs
+my_pin_settings	PIN minn
+settings_hub_help_my_pin	Breyttu aflæsingu PIN fyrir þann sem er skráður inn á þetta tæki.
+team_self_help	Ein innskráning: nýtt PIN, nýtt lykilorð eða bæði. Skildu eftir auðan kassa til að geyma það sem þú átt. Spyrðu eigandann hvort þú þurfir aðra skjái eða réttindi.
+pick	Veldu
+advance	Forskot
+owner	Eigandi
+staff	Starfsfólk
+photo	Mynd
+ok	Allt í lagi
+this_shop	Server háttur
+extra_till	Viðskiptavinahamur
+off	Slökkt
+server	Server háttur
+client	Viðskiptavinahamur
+language_currency	Tungumál og gjaldmiðill
+language	Tungumál
+language_setup_hint	Fylgdu tungumáli þessa tækis eða veldu eitt sjálfur.
+lang_follow_platform	Tungumál tækisins
+lang_pick_user	Veldu tungumál
+lang_platform_now	Tungumál tækisins núna
+selected_language	Valið
+this_device	ÞETTA TÆKI
+device_use_q	Hvernig verður þetta tæki notað?
+choose_server	Veldu netþjón
+choose_server_hint	Opnaðu núverandi netþjón eða búðu til einn fyrir annað fyrirtæki.
+create_new_server	Búðu til nýjan netþjón
+open_server	Opið
+new_server_name_ph	Nýtt nafn netþjóns (valfrjálst)
+server_remove_pin_ph	Eigandi PIN til að fjarlægja netþjón
+only_owner_remove_server	Aðeins eigandinn getur fjarlægt netþjón
+owner_pin_remove_server	Eigandi PIN þarf til að fjarlægja þennan netþjón
+device_setup_help	Þetta tæki getur verið búðin (Miðlari) eða auka kassi (Biðlari). Að opna annað eyðir ekki hinu. Paraður Biðlari man búðina — enginn pörunarkóði við hverja endurræsingu. Án Miðlara enn opnar «Endurheimta öryggisafrit» bækurnar úr skrá sem þú velur (sömu prófanir og Endurheimta í Stillingum).
+currency	Gjaldmiðill
+backup	Afritun
+use	Notaðu
+dont_use	Ekki nota
+add_branch	Bæta við útibúi
+add_conversion	Bæta við umbreytingu
+add_dishes_items	Bæta við hlutum
+add_item_plain	Bæta við valmyndaratriði
+add_note	Bæta við athugasemd
+add_opening_balance	Bættu við opnunarjöfnuði
+add_staff	Bæta við starfsfólki
+add_unit	Bæta við einingu
+add_use_name	Bættu við / notaðu þetta nafn
+allow_extra_tills	Leyfa auka tills
+amend	Breyta
+apply_country_pack	Notaðu landspakka
+datetime_appearance	Útlit dagsetningar og tíma
+datetime_appearance_help	Bækur geyma fyrsta árið RFC3339 inni. Þetta breyta aðeins hvernig dagsetningar og klukkur líta út á reikningum, skýrslum og skjánum.
+datetime_example	Dæmi núna: {ex}
+date_order	Dagsetning röð
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Klukka
+time_format_24h	24 tíma
+time_format_12h	12 tíma
+attach_bill_photo	Læt reikningsmynd fylgja með
+attach_pdf	Hengja PDF
+attach_photo	Læt mynd fylgja með
+attachments_last_expense	Viðhengi (síðasti kostnaður)
+bank	Banki
+bank_in	Banka inn
+bank_out	Reiðufé út úr bankanum
+bank_reconciliation	Bankaafstemming
+bank_to_till	Banki → till
+book_add_dish	Bók — bæta við hlut
+book_opening_credit	Fjárhagsbók — upphafsinneign
+branch_name_sell_ph	Nafn útibús til að selja frá
+bring_my_book	Komdu með höfuðbókina mína
+business_tax_id_ph	Skattkenni fyrirtækja
+caption_bank	BANKI
+caption_bills	VÍKLAR
+caption_outstanding	Framúrskarandi
+caption_payments_today	GREIÐSLUR Í DAG
+caption_today	Í DAG
+card_amount_ph	Kortaupphæð
+cash_amount_ph	Reiðufé upphæð
+cash_memo	Peningabréf
+choose_icon	Veldu táknmynd
+choose_logo	Veldu lógó
+clear_icon	Hreinsa tákn
+clear_photo	Hreinsa mynd
+copy_day_book_csv	Afrita dagbók CSV
+copy_day_close	Afrita daginn nálægt
+copy_items_csv	Afrita valmyndaratriði CSV
+copy_outstanding_csv	Afrita útistandandi CSV
+copy_parties_csv	Afritaðu viðskiptavini og birgja CSV
+copy_party_ledger_csv	Afritaðu viðskiptamannabók CSV
+copy_receipt	Afrita kvittun
+share_whatsapp	Deila WhatsApp
+lan_pages_heading	Síður viðskiptavina á Wi-Fi
+lan_pages_help	Á Wi-Fi versluninni vinna síður viðskiptavina fyrir skjáborðið og endurgjöf. Fólk á farsímagögnum þarf Cloud síðar. Kortastöð eða greiðsluhlekkur er valfrjáls og lokar aldrei afgreiðsluborðinu.
+diag_send_heading	Deildu þessu tæki
+crm_heading	Viðskiptavinir & skilaboð
+crm_help	Afmælisdagur, tryggð, óvirkir og toppgestir — biðröð SMS eða WhatsApp fyrirætlanir. Notaðu {name} og {points} í skilaboðunum. Eigandi kranar senda; ekkert springur af sjálfu sér.
+crm_queue_sms	Biðröð SMS
+crm_queue_wa	Biðröð WhatsApp
+crm_seg_bday_week	Afmælisvika
+crm_seg_bday_month	Afmælismánuður
+crm_seg_phone	Með síma
+crm_seg_loyalty	Hollusta
+crm_seg_inactive	Óvirkt
+crm_seg_top	Toppeyðendur
+birthday_ph	Afmæli (MM-DD eða ÁÁÁÁ-MM-DD)
+crm_message_ph	Til hamingju með afmælið {name}! Þú ert með {points} stig.
+till_apply_redeem	Sækja um reikning
+till_clear_redeem	Hreinsa innlausn
+till_wallet_topup	Fylltu upp veskið
+till_issue_voucher	Gefa út skírteini
+till_points_ph	Stig til að innleysa
+till_wallet_ph	Veski upphæð til að eyða
+till_voucher_code_ph	Inneignarkóði
+till_voucher_amt_ph	Upphæð fylgiskjals (autt = allt)
+till_wallet_topup_ph	Upphæð veskis
+till_voucher_issue_amt_ph	Gefa út upphæð skírteinis
+till_voucher_issue_code_ph	Nýr inneignarkóði
+bulk_price_apply	Notaðu magnverð
+copy_report	Afrita skýrslu
+counted_cash_ph	Talið reiðufé í skúffu
+country_tax	Land & skattur
+create_backup	Búðu til öryggisafrit
+credit_limit_heading	Lánsfjármörk (valinn viðskiptavinur eða birgir)
+delete_party	Eyða völdum viðskiptavini eða birgi
+done_open_books	Lokið — opna bókhald
+drawer_count	Skúffufjöldi (valfrjálst)
+expense_heading	Kostnaður
+export_day	Útflutningsdagur
+extra_note_bill_ph	Auka athugasemd við þennan reikning/sölu
+extra_tills_heading	Aukatill
+other_devices_help_heading	Settu upp önnur tæki
+other_devices_help	Á þessu tæki (þjónn): Önnur tæki → Leyfa auka kassa. Athugaðu pörunarkóðann og Wi-Fi vistfangið. Pikkaðu á Leyfa öðrum tækjum að tengjast ef það birtist. Á tölvu pikkarðu á Byrja með þessari tölvu. Í hvert öðru tæki: settu upp forritið, veldu viðskiptavinastillingu, finndu netþjón verslunarinnar (eða sláðu inn heimilisfangið), sláðu inn pörunarkóðann, paraðu núna. Pantanir bíða í tækinu ef Wi-Fi lækkar og fara þegar þjónninn svarar aftur. Aukaprentarar eru stilltir á netþjóninn (Stillingar → Prentarar) — aukakassar senda reikninga þangað.
+forget_shop	Gleymdu þessari búð
+goods_received	Vörur móttekin
+import_day	Innflutningsdagur
+import_items_csv_plain	Flytja inn valmyndaratriði CSV…
+import_parties_csv	Flytja inn viðskiptavini og birgja CSV…
+item_name	Heiti valmyndaratriðis
+login_id_ph	Notendanafn
+mark_cleared	Mark hreinsaði
+new_party_clear	Nýr viðskiptavinur eða birgir (skýrt form)
+new_party_kind_supplier_ph	Nýr viðskiptavinur eða birgir (birgir)
+next_order	Næsta pöntun (laust skrifborð)
+note_gstin_ph	Athugið / GSTIN / áminning um samkomulag
+notes_attach_party	Skýringar og viðhengi (valinn viðskiptavinur eða birgir)
+notes_attach_sale	Skýringar og viðhengi (valin sala)
+on_account_ap	Á reikningi (AP)
+org_optional_ph	Skipulag (valfrjálst)
+paid_by	Greitt af
+paid_now	Greitt núna
+pair_now	Para núna
+pairing_code_ph	Pörunarkóði
+party_name_selected_ph	Nafn viðskiptavinar eða birgja (eða notað valið)
+password_ph	Lykilorð
+pay_ap_card	Borgaðu AP kort
+pay_ap_cash	Borgaðu AP reiðufé
+pay_ap_heading	Borgaðu það sem við skuldum þeim (AP)
+pay_ap_upi	Borgaðu AP UPI
+pay_selected_heading	Greiðsla valin (greiða skuld / taka fyrirfram)
+print_open	Prenta / opna
+reason_amend_ph	Ástæða fyrir breytingu / ógildingu / endurgreiðslu
+reason_note_ph	Ástæða / athugasemd (sóun, talning, ...)
+record_day_close	Bjargaðu deginum nálægt
+business_day	Hvenær byrjar «Í dag» upp á nýtt?
+business_day_help	Með «Fram að dagslokum» heldur «Dagbók» áfram fram yfir miðnætti, þar til þú skráir dagslok. Með «Miðnætti samkvæmt dagatali» lýkur deginum klukkan 00:00 að staðartíma.
+biz_day_until_close	Fram að dagslokum
+biz_day_midnight	Miðnætti samkvæmt dagatali
+business_day_saved	Vinnudagsstilling vistuð
+report_day_lens	Sýna «Í dag» sem
+report_day_lens_help	Aðeins sýn — breytir ekki hvenær «Dagslok» byrjar «Í dag» upp á nýtt. «Miðað við dagslok» miðar við síðustu dagslok; «Miðað við miðnætti» miðar við klukkan 00:00 að staðartíma.
+report_lens_day_close	Miðað við dagslok
+report_lens_midnight	Miðað við miðnætti
+refresh_from_shop	Endurhlaða úr búð
+refund	Endurgreiðsla
+remove_selected	Fjarlægja valið
+request_bill	Óska eftir reikningi
+restaurant_name_ph	Nafn verslunar (valfrjálst)
+restore_backup	Endurheimta öryggisafrit
+role_both	Bæði
+role_admin	Admin
+role_cashier	Gjaldkeri
+role_customer	Viðskiptavinur
+role_manager	Framkvæmdastjóri
+history_retention	Viðskiptasaga
+history_retention_help	Hreinsa sjálfkrafa gamla útsölu og gamla miða. Lyf, starfsfólk og stillingar eru áfram. Clear þurrkar nú allar viðskiptalínur og heldur uppsetningunni.
+history_off	Halda
+history_day_close	Á lokadegi
+history_after_hours	Eftir klst
+history_hours_ph	Klukkutímar (1–168, sjálfgefið 4)
+history_hours_save	Sparaðu tíma
+history_clear_now	Hreinsaðu sögu núna
+history_hours_saved	Sagatímar vistaðir
+rollup	Samantekt
+save_brand	Vista vörumerki
+save_business_id	Vista viðskiptaauðkenni
+save_features	Vista
+save_features_named	Sparaðu {name}
+save_features_ok	Vistað uppsetning fyrir {name}
+save_names	Vista nöfn
+second_way	Önnur leið
+server_ip_ph	IP miðlara (t.d. 192.168.1.10)
+set_credit_limit	Notaðu takmörk fyrir viðskiptavini eða birgja
+set_login_selected	Notaðu innskráningu á valið
+set_login_named	Notaðu innskráningu á {name}
+shop	Verslun
+show	Sýna
+spreadsheet_csv	Töflureiknir (CSV)
+start_fresh	Byrjaðu ferskt
+stop_extra_tills	Stöðva auka kassa
+backup_auto	Afritað sjálfkrafa á hverjum degi · síðustu {when} · síðustu 14 dagar eru geymdir í {dir}.
+backup_auto_none	Tekið afrit sjálfkrafa á hverjum degi - sá fyrsti keyrir eftir augnablik.
+backup_copy_to	Afrit fara einnig á {dir}.
+backup_copy_btn	Afritaðu líka afrit í möppu...
+autostart_off	Byrjaðu á þessari tölvu
+autostart_on	Byrjar með þessari tölvu ✓ — pikkaðu á til að hætta
+autostart_done_on	Þessi tölva opnar nú appið þegar það ræsir — netþjónn búðarinnar er kominn aftur eftir rafmagnsleysi.
+autostart_done_off	Þessi tölva opnar ekki lengur appið þegar það ræsist.
+device_forgotten	Verslunin gleymdi þessu tæki — paraðu það aftur við núverandi kóða verslunarinnar. Pantanir sem bíða eftir því eru geymdar.
+lan_offline	Ekki er hægt að ná í verslunarþjón
+forget_device	Gleymdu
+last_seen	séð
+copy_pair_code	Afritaðu pörunarkóða
+new_pair_code	Nýr pörunarkóði
+pair_finishing	Klára par... að nota bókhald búðarinnar
+pair_opening	Að opna kassann…
+lan_offline_waiting	Ekki er hægt að ná í verslunarþjón · {n} bíður
+lan_connecting	Tengist verslun...
+lan_live	Lifandi
+lan_sending	{n} sendir
+lan_sign_in_to_send	Skráðu þig inn aftur til að senda {n}
+lan_pair_again	Pörðu þetta tæki aftur
+lan_update_app	Uppfærðu appið — þetta tæki og netþjónn verslunarinnar eru með mismunandi útgáfur
+allow_firewall	Leyfðu öðrum tækjum að tengjast
+firewall_blocked	Eldveggur þessarar tölvu er að loka fyrir önnur tæki — pikkaðu á Leyfa öðrum tækjum að tengjast.
+firewall_waiting	Bíður eftir stjórnandakvaðningu...
+lan_join_help	Í hinu tækinu: Viðskiptavinastilling → Finndu netþjón verslunarinnar (eða sláðu inn {addr}) → pörunarkóði {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Tengdu þetta tæki við Wi‑Fi fyrir heimilisfang.
+lan_not_listening	Tekur ekki við tækjum (gátt {port} upptekið). Endurræstu appið.
+lan_tills_off	Auka kassar eru lausir. Leyfðu þeim að leyfa öðru tæki að vera með.
+paired_with	Parað · {url}
+not_paired	Ekki parað
+choose_device_use	Veldu Server eða Client.
+paired_note	Pöruð. Opnaðu til að selja, eða endurnýjaðu til að fá það nýjasta.
+last_update_at	Síðasta uppfærsla: {time}.
+pair_intro	Finndu netþjóninn eða sláðu inn heimilisfang hans og pörunarkóða.
+queue_waiting	Bíður eftir að komast í búðina ({n}):
+queue_tries	Reyndi {n} sinnum · síðasta svar: {e}
+save_backup_copy	Vista öryggisafrit...
+backup_copy_saved	Öryggisafrit vistað — hafðu það frá þessu tæki (USB-lyki eða annað tæki)
+backup_copy_overdue	Ekkert afrit hefur farið úr þessu tæki í {n} daga — Stillingar → Öryggisafrit
+backup_copy_failed	Ekki var hægt að vista öryggisafritið þar - veldu annan stað
+clock_off	Klukka þessa tækis er {min} mín frá netþjóni búðarinnar — stilltu réttan tíma á þessu tæki
+printers_heading	Prentarar
+printers_help	Finndu prentara, pikkaðu á einn til að velja hann og prentaðu síðan prufusíðu eingöngu á því tæki. Bill prentarar: Bill & Slip snið → Bill.
+printers_host_only	Prentarar eru stilltir á verslunartækinu (þjónn). Þessi til sendir reikninga og gamla miða þangað - Finndu / bættu við / úthlutaðu dvöl á þjóninum. Prófsíða og prentstærð reikninga fara á netþjóninn.
+printers_find_heading	Finndu prentara
+printers_find_tip	Find skannar þetta tæki og heldur listanum uppfærðum.
+printers_pool_empty	(engin enn — pikkaðu á Finna)
+printer_assign_dd	Raunverulegur prentari: {place}
+printer_assign_pick	Veldu alvöru prentara
+printer_profile_heading	Skipulag
+vp_delivery_heading	Afhending
+vp_delivery_help	Hvernig þessi sýndarprentari sendir störf - OS skjal, hrá bæti eða ESC/POS. Innihald miða (tegundarstærð, vefja, spássíur) er ákveðið af reikningi / miðasniði, ekki hér.
+vp_delivery_spooler	OS skjal (kerfisspooler)
+vp_delivery_escpos	ESC/POS hitaskipanir
+virtual_printer_new	Nýr sýndarprentari
+virtual_printer_selected	Breytir „{name}“ — pikkaðu á annað á listanum til að skipta
+config_layout_portrait	Andlitsmynd
+config_layout_landscape	Landslag
+config_send_os	Kerfisspóla
+config_send_escpos	ESC/POS
+virtual_printers_heading	Sýndarprentarar
+virtual_printers_empty	Engir sýndarprentarar ennþá - stilltu gildi hér að neðan og síðan Vista. Eftir að þú hefur fengið nokkrar skaltu smella á einn á listanum til að breyta.
+virtual_printer_name_ph	Heiti sýndarprentara (valfrjálst)
+virtual_printer_create	Búðu til sýndarprentara
+virtual_printer_save	Vista sýndarprentara
+virtual_printer_delete	Eyða sýndarprentara
+virtual_printer_created	Sýndarprentari „{name}“ búinn til
+virtual_printer_deleted	Sýndarprentara „{name}“ eytt
+virtual_printer_updated	Sýndarprentari uppfærður
+virtual_printer_updated_named	Sýndarprentari „{name}“ uppfærður
+virtual_draft_layout	Gildi sett fyrir næsta sýndarprentara
+virtual_need_real	Veldu fyrst alvöru prentara
+virtual_need_select	Veldu sýndarprentara til að eyða
+real_printer_selected	Valið: {name}
+route_editing	Breyting: {name}
+route_cleared	Hreinsaði {name}
+route_tap_selected	valin
+printer_target_ph	Nafn kerfisprentara eða gestgjafi: 9100
+printer_target_default	Venjulegur prentari þessarar tölvu (autt heimilisfang)
+route_bill	Reikningur
+station_print_pick_first	Veldu afgreiðsluhluta fyrst
+bill_printers_dd	Prentarar fyrir reikninginn
+bill_printers_dd_n	{n} prentarar fyrir reikninginn · pikkaðu á til að breyta
+printer_mode_first	Fyrst sem virkar
+printer_mode_all	Prenta á alla
+station_vp_attached	Prentari tengdur
+station_vp_detached	Prentari fjarlægður af stöð
+print_test_page	Prentaðu prófunarsíðu
+no_printer_assigned	Enginn prentari
+test_page_pick_first	Veldu fyrst prentara fyrir prófunarsíðu — síðan Prentaðu prófunarsíðu
+test_printers_dd	Prentarar fyrir prófunarsíðu
+test_printers_dd_n	{n} prentarar fyrir prófunarsíðu · pikkaðu á til að breyta
+test_printer_picked	Próf á: {name}
+test_printer_cleared	Ekki prófað á: {name}
+test_page_sent_n	Prófsíða send til {n} prentara
+printers_saved	Vistað
+test_page_sent_one	Prófsíða send á {name} — athugaðu þann prentara
+printers_found	Fann {n}: {list}
+printers_find_synced	Fann {n} — {new} nýtt
+printer_already_added	þegar bætt við
+printer_already_saved	Þegar vistað: {name}
+find_printers	Finndu prentara
+printers_looking	Er að skoða…
+saving_printer	Bætir prentara við...
+cancelled	Hætt við
+press_back_again_exit	Ýttu aftur á Til baka til að hætta
+printers_tap_find	Pikkaðu á Finna til að skrá prentara sem þetta tæki getur notað.
+printers_none_found	Ekkert fannst — sláðu inn heiti kerfisprentara eða IP (t.d. 192.168.1.50).
+printer_from_find	Bætt við {name}
+queue_refused	Ekki samþykkt af versluninni ({n}) — athugaðu hvern og einn við afgreiðsluborðið:
+clear_not_accepted	Merkt - hreinsaðu þennan lista
+device_name_ph	Nafn þessa tækis
+lan_last_update	síðasta uppfærsla {time}
+lan_not_accepted	{n} ekki samþykkt
+connected_now	tengdur núna
+backup_failed	Síðasta sjálfvirka öryggisafritið mistókst: {e}
+backup_overdue	Engin öryggisafrit í {n} daga — haltu forritinu opnu á þessu tæki svo það geti tekið öryggisafrit.
+disk_low	Aðeins {mb} MB laus á þessu tæki — öryggisafrit mun brátt mistakast. Losaðu um pláss.
+connection_to_shop	Tenging við búðina
+supplier_name_ph	Nafn birgja (eða viðskiptavinur)
+supplier_ph	Birgir
+switch_device	Skiptu um þetta tæki
+take_payment	Taktu við greiðslu
+tax_added_till	{tax} einkarétt
+tax_inside_price	{tax} innifalið
+tax_invoice	Skattreikningur
+till_to_bank	Til → banki
+units_heading	Einingar
+unlock_after_pairing	Sláðu inn PIN
+unlock_with_login	Opnaðu með innskráningu
+unmark	Afmerkja
+update_my_password	Uppfærðu lykilorðið mitt
+update_my_pin	Uppfærðu innskráninguna mína
+duress_heading	Neyðaropnun PIN (aðeins eigandi)
+duress_help	Valfrjálst. Ef þetta PIN-númer er slegið inn við aflæsingu í stað þinnar, eru allar bókafærslur þurrkaðar út (sala, bókhald, saga) og kassann opnast eins og Eigandi lítur eðlilega út - lyf, verð, teljarar, starfsfólk og stillingar haldast. Skema og stillingum er ekki eytt. Notaðu aðeins ef þú neyðist til að opna. Skildu eftir autt og vistaðu til að slökkva á. Aldrei það sama og PIN-númer neins.
+duress_pin_ph	Neyðarnúmer PIN (4–12 tölustafir)
+duress_confirm_ph	Sláðu inn aftur til að staðfesta
+save_duress_pin	Vista neyðartilvik PIN
+clear_duress_pin	Slökktu á neyðartilvikum PIN
+duress_on	Kveikt er á neyðaropnun PIN
+duress_off	Slökkt er á neyðaropnun PIN
+duress_saved	Neyðaropnun PIN vistað
+duress_cleared	Slökkt er á neyðaropnun PIN
+upi_amount_ph	UPI upphæð
+void	Ógild sala
+write_off_ap	Afskrifaðu AP
+write_off_heading	Afskrifa (hreinsa án greiðslu)
+write_off_nil	Afskrifa / engin staða
+your_brand	Vörumerkið þitt (í appi)
+your_categories	Flokkarnir þínir
+account_kind	Reikningstegund (smelltu á einn)
+actual_total_cap	RAUNU SAMTALS
+amend_help	Veldu sölu til að breyta, ógilda eða endurgreiða. Breytingar halda fullri sögu. Rounded Total byrjar jafnt og Applied — breyttu aðeins í umferð. Ógilt og endurgreiðsla gæti þurft eiganda eða stjórnanda PIN (slá inn hér að ofan; skráð með nafni þínu).
+applied_total_cap	SEITT SAMTALS
+bank_balance	Inneign banka
+bank_net_today	Nettó bankans í dag
+branch_export_help	Útflutningur skrifar branch_snapshot_CODE_DATE.json í öryggisafritsmöppuna og afritar það á klemmuspjaldið. Til að flytja inn dag annars verslunar, vistaðu skrána sem import_branch_snapshot.json í sömu möppu og pikkaðu svo á Flytja inn.
+brand_shown_help	Sýnt á skjám í appinu. Nafn og tákn uppsetts forrits á þessu tæki haldast sem vettvangsskráning.
+app_icon	App táknmynd
+logo_help	Valfrjálst verslunarmerki á skjáum í appinu.
+onboard_layout	Það sem þú færð
+item_photo_help	Valfrjálst. Án myndar sýnum við upphafsstafi úr nafni valmyndaratriðis.
+stamp_heading	Stimpill
+stamp_image_help	Valfrjáls stimpilmynd á prentuðum seðlum og viðskiptavinaskjánum.
+payment_qr_heading	Greiðslu QR
+payment_qr_image_help	Static QR á reikningum og viðskiptavinaskjá; annars er greitt með kraftmiklum UPI QR frá VPA hér að ofan.
+cash_in_hand	Handbært fé (til)
+change_my_pin_heading	Innskráningin mín
+connect_to_server	Tengstu við netþjóninn
+counter_locked	Teljari 01 · Læstur
+country_pack_help	Landspakki setur skattaheiti og stærðfræði, skyndigreiðslujárnbrautina og viðskiptaauðkenni prentað á reikninga. Kumkaj skráir hvorki skatta né gefur út rafræna reikninga hjá stjórnvöldum hvar sem er.
+currency_use_help	Skrunaðu og pikkaðu á Nota fyrir hvaða gjaldmiðil sem er studdur.
+day_close_help	Skráning dagslokunar vistar þessa samantekt (og skúffufrávik ef talið er) í endurskoðunarskránni. Það hættir ekki að selja.
+expenses_word	Útgjöld
+feature_access_help	Hvað þeir geta opnað - valfrjálst; starfið hér að ofan setur nú þegar sjálfgefið
+fresh_book_tabiyat	Ferskur = tómur vörulisti (bættu við hlutum síðar). Bók = slá upphafsbirgðir og hver skuldar þér hér að neðan.
+fresh_selected	Nýtt valið — vörulisti helst tómur. Pikkaðu á Lokið þegar tilbúið.
+gross_word	Gróft
+how_start	Hvernig viltu byrja?
+later_country_pack	Seinna: Stillingar → notaðu landspakkann þinn fyrir skatta- og greiðslumiða.
+local_badge	STAÐBÆR
+mix_type_hint_tabiyat	Skiptu yfir reiðufé / UPI / kort / inneign ef þörf krefur. Kredit þarf viðskiptavin hér að ofan.
+money_in_sales	Peningar í (sala)
+net_word	Nettó
+offline_badge	ÓTENGT
+optional_login_help	Valfrjáls innskráning (auðkenni + lykilorð). Eigandi setur einu sinni; aðeins notandinn getur breytt lykilorðinu síðar.
+or_unlock_login	Eða opnaðu með innskráningarauðkenni + lykilorði
+or_unlock_shop_login	Eða opnaðu með innskráningu í verslun
+shop_login_help	Valfrjálst: opnaðu með notandanafni og lykilorði starfsmanna þessarar verslunar í stað PIN-númers (virkar án nettengingar).
+cloud_account_title	Tabiyat-reikningur
+cloud_account_help	Skráðu þig eða skráðu þig inn með sama reikningi og tabiyat.shop/account. Býr til skýja-auðkennið þitt og ókeypis áætlun.
+cloud_name_ph	Nafn (valfrjálst)
+cloud_email_ph	Tölvupóstur
+cloud_password_ph	Lykilorð
+cloud_continue	Halda áfram
+cloud_forgot	Gleymt lykilorð?
+cloud_web_methods	Google og aðrar aðferðir á vefsíðunni
+cloud_signing_in	Skráir sig inn...
+cloud_sending_reset	Sendir endurstillingartengil...
+cloud_forgot_sent	Ef þessi tölvupóstur er með reikning er endurstillingartengill á leiðinni.
+cloud_welcome	Skráður inn sem {user} · {plan}
+cloud_created	Reikningur búinn til. Athugaðu tölvupóstinn þinn til að staðfesta hvenær þú getur.
+cloud_cancel	Hætta við
+permission_preset	Starf
+product_only_tabiyat	Tabiyat er stýrikerfi apótekanna: lyfsölu, lotu-/útrunnunarbókhald, inneign og bækur — án nettengingar í tækjunum þínum. Dagskrá H / Rx fánar eru athugasemdir frá eiganda, ekki samræmi.
+purchases_cogs	Kaup (COGS)
+restore_help	Endurheimta: veldu öryggisafrit. Bækurnar opnast eins og þær voru þá; fjárhagsbókunum eins og þær eru núna eru vistaðar fyrst, þannig að hægt er að afturkalla þetta.
+wipe_data_heading	Eyða staðbundnum gögnum
+wipe_data_help	Aðeins eigandi - sömu valkostir og Windows fjarlægir. Viðskiptaskrár hreinsa viðskiptasögu en geyma hluti og uppsetningu (eins og PIN-númer neyðaropnunar). Verslunaruppsetning fjarlægir bókagagnagrunninn. Skjástillingar hreinsa glugga/tungumál. Staðfestu með PIN-númeri eiganda. PIN-númer neyðaropnunar á Team er aðskilið (leyniþurrka við opnun).
+wipe_trading	Viðskiptaskrár
+wipe_schema	Uppsetning verslunar
+wipe_ui	Skjástillingar
+wipe_owner_pin_ph	Eigandi PIN til að eyða
+wipe_delete_selected	Eyða völdum
+wipe_owner_only	Aðeins eigandinn getur eytt staðbundnum gögnum.
+restore_owner_only	Aðeins eigandinn getur endurheimt öryggisafrit.
+wipe_owner_pin_needed	Sláðu inn eiganda PIN til að eyða staðbundnum gögnum.
+wipe_nothing_selected	Veldu hverju á að eyða fyrst.
+wipe_done	Völdum staðbundnum gögnum eytt.
+wipe_schema_done	Verslunaruppsetning þurrkuð — veldu Server eða Client til að halda áfram.
+rounded_total	Ávalið samtals
+setup_app_tabiyat	Settu upp Tabiyat
+shop_logo_optional	Lógó verslunar (valfrjálst)
+stock_type_help	Sláðu inn heiti valmyndaratriðisins (hluti af því er nóg), magn og stilltu síðan. Valmyndaratriði sem eru ekki talin enn þurfa Byrjaðu að rekja einu sinni.
+team_owner_help	Skildu viðkomandi eftir auða til að bæta við einhverjum: nafni, starfi, notandanafni, PIN og valfrjáls lykilorði, síðan Bæta við. Veldu mann til að breyta sömu tegund af eyðublaði - nafni, notandanafni, lykilorði, skjám og réttindi - og síðan Vista. Þitt eigið PIN og lykilorð eru ein innskráning neðst. Eigandinn breytir ekki PIN hjá neinum öðrum.
+staff_name_ph	Nafn starfsfólks
+staff_copy_hire_ph	Afrita uppsetningu frá (valfrjálst)
+staff_copy_hire	Notaðu uppsetningu þessa einstaklings
+staff_edit_name_ph	Birta nafn
+staff_rename	Vista nafn
+staff_copy_edit_ph	Afritaðu uppsetningu frá öðrum aðila
+staff_copy_edit	Afritaðu uppsetningu þeirra á valið
+staff_copy_edit_onto	Afritaðu uppsetningu þeirra á {name}
+staff_deactivate_named	Fjarlægðu {name}
+staff_renamed	Nafn vistað
+staff_setup_copied_hire	Uppsetning afrituð frá {name} — stilltu nýtt nafn og PIN, síðan Bæta við starfsfólki
+staff_setup_copied_edit	Afritaði uppsetningu {from} á {to}
+staff_copy_need_selected	Veldu hverjum á að breyta fyrst
+staff_copy_same	Það er sama manneskjan - veldu einhvern annan
+staff_rename_need_selected	Veldu hvern á að endurnefna fyrst
+team_pick_hint	Veldu hverjum á að breyta - skjáir, peningaréttindi og stöðvar birtast aðeins fyrir þann einstakling.
+team_features_changed	Skjár breytt — Vista uppsetningu fyrir þennan aðila
+team_rights_changed	Réttindum breytt — Vistaðu uppsetningu fyrir þennan aðila
+they_owe_us	Þeir skulda okkur
+unit_at_cap	Eining @
+units_help	Kóðar fyrir merki matseðils (kg, stykki, poki). Sérhver eining verður að tengjast — beint eða í gegnum aðrar einingar — við staðal (kg · cm · ml · stk), t.d. 1 rimlakassi = 2 kassi og 1 kassi = 20 cm. Umreikningar: 1 frá = stuðull til. Gjaldmiðlar eru aldrei einingar.
+units_picker_help	Pikkaðu á Kveikt/Slökkt til að sýna einingu í kaupum og vöruvals. Slökktar einingar breytast enn.
+unit_picker_on	Á
+unit_picker_off	Slökkt
+we_owe_them	Við skuldum þeim
+who_unlocking	Hver er að opna?
+locked_word	Læst
+set_owner_pin	EIGANDI SETJA PIN
+enter_owner_passcode	Sláðu inn LYKILORÐ EIGANDA
+enter_staff_passcode	Sláðu inn LYKILÓÐ STARFSINS
+pin_hint_choose	Veldu 4–12 tölustafi · Sláðu inn eða Aflæsa til að vista
+pin_hint_new	Nýr 4–12 stafa eigandi PIN · Sláðu inn eða opnaðu
+pin_hint_shop_code	Verslaðu tæki · pörunarkóði {}
+pin_hint_books	Þetta tæki heldur bókhaldinu
+pin_hint_paired	Auka þar til parað - opnaðu til að selja
+pin_hint_pair_first	Auka til — para fyrst við búðartækið
+unlock_to_continue	Opnaðu til að halda áfram
+no_staff_yet	Ekkert starfsfólk ennþá - opnaðu sem eigandi, síðan teymi
+icon_new_selected	Tákn: ný skrá valin — pikkaðu á Vista vörumerki
+icon_custom	Tákn: sérsniðið vettvangsmerki
+icon_default	Tákn: Kumkaj merki (sjálfgefið) — veldu sérsniðið
+logo_yours	Merki: verslunarmerki þitt — sýnt á skjám og kvittunum
+logo_default	Merki: Kumkaj merki (sjálfgefið) — veldu þitt eigið ef þú ert með slíkt
+setup_complete	Uppsetningu lokið
+onboard_fresh_tmpl	Ferskur · {} — vörulisti byrjar tómur; bæta við valmyndaratriðum í valmyndaratriðum og síðan Lokið.
+onboard_book_tmpl	Fjárhagsbók · {} — bættu við valmyndaratriðum og upphafsinneign og síðan Lokið.
+tmpl_blurb	Lyfjateljari: lyf, lota/fyrst, khata, bækur.
+reports_facet_title	Skýrslur
+reports_facet_help	Dagbækur, öldrun viðskiptavina eða birgja, bankafærslur og tímabilsreikningur.
+against_bill_ph	Gegn reikningi # hér að ofan (valfrjálst)
+aliases_ph	Samnöfn, stutt nöfn - kommu aðskilin
+amount_blank_full_ph	Upphæð (autt = heildarstaða)
+amount_owed_ph	Upphæð sem skuldað er
+amount_ph	Upphæð
+amount_received_ph	Upphæð móttekin
+amount_we_pay_ph	Upphæð sem við borgum
+business_name_ph	Nafn fyrirtækis
+code_bag_ph	Kóði (taska)
+conv_factor_ph	Stuðull (25 = 1 poki → 25 kg)
+country_code_ph	Landskóði t.d. IN, GB, US, AE, BR
+credit_khata_amount_ph	Upphæð inneign / kreditbókar
+credit_limit_ph	Lánsfjármörk (0 = ekkert)
+from_code_ph	Frá kóða (poka)
+login_id_opt_ph	Notandanafn (áskilið, einstakt)
+manager_pin_ph	Stjórnandi PIN til að samþykkja (aðeins ef þú getur ekki ógilt)
+new_branch_name_ph	Nýtt nafn útibús
+new_password_ph	Nýtt lykilorð (valfrjálst)
+new_pin_ph	Nýtt PIN (4–12 tölustafir)
+note_bank_ph	Athugið (innborgun, úttekt, …)
+note_buy_expense_ph	Athugið (eldsneyti, leiga, …)
+options_tabiyat_ph	Valkostir — Stærð*: Lítil=199, Stór=399…
+phone_ph	Sími
+place_name_ph	Nafn þessa staðar
+qty_example_ph	Magn (t.d. 1,5 fyrir kg)
+quantity_ph	Magn
+reason_required_ph	Ástæða (krafist)
+service_pct_ph	Þjónustuhlutfall valfrjálst 0/10/12
+short_code_ph	Stutt kóða (MG02)
+starting_password_ph	Byrjunarlykilorð (valfrjálst)
+starting_pin_ph	Byrjar PIN (4–12 tölustafir)
+tax_rate_ph	Skatthlutfall eða % (t.d. 5, 18)
+to_code_ph	Að kóða (kg)
+uncleared_no_ph	Óhreinsað # að ofan
+unit_cost_ph	Einingakostnaður
+unit_name_bag_ph	Nafn (poki)
+unit_plate_ph	Eining (tómt = hvert)
+pay_credit	Á reikning
+book_kind_today	Dagbækur í dag
+book_kind_month	Dagbók í þessum mánuði
+book_kind_aging	Útistandandi / debet-kredit
+book_kind_balance	Efnahagsreikningur
+order_help	Pikkaðu á valmyndaratriði til að bæta því við.
+categories_help	Pikkaðu á «Notaðu» til að setja vöruna fyrir ofan undir þann flokk. Ljósmynd gefur flokknum mynd; án hennar sýnir hann upphafsstafi.
+dish_search_ph	Leitaðu að nafni, salti eða strikamerki...
+sizes_as_items_ph	Stærðir sem aðskildir valmyndaratriði (valfrjálst) — Hálft=120, fullt=200
+dish_group_ph	Styrkur / pakkahópur (valfrjálst) — t.d. 500mg ræma
+discount	Afsláttur
+remove_discount	Fjarlægðu afslátt
+apply_discount	Sækja um afslátt
+save_opening_cash	Sparaðu opnunarfé
+close_shift_print	Lokaðu vaktinni og prentaðu miðann
+discount_ph	10% eða 50
+discount_reason_ph	Ástæða (t.d. venjulegur gestur, seinn matur)
+opening_float_ph	Reiðufé sett í skúffuna í morgun
+shift_counted_ph	Reiðufé talið við afhendingu
+opening_float	Opnunarfé (flot)
+shift_handover	Vaktaafhending
+shift_since	Þessi breyting síðan
+expected_in_drawer	Væntanlegur í skúffu
+right_discount	Gefðu afslátt
+new_category_row	Nýr flokkur — búinn til þegar þú vistar valmyndaratriðið
+your_category	Þinn flokkur
+suggested_category	Tillögur - úr hlutum okkar
+category_search_ph	Flokkur — leitaðu að þínum eða sláðu inn nýjan
+cancel_item_short	Hætta við
+return_to_customer	Aftur til viðskiptavinar
+short_by	Stutt eftir
+tip_not_sale	Ábending (starfsfólk, ekki útsala)
+right_settle	Taktu við greiðslu
+right_allowed	Leyfilegt
+right_with_approval	Með samþykki
+right_denied	Ekki leyfilegt
+editing_staff	Klippingu
+finding_server	Er að leita að netþjóni búðarinnar á þessum Wi‑Fi…
+no_server_found	Ekkert fannst. Á þjóninum: Stillingar → Önnur tæki → Leyfa auka kassa (sama Wi‑Fi). Eða sláðu inn IP sem sýnd er þar.
+servers_found_pick	Pikkaðu á búðina sem þú vilt tengjast.
+server_host_selected	Notaðu {host} — sláðu inn pörunarkóðann og síðan Pöraðu núna.
+approval_pin_ph	Stjórnandi PIN (aðeins ef spurt er)
+menu_search_ph	Leita í valmyndaratriði eða stuttkóða
+customer_paid_ph	Viðskiptavinur greiddi
+tip_ph	Ábending
+find_server	Finndu netþjón búðarinnar
+bill_format	Reikningssnið
+bill_header_ph	Heimilisfang | síma
+fssai_ph	Fíkniefnaleyfi nr. (valfrjálst - orðalag þitt)
+bill_footer_ph	Fótur (t.d. Þakka þér, komdu aftur)
+kot_field_on	sýna
+kot_field_off	fela sig
+kot_field_show	Sýna
+kot_field_hide	Fela
+bill_line_shop	Verslun
+bill_line_address	Heimilisfang
+bill_line_fssai	FSSAI
+bill_line_title	Titill
+bill_line_customer	Viðskiptavinur
+bill_line_bill_no	Reikningsnr.
+bill_line_time	Tími
+bill_line_cashier	Gjaldkeri
+bill_line_items	Vörur
+bill_line_total	Samtals
+bill_line_footer	Fótur
+bill_line_upi	UPI
+kot_weight_light	Ljós
+bill_kot_panel_help	Uppsetning reikninga og innihaldsbreidd. Gjaldkeri er sá sem gaf út eða gerði upp reikninginn - öll sölusagan er í bókunum.
+std_size_ph	t.d. 18, 20, 26...
+kot_weight_regular	Venjulegur
+kot_weight_bold	Djarft
+kot_align_start	Byrjaðu
+kot_align_center	Miðja
+kot_align_end	Enda
+content_width_bill	Innihaldsbreidd reiknings (mm)
+content_width_ph	Eða sláðu inn innihaldsbreidd, 40–210 mm
+content_width_bill_help	Hversu breiður reikningur viðskiptavinarins prentast. Sjálfgefið 210 mm (síða). 58 mm mjó miði, 80 mm breiður miði, 112 mm 4 tommu, 210 mm A4 á breidd. Sláðu inn hvaða gildi sem er frá 40 til 210. Miðar hafa sína eigin breidd á miðaflipanum.
+vp_paper_width	Efnisbreidd (mm)
+vp_paper_width_ph	Eða sláðu inn innihaldsbreidd, 40–210 mm
+vp_paper_width_help	Efnisbreidd er stillt undir Bill & Slip sniði — sérstaklega fyrir reikninginn (sjálfgefið 210 mm) og miðann (sjálfgefið 80 mm).
+std_size	Leturstærð
+kot_copies	Afrit
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Prófreikningur
+test_bill_sent	Forskoðun reiknings send
+test_print_no_printer	Enginn prentari fyrir það verk — veldu einn á þessum skjá
+std_print	Prentstærð víxla
+std_print_help	Leturstærð fyrir staðlað andlitsmynd og landslagsreikningavinnu á stýrikerfi / skjalaprenturum (sláðu inn punkta - ekki lítil/venjuleg/stór). Sama stærð á báðum stefnum.
+save_std_print	Vistaðu prentstærð víxla
+std_print_saved	Prentstærð reikninga vistuð
+print_brand_kit	Prenta vörumerkjasett
+print_brand_kit_help	Valfrjálst stimpill og QR myndir fyrir greiðslu á reikningshliðum og LAN viðskiptavinaskjánum. Dynamic UPI QR frá VPA hér að ofan virkar enn þegar engin greiðslu QR mynd er stillt.
+choose_stamp	Veldu stimpil
+clear_stamp	Tær stimpill
+stamp_set	Stimpill: á skrá — sýnt á skjá viðskiptavina og nefnt á prentuðum reikningum
+stamp_none	Stimpill: enginn
+choose_payment_qr	Veldu greiðslu QR
+clear_payment_qr	Hreinsa greiðslu QR
+payment_qr_set	Greiðslu QR: á skrá — sýnt á skjá viðskiptavinar (kemur í stað UPI QR upphæðarinnar þar)
+payment_qr_none	Greiðslu QR: engin — upphæð QR frá UPI auðkenni þegar greitt er
+team_pick_ph	Starfsfólk til að breyta - nafn, notandanafn eða velja
+select_staff	Veldu þetta starfsfólk
+rights_help	Peningaaðgerðir fyrir þennan aðila — pikkaðu til að hringja: Leyft → Þarf PIN-númer yfirmanns → Ekki leyft. Prenta reikning aftur er víxla eingöngu; kaflar eru gátlistinn hér að neðan.
+own_item_name	Notaðu þetta sem nafn á eigin valmyndaratriði
+on_your_menu	Í lyfjalistanum
+edit	Breyta
+schemes	Skipur/tilboð
+schemes_help	Kauptu einn-fáðu einn, prósenta afslátt og fasta búnta. Dæmi: Kauptu 2 parasetamól fáðu 1 vítamín.
+scheme_bogo_ph	Kauptu 2 parasetamól fáðu 1 vítamín
+add_scheme	Bæta við BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI nafn greiðsluviðtakanda (valfrjálst)
+show_upi_qr	Sýna UPI QR
+close_upi_qr	Loka
+upi_qr_help	Viðskiptavinur skannar og borgar. Pikkaðu á Taktu greiðslu eftir að þeir borga. Annar skjár: opnaðu vefslóð netþjóns / birta á staðarneti.
+role_help_customer	Hlutverk: Viðskiptavinur - lánabók (þeir skulda okkur). Sami viðskiptavinur eða birgir getur einnig útvegað lager.
+role_help_both	Hlutverk: Viðskiptavinur + birgir — einn viðskiptavinur eða birgir, kreditbók og greiðslubók, nettó í skýrslum.
+role_help_supplier	Hlutverk: Birgir - við skuldum þeim fyrir innkaup.
+price_ph	Verð
+price_ph_gst_inside	Verð ({tax} innifalið)
+taxable_value	Skattskyld verðmæti
+gst_inside_price_note	({tax} innifalið)
+template_heading	Byrjunaratriði
+template_info	{c} flokkar og {d} hlutir með myndum, tilbúnir til að bæta við. Verð byrja á ₹ 0 - stilltu þitt eftir.
+template_import	Flytja inn heill sniðmát
+template_confirm	Bæta við {d} hlutum með sínum flokkum? Hlutir sem þú ert nú þegar með haldast eins og þeir eru.
+template_yes	Já, innflutningur
+template_importing	Flytur inn lyf...
+template_import_progress	Flytur inn… {d}/{t}
+template_done	Sérhver hlutur úr sniðmátinu okkar er á hlutunum þínum.
+template_imported	Bætt við {d} hlutum og {c} flokkum - stilltu verð þeirra á þessum skjá
+client_template_heading	Flytja inn vörulista
+client_template_info	{title}: {c} flokkar, {d} hlutir með verði, myndum og samnöfnum. Aðeins vantar hluti — nöfn sem þú ert nú þegar með verða áfram.
+client_template_import	Flytja inn þessi lyf
+client_template_confirm	Bæta við {d} hlutum frá {title}? Hlutir sem þú ert nú þegar með haldast eins og þeir eru.
+client_template_importing	Flytur inn {title}…
+client_template_done	Sérhver hlutur frá {title} er á hlutunum þínum.
+client_template_imported	Bætt við {d} hlutum og {c} flokkum frá {title}
+app_template_heading	Verslunarsniðmát
+app_template_blurb	Veldu upphafsvörulista og verslunarstillingar. «Slepptu í bili» skilur hilluna eftir tóma.
+app_template_skip	Slepptu í bili
+app_template_status	Þjónn tilbúinn — flyttu inn sniðmát, eða slepptu
+app_template_importing	Er að sækja um {title}…
+app_template_import_selected	Flytja inn valið
+app_template_wipe_warn	Þetta hreinsar viðskiptagögnin í reikningunum (sölu, fjárhag) og beitir verslunarstillingum sniðmátsins. Viltu halda áfram?
+app_template_wipe_continue	Halda áfram
+app_template_wipe_cancel	Hætta við
+app_template_from_device	Flytja inn úr þessu tæki
+app_template_from_device_help	Veldu möppu sem inniheldur template.json (og, valfrjálst, shop_defaults.json).
+settings_app_tmpl_note	Heilir verslunarpakkar: vörulisti og verslunarstillingar. Ef pakki er fluttur inn aftur hreinsast sala og fjárhagur og síðan er verslunarstillingum pakkans beitt.
+app_tmpl_named	{name} verslunarsniðmát
+cancel	Hætta við
+removing	Fjarlægi…
+removed	Fjarlægt
+updating_order	Uppfæri…
+order_updated	Pöntun uppfærð
+opening_client	Opnar viðskiptavin...
+preparing_desk	Undirbýr skrifborð...
+opening_server	Opnar þjón...
+creating_server	Býr til netþjón...
+setup_restoring	Endurheimti öryggisafrit…
+setup_restored	Endurheimt — opnaðu með eiganda-PIN úr því afriti.
+add_dishes	Bæta við lyfjum
+order_so_far	Í þessari pöntun: {n} · {total}
+no_dish_match	Enginn hlutur passar við „{q}“
+pick_done	Búið
+dishes_n	{n} hlutir
+reorder_ph	Kaupa meira á
+set_reorder	Stilltu endurröðunarstig
+low_stock_alert	Þverr — kaupið fljótt: {items}
+unpriced_note	{n} hlutir á hlutunum þínum hafa ekkert verð ennþá - þeir greiða á 0 þar til þú setur einn.
+show_unpriced	Sýna aðeins hluti án verðs
+show_all_dishes	Sýna alla hluti
+role_title_rest_ph	Hlutverkstitill (t.d. skipstjóri)
+preset_help_rest	Gjaldkeri: selja. Framkvæmdastjóri: selja + matseðill + ógilda / breyta.
+kind_resale	Keypti lyf
+kind_dish	Ekki telja lager
+buy_unit_ph	Eining (kg, lítri, stk)
+add_another_way	+ Bættu við öðrum hætti
+parts_status	Sláði inn {a} af {b} · {c} eftir
+save_expense	Sparaðu kostnað
+rest_ph	Hvíldu
+low_badge	Lágt
+stock_empty	Ekkert á lager ennþá - það sem þú tekur upp á Buy birtist hér.
+recent_changes	Nýlegar breytingar
+lane_declared_label	Skattreikningur
+lane_owner_label	Peningabréf
+money_lane_bill	Reikningur: {lane}
+sel_copy	Afrita
+sel_select_all	Velja allt
+sel_copied	Afritað
+nav_loading	Hleður…
+bill_line_logo	Merki
+bill_logo_picture	Mynd
+bill_logo_help	Breidd og hæð í px. Autt fylgir myndinni: eitt autt heldur löguninni, bæði auð nota eigin stærð myndarinnar; bæði stillt koma henni fyrir inni í, aldrei teygð. Engin mynd: sýnt merki heldur hæð sinni sem auðu rými; Fela fjarlægir það.
+bill_logo_choose	Velja mynd
+bill_logo_remove	Fjarlægja mynd
+bill_logo_none	Engin mynd
+bill_logo_unreadable	Ekki mynd sem forritið getur lesið
+bill_logo_width	Breidd (px)
+bill_logo_height	Hæð (px)
+bill_logo_tones	Gráir tónar
+bill_logo_tones_help	Heilt: hver punktur svartur eða hvítur, fyrir skýr merki. Skyggt: gráir tónar verða fínt punktamynstur, fyrir ljósmyndir og mjúka skyggingu.
+bill_logo_solid	Heilt
+bill_logo_shaded	Skyggt
+print_head_dots	Breidd prenthauss (punktar)
+print_head_dots_help	Punktar þvert yfir hitahausinn — 384 í flestum 58 mm prenturum, 576 í flestum 80 mm, 832 í sumum 104 mm (sjá handbók). Aðeins fyrir ESC/POS. Breiðari kvittun er skorin við brún haussins í stað þess að brotna yfir á næstu línu. Autt: sent eins og teiknað.
+settings_sec_sms	Staðbundin SMS
+sms_local_help	Í símanum: opnaðu SMS Gateway, leyfðu nýju forriti, sláðu inn 6 stafa kóða. Sama Wi-Fi. Án síma situr SMS í biðröð og afgreiðslan heldur áfram.
+sms_local_code_ph	6 stafa heimildarkóði
+sms_local_pair	Para síma
+sms_local_forget	Gleyma síma
+sms_local_unpaired	Enginn sími paraður — SMS situr í biðröð
+sms_local_paired	Parað: {url}
+sms_local_server_only	Paraðu SMS-símann á tæki verslunarinnar
+sms_local_pairing	Leita að símanum á Wi-Fi...
+sms_local_paired_ok	Sími paraður. SMS í biðröð fer.
+sms_local_forgotten	SMS-síma gleymt. Skilaboð sitja í biðröð.
+sms_local_bad_code	Sláðu inn 6 stafa kóðann úr SMS Gateway
+sms_local_busy	Verið er þegar að leita að símanum
+sms_local_not_allowed	Ekki má breyta SMS-pörun

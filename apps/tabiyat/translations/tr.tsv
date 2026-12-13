@@ -1,0 +1,951 @@
+# Turkish — Türkçe (tr). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Barkod / EAN
+composition_ph	Etken madde / bileşim (aranabilir)
+schedule_h_off	Schedule H — kapalı (sahip işareti)
+schedule_h_on	Schedule H — açık (sahip işareti)
+rx_expected_off	Rx bekleniyor — kapalı (sahip işareti)
+rx_expected_on	Rx bekleniyor — açık (sahip işareti)
+rx_note_ph	Reçete notu (isteğe bağlı — sizin ifadeniz)
+batch_ph	Parti no.
+expiry_ph	Son kullanma (YYYY-MM-DD)
+expiry_alerts	Son kullanma uyarıları (önümüzdeki 7 gün)
+expiry_none	Önümüzdeki 7 günde sonu gelen parti yok.
+rx_nudge	Sahip Rx / Schedule H işaretledi — gerekirse not ekleyin.
+unlock	Kilidi aç
+sell	Satış
+buy	Alım
+books	Gün defteri
+books_help	Bugünün durumu. Satış = giren para. Alım = alımlar ve giderler. Taraflar = veresiye müşteriler ve tedarikçiler.
+buy_help	Gider fişleri ve tedarikçi faturaları (çıkan para). Hesaba olan taraf defterinde kalır.
+sell_money_in	İlaç sat
+buy_money_out	Gider / tedarikçi faturası
+record_purchase	Alımı kaydet
+add_expense	Gider fişi
+bank_book	Banka defteri
+credit_help	Taraf kimliği benzersizdir (isimler tekrarlanabilir). Müşteri veresiye hesap tutar (bize borçlu); tedarikçi bize stok satar (biz ona borçluyuz); ikisi de olur. Defterler ayrı kalır; raporlar net gösterir.
+party_kind_ph	Roller: müşteri, tedarikçi, ikisi…
+reports_help	Gün defteri, borçlular ve alacaklılar, banka defteri, gider fişleri, kâr ve zarar.
+reports_today	Gün defteri (bugün)
+reports_month	Kâr ve zarar (ay)
+reports_aging	Açık / Dr-Cr
+reports_balance_sheet	Bilanço
+reports	Raporlar
+undo	Geri al
+stock_minus	− Stok
+stock_plus	+ Stok
+settle_cash	Nakit kapat
+settle_card	Kartla kapat
+items	İlaçlar
+nav_items	İlaçlar
+items_help	Düzenlemek için bir ürüne dokunun. Yeni ürün formu temizler. Ad veya kısa kodla arayın, fiyat koyun (0 olur), sonra Ekle. Kayıtlı satışlar tahsil edilen adı korur.
+add_item	Öğe ekle
+new_item	Yeni öğe
+adding_item	Yeni öğe ekleniyor
+editing_item	Düzenleniyor
+save	Kaydet
+remove	Kaldır
+removed_items	Kaldırılan öğeler
+removed_help	Geri yükle, ürünü Ürünler'e aynen koyar — fiyat, fotoğraf ve kategori.
+restore_item	Geri yükle
+empty_catalog	Henüz ilaç yok.
+total	Toplam
+cash	Nakit
+upi	UPI
+card	Kart
+credit	Taraflar
+clear	Temizle
+today_prefix	Bugün
+owed	borç
+back	Geri
+sold_out	Tükendi
+restock	Stok yenile
+not_tracked	Sayılmıyor
+in_stock	stokta
+marked_sold_out	Tükendi işaretli
+qty	Adet
+actual	Gerçek
+applied	Uygulanan
+note_ph	Not (isteğe bağlı)
+rounded	Yuvarlanmış
+split	Böl
+bill_item_layout	Öğe düzeni
+bill_item_layout_columns	Sütunlar
+bill_item_layout_stacked	Yığılmış
+bill_item_header	Sütun başlıkları
+bill_item_name	İlaç adı
+bill_item_qty	Adet
+bill_item_price	Fiyat
+bill_item_amount	Tutar
+bill_item_note	Rx / satış notu
+bill_item_col_sep	Sütun çizgileri
+slip_col_width	Genişlik (mm)
+paper_heading	Sanal kâğıt
+paper_size	{w} × {h} mm
+paper_roll	{w} mm rulo
+paper_not_set	kâğıt henüz bilinmiyor
+na	Yok
+virtual_width_mm	Sanal genişlik (mm)
+virtual_length_mm	Sanal uzunluk (mm)
+reported_width_mm	Bildirilen genişlik (mm)
+reported_length_mm	Bildirilen uzunluk (mm)
+reported_paper	Bildirilen: {paper}
+virtual_paper	Sanal: {paper}
+printer_paper_help	Bildirilen, bu yazıcının sürücüsünün ayarlı olduğu kâğıttır; uygulama onu yalnızca okur ve “Yok”, sorulacak bir sürücü olmadığı anlamına gelir. Sanal, yazıcıda gerçekten bulunduğunu söylediğiniz kâğıttır, mm cinsinden; boş uzunluk rulodur. Yazıcı kendi kâğıdına basar; sanal kâğıt uygulamaya bunun ne kadarının gerçek kâğıt olduğunu söyler: önizleme, sayfa uzunluğu ve fişin yeri için. Yazıcıları bul, boş sanal kâğıdı doldurur ve sizin ayarladığınızı asla değiştirmez.
+preview_help	Bu fiş, aşağıda seçilen yazıcıda basıldığı gibi, yazıcının sanal kâğıdında gerçek boyutta. Beyaz, basılan yerdir; gri kâğıt yazıcının ulaşamadığı yerdir ve soluk mürekkep kesilir. Dokuz kare kâğıdın kendisidir: fişin durması gereken yere dokunun. Uzun fiş sonraki sayfalara devam eder. Yazıcı seçmek yalnızca önizlemeyi değiştirir.
+slip_col_start	Başlangıç boşluğu (px)
+slip_col_end	Bitiş boşluğu (px)
+slip_columns	Sütunlar
+slip_col_header	Başlık
+slip_columns_help	Her sütunun genişliği başlangıç ve bitiş boşluğunu da içerir. Metin kendi sütunu içinde kaydırılır; içerik genişliğini aşan kısım kâğıtta ve önizlemede kesilir.
+bill_total_qty_label	Toplam adet etiketi
+bill_total_subtotal_label	Ara toplam etiketi
+bill_total_grand_label	Genel toplam etiketi
+bill_total_paid_label	Ödenen etiketi
+bill_meta_pair	Satırı paylaş
+bill_pair_alone	Tek başına
+bill_item_piece_on	Açık
+bill_item_piece_off	Kapalı
+bill_total_qty	Toplam adet
+bill_total_subtotal	Ara toplam
+bill_total_grand	Genel toplam
+bill_total_number_under	Sayı şunun altında
+bill_total_caption_under	Etiket şunun altında
+bill_total_own_line	Kendi satırı
+bill_total_caption_with	Sayıyla birlikte
+bill_total_caption_none	Etiket yok
+bill_total_place_help	Kendi satırı bu toplamı tek başına basar. Sütun altındayken sayısı o ürün sütununda, bu satırın boyutu ve kalınlığıyla basılır; bir sütun dolana kadar toplamlar aynı sırayı paylaşır, sonra yeni sıra başlar. Etiket sayıyla birlikte, başka bir sütunun altında durur ya da basılmaz. Vergi, servis, yuvarlama ve ödeme satırları Ara toplam yerini izler.
+kot_unassigned	Atanmamış
+settings_hub_help	Her seferinde bir bölüm açın — daha az kaydırma, daha net seçenekler.
+settings_sec_language	Dil ve para
+settings_sec_country	Ülke ve vergi
+settings_sec_tills	Ek kasalar ve şubeler
+settings_sec_brand	Markanız
+settings_sec_units	Birimler ve dönüşümler
+settings_sec_pickers	Vergi oranları
+settings_sec_printers	Yazıcılar
+settings_sec_bill	Hesap ve fiş biçimi
+settings_sec_selling	Şemalar ve satışlar
+settings_sec_alerts	Uyarılar
+alerts_help	Durum mesajlarının sizin için ekranda kalma süresi (bu giriş).
+snack_secs_ph	Saniye (3–60, varsayılan 10)
+snack_secs_save	Uyarı süresini kaydet
+snack_secs_saved	Uyarı süresi kaydedildi — {n} saniye
+settings_sec_backup	Yedekleme ve geri yükleme
+settings_sec_diag	Tanılama
+diag_privacy_help	Günlükler bu cihazda kalır. Gizli bilgiler (PIN, şifreler) asla saklanmaz. Cihazdan paket paylaşımı her zaman açıkça onayınızı gerektirir — üçüncü taraflara satılmaz veya vermez.
+diag_level	Detay seviyesi
+diag_level_error	Hatalar
+diag_level_warn	Uyarılar
+diag_level_info	Bilgi
+diag_level_debug	Hata ayıklama
+diag_support_start	30 dakikalık destek oturumunu başlat
+diag_support_stop	Destek oturumunu sonlandır
+diag_support_started	Destek oturumu açık — 30 dakika boyunca hata ayıklama detayı
+diag_support_ended	Destek oturumu sona erdi
+diag_export_local	Yerel kopyayı dışa aktar
+diag_export_local_done	Yerel tanılama verileri {path}'da hazır — bir kopyayı kaydetmek için nereyi seçin
+diag_approve_send	Cihazdan paylaşmayı onayla
+diag_send_help	Onay tek bir pakettir ve sonra süresi dolur. Geçici — yalnızca ürünü düzeltmek veya geliştirmek için kullanılır. Üçüncü taraflarla paylaşılmaz. Linux, Windows, macOS ve Android'de çalışır.
+diag_send_approved	Bir paket için paylaşım onaylandı (sürüyor)
+diag_export_send	Paylaşım paketi oluştur (onay gerektirir)
+diag_export_send_done	Paylaşım paketi {path}'da hazır — kaydetmek için nereyi seçin, ardından yalnızca Kumkaj destek ekibine gönderin
+diag_save_bundle	Tanılama kopyasını kaydet
+diag_bundle_saved	Tanılama kopyası {path}'ya kaydedildi
+diag_bundle_failed	Tanılama kopyası kaydedilemedi — tekrar deneyin
+diag_clear	Tanılama günlüklerini temizle
+diag_cleared	Tanılama günlükleri temizlendi
+sidebar_settings	Yan panel
+sidebar_settings_help	Yan raydaki aynı simgeler. Bir satırı sürükleyerek sıralamayı değiştirin. Anahtarı açıp kapayarak göstermeyi veya gizlemeyi sağlayın. Ayarlar ve Kilitleme her zaman çubukta kalır.
+sidebar_always_on_short	Her zaman açık
+sidebar_menu_items	Ürünler
+sidebar_enable_all	Hepsi Etkinleştir
+sidebar_disable_all	Hepsi Devre Dışı Bırak
+sidebar_order_saved	Yan panel siparişi kaydedildi
+sidebar_visibility_saved	Yan panel görünürlüğü kaydedildi
+sales	Satışlar
+day_close	Gün kapanışı
+reports_expenses	Rapor ve gider
+nav_reports	Raporlar
+nav_settings	Ayarlar
+nav_lock	Kilitle
+all_items	Tüm ürünler
+frequent	Sık satılan
+added_items	Eklenenler
+added_items_empty	Bu hesapta henüz bir şey yok — Tüm ürünler veya bir kategoriden ürün ekleyin.
+frequent_config_help	Kapanmış hesaplardaki en çok satılan ürünler. Kaç güne bakılacağını ve kaç ürün gösterileceğini ayarlayın.
+frequent_days_ph	Gün (1)
+frequent_limit_ph	Öğe (24)
+frequent_apply	Uygula
+frequent_saved	Sık satılan: son {d} gün, ilk {n} — {c} ürün
+frequent_empty	Bu dönemde henüz tamamlanmış satış yok — bir hesabı kapatın (Ayarlar izin verirse ₹0) ve burada görünürler.
+zero_sales	Sıfır değerli satış
+zero_sales_help	₹0 fiyatlı ürünlere ve ₹0 kapanan hesaplara izin ver (ikram / sahip isteği). Varsayılan açık, böylece ikramlar Sık satılan ve gün defterinde görünür.
+zero_sales_on	Sıfır satış: açık
+zero_sales_off	Sıfır satış: kapalı
+zero_sales_saved_on	Sıfır satış izni kaydedildi (açık)
+zero_sales_saved_off	Sıfır satış izni kaydedildi (kapalı)
+added	Eklendi
+owes_word	borçlu
+selected_word	Seçildi
+chip_clear_credit	temiz — veresiye verin veya avans alın
+chip_missing_customer	Seçilen müşteri bulunamadı — tekrar seçin
+chip_no_customer	Henüz müşteri yok — bir isim yazın, sonra Veresiye'ye dokunun
+credit_summary_fmt	{} müşteri · açık veresiye {} · avans tutuluyor {}
+recent_label	Son:
+inventory	Stok
+branches	Şubeler
+credit_customers	Taraflar (veresiye ve tedarikçiler)
+customer_name_ph	Taraf adı
+new_customer_ph	Yeni taraf adı
+item_price_ph	Fiyat
+start_template	Ürün
+team	Ekip
+team_pins	Ekip ve PIN
+my_pin_settings	PIN'im
+settings_hub_help_my_pin	Bu cihazda oturum açmış kişinin kilit açma PIN'ini değiştirin.
+team_self_help	Yalnızca siz kilit açma PIN'inizi (ve isteğe bağlı giriş şifrenizi) değiştirebilirsiniz. Başka ekran veya haklar için sahibe sorun.
+pick	Seç
+advance	Avans
+owner	Sahip
+staff	Personel
+photo	Fotoğraf
+ok	Tamam
+this_shop	Sunucu modu
+extra_till	İstemci modu
+off	Kapalı
+server	Sunucu
+client	İstemci
+language_currency	Dil ve para
+language	Dil
+language_setup_hint	Bu cihazın dilini izleyin ya da kendiniz birini seçin.
+lang_follow_platform	Cihaz dilini kullan
+lang_pick_user	Seçilen dili kullan
+lang_platform_now	Şu anki cihaz dili
+selected_language	Seçili
+this_device	BU CİHAZ
+device_use_q	Bu cihaz nasıl kullanılacak?
+choose_server	Sunucu seç
+choose_server_hint	Bu cihazda zaten sunucular var. Birini açın veya başka bir işletme için yeni sunucu oluşturun.
+create_new_server	Yeni sunucu oluştur
+open_server	Aç
+new_server_name_ph	Yeni sunucu adı (isteğe bağlı)
+server_remove_pin_ph	Kaldırmak için Owner PIN
+only_owner_remove_server	Sunucuyu yalnızca Owner silebilir
+owner_pin_remove_server	Bu sunucuyu kaldırmak için Owner PIN gerekli
+device_setup_help	Bu cihaz dükkân (Sunucu) veya ek kasa (İstemci) olabilir. Birini açmak diğerini silmez. Eşleşmiş İstemci dükkânı hatırlar — her yeniden başlatmada eşleşme kodu gerekmez. Henüz Sunucu yokken «Yedeği geri yükle», seçtiğiniz bir dosyadan defterleri açar (Ayarlar’daki Geri yükle ile aynı kontroller).
+currency	Para birimi
+backup	Yedek
+use	Kullan
+dont_use	Kullanma
+add_branch	Şube ekle
+add_conversion	Dönüşüm ekle
+add_dishes_items	Ürün ekle
+add_item_plain	Öğe ekle
+add_note	Not ekle
+add_opening_balance	Açılış bakiyesi ekle
+add_staff	Personel ekle
+add_unit	Birim ekle
+add_use_name	Bu adı ekle / kullan
+allow_extra_tills	Ek kasalara izin ver
+amend	Düzelt
+apply_country_pack	Ülke paketini uygula
+datetime_appearance	Tarih ve saat görünümü
+datetime_appearance_help	Defterler içeride yılı önde olan RFC3339 tutar. Bunlar yalnızca hesap, rapor ve ekranda tarih ile saatin görünüşünü değiştirir.
+datetime_example	Örnek şimdi: {ex}
+date_order	Tarih sırası
+date_order_dmy	G/Y/A
+date_order_mdy	A/G/Y
+date_order_ymd	Y-A-G
+time_format	Saat
+time_format_24h	24 saatlik
+time_format_12h	12 saatlik
+attach_bill_photo	Fatura fotoğrafı ekle
+attach_pdf	PDF ekle
+attach_photo	Fotoğraf ekle
+attachments_last_expense	Ekler (son gider)
+bank	Banka
+bank_in	Bankaya yatır
+bank_out	Bankadan çek
+bank_reconciliation	Banka mutabakatı
+bank_to_till	Banka → kasa
+book_add_dish	Defter — ürün ekle
+book_opening_credit	Gönderi — açılış kredisi
+branch_name_sell_ph	Satış yapılacak şube adı
+bring_my_book	Defterimi getir
+business_tax_id_ph	İşletme vergi kimliği
+caption_bank	BANKA
+caption_bills	FATURALAR
+caption_outstanding	AÇIK
+caption_payments_today	BUGÜNKÜ ÖDEMELER
+caption_today	BUGÜN
+card_amount_ph	Kart tutarı
+cash_amount_ph	Nakit tutar
+cash_memo	Nakit fiş
+choose_icon	Simge seç
+choose_logo	Logo seç
+clear_icon	Simgeyi kaldır
+clear_photo	Fotoğrafı temizle
+copy_day_book_csv	Gün defteri CSV kopyala
+copy_day_close	Gün kapanışını kopyala
+copy_items_csv	Öğe CSV kopyala
+copy_outstanding_csv	Açık CSV kopyala
+copy_parties_csv	Taraf CSV kopyala
+copy_party_ledger_csv	Taraf defteri CSV kopyala
+copy_receipt	Fişi kopyala
+share_whatsapp	WhatsApp ile paylaş
+lan_pages_heading	Wi‑Fi üzerinde müşteri sayfaları
+lan_pages_help	Bu dükkânın Wi‑Fi ağında müşteri sayfaları pano ve geri bildirim içindir. Mobil veri kullananlar daha sonra buluta ihtiyaç duyar. Kart terminali veya ödeme bağlantısı isteğe bağlıdır ve tezgahı hiç durdurmaz.
+diag_send_heading	Bu cihazdan dışarı paylaş
+crm_heading	Müşteriler ve mesajlar
+crm_help	Doğum günü ve sadakat — SMS/WhatsApp kuyruğu. {name}, {points}. Sahip gönderir.
+crm_queue_sms	SMS kuyruğu
+crm_queue_wa	WhatsApp kuyruğu
+crm_seg_bday_week	Bu hafta DG
+crm_seg_bday_month	Bu ay DG
+crm_seg_phone	Telefonu olan
+crm_seg_loyalty	Sadakat
+crm_seg_inactive	Pasif
+crm_seg_top	En çok harcayan
+birthday_ph	Doğum günü (AA-GG veya YYYY-AA-GG)
+crm_message_ph	Doğum günün kutlu olsun {name}! {points} puanınız var.
+till_apply_redeem	Hesaba uygula
+till_clear_redeem	Çözümü temizle
+till_wallet_topup	Cüzdan yükle
+till_issue_voucher	Kupon ver
+till_points_ph	Kullanılacak puan
+till_wallet_ph	Cüzdan harcaması
+till_voucher_code_ph	Kupon kodu
+till_voucher_amt_ph	Kupon tutarı (boş = tümü)
+till_wallet_topup_ph	Cüzdan yükleme tutarı
+till_voucher_issue_amt_ph	Yeni kupon tutarı
+till_voucher_issue_code_ph	Yeni kupon kodu
+bulk_price_apply	Toplu fiyat uygula
+copy_report	Raporu kopyala
+counted_cash_ph	Çekmecede sayılan nakit
+country_tax	Ülke ve vergi
+create_backup	Yedek oluştur
+credit_limit_heading	Kredi limiti (seçili / adı geçen taraf)
+delete_party	Seçili tarafı sil
+done_open_books	Tamam — defterleri aç
+drawer_count	Çekmece sayımı (isteğe bağlı)
+expense_heading	Gider
+export_day	Günü dışa aktar
+extra_note_bill_ph	Bu fatura / satışa ek not
+extra_tills_heading	Ek kasalar
+other_devices_help_heading	Diğer cihazları kur
+other_devices_help	Bu cihazda (Sunucu modu): Ek kasalar ve şubeler → Ek kasalara izin ver. Eşleştirme kodunu ve Wi‑Fi adresini not edin. Görünürse Diğer cihazların bağlanmasına izin ver'e dokunun. Bilgisayarda Bu bilgisayarla birlikte başlat'a dokunun. Diğer her cihazda: uygulamayı kurun, İstemci modu seçin, dükkânın sunucusunu bulun (veya adresi yazın), eşleştirme kodunu girin, Şimdi eşleştir. Wi‑Fi düşerse siparişler cihazda bekler, sunucu yanıtlayınca gider. Ek yazıcılar sunucuda ayarlanır (Ayarlar → Yazıcılar) — ek kasalar hesapları oraya gönderir.
+forget_shop	Bu dükkanı unut
+goods_received	Mal girişi
+import_day	Günü içe aktar
+import_items_csv_plain	Öğe CSV içe aktar…
+import_parties_csv	Taraf CSV içe aktar…
+item_name	Öğe adı
+login_id_ph	Giriş kimliği
+mark_cleared	Temizlendi işaretle
+new_party_clear	Yeni taraf (formu temizle)
+new_party_kind_supplier_ph	Yeni taraf türü (tedarikçi)
+next_order	Sonraki sipariş (masayı temizle)
+note_gstin_ph	Not / GSTIN / anlaşma hatırlatıcısı
+notes_attach_party	Notlar ve ekler (seçili taraf)
+notes_attach_sale	Notlar ve ekler (seçili satış)
+on_account_ap	Hesaba (AP)
+org_optional_ph	Kuruluş (isteğe bağlı)
+paid_by	Ödeyen
+paid_now	Şimdi ödendi
+pair_now	Şimdi eşleştir
+pairing_code_ph	Eşleştirme kodu
+party_name_selected_ph	Taraf adı (veya seçili olanı kullan)
+password_ph	Parola
+pay_ap_card	AP kartla öde
+pay_ap_cash	AP nakit öde
+pay_ap_heading	Onlara borçlu olduğumuzu öde (AP)
+pay_ap_upi	AP UPI öde
+pay_selected_heading	Seçili olanı öde (borcu kapat / avans al)
+print_open	Yazdır / aç
+reason_amend_ph	Düzeltme / iptal / iade nedeni
+reason_note_ph	Neden / not (fire, sayım, …)
+record_day_close	Gün kapanışını kaydet
+business_day	«Bugün» ne zaman sıfırlanır?
+business_day_help	«Gün kapanışına kadar» seçilirse, siz gün kapanışını kaydedene kadar «Gün defteri» gece yarısından sonra da devam eder. «Takvim gece yarısı» seçilirse gün, yerel saatle 00.00'da kesilir.
+biz_day_until_close	Gün kapanışına kadar
+biz_day_midnight	Takvim gece yarısı
+business_day_saved	İş günü kaydedildi
+report_day_lens	«Bugün» görünümü
+report_day_lens_help	Yalnızca görünüm — «Gün kapanışı» işleminin «Bugün» bilgisini ne zaman sıfırladığını değiştirmez. «Gün kapanışına göre» son gün kapanışını izler; «Gece yarısına göre» yerel saatle 00.00'da keser.
+report_lens_day_close	Gün kapanışına göre
+report_lens_midnight	Gece yarısına göre
+refresh_from_shop	Dükkandan yenile
+refund	İade
+remove_selected	Seçili olanı kaldır
+request_bill	Hesabı iste
+restaurant_name_ph	Dükkân adı (isteğe bağlı)
+restore_backup	Yedeği geri yükle
+role_both	İkisi
+role_admin	Yönetici
+role_cashier	Kasiyer
+role_customer	Müşteri
+role_manager	Yönetici
+history_retention	Ticari geçmiş
+history_retention_help	Eski satışları ve eski adisyonları otomatik temizle. İlaçlar, personel ve ayarlar kalır. Şimdi temizle tüm işlem satırlarını siler, kurulumu tutar.
+history_off	Tut
+history_day_close	Gün kapanışında
+history_after_hours	Saatler dışında
+history_hours_ph	Saatler (1–168, varsayılan 4)
+history_hours_save	Saatleri kaydet
+history_clear_now	Geçmişi şimdi temizle
+history_hours_saved	Geçmiş saatleri kaydet
+rollup	Özet
+save_brand	Markayı kaydet
+save_business_id	Vergi kimliği ve hizmet % kaydet
+save_features	Seçili personelin özelliklerini kaydet
+save_features_named	{name} kaydet
+save_features_ok	{name} için ayar kaydedildi
+save_names	İsimleri kaydet
+second_way	İkinci yol
+server_ip_ph	Sunucu IP (ör. 192.168.1.10)
+set_credit_limit	Kredi limiti belirle
+set_login_selected	Seçili olana giriş ayarla
+set_login_named	{name} için girişi uygula
+shop	Dükkan
+show	Göster
+spreadsheet_csv	E-tablo (CSV)
+start_fresh	Sıfırdan başla
+stop_extra_tills	Ek kasaları durdur
+backup_auto	Her gün otomatik yedek · son {when} · son 14 gün {dir} içinde tutulur.
+backup_auto_none	Her gün otomatik yedek — ilki birazdan alınır.
+backup_copy_to	Kopyalar {dir} konumuna da gider.
+backup_copy_btn	Yedekleri bir klasöre de kopyala…
+autostart_off	Bu bilgisayarla birlikte başlat
+autostart_on	Bu bilgisayarla başlıyor ✓ — durdurmak için dokunun
+autostart_done_on	Uygulama artık bilgisayar açılınca başlar — elektrik kesintisinden sonra sunucu geri gelir.
+autostart_done_off	Bilgisayar açılışta artık uygulamayı başlatmaz.
+device_forgotten	Dükkan bu cihazı unuttu — dükkanın güncel koduyla yeniden eşleştirin. Bekleyen siparişler korunur.
+lan_offline	Çevrimdışı
+forget_device	Unut
+last_seen	son
+copy_pair_code	Eşleştirme kodunu kopyala
+new_pair_code	Yeni eşleştirme kodu
+pair_finishing	Eşleştirme bitiyor… dükkan defterleri uygulanıyor
+pair_opening	Kasa açılıyor…
+lan_offline_waiting	Çevrimdışı · {n} bekliyor
+lan_connecting	Dükkâna bağlanıyor…
+lan_live	Canlı
+lan_sending	{n} gönderiliyor
+lan_sign_in_to_send	{n} göndermek için yeniden giriş yapın
+lan_pair_again	Bu cihazı yeniden eşleştirin
+lan_update_app	Uygulamayı güncelleyin — bu cihaz ile mağaza sunucusunun sürümleri farklı
+allow_firewall	Diğer cihazların bağlanmasına izin ver
+firewall_blocked	Bu bilgisayarın güvenlik duvarı diğer cihazları engelliyor — “Diğer cihazların bağlanmasına izin ver”e dokunun.
+firewall_waiting	Yönetici onayı bekleniyor…
+lan_join_help	Diğer cihazlar bu cihaza bağlanabilir — eşleştirme kodu {code}. Diğer cihazda İstemci modunu seçip Dükkânın sunucusunu bul'a dokunun ya da şu adresi yazın: {addr}
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Bir adres için bu cihazı Wi‑Fi'ye bağlayın.
+lan_not_listening	Şu an cihaz kabul edilmiyor — {port} numaralı bağlantı noktasını başka bir program kullanıyor olabilir. Uygulamayı yeniden başlatın.
+lan_tills_off	Ek kasalar kapalı. Bu dükkânın defterleri bu cihazda kalır. Başka bir cihaz da sipariş alacak veya hesap kesecekse ek kasalara izin verin.
+paired_with	{url} adresindeki dükkânla eşleşti
+not_paired	Eşleşmedi — dükkânın sunucusuna bağlanın.
+choose_device_use	Bu cihazın nasıl kullanılacağını seçin.
+paired_note	Eşleşti. Satış için kilidi açın ya da dükkândan en güncel hâli almak için Yenile'ye dokunun.
+last_update_at	Dükkândan son güncelleme: {time}.
+pair_intro	Sunucuyu bulun ya da adresini ve eşleştirme kodunu yazın.
+queue_waiting	Dükkâna ulaşmayı bekleyenler ({n}):
+queue_tries	{n} deneme · son yanıt: {e}
+save_backup_copy	Yedek kopyasını kaydet…
+backup_copy_saved	Yedek kopyası kaydedildi — bu cihazın dışında saklayın (USB bellek veya başka cihaz)
+backup_copy_overdue	{n} gündür hiçbir yedek kopyası bu cihazın dışına çıkmadı — Ayarlar → Yedek
+backup_copy_failed	Yedek kopyası oraya kaydedilemedi — başka bir yer seçin
+clock_off	Bu cihazın saati dükkânın sunucusundan {min} dk farklı — bu cihazda doğru saati ayarlayın
+printers_heading	Bu cihazın yazıcıları
+printers_help	Yazıcıları bulun, seçmek için birine dokunun, sonra yalnızca o cihazda bir deneme sayfası basın. Hesap yazıcıları: Hesap ve fiş biçimi → Hesap.
+printers_host_only	Yazıcılar dükkân cihazında (Sunucu modu) ayarlanır. Bu kasa hesapları ve eski adisyonları oraya gönderir — Bul / ekle / ata sunucuda kalır. Deneme sayfası ve hesap baskı boyutu sunucuya gider.
+printers_find_heading	Yazıcılar
+printers_find_tip	Bul bu cihazı tarar ve listeyi güncel tutar. Önce sistem yazıcıları; ağ taraması arka planda sürebilir.
+printers_pool_empty	(henüz yok — aşağıya ekleyin)
+printer_assign_dd	{place} için yazıcı seç
+printer_assign_pick	Gerçek yazıcı seç
+printer_profile_heading	Yerleşim
+vp_delivery_heading	Teslimat
+vp_delivery_help	Bu sanal yazıcı işleri nasıl gönderir — sistem belgesi, ham bayt veya ESC/POS. Fiş içeriği (punto, kaydırma, kenar boşluğu) hesap / fiş biçiminden gelir, buradan değil.
+vp_delivery_spooler	İşletim sistemi belgesi (sistem kuyruğu)
+vp_delivery_escpos	ESC/POS termal komutları
+virtual_printer_new	Yeni sanal yazıcı
+virtual_printer_selected	“{name}” düzenleniyor — listede başkasına dokunup geçin
+config_layout_portrait	Dikey
+config_layout_landscape	Yatay
+config_send_os	Sistem kuyruğu
+config_send_escpos	ESC/POS
+virtual_printers_heading	Sanal yazıcılar
+virtual_printers_empty	Henüz sanal yazıcı yok — aşağıda değerleri ayarlayıp kaydedin. Sonra listede birine dokunup düzenleyin.
+virtual_printer_name_ph	Sanal yazıcı adı (isteğe bağlı)
+virtual_printer_create	Sanal yazıcı oluştur
+virtual_printer_save	Sanal yazıcıyı kaydet
+virtual_printer_delete	Sanal yazıcıyı sil
+virtual_printer_created	Sanal yazıcı “{name}” oluşturuldu
+virtual_printer_deleted	Sanal yazıcı “{name}” silindi
+virtual_printer_updated	Sanal yazıcı güncellendi
+virtual_printer_updated_named	Sanal yazıcı “{name}” güncellendi
+virtual_draft_layout	Sonraki sanal yazıcı için değerler ayarlandı
+virtual_need_real	Önce gerçek yazıcı seçin
+virtual_need_select	Silinecek sanal yazıcıyı seçin
+real_printer_selected	Gerçek yazıcı: {name}
+route_editing	Düzenleme: {name}
+route_cleared	{name} temizlendi
+route_tap_selected	seçildi
+printer_target_ph	Adres veya sistem adı
+printer_target_default	varsayılan yazıcı
+route_bill	Fiş
+station_print_pick_first	Önce bir eczane bölümü seçin
+bill_printers_dd	Fatura için yazıcılar
+bill_printers_dd_n	Fatura için {n} yazıcı(alar) · değiştirmek için dokunun
+printer_mode_first	Çalışanı olan ilkini
+printer_mode_all	Hepsi üzerinde baskı al
+station_vp_attached	Yazıcı eklendi
+station_vp_detached	Yazıcı istasyondan kaldırıldı
+print_test_page	Test sayfası yazdır
+no_printer_assigned	Yazıcı yok
+test_page_pick_first	Önce test yazıcılarını seçin — sonra test sayfası yazdırın
+test_printers_dd	Test sayfası yazıcıları
+test_printers_dd_n	{n} test yazıcısı · değiştirmek için dokunun
+test_printer_picked	Test: {name}
+test_printer_cleared	Test değil: {name}
+test_page_sent_n	Test sayfası {n} yazıcıya gönderildi
+printers_saved	Bu cihazın yazıcıları kaydedildi
+test_page_sent_one	Test sayfası {name} yazıcısına gönderildi — o yazıcıyı kontrol edin
+printers_found	{n} bulundu: {list}
+printers_find_synced	{n} bulundu — {new} yeni
+printer_already_added	zaten eklendi
+printer_already_saved	Zaten kaydedildi: {name}
+find_printers	Yazıcıları bul
+printers_looking	Bu cihaz ve Wi‑Fi'de yazıcılar aranıyor…
+saving_printer	Yazıcı ekleniyor…
+cancelled	İptal
+press_back_again_exit	Çıkmak için tekrar Geri tuşuna basın
+printers_tap_find	Bu cihazın kullanabileceği yazıcıları listelemek için Yazıcıları bul öğesine dokunun.
+printers_none_found	Yazıcı bulunamadı — sistem adı veya ağ adresi yazın (örn. 192.168.1.50).
+printer_from_find	{name} eklendi
+queue_refused	Dükkânın kabul etmedikleri ({n}) — her birini kasada kontrol edin:
+clear_not_accepted	Kontrol edildi — listeyi temizle
+device_name_ph	Bu cihazın adı
+lan_last_update	son güncelleme {time}
+lan_not_accepted	{n} kabul edilmedi
+connected_now	şu an bağlı
+backup_failed	Son otomatik yedekleme başarısız oldu: {e}
+backup_overdue	{n} gündür yedek yok — yedek alabilmesi için uygulamayı bu cihazda açık tutun.
+disk_low	Bu cihazda yalnızca {mb} MB boş alan kaldı — yedeklemeler yakında başarısız olacak. Biraz yer açın.
+connection_to_shop	Dükkânla bağlantı
+supplier_name_ph	Tedarikçi adı (veya taraf)
+supplier_ph	Tedarikçi
+switch_device	Bu cihazı değiştir
+take_payment	Ödeme al
+tax_added_till	{tax} hariç
+tax_inside_price	{tax} dahil
+tax_invoice	Vergi faturası
+till_to_bank	Kasa → banka
+units_heading	Birimler
+unlock_after_pairing	PIN girin
+unlock_with_login	Girişle kilidi aç
+unmark	İşareti kaldır
+update_my_password	Parolamı güncelle
+update_my_pin	PIN'imi güncelle
+duress_heading	Acil kilit açma PIN'i (yalnızca sahip)
+duress_help	İsteğe bağlı. Kilit açılırken sizinki yerine bu PIN yazılırsa tüm defter kayıtları silinir (satışlar, defterler, geçmiş) ve kasa normal görünen Sahip olarak açılır — ilaçlar, fiyatlar, tezgahlar, personel ve ayarlar kalır. Şema ve yapılandırma silinmez. Yalnızca kilidi açmaya zorlanırsanız kullanın. Kapatmak için boş bırakıp kaydedin. Kimsenin PIN'i ile aynı olmasın.
+duress_pin_ph	Acil PIN (4–12 hane)
+duress_confirm_ph	Onay için yeniden yazın
+save_duress_pin	Acil PIN'i kaydet
+clear_duress_pin	Acil PIN'i kapat
+duress_on	Acil kilit açma PIN'i açık
+duress_off	Acil kilit açma PIN'i kapalı
+duress_saved	Acil kilit açma PIN'i kaydedildi
+duress_cleared	Acil kilit açma PIN'i kapatıldı
+upi_amount_ph	UPI tutarı
+void	İptal et
+write_off_ap	AP borçtan düş
+write_off_heading	Borçtan düş (ödemesiz kapat)
+write_off_nil	Borçtan düş / bakiye sıfır
+your_brand	Markanız (uygulamada)
+your_categories	Kategorileriniz
+account_kind	Hesap türü (birine dokun)
+actual_total_cap	GERÇEK TOPLAM
+amend_help	Düzeltmek, iptal etmek veya iade etmek için bir satış seçin. Düzeltmeler tam geçmişi korur. Yuvarlanmış toplam, uygulananla eşit başlar — yalnızca yuvarlamak için değiştirin. İptal ve iade Sahip veya Yönetici PIN’i isteyebilir (yukarıya yazın; adınızla kaydedilir).
+applied_total_cap	UYGULANAN TOPLAM
+bank_balance	Banka bakiyesi
+bank_net_today	Bugünkü banka neti
+branch_export_help	Dışa aktarım branch_snapshot_CODE_DATE.json dosyasını yedekler klasörüne yazar ve panoya kopyalar. Başka bir şubenin gününü içe aktarmak için dosyasını aynı klasöre import_branch_snapshot.json adıyla kaydedin ve İçe Aktar'a dokunun.
+brand_shown_help	Uygulamanın içindeki ekranlarda gösterilir. Bu cihaza kurulu uygulamanın adı ve simgesi platform listesindeki gibi kalır.
+app_icon	Uygulama simgesi
+logo_help	Uygulamadaki ekranlarda isteğe bağlı mağaza işareti.
+onboard_layout	Aldığınız şeyler
+item_photo_help	İsteğe bağlı. Fotoğraf olmadan öğe adından baş harfleri gösteririz.
+stamp_heading	Damga
+stamp_image_help	Basılı hesaplarda ve müşteri ekranında isteğe bağlı mühür görseli.
+payment_qr_heading	Ödeme QR kodu
+payment_qr_image_help	Hesaplarda ve müşteri ekranında sabit QR; yoksa ödeme yukarıdaki VPA'dan dinamik UPI QR kullanır.
+cash_in_hand	Eldeki nakit (kasa)
+change_my_pin_heading	PIN'imi değiştir (sadece seninki)
+connect_to_server	Sunucuya bağlan
+counter_locked	Tezgah 01 · Kilitli
+country_pack_help	Ülke paketi vergi adını ve hesabını, anında ödeme rayını ve faturalara basılan vergi kimliğini belirler. Kumkaj hiçbir yerde vergi beyan etmez veya devlet e-faturası düzenlemez.
+currency_use_help	Kaydırın ve desteklenen her para birimi için Kullan'a dokunun.
+day_close_help	Gün kapanışını kaydetmek bu özeti (sayıldıysa çekmece farkıyla) denetim günlüğüne kaydeder. Satışı durdurmaz.
+expenses_word	Giderler
+feature_access_help	Seçili personelin özellik erişimi (ekledikten sonra dokunun)
+fresh_book_tabiyat	Sıfırdan = boş katalog (ürünleri sonra ekleyin). Defter = aşağıya açılış stokunu ve size borcu olanı yazın.
+fresh_selected	Fresh seçili — katalog boş kalacak. Hazır olduğunuzda Done'a dokunun.
+gross_word	Brüt
+how_start	Nasıl başlamak istersiniz?
+later_country_pack	Sonra: Ayarlar → vergi ve ödeme etiketleri için ülke paketinizi uygulayın.
+local_badge	YEREL
+mix_type_hint_tabiyat	Gerekirse nakit / UPI / kart / veresiye olarak bölün. Veresiye için yukarıda müşteri gerekir.
+money_in_sales	Gelen para (satışlar)
+net_word	Net
+offline_badge	ÇEVRİMDIŞI
+optional_login_help	İsteğe bağlı giriş (kimlik + parola). Sahibi bir kez ayarlar; sonrasında parolayı yalnızca kullanıcı değiştirebilir.
+or_unlock_login	Veya giriş kimliği + parola ile kilidi açın
+or_unlock_shop_login	Veya mağaza girişi ile kilidi aç
+shop_login_help	İsteğe bağlı: PIN yerine bu mağazanın personel kullanıcı adı ve şifresiyle kilidi açın (çevrimdışı çalışır).
+cloud_account_title	Tabiyat hesabı
+cloud_account_help	tabiyat.shop/account ile aynı hesapla kaydolun veya oturum açın. Bulut kimliğinizi ve ücretsiz planınızı oluşturur.
+cloud_name_ph	Ad (isteğe bağlı)
+cloud_email_ph	E-posta
+cloud_password_ph	Şifre
+cloud_continue	Devam
+cloud_forgot	Şifrenizi mi unuttunuz?
+cloud_web_methods	Web sitesinde Google ve diğer yöntemler
+cloud_signing_in	Oturum açılıyor…
+cloud_sending_reset	Sıfırlama bağlantısı gönderiliyor…
+cloud_forgot_sent	O e-postanın bir hesabı varsa sıfırlama bağlantısı yolda.
+cloud_welcome	{user} · {plan} olarak oturum açıldı
+cloud_created	Hesap oluşturuldu. Doğrulamak için uygun olduğunuzda e-postanızı kontrol edin.
+cloud_cancel	İptal
+permission_preset	İzin ön ayarı
+product_only_tabiyat	Tabiyat eczane işletim sistemidir: ilaç satışı, parti/skt defteri, veresiye ve defterler — cihazlarınızda çevrimdışı. Schedule H / Rx işaretleri sahip notudur, uyumluluk değildir.
+purchases_cogs	Alımlar (COGS)
+restore_help	Geri yükle: bir yedek seçin. Defterler o anki hâliyle açılır; şimdiki defterler önce kaydedilir, geri alınabilir.
+wipe_data_heading	Yerel verileri sil
+wipe_data_help	Yalnızca sahip — Windows kaldırma ile aynı seçenekler. İş kayıtları işlem geçmişini siler, ürünleri ve kurulumu tutar (acil kilit PIN'i gibi). Dükkân kurulumu defter veritabanını kaldırır. Ekran tercihleri pencere ve dili temizler. Sahip PIN'i ile onaylayın. Ekip'teki acil kilit PIN'i ayrıdır (kilit açılışında gizli silme).
+wipe_trading	İş kayıtları
+wipe_schema	Dükkân kurulumu
+wipe_ui	Ekran tercihleri
+wipe_owner_pin_ph	Silmek için sahip PIN
+wipe_delete_selected	Seçimi sil
+wipe_owner_only	Yalnızca sahip yerel verileri silebilir.
+restore_owner_only	Yalnızca sahip bir yedeği geri yükleyebilir.
+wipe_owner_pin_needed	Yerel verileri silmek için sahip PIN'ini girin.
+wipe_nothing_selected	Önce ne silineceğini seçin.
+wipe_done	Seçilen yerel veriler silindi.
+wipe_schema_done	Dükkân kurulumu silindi — devam için Server veya Client seçin.
+rounded_total	Yuvarlanmış toplam
+setup_app_tabiyat	Tabiyat kurulumu
+shop_logo_optional	Dükkan logosu (isteğe bağlı)
+stock_type_help	Öğe adını yazın (bir kısmı yeterli), miktar girin, sonra ayarlayın. Henüz sayılmamış öğeler bir kez Sayımı başlat gerektirir.
+team_owner_help	Sahibi her kişiyi isim, rol unvanı, izin ön ayarı ve başlangıç PIN'i ile oluşturur. Sahibi daha sonra kimsenin PIN'ini değiştiremez — yalnızca o kişi kendi PIN'ini güncelleyebilir.
+staff_name_ph	Personel adı / kimliği
+staff_copy_hire_ph	Ayarın kopyalanacağı kişi (isteğe bağlı)
+staff_copy_hire	Bu kişinin ayarlarını kullan
+staff_edit_name_ph	Ekran adı
+staff_rename	Adı kaydet
+staff_copy_edit_ph	Başka birinin ayarını kopyala
+staff_copy_edit	Onların ayarını seçilenlere kopyala
+staff_copy_edit_onto	Onların ayarını {name}'ya kopyala
+staff_deactivate_named	{name} kaldır
+staff_renamed	Ad kaydedildi
+staff_setup_copied_hire	Ayar {name}'dan kopyalandı — yeni bir ad ve PIN belirleyin, ardından Personel ekle
+staff_setup_copied_edit	{from}'nın ayarları {to}'ye kopyalandı
+staff_copy_need_selected	Önce kimin düzenleneceğini seç
+staff_copy_same	Bu aynı kişi — başka biri seçin
+staff_rename_need_selected	Önce kimin yeniden adlandırılacağını seç
+team_pick_hint	Kimi düzenleyeceğinizi seçin — ekranlar, para hakları ve istasyonlar yalnız o kişi için görünür.
+team_features_changed	Ekranlar değiştirildi — Bu kişi için ayarları kaydet
+team_rights_changed	Yetkiler değiştirildi — Bu kişi için ayarları kaydet
+they_owe_us	Bize borçlular
+unit_at_cap	Birim fiyat
+units_help	Öğe etiketleri için kodlar (kg, piece, bag). Her birim — doğrudan veya diğer birimler yoluyla — bir standarda (kg · cm · ml · pc) bağlanmalıdır, ör. 1 crate = 2 box ve 1 box = 20 cm. Dönüşümler: 1 from = factor to. Para birimleri asla birim değildir.
+units_picker_help	Alım ve Ürünler seçicilerinde bir birimi göstermek için Açık/Kapalı'ya dokunun. Kapalı birimler yine dönüşür.
+unit_picker_on	Açık
+unit_picker_off	Kapalı
+we_owe_them	Onlara borçluyuz
+who_unlocking	Kilidi kim açıyor?
+locked_word	Kilitli
+set_owner_pin	SAHİP PIN'İ BELİRLE
+enter_owner_passcode	SAHİP KODUNU GİRİN
+enter_staff_passcode	PERSONEL KODUNU GİRİN
+pin_hint_choose	4–12 rakam seçin (klavye veya ped) · Kaydetmek için Enter/Tamam
+pin_hint_new	Yeni 4–12 rakamlı sahip PIN'i (klavye veya ped) · Enter/Tamam
+pin_hint_shop_code	Dükkan cihazı · eşleştirme kodu {}
+pin_hint_books	Bu cihaz defterleri tutar
+pin_hint_paired	Ek kasa eşleştirildi — satış için kilidi açın
+pin_hint_pair_first	Ek kasa — önce dükkan cihazına eşleştirin
+unlock_to_continue	Devam etmek için kilidi açın
+no_staff_yet	Henüz personel yok — Sahip olarak kilidi açın, sonra Ekip
+icon_new_selected	Simge: yeni dosya seçildi — Markayı kaydet'e dokunun
+icon_custom	Simge: kendi mağaza işaretiniz
+icon_default	Simge: Kumkaj işareti (varsayılan) — kendinizinkini seçin
+logo_yours	Logo: mağazanızın logosu — ekranlarda ve fişlerde gösterilir
+logo_default	Logo: Kumkaj işareti (varsayılan) — varsa kendinizinkini seçin
+setup_complete	Kurulum tamamlandı
+onboard_fresh_tmpl	Yeni · {} — katalog boş başlar; Ürünler'e ekleyin, sonra Bitti'ye dokunun.
+onboard_book_tmpl	Defter · {} — ürünleri ve açılış kredisini ekleyin, sonra Bitti'ye dokunun.
+tmpl_blurb	Eczane tezgahı: ilaçlar, parti/son kullanma, veresiye, defterler.
+reports_facet_title	Raporlar
+reports_facet_help	Günlük defterler, taraf yaşlandırma, banka kayıtları ve dönem kâr zararı.
+against_bill_ph	Yukarıdaki fatura # karşılığı (isteğe bağlı)
+aliases_ph	Takma adlar, kısa adlar — virgülle ayrılmış
+amount_blank_full_ph	Tutar (boş = tam bakiye)
+amount_owed_ph	Borç tutarı
+amount_ph	Tutar
+amount_received_ph	Alınan tutar
+amount_we_pay_ph	Ödediğimiz tutar
+business_name_ph	İşletme adı
+code_bag_ph	Kod (bag)
+conv_factor_ph	Katsayı (25 = 1 bag → 25 kg)
+country_code_ph	Ülke kodu örn. IN, GB, US, AE, BR
+credit_khata_amount_ph	Veresiye / hesap tutarı
+credit_limit_ph	Kredi limiti (0 = yok)
+from_code_ph	Kaynak kod (bag)
+login_id_opt_ph	Giriş kimliği (isteğe bağlı)
+manager_pin_ph	Yönetici PIN'i (yalnızca iptal edemiyorsanız)
+new_branch_name_ph	Yeni şube adı
+new_password_ph	Yeni parola (isteğe bağlı)
+new_pin_ph	Yeni PIN (4–12 rakam)
+note_bank_ph	Not (para yatırma, çekme, …)
+note_buy_expense_ph	Not (yakıt, kira, …)
+options_tabiyat_ph	Seçenekler (Boyut*: Küçük=199, Büyük=399…)
+phone_ph	Telefon
+place_name_ph	Bu yerin adı
+qty_example_ph	Miktar (örn. kg için 1,5)
+quantity_ph	Miktar
+reason_required_ph	Neden (gerekli)
+service_pct_ph	Hizmet % isteğe bağlı 0/10/12
+short_code_ph	Kısa kod (MG02)
+starting_password_ph	Başlangıç parolası (isteğe bağlı)
+starting_pin_ph	Başlangıç PIN'i (4–12 rakam)
+tax_rate_ph	Vergi oranı veya % (örn. 5, 18)
+to_code_ph	Hedef kod (kg)
+uncleared_no_ph	Yukarıdaki mahsuplaşmamış #
+unit_cost_ph	Birim maliyet
+unit_name_bag_ph	Ad (Bag)
+unit_plate_ph	Birim (boş = her biri)
+pay_credit	Veresiye
+book_kind_today	Bugünün defteri
+book_kind_month	Bu ayın defteri
+book_kind_aging	Bakiye / borç-alacak
+book_kind_balance	Bilanço
+order_help	Eklemek için bir ürüne dokunun.
+categories_help	Yukarıdaki kalemi o kategoriye koymak için «Kullan»a dokunun. Fotoğraf kategoriye görsel verir; yoksa baş harflerini gösterir.
+dish_search_ph	Ad, etken madde veya barkod ara…
+sizes_as_items_ph	Boyutlar ayrı ürün (isteğe bağlı) — Yarım=120, Tam=200
+dish_group_ph	Doz / ambalaj grubu (isteğe bağlı) — ör. 500 mg şerit
+discount	İndirim
+remove_discount	İndirimi kaldır
+apply_discount	İndirim uygula
+save_opening_cash	Açılış nakdini kaydet
+close_shift_print	Vardiyayı kapat ve fiş yazdır
+discount_ph	%10 veya 50
+discount_reason_ph	Neden (düzenli müşteri, gecikme…)
+opening_float_ph	Bu sabah kasaya konan nakit
+shift_counted_ph	Devirde sayılan nakit
+opening_float	Açılış nakdi
+shift_handover	Vardiya devri
+shift_since	Bu vardiya başlangıcı
+expected_in_drawer	Kasada olması gereken
+right_discount	İndirim yapmak
+new_category_row	Yeni kategori — ürün kaydedilince oluşur
+your_category	Kategoriniz
+suggested_category	Önerilen — bizim ürünlerden
+category_search_ph	Kategori — kendinizinkini arayın ya da yenisini yazın
+cancel_item_short	İptal
+return_to_customer	Müşteriye iade
+short_by	Eksik
+tip_not_sale	Bahşiş (personelin, satış değil)
+right_settle	Ödeme al
+right_allowed	İzinli
+right_with_approval	Onayla
+right_denied	İzin yok
+editing_staff	Yetkiler:
+finding_server	Bu Wi‑Fi'da dükkânın sunucusu aranıyor…
+no_server_found	Sunucu bulunamadı. Dükkân cihazının aynı Wi‑Fi'da ve ek kasalara izin verilmiş olduğunu kontrol edin ya da IP'sini yazın.
+servers_found_pick	Bağlanmak istediğiniz dükkâna dokunun.
+server_host_selected	{host} kullanılıyor — eşleştirme kodunu girin, sonra Şimdi eşleştir.
+approval_pin_ph	Müdür PIN'i (istenirse)
+menu_search_ph	Ürün veya kısa kod ara
+customer_paid_ph	Müşteri verdi
+tip_ph	Bahşiş
+find_server	Dükkânın sunucusunu bul
+bill_format	Hesap biçimi
+bill_header_ph	Adres | telefon
+fssai_ph	İlaç ruhsat no. (isteğe bağlı — sizin ifadeniz)
+bill_footer_ph	Alt bilgi (ör. Teşekkürler, yine bekleriz)
+kot_field_on	göster
+kot_field_off	gizle
+kot_field_show	Göster
+kot_field_hide	Gizle
+bill_line_shop	Dükkan
+bill_line_address	Adres
+bill_line_fssai	FSSAI
+bill_line_title	Başlık
+bill_line_customer	Müşteri
+bill_line_bill_no	Fiş no
+bill_line_time	Saat
+bill_line_cashier	Kasiyer
+bill_line_items	Ürünler
+bill_line_total	Toplam
+bill_line_footer	Alt bilgi
+bill_line_upi	UPI
+kot_weight_light	İnce
+bill_kot_panel_help	Hesap düzeni ve içerik genişliği. Kasiyer hesabı kesen veya tahsil edendir — satışın tamamı defterlerde kalır.
+std_size_ph	örn. 18, 20, 26…
+kot_weight_regular	Normal
+kot_weight_bold	Kalın
+kot_align_start	Başlat
+kot_align_center	Ortala
+kot_align_end	Sonuna al
+content_width_bill	Fatura içeriği genişliği (mm)
+content_width_ph	Veya içerik genişliği yazın, 40–210 mm
+content_width_bill_help	Müşteri hesabının basım genişliği. Varsayılan 210 mm (sayfa). Dar fiş 58 mm, geniş fiş 80 mm, 112 mm (4 inç), 210 mm A4 genişliği. 40 ile 210 arası bir değer yazın. Adisyonların genişliği fiş sekmesindedir.
+vp_paper_width	İçerik genişliği (mm)
+vp_paper_width_ph	Veya içerik genişliği yazın, 40–210 mm
+vp_paper_width_help	İçerik genişliği Hesap ve fiş biçimi altında ayarlanır — hesap (varsayılan 210 mm) ve adisyon (varsayılan 80 mm) ayrıdır.
+std_size	Yazı boyutu
+kot_copies	Kopya
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Fatura testi
+test_bill_sent	Fatura önizlemesi gönderildi
+test_print_no_printer	O iş için yazıcı yok — bu ekrandan birini seçin
+std_print	Fiş yazı boyutu
+std_print_help	Sistem / belge yazıcılarında Standart dikey ve yatay hesap işlerinin punto boyutu (punto yazın — Küçük/Normal/Büyük değil). İki yönde de aynı boyut.
+save_std_print	Yazdırma boyutunu kaydet
+std_print_saved	Yazdırma boyutu kaydedildi
+print_brand_kit	Yazdırma marka kiti
+print_brand_kit_help	Hesap yüzlerinde ve LAN müşteri ekranında isteğe bağlı mühür ve ödeme QR görselleri. Ödeme QR görseli yokken yukarıdaki VPA'dan dinamik UPI QR yine çalışır.
+choose_stamp	Damga seç
+clear_stamp	Damgayı kaldır
+stamp_set	Mühür: dosyada — müşteri ekranında gösterilir ve basılı hesaplarda adı geçer
+stamp_none	Damga: yok
+choose_payment_qr	Ödeme QR seç
+clear_payment_qr	Ödeme QR kaldır
+payment_qr_set	Ödeme QR: dosyada — müşteri ekranında gösterilir (oradaki tutar UPI QR'ının yerini alır)
+payment_qr_none	Ödeme QR: yok — öderken UPI’den tutar QR
+team_pick_ph	Düzenlenecek personel adı
+select_staff	Bu personeli seç
+rights_help	Bu kişinin para işlemleri — dokunarak dönün: İzinli → Amir PIN'i gerekir → İzin yok. Hesabı yeniden basmak yalnız hesaplar içindir; bölümler aşağıdaki listedir.
+own_item_name	Kendi ürün adınız olarak kullanın
+on_your_menu	İlaç listesinde
+edit	Düzenle
+schemes	Kampanyalar
+schemes_help	Bir al bir bedava, indirim ve paket. Örnek: 2 parasetamole 1 vitamin.
+scheme_bogo_ph	2 parasetamol, 1 vitamin
+add_scheme	BOGO ekle
+schedule_ph	Saatler (örn. Pzt-Cum 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI alıcı (isteğe bağlı)
+show_upi_qr	UPI QR göster
+close_upi_qr	Kapat
+upi_qr_help	Müşteri okutur ve öder. Ödedikten sonra Ödeme al'a dokunun. İkinci ekran: LAN'da sunucu adresinin /display yolunu açın.
+role_help_customer	Rol: Müşteri — AR (bize borçlular). Aynı firma tedarikçi de olabilir.
+role_help_both	Roller: Gönderen + Taşıyıcı — tek taraf, AR ve AP defterleri, Raporlarda net.
+role_help_supplier	Rol: Tedarikçi — satın alımlar için AP.
+price_ph	Fiyat
+price_ph_gst_inside	Fiyat ({tax} dahil)
+taxable_value	Vergiye tabi tutar
+gst_inside_price_note	({tax} dahil)
+template_heading	Başlangıç ürünleri
+template_info	Fotoğraflı {c} kategori ve {d} ürün, eklenmeye hazır. Fiyatlar ₹0'dan başlar — sonra kendinizinkini koyun.
+template_import	Şablonun tamamını içe aktar
+template_confirm	Kategorileriyle birlikte {d} ürün eklensin mi? Elinizdeki ürünler olduğu gibi kalır.
+template_yes	Evet, içe aktar
+template_importing	İlaçlar içe aktarılıyor…
+template_import_progress	İçe aktarılıyor… {d}/{t}
+template_done	Şablonumuzdaki her ürün zaten sizin ürünlerinizde.
+template_imported	{d} ürün ve {c} kategori eklendi — fiyatlarını bu ekranda belirleyin
+client_template_heading	Katalog içe aktar
+client_template_info	{title}: fiyat, fotoğraf ve takma adlı {c} kategori, {d} ürün. Yalnızca eksikler — elinizdeki adlar kalır.
+client_template_import	Bu ilaçları içe aktar
+client_template_confirm	{title} içinden {d} ürün eklensin mi? Elinizdeki ürünler olduğu gibi kalır.
+client_template_importing	{title} içe aktarılıyor…
+client_template_done	{title} içindeki her ürün zaten sizin ürünlerinizde.
+client_template_imported	{title} kaynağından {d} ürün ve {c} kategori eklendi
+app_template_heading	Mağaza şablonları
+app_template_blurb	Bir başlangıç kataloğu ve mağaza ayarları seçin. «Şimdilik atla» seçilirse raf boş kalır.
+app_template_skip	Şimdilik atla
+app_template_status	Sunucu hazır — bir şablon içe aktarın veya atlayın
+app_template_importing	{title} uygulanıyor…
+app_template_import_selected	Seçileni içe aktar
+app_template_wipe_warn	Bu işlem defterlerdeki ticari verileri (satışlar, cari hesaplar) siler ve şablonun mağaza ayarlarını uygular. Devam edilsin mi?
+app_template_wipe_continue	Devam
+app_template_wipe_cancel	İptal
+app_template_from_device	Bu cihazdan içe aktar
+app_template_from_device_help	İçinde template.json bulunan bir klasör seçin (varsa shop_defaults.json da).
+settings_app_tmpl_note	Tam mağaza paketleri: katalog ve mağaza ayarları. Bir paketi yeniden içe aktarmak satışları ve cari hesapları siler, ardından paketin mağaza ayarlarını uygular.
+app_tmpl_named	{name} mağaza şablonu
+cancel	İptal
+removing	Kaldırılıyor…
+removed	Kaldırıldı
+updating_order	Güncelleniyor…
+order_updated	Sipariş güncellendi
+opening_client	Müşteri açılıyor…
+preparing_desk	Masa hazırlanıyor…
+opening_server	Sunucu açılıyor…
+creating_server	Sunucu oluşturuluyor…
+setup_restoring	Yedek geri yükleniyor…
+setup_restored	Geri yüklendi — o yedekteki Sahip PIN’i ile kilidi açın.
+add_dishes	İlaç ekle
+order_so_far	Bu siparişte: {n} · {total}
+no_dish_match	“{q}” ile eşleşen ürün yok
+pick_done	Tamam
+dishes_n	{n} ürün
+reorder_ph	Şu miktarda yeniden al
+set_reorder	Yeniden sipariş seviyesini ayarla
+low_stock_alert	Azalıyor — yakında alın: {items}
+unpriced_note	Ürünlerinizden {n} tanesinin henüz fiyatı yok — siz koyana kadar 0 yazılır.
+show_unpriced	Yalnızca fiyatı olmayan ürünleri göster
+show_all_dishes	Tüm ürünleri göster
+role_title_rest_ph	Unvan (ör. kaptan)
+preset_help_rest	Kasiyer: satış. Yönetici: satış + öğeler + iptal/düzeltme.
+kind_resale	Alınan ilaç
+kind_dish	Sayılmıyor
+buy_unit_ph	Birim (kg, litre, adet)
+add_another_way	+ Başka bir yol
+parts_status	Girilen {a} / {b} · kalan {c}
+save_expense	Gideri kaydet
+rest_ph	Kalan
+low_badge	Az
+stock_empty	Henüz stok yok — Alış'ta kaydettikleriniz burada görünür.
+recent_changes	Son değişiklikler
+lane_declared_label	Vergi faturası
+lane_owner_label	Nakit fiş
+money_lane_bill	Fatura: {lane}
+sel_copy	Kopyala
+sel_select_all	Tümünü seç
+sel_copied	Kopyalandı
+nav_loading	Yükleniyor…
+bill_line_logo	Logo
+bill_logo_picture	Resim
+bill_logo_help	Genişlik ve yükseklik px cinsinden. Boş olan resmi izler: biri boşsa biçimi korunur, ikisi de boşsa kendi boyutu kullanılır; ikisi de verilirse içine sığdırılır, asla gerilmez. Resim yok: gösterilen logo yüksekliğini boş alan olarak tutar; Gizle onu kaldırır.
+bill_logo_choose	Resim seç
+bill_logo_remove	Resmi kaldır
+bill_logo_none	Resim yok
+bill_logo_unreadable	Uygulamanın okuyabildiği bir resim değil
+bill_logo_width	Genişlik (px)
+bill_logo_height	Yükseklik (px)
+bill_logo_tones	Griler
+bill_logo_tones_help	Düz: her nokta siyah ya da beyaz, net logolar için. Gölgeli: griler ince nokta desenine dönüşür, fotoğraflar ve yumuşak gölgeler için.
+bill_logo_solid	Düz
+bill_logo_shaded	Gölgeli
+print_head_dots	Yazdırma başlığı genişliği (nokta)
+print_head_dots_help	Termal başlık boyunca nokta sayısı — çoğu 58 mm yazıcıda 384, çoğu 80 mm'de 576, bazı 104 mm'lerde 832 (kılavuzuna bakın). Yalnızca ESC/POS için. Daha geniş bir fiş, sonraki satıra sarılmak yerine başlığın kenarında kesilir. Boş: çizildiği gibi gönderilir.
+settings_sec_sms	Yerel SMS
+sms_local_help	Telefonda: SMS Gateway açın, yeni uygulamaya izin verin, 6 haneli kodu yazın. Aynı Wi-Fi. Telefon eşlenmezse SMS kuyrukta kalır, kasa çalışmaya devam eder.
+sms_local_code_ph	6 haneli izin kodu
+sms_local_pair	Telefonu eşle
+sms_local_forget	Telefonu unut
+sms_local_unpaired	Eşlenmiş telefon yok — SMS kuyrukta kalır
+sms_local_paired	Eşlendi: {url}
+sms_local_server_only	SMS telefonunu dükkan cihazında eşleyin
+sms_local_pairing	Telefon Wi-Fi'de aranıyor...
+sms_local_paired_ok	Telefon eşlendi. Kuyruktaki SMS gidecek.
+sms_local_forgotten	SMS telefonu unutuldu. İletiler kuyrukta kalır.
+sms_local_bad_code	SMS Gateway'deki 6 haneli kodu yazın
+sms_local_busy	Telefon zaten aranıyor
+sms_local_not_allowed	SMS eşlemesi değiştirilemez

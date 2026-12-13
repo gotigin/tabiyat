@@ -1,0 +1,951 @@
+# Basque — Euskara (eu). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Barra-kodea / EAN
+composition_ph	Gatza / konposizioa (bila daiteke)
+schedule_h_off	H egitaraua — desaktibatuta (jabearen bandera)
+schedule_h_on	H egitaraua — aktibatuta (jabearen bandera)
+rx_expected_off	Rx espero da — desaktibatuta (jabearen bandera)
+rx_expected_on	Rx espero da — aktibatuta (jabearen bandera)
+rx_note_ph	Errezeta-oharra (aukerakoa - zure hitza)
+batch_ph	Lote zk.
+expiry_ph	Iraungitzea (AAAA-MM-DD)
+expiry_alerts	Iraungitze-alertak (hurrengo 7 egunetan)
+expiry_none	Ez dago loterik iraungiko hurrengo 7 egunetan.
+rx_nudge	Rx / Schedule H markatu du jabeak — gehitu ohar bat behar izanez gero.
+unlock	Desblokeatu
+sell	Saldu
+buy	Erosketa
+books	Eguneko liburua
+books_help	Gaurko jarrera. Saldu = dirua sartu. Erosi = erosketak eta gastuak. Aldeak = kreditu bezeroak eta hornitzaileak.
+buy_help	Gastu-ordeinak eta hornitzaileen fakturak (dirua irten). Kontuan geratzen da aldearen liburuan.
+sell_money_in	Sendagaiak saldu
+buy_money_out	Gastua / hornitzailearen faktura
+record_purchase	Erosketa erregistratu
+add_expense	Gastu-ordaina
+bank_book	Banku-liburua
+credit_help	Aldearen identifikatzailea bakarra da (izenak errepika daitezke). Bezeroak kreditu-kontu bat darama (guri zor); Hornitzaileak stocka saltzen digu (guk hari zor); biak ondo daude. Liburuak bereizita geratzen dira; txostenek garbia erakusten dute.
+party_kind_ph	Rolak: Bezeroa, Hornitzailea, biak…
+reports_help	Eguneko liburua, zordunak eta hartzekodunak, banku-liburua, gastu-ordeinak, irabazi-galera.
+reports_today	Eguneko liburua (gaur)
+reports_month	Irabazi-galera (hilabetea)
+reports_aging	Ordaindu gabe / Dr-Cr
+reports_balance_sheet	Balantzea
+reports	Banku-liburua eta irabazi-galera
+undo	Desegin
+stock_minus	− Stocka
+stock_plus	+ Stocka
+settle_cash	Eskudirua kitatu
+settle_card	Txartela kitatu
+items	Sendagaiak
+nav_items	Sendagaiak
+items_help	Ukitu elementu bat editatzeko. Elementu berriak formularioa garbitzen du. Bilatu izenaren edo kode laburren arabera, ezarri prezio bat (0 ondo dago), eta gero Gehitu. Dagoeneko erregistratutako salmentek kobratu zitzaien izena mantentzen dute.
+add_item	Gehitu artikulua
+new_item	Artikulu berria
+adding_item	Artikulu berria gehitzen
+editing_item	Editatzen
+save	Gorde
+remove	Kendu
+removed_items	Kendutako artikuluak
+removed_help	Berreskuratu elementua elementuak lehengo moduan jartzen du berriro: prezioa, argazkia eta kategoria.
+restore_item	Leheneratu
+empty_catalog	Oraindik ez dago sendagairik.
+total	Guztira
+cash	Eskudirua
+upi	UPI
+card	Txartela
+credit	Aldeak
+clear	Garbitu
+today_prefix	Gaur
+owed	ordaindu gabe
+back	Atzera
+sold_out	Ez dago
+restock	Berriz hornitu
+not_tracked	Jarraipenik gabe
+in_stock	stockean
+marked_sold_out	Ez dagoela markatuta
+qty	Pisua/Kop.
+actual	Benetakoa
+applied	Aplikatua
+note_ph	Oharra (aukerakoa)
+rounded	BIRIBILDUTA
+split	Zatitu
+bill_item_layout	Artikuluen antolamendua
+bill_item_layout_columns	Zutabeak
+bill_item_layout_stacked	Pilatuta
+bill_item_header	Zutabe-izenburuak
+bill_item_name	Sendagaiaren izena
+bill_item_qty	Kop.
+bill_item_price	Prezioa
+bill_item_amount	Zenbatekoa
+bill_item_note	Rx / salmenta oharra
+bill_item_col_sep	Zutabe-marra
+slip_col_width	Zabalera (mm)
+paper_heading	Paper birtuala
+paper_size	{w} × {h} mm
+paper_roll	{w} mm-ko erroilua
+paper_not_set	papera oraindik ezezaguna
+na	E/A
+virtual_width_mm	Zabalera birtuala (mm)
+virtual_length_mm	Luzera birtuala (mm)
+reported_width_mm	Jakinarazitako zabalera (mm)
+reported_length_mm	Jakinarazitako luzera (mm)
+reported_paper	Jakinarazia: {paper}
+virtual_paper	Birtuala: {paper}
+printer_paper_help	Jakinarazia inprimagailu honen kontrolatzailea ezarrita dagoen papera da; aplikazioak irakurri besterik ez du egiten, eta E/A horrek esan nahi du ez dagoela galdetzeko kontrolatzailerik. Birtuala zuk inprimagailuan benetan dagoela diozun papera da, mm-tan; luzera hutsa erroilua da. Inprimagailuak bere paperean inprimatzen du; paper birtualak aplikazioari esaten dio horretatik zenbat den benetako papera, aurrebistarako, orriaren luzerarako eta tiketaren lekurako. Aurkitu inprimagailuak aukerak paper birtual hutsa betetzen du eta ez du inoiz aldatzen zuk ezarritakoa.
+preview_help	Tiket hau behean aukeratutako inprimagailuan inprimatzen den bezala, benetako tamainan bere paper birtualean. Zuria inprimatzen den lekua da, paper grisa inprimagailuaren irismenetik kanpo dago, eta tinta lausotua moztu egiten da. Bederatzi laukiak papera dira: sakatu tiketak egon behar duen lekuan. Tiket luzea orri gehiagotan jarraitzen da. Inprimagailua aukeratzeak aurrebista bakarrik aldatzen du.
+slip_col_start	Hasierako tartea (px)
+slip_col_end	Amaierako tartea (px)
+slip_columns	Zutabeak
+slip_col_header	Izenburua
+slip_columns_help	Zutabe bakoitzaren zabalerak hasierako eta amaierako tartea barne hartzen ditu. Testua bere zutabearen barruan egokitzen da; edukiaren zabaleratik kanpo geratzen dena moztu egiten da, paperean eta aurrebistan.
+bill_total_qty_label	Guztizko kopuru etiketa
+bill_total_subtotal_label	Azpitotal etiketa
+bill_total_grand_label	Guztizko handi etiketa
+bill_total_paid_label	Ordaindutako etiketa
+bill_meta_pair	Lerroa partekatu honekin
+bill_pair_alone	Bakarrik
+bill_item_piece_on	Piztuta
+bill_item_piece_off	Itzalita
+bill_total_qty	Guztizko kopurua
+bill_total_subtotal	Azpitotala
+bill_total_grand	Guztizko handia
+bill_total_number_under	Zenbakia honen azpian
+bill_total_caption_under	Etiketa honen azpian
+bill_total_own_line	Lerro propioa
+bill_total_caption_with	Zenbakiarekin
+bill_total_caption_none	Etiketarik ez
+bill_total_place_help	Lerro propioa aukerak guztizko hau bakarrik inprimatzen du. Zutabe baten azpian, bere zenbakia artikuluen zutabe horretan inprimatzen da, lerro honen tamainan eta lodieran; guztizkoek errenkada bat partekatzen dute zutabe bat hartuta egon arte, eta orduan errenkada berria hasten da. Etiketa zenbakiarekin doa, beste zutabe baten azpian, edo kendu egiten da. Zerga, zerbitzu, biribiltze eta ordainketa lerroek Azpitotala jarraitzen dute.
+kot_unassigned	Esleitu gabe
+settings_hub_help	Ireki eremu bat aldi bakoitzean — gutxiago korritu, aukera argiagoak.
+settings_sec_language	Hizkuntza eta moneta
+settings_sec_country	Herrialdea eta zerga
+settings_sec_tills	Beste gailuak
+settings_sec_brand	Zure marka
+settings_sec_units	Unitateak eta bihurketak
+settings_sec_pickers	Zerga-tasak
+settings_sec_printers	Inprimagailuak
+settings_sec_bill	Bill & Slip formatua
+settings_sec_selling	Eskemak eta salmentak
+settings_sec_alerts	Abisuak
+alerts_help	Zenbat denboran geratzen diren egoera-mezuak pantailan zuretzat (saio hasiera hau).
+snack_secs_ph	Segundoak (3–60, lehenetsia 10)
+snack_secs_save	Gorde abisu-denbora
+snack_secs_saved	Abisu-denbora gordeta — {n} segundo
+settings_sec_backup	Babeskopia eta leheneratzea
+settings_sec_diag	Diagnostikoak
+diag_privacy_help	Egunkariak gailu honetan geratzen dira. Sekretuak (PIN, pasahitzak) ez dira inoiz gordetzen. Gailutik kanpo pakete bat partekatzeak zure onespen argia behar du aldi bakoitzean — inoiz ez da saltzen edo hirugarrenei ematen.
+diag_level	Xehetasun maila
+diag_level_error	Erroreak
+diag_level_warn	Abisuak
+diag_level_info	Informazioa
+diag_level_debug	Arazketa
+diag_support_start	Hasi 30 min-ko laguntza-saioa
+diag_support_stop	Amaitu laguntza-saioa
+diag_support_started	Laguntza-saioa piztuta — Arazketa xehetasuna 30 minutuz
+diag_support_ended	Laguntza-saioa amaitu da
+diag_export_local	Esportatu kopia lokala
+diag_export_local_done	Diagnostiko lokala prest {path}-(e)n — aukeratu kopia non gorde
+diag_approve_send	Onartu gailutik kanpoko partekatzea
+diag_send_help	Onespena pakete baterako da, gero iraungitzen da. Behin-behinekoa — produktua konpontzeko edo hobetzeko soilik. Ez da hirugarrenekin partekatzen. Linux, Windows, macOS eta Androiden dabil.
+diag_send_approved	Partekatzea onartuta pakete baterako (laster iraungitzen da)
+diag_export_send	Sortu partekatze-paketea (onespena behar du)
+diag_export_send_done	Partekatze-paketea prest {path}-(e)n — aukeratu non gorde, gero Kumkaj laguntzari soilik bidali
+diag_save_bundle	Gorde diagnostiko-kopia
+diag_bundle_saved	Diagnostiko-kopia gordeta {path}-(e)n
+diag_bundle_failed	Ezin izan da diagnostiko-kopia han gorde — saiatu berriro
+diag_clear	Garbitu diagnostiko-egunkariak
+diag_cleared	Diagnostiko-egunkariak garbituta
+sidebar_settings	Alboko barra
+sidebar_settings_help	Alboko erraileko ikono berak. Arrastatu errenkada bat berrordenatzeko. Etengailua irauli erakusteko edo ezkutatzeko. Ezarpenak eta Blokeoa beti barran geratzen dira.
+sidebar_always_on_short	Beti piztuta
+sidebar_menu_items	Artikuluak
+sidebar_enable_all	Gaitu guztiak
+sidebar_disable_all	Desgaitu guztiak
+sidebar_order_saved	Alboko barraren ordena gordeta
+sidebar_visibility_saved	Alboko barraren ikusgaitasuna gordeta
+sales	Salmentak
+day_close	Egunaren itxiera
+reports_expenses	Banku-liburua eta irabazi-galera
+nav_reports	Txostenak
+nav_settings	Ezarpenak
+nav_lock	Blokeatu
+all_items	Artikulu guztiak
+frequent	Maizkoak
+added_items	Gehitutako artikulua(k)
+added_items_empty	Oraindik ez dago ezer faktura honetan — gehitu Elementu guztiak edo kategoria bateko elementu bat.
+frequent_config_help	Osatutako fakturetatik gehien saldutako elementuak. Ezarri zenbat egun begiratu eta zenbat elementu erakutsi.
+frequent_days_ph	Egunak (1)
+frequent_limit_ph	Artikuluak (24)
+frequent_apply	Aplikatu
+frequent_saved	Maiz: azken {d} eguna(k), {n} — {c} elementu nagusiak
+frequent_empty	Oraindik ez dago amaitutako salmentarik aldi honetan — kitatu kontu bat (₹0 onartzen da Ezarpenek hala esaten badute) eta hemen agertuko dira.
+zero_sales	Zero baliozko salmentak
+zero_sales_help	Onartu 0 ₹ prezioa duten elementuak eta fakturak 0 ₹tan likidatzen diren (doako edo jabearen nahia). Lehenespenez aktibatuta, doako azalak oraindik agertzen dira Maiz eta eguneko liburuetan.
+zero_sales_on	Onartu ₹0
+zero_sales_off	Prezioa eskatu
+zero_sales_saved_on	Zero baliozko salmentak onartuta
+zero_sales_saved_off	Salmentek ₹0 baino prezio handiagoa izan behar dute
+added	Gehituta
+owes_word	zor du
+selected_word	Hautatuta
+chip_clear_credit	garbitu — Kreditua edo aurrerakina hartu
+chip_missing_customer	Hautatutako bezeroa falta da — aukeratu berriro
+chip_no_customer	Oraindik bezerorik ez — idatzi izen bat, gero sakatu Kreditua
+credit_summary_fmt	{} bezero · kreditu irekia {} · eutsitako aurrerakinak {}
+recent_label	Azkenak:
+inventory	Inbentarioa
+branches	Sukurtsalak
+credit_customers	Aldeak (kreditua eta hornitzaileak)
+customer_name_ph	Aldearen izena
+new_customer_ph	Alde-izen berria
+item_price_ph	Prezioa
+start_template	Produktua
+team	Taldea
+team_pins	Taldea eta PINak
+my_pin_settings	Nire PINa
+settings_hub_help_my_pin	Aldatu gailu honetan saioa hasi duenaren desblokeo PINa.
+team_self_help	Saio hasiera bat: PIN berria, pasahitz berria edo biak. Utzi koadro bat hutsik daukazuna gordetzeko. Galdetu Jabeari beste pantaila edo eskubide batzuk behar badituzu.
+pick	Aukeratu
+advance	Aurrerakin
+owner	Jabea
+staff	Langileak
+photo	Argazkia
+ok	OK
+this_shop	Zerbitzaria
+extra_till	Bezeroa
+off	Itzalita
+server	Zerbitzaria
+client	Bezeroa
+language_currency	Hizkuntza eta moneta
+language	Hizkuntza
+language_setup_hint	Jarraitu gailu honen hizkuntza, edo aukeratu zeuk.
+lang_follow_platform	Gailuaren hizkuntza
+lang_pick_user	Aukeratu hizkuntza
+lang_platform_now	Gailuaren hizkuntza orain
+selected_language	Hautatuta
+this_device	GAILU HAU
+device_use_q	Nola erabiliko da gailu hau?
+choose_server	Aukeratu zerbitzari bat
+choose_server_hint	Ireki dagoen zerbitzari bat, edo sortu bat beste negozio baterako.
+create_new_server	Sortu zerbitzari berria
+open_server	Ireki
+new_server_name_ph	Zerbitzari berriaren izena (aukerakoa)
+server_remove_pin_ph	Jabearen PINa zerbitzari bat kentzeko
+only_owner_remove_server	Jabeak soilik ken dezake zerbitzari bat
+owner_pin_remove_server	Jabearen PINa behar da zerbitzari hau kentzeko
+device_setup_help	Gailu hau denda (Zerbitzaria) edo kutxa gehigarria (Bezeroa) izan daiteke. Bat irekitzeak ez du bestea ezabatzen. Parekatutako Bezeroak denda gogoratzen du — berrabiarazte bakoitzean ez da behar kodea. Zerbitzaririk gabe oraindik, «Leheneratu babeskopiatik»-k aukeratutako fitxategitik irekitzen ditu liburuak (Ezarpenetako Berrezarri bezalako egiaztapenak).
+currency	Moneta
+backup	Babeskopia
+use	Erabili
+dont_use	Ez erabili
+add_branch	Gehitu sukurtsala
+add_conversion	Gehitu bihurketa
+add_dishes_items	Gehitu elementuak
+add_item_plain	Gehitu artikulua
+add_note	Gehitu oharra
+add_opening_balance	Gehitu hasierako saldoa
+add_staff	Gehitu langilea
+add_unit	Gehitu unitatea
+add_use_name	Gehitu / erabili izen hau
+allow_extra_tills	Baimendu kutxa gehigarriak
+amend	Zuzendu
+apply_country_pack	Aplikatu herrialde-paketea
+datetime_appearance	Data eta orduaren itxura
+datetime_appearance_help	Liburuek urteko lehen RFC3339 barruan gordetzen dute. Hauek fakturen, txostenen eta pantailan datak eta erlojuak nola ikusten diren aldatzen dute soilik.
+datetime_example	Adibidea orain: {ex}
+date_order	Data-ordena
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Erlojua
+time_format_24h	24 ordu
+time_format_12h	12 ordu
+attach_bill_photo	Erantsi kontu-argazkia
+attach_pdf	Erantsi PDFa
+attach_photo	Erantsi argazkia
+attachments_last_expense	Eranskinak (azken gastua)
+bank	Bankua
+bank_in	Bankura sartu
+bank_out	Bankutik irten
+bank_reconciliation	Banku-adiskidetzea
+bank_to_till	Bankua → kutxa
+book_add_dish	Liburua — gehitu elementua
+book_opening_credit	Liburua — hasierako kreditua
+branch_name_sell_ph	Saltzeko sukurtsalaren izena
+bring_my_book	Ekarri nire liburua
+business_tax_id_ph	Negozioaren zerga-identifikatzailea
+caption_bank	BANKUA
+caption_bills	KONTUAK
+caption_outstanding	ORDAINDU GABE
+caption_payments_today	ORDAINKETAK GAUR
+caption_today	GAUR
+card_amount_ph	Txartel-zenbatekoa
+cash_amount_ph	Eskudiru-zenbatekoa
+cash_memo	Diru-oharra
+choose_icon	Aukeratu ikonoa
+choose_logo	Aukeratu logotipoa
+clear_icon	Garbitu ikonoa
+clear_photo	Garbitu argazkia
+copy_day_book_csv	Kopiatu eguneko liburua CSV
+copy_day_close	Kopiatu egunaren itxiera
+copy_items_csv	Kopiatu artikuluak CSV
+copy_outstanding_csv	Kopiatu ordaindu gabea CSV
+copy_parties_csv	Kopiatu aldeak CSV
+copy_party_ledger_csv	Kopiatu aldearen liburua CSV
+copy_receipt	Kopiatu ordainagiria
+share_whatsapp	Partekatu WhatsApp
+lan_pages_heading	Bezeroen orriak Wi-Fi-n
+lan_pages_help	Denda honetako Wi-Fi-n, bezeroen orriek pantaila-taulan eta iritzietarako funtzionatzen dute. Datu mugikorreko pertsonek Cloud geroago behar dute. Txartelaren terminala edo ordainketa-esteka aukerakoa da eta ez du inoiz kontagailua blokeatzen.
+diag_send_heading	Partekatu gailutik kanpo
+crm_heading	Bezeroak eta mezuak
+crm_help	Urtebetetzea, leialtasuna, geldirik daudenak eta bisitari nagusiak — SMS edo WhatsApp ilara. Erabili {name} eta {points} mezuan. Jabeak bidali sakatzen du; ezer ez da berez jaurtitzen.
+crm_queue_sms	SMS ilaran jarri
+crm_queue_wa	WhatsApp ilaran jarri
+crm_seg_bday_week	Urtebetetze-astea
+crm_seg_bday_month	Urtebetetze-hilabetea
+crm_seg_phone	Telefonoarekin
+crm_seg_loyalty	Leialtasuna
+crm_seg_inactive	Geldirik
+crm_seg_top	Gastatzaile nagusiak
+birthday_ph	Urtebetetzea (MM-DD edo YYYY-MM-DD)
+crm_message_ph	Zorionak {name}! {points} puntu dituzu.
+till_apply_redeem	Aplikatu kontuan
+till_clear_redeem	Garbitu trukaketa
+till_wallet_topup	Diru-zorroa kargatu
+till_issue_voucher	Bonua jaulki
+till_points_ph	Trukatzeko puntuak
+till_wallet_ph	Diru-zorrotik gastatzeko zenbatekoa
+till_voucher_code_ph	Bonu-kodea
+till_voucher_amt_ph	Bonu-zenbatekoa (hutsik = dena)
+till_wallet_topup_ph	Diru-zorroa kargatzeko zenbatekoa
+till_voucher_issue_amt_ph	Jaulkitako bonuaren zenbatekoa
+till_voucher_issue_code_ph	Bonu-kode berria
+bulk_price_apply	Aplikatu prezio multzoa
+copy_report	Kopiatu txostena
+counted_cash_ph	Kutxan zenbatutako eskudirua
+country_tax	Herrialdea eta zerga
+create_backup	Sortu babeskopia
+credit_limit_heading	Kreditu-muga (hautatutako / izendatutako aldea)
+delete_party	Ezabatu hautatutako aldea
+done_open_books	Egina — ireki liburuak
+drawer_count	Kutxa-zenbaketa (aukerakoa)
+expense_heading	Gastua
+export_day	Esportatu eguna
+extra_note_bill_ph	Ohar gehigarria kontu / salmenta honetan
+extra_tills_heading	Kutxa gehigarriak
+other_devices_help_heading	Konfiguratu beste gailuak
+other_devices_help	Gailu honetan (Zerbitzaria): Beste gailu batzuk → Onartu kutxa gehigarriak. Kontuan izan parekatzeko kodea eta Wi-Fi helbidea. Sakatu Baimendu beste gailu batzuei konektatzea agertzen bada. Ordenagailu batean, sakatu Hasi ordenagailu honekin. Gailu bakoitzean: instalatu aplikazioa, aukeratu Bezero modua, Bilatu dendaren zerbitzaria (edo idatzi helbidea), idatzi parekatzeko kodea, Parekatu orain. Eskaerak gailuan itxarongo dira Wi-Fia jaisten bada eta zerbitzariak berriro erantzuten duenean joaten dira. Inprimagailu gehigarriak Zerbitzarian ezartzen dira (Ezarpenak → Inprimagailuak) — gehigarriek fakturak hor bidaltzen dituzte.
+forget_shop	Ahaztu denda hau
+goods_received	Jasotako salgaiak
+import_day	Inportatu eguna
+import_items_csv_plain	Inportatu artikuluak CSV…
+import_parties_csv	Inportatu aldeak CSV…
+item_name	Artikuluaren izena
+login_id_ph	Erabiltzaile-izena
+mark_cleared	Markatu garbituta
+new_party_clear	Alde berria (garbitu formularioa)
+new_party_kind_supplier_ph	Alde berriaren mota (Hornitzailea)
+next_order	Hurrengo eskaera (garbitu mahaia)
+note_gstin_ph	Oharra / GSTIN / hitzarmen-oroigarria
+notes_attach_party	Oharrak eta eranskinak (hautatutako aldea)
+notes_attach_sale	Oharrak eta eranskinak (hautatutako salmenta)
+on_account_ap	Kontuan (AP)
+org_optional_ph	Erakundea (aukerakoa)
+paid_by	Ordainduta
+paid_now	Orain ordainduta
+pair_now	Parekatu orain
+pairing_code_ph	Parekatze-kodea
+party_name_selected_ph	Aldearen izena (edo erabili hautatua)
+password_ph	Pasahitza
+pay_ap_card	Ordaindu AP txartelaz
+pay_ap_cash	Ordaindu AP eskudiruz
+pay_ap_heading	Ordaindu haiei zor dieguna (AP)
+pay_ap_upi	Ordaindu AP UPI
+pay_selected_heading	Ordaindu hautatua (zorrea kitatu / aurrerakina hartu)
+print_open	Inprimatu / ireki
+reason_amend_ph	Zuzendu / baliogabetu / itzultzeko arrazoia
+reason_note_ph	Arrazoia / oharra (galera, zenbaketa, …)
+record_day_close	Erregistratu egunaren itxiera
+business_day	Noiz berrezartzen da «Gaur»?
+business_day_help	Aukera honekin: «Egunaren itxiera arte», egunaren itxiera erregistratu arte jarraitzen du gauerdia igarota ere: «Eguneko liburua». Aukera honekin: «Egutegiko gauerdia», eguna tokiko orduko 00:00etan mozten da.
+biz_day_until_close	Egunaren itxiera arte
+biz_day_midnight	Egutegiko gauerdia
+business_day_saved	Lanegunaren ezarpena gorde da
+report_day_lens	Erakutsi «Gaur» gisa
+report_day_lens_help	Ikuspegia soilik — ez du aldatzen noiz hasten den berriro «Gaur» («Egunaren itxiera» egitean). «Egunaren itxieraren arabera»: azken egunaren itxieratik zenbatzen du; «Gauerdiaren arabera»: tokiko orduko 00:00etan mozten du.
+report_lens_day_close	Egunaren itxieraren arabera
+report_lens_midnight	Gauerdiaren arabera
+refresh_from_shop	Freskatu dendatik
+refund	Itzuli
+remove_selected	Kendu hautatua
+request_bill	Eskatu kontua
+restaurant_name_ph	Dendaren izena (aukerakoa)
+restore_backup	Leheneratu babeskopiatik
+role_both	Biak
+role_admin	Administratzailea
+role_cashier	Kutxazaina
+role_customer	Bezeroa
+role_manager	Kudeatzailea
+history_retention	Merkataritza-historia
+history_retention_help	Salmenta zaharrak eta sarrera zaharrak automatikoki garbitu. Botikak, langileak eta ezarpenak geratzen dira. Garbitu orain merkataritza-lerro guztiak ezabatzen ditu eta konfigurazioa mantentzen du.
+history_off	Gorde
+history_day_close	Egunaren itxieran
+history_after_hours	Orduen ondoren
+history_hours_ph	Orduak (1–168, lehenetsia 4)
+history_hours_save	Gorde orduak
+history_clear_now	Garbitu historia orain
+history_hours_saved	Historia-orduak gordeta
+rollup	Laburpena
+save_brand	Gorde marka
+save_business_id	Gorde negozio-identifikatzailea
+save_features	Gorde
+save_features_named	Gorde {name}
+save_features_ok	{name} konfigurazioa gordeta
+save_names	Gorde izenak
+second_way	Bigarren modua
+server_ip_ph	Zerbitzariaren IPa (adib. 192.168.1.10)
+set_credit_limit	Aplikatu muga aldeari
+set_login_selected	Aplikatu saio-hasiera hautatuari
+set_login_named	Aplikatu saio-hasiera {name}-(r)i
+shop	Denda
+show	Erakutsi
+spreadsheet_csv	Kalkulu-orria (CSV)
+start_fresh	Hasi hutsetik
+stop_extra_tills	Gelditu kutxa gehigarriak
+backup_auto	Egunero automatikoki babeskopia · azkena {when} · azken 14 egunak {dir}-(e)n gordetzen dira.
+backup_auto_none	Egunero automatikoki babeskopia — lehena berehala hasiko da.
+backup_copy_to	Kopia ere {dir}-(e)ra doa.
+backup_copy_btn	Babeskopiak karpeta batera ere kopiatu…
+autostart_off	Hasi ordenagailu honekin
+autostart_on	Ordenagailu honekin hasten da ✓ — sakatu gelditzeko
+autostart_done_on	Ordenagailu honek aplikazioa irekitzen du abiatzean — dendaren zerbitzaria itzultzen da argia joan ondoren.
+autostart_done_off	Ordenagailu honek jada ez du aplikazioa irekitzen abiatzean.
+device_forgotten	Dendak gailu hau ahaztu du — parekatu berriro dendaren uneko kodearekin. Bertan itxaroten duten eskaerak gordetzen dira.
+lan_offline	Dendako zerbitzaria eskuraezina
+forget_device	Ahaztu
+last_seen	ikusita
+copy_pair_code	Kopiatu parekatze-kodea
+new_pair_code	Parekatze-kode berria
+pair_finishing	Parekatzea amaitzen… dendako liburuak aplikatzen
+pair_opening	Kutxatila irekitzen…
+lan_offline_waiting	Zerbitzaria eskuraezina · {n} zain
+lan_connecting	Dendarekin konektatzen…
+lan_live	Zuzenean
+lan_sending	{n} bidaltzen
+lan_sign_in_to_send	Hasi saioa berriro {n} bidaltzeko
+lan_pair_again	Parekatu gailu hau berriro
+lan_update_app	Eguneratu aplikazioa — gailu honek eta dendako zerbitzariak bertsio desberdinak dituzte
+allow_firewall	Utzi beste gailuei konektatzen
+firewall_blocked	Ordenagailu honen suebakiak beste gailuak blokeatzen ditu — sakatu Utzi beste gailuei konektatzen.
+firewall_waiting	Administratzailearen gonbita zain…
+lan_join_help	Beste gailuan: Bezero modua → Aurkitu dendaren zerbitzaria (edo idatzi {addr}) → parekatze-kodea {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Konektatu gailu hau Wi‑Fi-ra helbide bat izateko.
+lan_not_listening	Ez ditu gailuak onartzen ({port} ataka okupatuta). Berrabiarazi aplikazioa.
+lan_tills_off	Kutxa gehigarriak itzalita daude. Baimendu beste gailu bat elkartzeko.
+paired_with	Parekatuta · {url}
+not_paired	Parekatugabe
+choose_device_use	Aukeratu Zerbitzaria edo Bezeroa.
+paired_note	Parekatuta. Desblokeatu saltzeko, edo Freskatu azkena lortzeko.
+last_update_at	Azken eguneratzea: {time}.
+pair_intro	Aurkitu zerbitzaria, edo idatzi helbidea eta parekatze-kodea.
+queue_waiting	Dendara iristeko zain ({n}):
+queue_tries	{n} aldiz saiatuta · azken erantzuna: {e}
+save_backup_copy	Gorde babeskopia bat…
+backup_copy_saved	Babeskopia gordeta — eduki gailu honetatik kanpo (USB bat edo beste gailu bat)
+backup_copy_overdue	{n} egunez ez da babeskopiarik irten gailu honetatik — Ezarpenak → Babeskopia
+backup_copy_failed	Ezin izan da babeskopia han gorde — aukeratu beste leku bat
+clock_off	Gailu honen erlojua {min} min desberdina da dendako zerbitzariarekiko — ezarri ordu zuzena
+printers_heading	Inprimagailuak
+printers_help	Bilatu inprimagailuak, sakatu bat hautatzeko eta, ondoren, inprimatu proba-orri bat gailu horretan soilik. Faktura-inprimagailuak: Bill & Slip formatua → Faktura.
+printers_host_only	Inprimagailuak dendako gailuan (Zerbitzaria) ezartzen dira. Honek fakturak eta txartel zaharrak bidaltzen ditu bertara — Bilatu / gehitu / esleitu egonaldia Zerbitzarian. Proba-orria eta fakturaren inprimatze-tamaina zerbitzarira doaz.
+printers_find_heading	Aurkitu inprimagailuak
+printers_find_tip	Bilaketak gailu hau eskaneatzen du eta zerrenda eguneratuta gordetzen du.
+printers_pool_empty	(oraindik bat ere ez — sakatu Bilatu)
+printer_assign_dd	Benetako inprimagailua: {place}
+printer_assign_pick	Hautatu benetako inprimagailua
+printer_profile_heading	Antolamendua
+vp_delivery_heading	Banaketa
+vp_delivery_help	Inprimagailu birtual honek lanak nola bidaltzen dituen — OS dokumentua, byte gordinak edo ESC/POS. Aurkezpenaren edukia (motaren tamaina, itzulbiratzea, marjinak) fakturak / Slip formatuak erabakitzen du, ez hemen.
+vp_delivery_spooler	OS dokumentua (sistema-spoolerra)
+vp_delivery_escpos	ESC/POS agindu termikoak
+virtual_printer_new	Inprimagailu birtual berria
+virtual_printer_selected	“{name}” editatzen — sakatu zerrendako beste bat aldatzeko
+config_layout_portrait	Bertikal
+config_layout_landscape	Horizontala
+config_send_os	Sistema-spoolerra
+config_send_escpos	ESC/POS
+virtual_printers_heading	Inprimagailu birtualak
+virtual_printers_empty	Oraindik inprimagailu birtualik ez — ezarri balioak behean, gero Gorde. Batzuk dituzunean, sakatu zerrendako bat hura editatzeko.
+virtual_printer_name_ph	Inprimagailu birtualaren izena (aukerakoa)
+virtual_printer_create	Sortu inprimagailu birtuala
+virtual_printer_save	Gorde inprimagailu birtuala
+virtual_printer_delete	Ezabatu inprimagailu birtuala
+virtual_printer_created	“{name}” inprimagailu birtuala sortuta
+virtual_printer_deleted	“{name}” inprimagailu birtuala ezabatuta
+virtual_printer_updated	Inprimagailu birtuala eguneratuta
+virtual_printer_updated_named	“{name}” inprimagailu birtuala eguneratuta
+virtual_draft_layout	Balioak ezarrita hurrengo inprimagailu birtualerako
+virtual_need_real	Hautatu benetako inprimagailu bat lehenik
+virtual_need_select	Hautatu ezabatzeko inprimagailu birtual bat
+real_printer_selected	Hautatuta: {name}
+route_editing	Editatzen: {name}
+route_cleared	{name} garbitu da
+route_tap_selected	hautatuta
+printer_target_ph	Sistema-inprimagailuaren izena edo host:9100
+printer_target_default	ordenagailu honen ohiko inprimagailua (helbide hutsa)
+route_bill	Kontua
+station_print_pick_first	Aukeratu lehenik dispensarioko atal bat
+bill_printers_dd	Inprimagailuak konturako
+bill_printers_dd_n	{n} inprimagailu konturako · sakatu aldatzeko
+printer_mode_first	Lehena funtzionatzen duena
+printer_mode_all	Inprimatu guztietan
+station_vp_attached	Inprimagailua erantsita
+station_vp_detached	Inprimagailua geltokitik kenduta
+print_test_page	Inprimatu proba-orri bat
+no_printer_assigned	Inprimagailurik ez
+test_page_pick_first	Hautatu inprimagailua(k) proba-orri baterako lehenik — gero Inprimatu proba-orri bat
+test_printers_dd	Inprimagailuak proba-orrirako
+test_printers_dd_n	{n} inprimagailu proba-orrirako · sakatu aldatzeko
+test_printer_picked	Proba hemen: {name}
+test_printer_cleared	Probarik ez hemen: {name}
+test_page_sent_n	Proba-orria {n} inprimagailutara bidalita
+printers_saved	Gordeta
+test_page_sent_one	Proba-orria {name}(e)ra bidalita — egiaztatu inprimagailu hori
+printers_found	Aurkituta {n}: {list}
+printers_find_synced	Aurkituta {n} — {new} berri
+printer_already_added	dagoeneko gehituta
+printer_already_saved	Dagoeneko gordeta: {name}
+find_printers	Aurkitu inprimagailuak
+printers_looking	Bilatzen…
+saving_printer	Inprimagailua gehitzen…
+cancelled	Ezeztatuta
+press_back_again_exit	Sakatu berriro Atzera irteteko
+printers_tap_find	Sakatu Bilatu gailu honek erabil ditzakeen inprimagailuak zerrendatzeko.
+printers_none_found	Ez da ezer aurkitu — idatzi sistema-inprimagailuaren izena edo IP bat (adib. 192.168.1.50).
+printer_from_find	{name} gehituta
+queue_refused	Dendak ez du onartu ({n}) — egiaztatu bakoitza kutxan:
+clear_not_accepted	Egiaztatuta — garbitu zerrenda hau
+device_name_ph	Gailu honen izena
+lan_last_update	azken eguneratzea {time}
+lan_not_accepted	{n} onartu gabe
+connected_now	konektatuta orain
+backup_failed	Azken babeskopia automatikoak huts egin du: {e}
+backup_overdue	{n} egunez babeskopiarik ez — eduki aplikazioa irekita gailu honetan babeskopia egin ahal izateko.
+disk_low	{mb} MB soilik libre gailu honetan — babeskopiek laster huts egingo dute. Egin toki pixka bat.
+connection_to_shop	Dendarekiko konexioa
+supplier_name_ph	Hornitzailearen izena (edo aldea)
+supplier_ph	Hornitzailea
+switch_device	Aldatu gailu hau
+take_payment	Kobratu
+tax_added_till	{tax} kanpo
+tax_inside_price	{tax} barne
+tax_invoice	Zerga-faktura
+till_to_bank	Kutxa → bankua
+units_heading	Unitateak
+unlock_after_pairing	Sartu PINa
+unlock_with_login	Desblokeatu saio-hasierarekin
+unmark	Desmarkatu
+update_my_password	Eguneratu nire pasahitza
+update_my_pin	Eguneratu nire saio-hasiera
+duress_heading	Larrialdi-desblokeo PINa (Jabea soilik)
+duress_help	Aukerakoa. PIN hau desblokeatzeko orduan idazten bada zurea ordez, liburuen sarrera guztiak ezabatzen dira (salmentak, liburu-liburuak, historia) eta kutxa normala dirudien jabe gisa irekitzen da: sendagaiak, prezioak, erakusmahaiak, langileak eta ezarpenak geratzen dira. Eskema eta konfigurazioa ez dira ezabatzen. Erabili soilik desblokeatzera behartuta zaudenean. Utzi hutsik eta gorde itzaltzeko. Inoiz ez da inoren PINaren berdina.
+duress_pin_ph	Larrialdi PINa (4–12 digitu)
+duress_confirm_ph	Idatzi berriro berresteko
+save_duress_pin	Gorde larrialdi PINa
+clear_duress_pin	Itzali larrialdi PINa
+duress_on	Larrialdi-desblokeo PINa piztuta dago
+duress_off	Larrialdi-desblokeo PINa itzalita dago
+duress_saved	Larrialdi-desblokeo PINa gordeta
+duress_cleared	Larrialdi-desblokeo PINa itzalita
+upi_amount_ph	UPI zenbatekoa
+void	Baliogabetu
+write_off_ap	Ezabatu AP
+write_off_heading	Ezabatzea (ordaindu gabe garbitzea)
+write_off_nil	Ezabatzea / saldo hutsa
+your_brand	Zure marka (aplikazioan)
+your_categories	Zure kategoriak
+account_kind	Kontu mota (sakatu bat)
+actual_total_cap	BENETAKO GUZTIRA
+amend_help	Hautatu salmenta bat zuzentzeko, baliogabetzeko edo itzultzeko. Zuzenketek historia osoa gordetzen dute. Biribildutako Guztira Aplikatuaren berdina hasten da — editatu biribiltzeko soilik. Baliogabetzeak eta itzulketak Jabe edo Kudeatzaile PIN bat eska dezakete (goian idatzita; zure izenarekin erregistratzen da).
+applied_total_cap	APLIKATUTAKO GUZTIRA
+bank_balance	Bankuko saldoa
+bank_net_today	Banku garbia gaur
+branch_export_help	Esportatzeak branch_snapshot_CODE_DATE.json idazten du babeskopia-karpeta eta arbelean kopiatzen du. Beste saltoki baten eguna inportatzeko, gorde haren fitxategia import_branch_snapshot.json izenarekin karpeta berean, gero sakatu Inportatu.
+brand_shown_help	Aplikazio barruko pantailetan agertzen da. Gailu honetan instalatutako aplikazioaren izena eta ikonoa plataformaren zerrendan dauden bezala geratzen dira.
+app_icon	Aplikazio-ikonoa
+logo_help	Aukerako dendaren marka aplikazio barruko pantailetan.
+onboard_layout	Zer lortzen duzun
+item_photo_help	Aukerakoa. Argazkirik gabe artikuluaren izeneko inizialak erakusten ditugu.
+stamp_heading	Zigilua
+stamp_image_help	Aukerako zigiluaren irudia inprimatutako fakturetan eta bezeroaren pantailan.
+payment_qr_heading	Ordainketa QR
+payment_qr_image_help	QR estatikoa fakturetan eta bezeroen pantailan; bestela ordaintzeak goiko VPAko UPI QR dinamikoa erabiltzen du.
+cash_in_hand	Eskudirua kutxan
+change_my_pin_heading	Nire saio-hasiera
+connect_to_server	Konektatu Zerbitzarira
+counter_locked	Kutxa 01 · Blokeatuta
+country_pack_help	Herrialde-pakete batek zergaren izena eta kalkulua, berehalako ordainketa-erraila eta kontuetan inprimatutako negozio-identifikazioa ezartzen ditu. Kumkajek ez du inon zergarik aurkezten edo gobernuaren faktura elektronikorik ematen.
+currency_use_help	Korritu eta sakatu Erabili onartutako edozein moneta.
+day_close_help	Egun-itxiera erregistratzeak laburpen hau (eta tiraderaren aldea, zenbatuta badago) auditoretza-egunkarian gordetzen du. Ez du saltzea gelditzen.
+expenses_word	Gastuak
+feature_access_help	Zer ireki dezaketen — aukerakoa; goiko lanak dagoeneko lehenetsi bat ezartzen du
+fresh_book_tabiyat	Freskoa = katalogo hutsa (gehitu elementuak geroago). Liburua = hasierako akzio mota eta behean nork zor dizun.
+fresh_selected	Fresh hautatuta — katalogoa hutsik geratzen da. Sakatu Eginda prest zaudenean.
+gross_word	Gordina
+how_start	Nola hasi nahi duzu?
+later_country_pack	Geroago: Ezarpenak → aplikatu herrialde-paketea zerga eta ordainketa etiketetarako.
+local_badge	LOKALA
+mix_type_hint_tabiyat	Beharrez gero zatitu eskudirua / UPI / txartela / kreditua. Kredituak goian bezero bat behar du.
+money_in_sales	Dirua sartu (salmentak)
+net_word	Garbia
+offline_badge	LINEAZ KANPO
+optional_login_help	Aukerako saio-hasiera (id + pasahitza). Jabeak behin ezartzen du; erabiltzaileak soilik alda dezake pasahitza gero.
+or_unlock_login	Edo desblokeatu saio-id + pasahitzarekin
+or_unlock_shop_login	Edo desblokeatu dendan saioa hasteko
+shop_login_help	Aukerakoa: desblokeatu denda honetako langileen erabiltzaile-izenarekin eta pasahitzarekin PINarekin ordez (konexiorik gabe funtzionatzen du).
+cloud_account_title	Tabiyat kontua
+cloud_account_help	Erregistratu edo hasi saioa tabiyat.shop/account-ren kontu berarekin. Zure hodeiko IDa eta doako plana sortzen ditu.
+cloud_name_ph	Izena (aukerakoa)
+cloud_email_ph	Posta elektronikoa
+cloud_password_ph	Pasahitza
+cloud_continue	Jarraitu
+cloud_forgot	Pasahitza ahaztu duzu?
+cloud_web_methods	Google eta webguneko beste metodo batzuk
+cloud_signing_in	Saioa hasten…
+cloud_sending_reset	Berrezarri esteka bidaltzen…
+cloud_forgot_sent	Posta elektroniko horrek kontu bat badu, berrezartzeko esteka bidean dago.
+cloud_welcome	{user} · {plan} gisa hasi da saioa
+cloud_created	Kontua sortu da. Egiaztatu zure posta elektronikoa ahal duzun egiaztatzeko.
+cloud_cancel	Utzi
+permission_preset	Lana
+product_only_tabiyat	Tabiyat farmazia sistema eragilea da: sendagaien salmenta, lote/iraungitzeen kontabilitatea, kreditua eta liburuak — lineaz kanpo zure gailuetan. Schedule H / Rx banderak jabearen oharrak dira, ez betetzea.
+purchases_cogs	Erosketak (salgaien kostua)
+restore_help	Leheneratu: aukeratu babeskopia bat. Liburuak orduan zeuden bezala irekitzen dira; orain dauden liburuak lehenik gordetzen dira, beraz hau desegin daiteke.
+wipe_data_heading	Ezabatu datu lokalak
+wipe_data_help	Jabea bakarrik - Windows desinstalatzeko aukera berdinak. Negozio-erregistroek merkataritza-historia garbitzen dute, baina elementuak eta konfigurazioa mantentzen ditu (larrialdietarako desblokeatzeko PINa, esaterako). Denda konfiguratzeak liburuen datu-basea kentzen du. Pantailaren hobespenek leihoa/hizkuntza garbitzen dute. Berretsi jabearen PINarekin. Taldeko larrialdietarako desblokeatzeko PINa bereizita dago (ezkutuan garbitu desblokeatzean).
+wipe_trading	Negozio-erregistroak
+wipe_schema	Dendaren konfigurazioa
+wipe_ui	Pantaila-hobespenak
+wipe_owner_pin_ph	Jabearen PINa ezabatzeko
+wipe_delete_selected	Ezabatu hautatua
+wipe_owner_only	Jabeak soilik ezaba ditzake datu lokalak.
+restore_owner_only	Jabeak soilik leheneratu dezake babeskopia.
+wipe_owner_pin_needed	Sartu Jabearen PINa datu lokalak ezabatzeko.
+wipe_nothing_selected	Aukeratu zer ezabatu lehenik.
+wipe_done	Hautatutako datu lokalak ezabatuta.
+wipe_schema_done	Dendaren konfigurazioa ezabatuta — aukeratu Zerbitzaria edo Bezeroa jarraitzeko.
+rounded_total	Guztira biribildua
+setup_app_tabiyat	Konfiguratu Tabiyat
+shop_logo_optional	Dendaren logotipoa (aukerakoa)
+stock_type_help	Idatzi artikuluaren izena (zati bat nahikoa da), kopuru bat, gero doitu. Oraindik zenbatzen ez diren artikuluek Hasi jarraipena behin behar dute.
+team_owner_help	Utzi pertsona hutsik norbait gehitzeko: izena, lana, erabiltzaile-izena, PINa eta aukerako pasahitza, gero Gehitu. Aukeratu pertsona bat formulario mota bera editatzeko — izena, erabiltzaile-izena, pasahitza, pantailak eta eskubideak — gero Gorde. Zure PINa eta pasahitza saio-hasiera bakarra dira behean. Jabeak ez du inoren PINa aldatzen.
+staff_name_ph	Langilearen izena
+staff_copy_hire_ph	Kopiatu konfigurazioa hemendik (aukerakoa)
+staff_copy_hire	Erabili pertsona honen konfigurazioa
+staff_edit_name_ph	Bistaratze-izena
+staff_rename	Gorde izena
+staff_copy_edit_ph	Kopiatu konfigurazioa beste pertsona batengandik
+staff_copy_edit	Kopiatu haien konfigurazioa hautatuaren gainean
+staff_copy_edit_onto	Kopiatu haien konfigurazioa {name}(r)en gainean
+staff_deactivate_named	Kendu {name}
+staff_renamed	Izena gordeta
+staff_setup_copied_hire	Konfigurazioa {name}(e)tik kopiatuta — ezarri izen eta PIN berri bat, gero Gehitu langilea
+staff_setup_copied_edit	{from}(r)en konfigurazioa {to}(r)en gainean kopiatuta
+staff_copy_need_selected	Aukeratu nori editatu lehenik
+staff_copy_same	Pertsona bera da — aukeratu beste norbait
+staff_rename_need_selected	Aukeratu nori izena aldatu lehenik
+team_pick_hint	Aukeratu nor editatu: pantailak, diru-eskubideak eta geltokiak pertsona horrentzat bakarrik agertzen dira.
+team_features_changed	Pantailak aldatuta — Gorde pertsona honen konfigurazioa
+team_rights_changed	Eskubideak aldatuta — Gorde pertsona honen konfigurazioa
+they_owe_us	Haiek zor digute
+unit_at_cap	Unitatea @
+units_help	Kodeak artikulu-etiketetarako (kg, pieza, poltsa). Unitate bakoitzak estandar batera lotu behar du — zuzenean edo beste unitate batzuen bidez — (kg · cm · ml · pc), adib. 1 kaxa = 2 kaxa txiki eta 1 kaxa txiki = 20 cm. Bihurketak: 1 hemendik = faktorea hona. Monetak ez dira inoiz unitateak.
+units_picker_help	Sakatu Aktibatu/Desaktibatu Erosketa eta Elementuen hautatzaileetan unitate bat erakusteko. Off unitateak oraindik bihurtzen dira.
+unit_picker_on	Piztuta
+unit_picker_off	Itzalita
+we_owe_them	Gu zor diegu
+who_unlocking	Nor ari da desblokeatzen?
+locked_word	Blokeatuta
+set_owner_pin	EZARRI JABEAREN PINa
+enter_owner_passcode	SARTU JABEAREN KODEA
+enter_staff_passcode	SARTU LANGILEAREN KODEA
+pin_hint_choose	Aukeratu 4–12 digitu · Enter edo Desblokeatu gordetzeko
+pin_hint_new	Jabearen PIN berria 4–12 digitu · Enter edo Desblokeatu
+pin_hint_shop_code	Dendako gailua · parekatze-kodea {}
+pin_hint_books	Gailu honek liburuak gordetzen ditu
+pin_hint_paired	Kutxa gehigarria parekatuta — desblokeatu saltzeko
+pin_hint_pair_first	Kutxa gehigarria — lehenik parekatu dendako gailuarekin
+unlock_to_continue	Desblokeatu jarraitzeko
+no_staff_yet	Oraindik langilerik ez — desblokeatu Jabe gisa, gero Taldea
+icon_new_selected	Ikonoa: fitxategi berria hautatuta — sakatu Gorde marka
+icon_custom	Ikonoa: lokalen marka pertsonalizatua
+icon_default	Ikonoa: Kumkaj marka (lehenetsia) — aukeratu pertsonalizatu bat
+logo_yours	Logotipoa: zure dendaren logotipoa — pantailetan eta ordainagirietan agertzen da
+logo_default	Logotipoa: Kumkaj marka (lehenetsia) — aukeratu zurea baduzu
+setup_complete	Konfigurazioa osatuta
+onboard_fresh_tmpl	Berria · {} — katalogoa hutsik hasten da; gehitu artikuluak Artikuluetan, gero Eginda.
+onboard_book_tmpl	Liburua · {} — gehitu artikuluak eta hasierako kreditua, gero Eginda.
+tmpl_blurb	Farmaziako kontagailua: sendagaiak, sorta/iraungipena, khata, liburuak.
+reports_facet_title	Txostenak
+reports_facet_help	Eguneko liburuak, aldeen zahartzea, banku-idazpenak eta aldiaren irabazi-galera.
+against_bill_ph	Goiko kontu #aren aurka (aukerakoa)
+aliases_ph	Ezizena, izen laburrak — komaz bereizita
+amount_blank_full_ph	Zenbatekoa (hutsa = saldo osoa)
+amount_owed_ph	Zor den zenbatekoa
+amount_ph	Zenbatekoa
+amount_received_ph	Jasotako zenbatekoa
+amount_we_pay_ph	Ordaintzen dugun zenbatekoa
+business_name_ph	Negozioaren izena
+code_bag_ph	Kodea (poltsa)
+conv_factor_ph	Faktorea (25 = 1 poltsa → 25 kg)
+country_code_ph	Herrialde-kodea adib. IN, GB, US, AE, BR
+credit_khata_amount_ph	Kreditua / kontu-zenbatekoa
+credit_limit_ph	Kreditu-muga (0 = bat ere ez)
+from_code_ph	Hemengo kodea (poltsa)
+login_id_opt_ph	Erabiltzaile-izena (beharrezkoa, bakarra)
+manager_pin_ph	Kudeatzailearen PINa onartzeko (baliogabetu ezin baduzu soilik)
+new_branch_name_ph	Sukur berriaren izena
+new_password_ph	Pasahitz berria (aukerakoa)
+new_pin_ph	PIN berria (4–12 digitu)
+note_bank_ph	Oharra (gordailua, ateratzea, …)
+note_buy_expense_ph	Oharra (erregaia, alokairua, …)
+options_tabiyat_ph	Aukerak — Neurria*: Txikia=199, Handia=399…
+phone_ph	Telefonoa
+place_name_ph	Leku honen izena
+qty_example_ph	Kopurua (adib. 1.5 kg-rako)
+quantity_ph	Kopurua
+reason_required_ph	Arrazoia (beharrezkoa)
+service_pct_ph	Zerbitzua % aukerakoa 0/10/12
+short_code_ph	Kode laburra (MG02)
+starting_password_ph	Hasierako pasahitza (aukerakoa)
+starting_pin_ph	Hasierako PINa (4–12 digitu)
+tax_rate_ph	Zerga-tasa izena edo % — Estandarra, Murriztua, 0, 5, 12, 18, 20
+to_code_ph	Hona kodea (kg)
+uncleared_no_ph	Garbitu gabeko # goian
+unit_cost_ph	Unitate-kostua
+unit_name_bag_ph	Izena (Poltsa)
+unit_plate_ph	Unitatea (hutsa = ale bakoitza)
+pay_credit	Kreditua
+book_kind_today	Gaurko liburuak
+book_kind_month	Hilabete honetako liburuak
+book_kind_aging	Ordaindu gabe / zordun-hartzekodun
+book_kind_balance	Balantzea
+order_help	Sakatu artikulu bat hura gehitzeko.
+categories_help	Sakatu «Erabili» goiko artikulua kategoria horren azpian jartzeko. Argazkiak kategoriari irudia ematen dio; gabe hasierako hizkiak erakusten ditu.
+dish_search_ph	Bilatu izena, gatza edo barra-kodea...
+sizes_as_items_ph	Neurriak artikulu bereizi gisa (aukerakoa) — Erdia=120, Osoa=200
+dish_group_ph	Indarra / pakete taldea (aukerakoa) - adibidez. 500 mg zerrenda
+discount	Deskontua
+remove_discount	Kendu deskontua
+apply_discount	Aplikatu deskontua
+save_opening_cash	Gorde hasierako eskudirua
+close_shift_print	Itxi txanda eta inprimatu txartela
+discount_ph	%10 edo 50
+discount_reason_ph	Arrazoia (adib. ohiko gonbidatua, berandu janaria)
+opening_float_ph	Goizean tiraderan jarritako dirua
+shift_counted_ph	Txanda ematean zenbatutako dirua
+opening_float	Hasierako eskudirua (funtsa)
+shift_handover	Txanda-ematea
+shift_since	Txanda hau ordutik
+expected_in_drawer	Tiraderan espero dena
+right_discount	Deskontua eman
+new_category_row	Kategoria berria — artikulua gordetzean sortzen da
+your_category	Zure kategoria
+suggested_category	Gomendatua - gure elementuetatik
+category_search_ph	Kategoria — bilatu zureak edo idatzi berri bat
+cancel_item_short	Ezeztatu
+return_to_customer	Itzuli bezeroari
+short_by	Falta
+tip_not_sale	Aholkua (langileena, ez salmenta)
+right_settle	Kobratu
+right_allowed	Baimenduta
+right_with_approval	Onarpenarekin
+right_denied	Ez baimenduta
+editing_staff	Editatzen
+finding_server	Dendaren zerbitzaria Wi‑Fi honetan bilatzen…
+no_server_found	Ez da ezer aurkitu. Zerbitzarian: Ezarpenak → Beste gailuak → Baimendu kutxa gehigarriak (Wi‑Fi bera). Edo idatzi han agertzen den IPa.
+servers_found_pick	Sakatu konektatu nahi duzun denda.
+server_host_selected	{host} erabiltzen — sartu parekatze-kodea, gero Parekatu orain.
+approval_pin_ph	Kudeatzailearen PINa (eskatzen bada soilik)
+menu_search_ph	Bilatu artikulua edo kode laburra
+customer_paid_ph	Bezeroak ordaindu du
+tip_ph	Aholkua
+find_server	Aurkitu dendaren zerbitzaria
+bill_format	Kontu-formatua
+bill_header_ph	Helbidea | telefonoa
+fssai_ph	Drogen lizentzia zk. (aukerakoa - zure hitza)
+bill_footer_ph	Oina (adib. Eskerrik asko, etorri berriro)
+kot_field_on	erakutsi
+kot_field_off	ezkutatu
+kot_field_show	Erakutsi
+kot_field_hide	Ezkutatu
+bill_line_shop	Denda
+bill_line_address	Helbidea
+bill_line_fssai	FSSAI
+bill_line_title	Izenburua
+bill_line_customer	Bezeroa
+bill_line_bill_no	Kontu zk.
+bill_line_time	Ordua
+bill_line_cashier	Kutxazaina
+bill_line_items	Artikuluak
+bill_line_total	Guztira
+bill_line_footer	Oina
+bill_line_upi	UPI
+kot_weight_light	Arina
+bill_kot_panel_help	Fakturaren diseinua eta edukiaren zabalera. Kutxazaina da faktura igorri edo likidatu duena; salmentaren istorio osoa liburuetan geratzen da.
+std_size_ph	adib. 18, 20, 26…
+kot_weight_regular	Arrunta
+kot_weight_bold	Lodia
+kot_align_start	Hasi
+kot_align_center	Erdia
+kot_align_end	Amaiera
+content_width_bill	Kontuaren eduki-zabalera (mm)
+content_width_ph	Edo idatzi eduki-zabalera bat, 40–210 mm
+content_width_bill_help	Bezeroaren faktura zenbateraino inprimatzen den. Lehenetsia 210 mm (orria). 58 mm-ko slip estua, 80 mm-ko zabalera slip, 112 mm 4 hazbeteko, 210 mm A4 zabalera. Idatzi 40tik 210era bitarteko edozein balio. Txartelek beren zabalera dute fitxa fitxan.
+vp_paper_width	Eduki-zabalera (mm)
+vp_paper_width_ph	Edo idatzi eduki-zabalera bat, 40–210 mm
+vp_paper_width_help	Edukien zabalera Bill & Slip formatuan ezartzen da — faktura (lehenetsia 210 mm) eta txartela (lehenetsia 80 mm).
+std_size	Letra-neurria
+kot_copies	Kopiak
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Kontu-proba
+test_bill_sent	Kontuaren aurreikuspena bidalita
+test_print_no_printer	Ez dago inprimagailurik lan horrentzat — aukeratu bat pantaila honetan
+std_print	Kontu-inprimatze neurria
+std_print_help	Letra-tamaina Erretratu eta Horizontaleko faktura-lan estandarrak OS/dokumentu inprimagailuetan (sartu puntuak — ez Txikia/Normala/Handia). Tamaina berdina bi orientazioetan.
+save_std_print	Gorde kontu-inprimatze neurria
+std_print_saved	Kontu-inprimatze neurria gordeta
+print_brand_kit	Markaren inprimatze-kita
+print_brand_kit_help	Aukerako zigiluaren eta ordainketaren QR irudiak fakturaren aurpegietan eta LAN bezeroaren pantailan. Goiko VPAko UPI QR dinamikoak oraindik funtzionatzen du ordainketaren QR irudirik ezartzen ez denean.
+choose_stamp	Aukeratu zigilua
+clear_stamp	Garbitu zigilua
+stamp_set	Zigilua: artxiboan — bezeroaren pantailan agertzen da eta inprimatutako fakturetan izendatzen da
+stamp_none	Zigilua: bat ere ez
+choose_payment_qr	Aukeratu ordainketa QR
+clear_payment_qr	Garbitu ordainketa QR
+payment_qr_set	Ordainketa QR: fitxategian - bezeroaren pantailan agertzen da (UPI QR zenbatekoa ordezkatzen du bertan)
+payment_qr_none	Ordainketa QR: bat ere ez — zenbatekoaren QR UPI IDetik ordaintzean
+team_pick_ph	Editatzeko langilea — izena, erabiltzaile-izena edo hautatu
+select_staff	Hautatu langile hau
+rights_help	Pertsona honen diru-ekintzak — sakatu bizikletaz egiteko: Baimenduta → Nagusiaren PINa behar du → Ez da onartzen. Inprimatu faktura berriro fakturak soilik dira; atalak beheko kontrol-zerrenda dira.
+own_item_name	Erabili hau zure artikulu-izen gisa
+on_your_menu	Sendagaien zerrendan
+edit	Editatu
+schemes	Eskemak / eskaintzak
+schemes_help	Erosi-bat-lortu-bat, ehuneko deskontua eta sorta finkoak. Adibidez: 2 parazetamol erosi bitamina 1.
+scheme_bogo_ph	Erosi 2 paracetamol eta lortu bitamina 1
+add_scheme	Gehitu BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI identifikatzailea (VPA)
+upi_payee_ph	UPI hartzailearen izena (aukerakoa)
+show_upi_qr	Erakutsi UPI QR
+close_upi_qr	Itxi
+upi_qr_help	Bezeroak eskaneatu eta ordaintzen du. Sakatu Hartu ordainketa ordaindu ondoren. Bigarren pantaila: ireki Zerbitzariaren URLa / bistaratzea LANean.
+role_help_customer	Rola: Bezeroa — kontua (haiek zor digute). Alde berak stocka hornitu dezake.
+role_help_both	Rolak: Bezeroa + Hornitzailea — alde bat, kontua eta ordaintzeko liburuak, garbia Txostenetan.
+role_help_supplier	Rola: Hornitzailea — erosketengatik zor diegu.
+price_ph	Prezioa
+price_ph_gst_inside	Prezioa ({tax} barne)
+taxable_value	Zerga-oinarria
+gst_inside_price_note	({tax} barne)
+template_heading	Hasierako elementuak
+template_info	{c} kategoriak eta {d} elementuak argazkiekin, gehitzeko prest. Prezioak 0 ₹-tik hasten dira. Ezarri zurea ondoren.
+template_import	Inportatu txantiloi osoa
+template_confirm	{d} elementuak gehitu nahi dituzu haien kategoriekin? Dagoeneko dituzun elementuak dauden bezala geratzen dira.
+template_yes	Bai, inportatu
+template_importing	Sendagaiak inportatzen…
+template_import_progress	Inportatzen… {d}/{t}
+template_done	Gure txantiloiaren elementu bakoitza zure elementuetan dago.
+template_imported	{d} elementuak eta {c} kategoriak gehitu dira: ezarri haien prezioak pantaila honetan
+client_template_heading	Inportatu katalogoa
+client_template_info	{title}: {c} kategoriak, prezioak, argazkiak eta ezizenak dituzten {d} elementuak. Falta diren elementuak bakarrik — dagoeneko dituzun izenak geratzen dira.
+client_template_import	Inportatu sendagai hauek
+client_template_confirm	{title}-ko {d} elementuak gehitu nahi dituzu? Dagoeneko dituzun elementuak dauden bezala geratzen dira.
+client_template_importing	{title} inportatzen…
+client_template_done	{title}-ko elementu guztiak zure elementuetan daude.
+client_template_imported	{d} elementuak eta {c} kategoria gehitu dira {title}-tik
+app_template_heading	Dendako txantiloiak
+app_template_blurb	Aukeratu hasierako katalogoa eta dendaren ezarpenak. Hau sakatuz gero, apala hutsik geratzen da: «Saltatu oraingoz».
+app_template_skip	Saltatu oraingoz
+app_template_status	Zerbitzaria prest — inportatu txantiloi bat edo saltatu
+app_template_importing	{title} aplikatzen…
+app_template_import_selected	Inportatu hautatutakoa
+app_template_wipe_warn	Honek kontuetako merkataritza-datuak garbitzen ditu (salmentak, liburuak) eta txantiloiaren dendaren ezarpenak aplikatzen ditu. Jarraitu nahi duzu?
+app_template_wipe_continue	Jarraitu
+app_template_wipe_cancel	Ezeztatu
+app_template_from_device	Inportatu gailu honetatik
+app_template_from_device_help	Aukeratu template.json (eta, aukeran, shop_defaults.json) duen karpeta bat.
+settings_app_tmpl_note	Denda-pakete osoak: katalogoa eta dendaren ezarpenak. Pakete bat berriro inportatzeak salmentak eta kontu-liburuak garbitzen ditu, eta ondoren paketearen dendaren ezarpenak aplikatzen ditu.
+app_tmpl_named	{name} denda txantiloia
+cancel	Ezeztatu
+removing	Kentzen…
+removed	Kenduta
+updating_order	Eguneratzen…
+order_updated	Eskaera eguneratuta
+opening_client	Bezeroa irekitzen…
+preparing_desk	Mahaia prestatzen…
+opening_server	Zerbitzaria irekitzen…
+creating_server	Zerbitzaria sortzen…
+setup_restoring	Babeskopia leheneratzen…
+setup_restored	Leheneratuta — desblokeatu babeskopia horretako Jabe PIN-arekin.
+add_dishes	Gehitu sendagaiak
+order_so_far	Eskaera honetan: {n} · {total}
+no_dish_match	Ez dago "{q}" bat datorren elementurik
+pick_done	Egina
+dishes_n	{n} elementuak
+reorder_ph	Erosi gehiago hemendik
+set_reorder	Ezarri berriro eskatzeko maila
+low_stock_alert	Amaitzen — erosi laster: {items}
+unpriced_note	Zure elementuetako {n} elementuek ez dute preziorik oraindik; 0-n fakturatzen dute bat ezarri arte.
+show_unpriced	Erakutsi preziorik gabeko elementuak soilik
+show_all_dishes	Erakutsi elementu guztiak
+role_title_rest_ph	Lanaren izena (adib. Kapitaina, Sukaldari burua)
+preset_help_rest	Kutxazaina: saldu. Kudeatzailea: saldu + artikuluak + baliogabetu/zuzendu.
+kind_resale	Medikuntza erosi
+kind_dish	Ez zenbatu stocka
+buy_unit_ph	Unitatea (kg, litro, ale)
+add_another_way	+ Gehitu beste modu bat
+parts_status	Sartuta {a} / {b} · {c} geratzen dira
+save_expense	Gorde gastua
+rest_ph	Hondarra
+low_badge	Baxua
+stock_empty	Oraindik stockik ez — Erosketan erregistratzen duzuna hemen agertzen da.
+recent_changes	Azken aldaketak
+lane_declared_label	Zerga-faktura
+lane_owner_label	Diru-oharra
+money_lane_bill	Kontua: {lane}
+sel_copy	Kopiatu
+sel_select_all	Hautatu guztiak
+sel_copied	Kopiatuta
+nav_loading	Kargatzen…
+bill_line_logo	Logotipoa
+bill_logo_picture	Irudia
+bill_logo_help	Zabalera eta altuera px-tan. Hutsik dagoenak irudiari jarraitzen dio: bat hutsik bada forma gordetzen du, biak hutsik bere tamaina erabiltzen dute; biak ezarrita barruan sartzen da, inoiz luzatu gabe. Irudirik ez: erakutsitako logotipoak bere altuera hutsune gisa gordetzen du; Ezkutatu-k kentzen du.
+bill_logo_choose	Aukeratu irudia
+bill_logo_remove	Kendu irudia
+bill_logo_none	Irudirik ez
+bill_logo_unreadable	Ez da aplikazioak irakur dezakeen irudia
+bill_logo_width	Zabalera (px)
+bill_logo_height	Altuera (px)
+bill_logo_tones	Grisak
+bill_logo_tones_help	Trinkoa: puntu bakoitza beltza edo zuria, logotipo garbietarako. Itzalduna: grisak puntu-eredu finak bihurtzen dira, argazki eta itzal leunetarako.
+bill_logo_solid	Trinkoa
+bill_logo_shaded	Itzalduna
+print_head_dots	Inprimatze-buruaren zabalera (puntuak)
+print_head_dots_help	Buru termikoaren zabalerako puntuak: 384 58 mm-ko inprimagailu gehienetan, 576 80 mm-koetan, 832 104 mm-ko batzuetan (ikusi eskuliburua). ESC/POS-rako soilik. Tiket zabalago bat burua amaitzen den lekuan mozten da, hurrengo lerrora igaro beharrean. Hutsik: marraztu bezala bidaltzen da.
+settings_sec_sms	Tokiko SMS
+sms_local_help	Telefonoan: ireki SMS Gateway, baimendu app berria, idatzi 6 digituko kodea. Wi-Fi bera. Telefonorik gabe SMSa ilaran geratzen da eta mostradorea jarraitzen du.
+sms_local_code_ph	6 digituko baimen-kodea
+sms_local_pair	Parekatu telefonoa
+sms_local_forget	Ahaztu telefonoa
+sms_local_unpaired	Telefonorik ez dago parekatuta — SMSa ilaran dago
+sms_local_paired	Parekatuta: {url}
+sms_local_server_only	Parekatu SMS telefonoa dendako gailuan
+sms_local_pairing	Telefonoa Wi-Fi sarean bilatzen...
+sms_local_paired_ok	Telefonoa parekatuta. Ilarako SMSa bidaliko da.
+sms_local_forgotten	SMS telefonoa ahaztuta. Mezuak ilaran geratzen dira.
+sms_local_bad_code	Idatzi SMS Gatewayko 6 digituko kodea
+sms_local_busy	Telefonoa dagoeneko bilatzen ari da
+sms_local_not_allowed	Ezin da SMS parekatzea aldatu

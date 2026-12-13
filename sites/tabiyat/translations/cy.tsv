@@ -1,0 +1,237 @@
+# Welsh — Cymraeg (cy). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Enghraifft
+download_free	Lawrlwytho am ddim
+whatsapp_for_a_demo	Demo ar WhatsApp
+free_on_android_windows_and	Am ddim ar Android, Windows a Linux.
+the_pharmacy_counter	cownter y fferyllfa
+pharmacy_counter	Cownter fferyllfa
+tabiyat_the_pharmacy_counter	TABIYAT · COWNTER Y FFERYLLFA
+pharmacy_counter_offline_your_books	Cownter fferyllfa. All-lein. Eich llyfrau.
+medicines_barcode_and_salt_search	Meddyginiaethau, chwilio yn ôl cod bar a chynhwysyn gweithredol, swp a dyddiad dod i ben ar gyfer eich llyfrau eich hun — ar eich dyfeisiau. Marciau’r perchennog yn unig; byth gydymffurfiaeth ffug â’r Ddeddf Cyffuriau.
+tap_the_bill_to_walk	Tapiwch y bil i gerdded drwy werthiant cownter
+cash_memo	Derbynneb arian parod
+ready	Yn barod
+total	Cyfanswm
+tap_to_add_the_first	Tapiwch i ychwanegu’r feddyginiaeth gyntaf
+example_pharmacy_lines_not_a	Llinellau fferyllfa enghreifftiol, nid til byw. Mae Tabiyat yn dilyn yr un llwybr: gwerthu → setlo → llyfr y dydd.
+n_2_counter_sell	2 · GWERTHU WRTH Y COWNTER
+medicine_quantity_pay_three_taps	Meddyginiaeth, maint, talu — tri thap.
+upi_qr_ready	QR UPI yn barod
+example_bill	Bil enghreifftiol
+fast_counter_billing	Bilio cyflym wrth y cownter
+add_the_line_set_the	Ychwanegwch y llinell, gosodwch y maint, setlwch — arian parod, UPI neu wedi’i rannu.
+gst_tax_invoice_or_cash	Anfoneb dreth GST neu dderbynneb arian parod
+the_bill_lane_you_need	Y math o fil sydd ei angen ar gyfer y gwerthiant.
+day_book_follows	Mae llyfr y dydd yn dilyn
+every_tender_lands_in_books	Mae pob taliad yn glanio yn Llyfrau pan fyddwch yn cau’r gwerthiant.
+n_3_barcode_salt	3 · COD BAR A CHYNHWYSYN GWEITHREDOL
+scan_the_barcode_or_find	Sganiwch y cod bar — neu dewch o hyd iddo yn ôl y cynhwysyn gweithredol.
+search	Chwilio
+composition_paracetamol_strip_of_10	Cyfansoddiad: Paracetamol · stribed o 10
+salt_amoxicillin	Cynhwysyn gweithredol: amocsisilin
+ranks_barcode_name_and_composition	Mae’n graddio cod bar, enw a chyfansoddiad gyda’i gilydd.
+wedge_scanner_or_type_enter	Sganiwr bysellfwrdd neu bwyswch Enter — mae’r llinell yn glanio ar y bil.
+barcode_first	Cod bar yn gyntaf
+scan_or_paste_the_code	Sganiwch neu gludwch y cod; mae’r cyfatebiad yn y catalog yn ymddangos.
+salt_composition	Cynhwysyn gweithredol / cyfansoddiad
+type_the_salt_when_the	Teipiwch y cynhwysyn gweithredol pan nad yr enw brand yw’r hyn a ddywedodd y cwsmer.
+owner_rx_schedule_h_flags	Marciau’r perchennog: presgripsiwn / Schedule H
+reminders_you_set_not_a	Nodiadau atgoffa rydych yn eu gosod — nid cofrestr statudol, nid cyngor meddygol.
+n_4_batch_expiry	4 · SWP A DYDDIAD DOD I BEN
+batch_and_expiry_on_your	Swp a dyddiad dod i ben yn eich llyfrau — rhybuddion i’r perchennog.
+buy_batch_a12	Pryniant · swp A12
+expires_2027_03_alert_in	Yn dod i ben 2027-03 · rhybudd ymhen 7 diwrnod
+ors_sachets_batch_b04	Sachedi ORS · swp B04
+expires_2026_11_near_expiry	Yn dod i ben 2026-11 · stribed “bron â dod i ben” yn Llyfrau
+shop_bookkeeping_only_not_drugs	Cadw llyfrau’r siop yn unig — nid cydymffurfiaeth â’r Ddeddf Cyffuriau.
+batch_on_buy	Swp wrth brynu
+record_batch_and_expiry_when	Cofnodwch y swp a’r dyddiad dod i ben pan ddaw stoc i mewn.
+near_expiry_alerts	Rhybuddion bron â dod i ben
+books_and_sell_can_hint	Gall Llyfrau a Gwerthu roi awgrym cyn i’r dyddiad fynd heibio.
+owner_practice	Arfer y perchennog
+fefo_hints_and_rx_notes	Chi biau dilyn awgrymiadau FEFO a nodiadau presgripsiwn — mae Tabiyat yn cofnodi’r hyn rydych yn ei roi i mewn.
+n_5_khata	5 · LLYFR DYLEDION
+customer_credit_and_supplier_dues	Credyd cwsmeriaid a dyledion cyflenwyr mewn un llyfr partïon.
+mehta_clinic_customer	Clinig Mehta · Cwsmer
+due_from_earlier	Yn ddyledus o’r blaen
+today_s_sale_due	+ gwerthiant heddiw (dyled)
+balance	Balans
+settle_later_part_cash_part	Setlwch yn nes ymlaen — rhan arian parod, rhan UPI. Mae credydwyr cyflenwyr yn rhannu’r un sgrin Partïon.
+due_on_the_bill	Yn ddyledus ar y bil
+leave_a_balance_on_khata	Gadewch falans ar y llyfr dyledion heb ap cyfriflyfr ar wahân.
+supplier_buys_too	Pryniannau gan gyflenwyr hefyd
+who_you_owe_updates_when	Mae’r hyn sy’n ddyledus gennych yn diweddaru pan ddaw stoc i mewn.
+auditable	Archwiliadwy
+who_when_and_how_much	Mae pwy, pryd a faint yn aros yn llyfr y dydd.
+n_6_internet_down	6 · Y RHYNGRWYD I LAWR?
+the_internet_drops_the_counter	Mae’r rhyngrwyd yn mynd. Mae’r cownter yn dal i werthu.
+router_no_internet	Llwybrydd: dim rhyngrwyd
+main_counter_selling_and_settling	Prif gownter: yn gwerthu ac yn setlo
+second_till_joined_on_your	Ail dil: wedi’i gysylltu ar eich Wi-Fi eich hun
+books_live_on_the_shop	Mae’r llyfrau’n byw ar ddyfeisiau’r siop
+when_the_internet_drops_nothing	Pan fydd y rhyngrwyd yn mynd, does dim byd wrth gownter y fferyllfa yn aros amdano.
+one_server_lan_clients	Un gweinydd, cleientiaid LAN
+extra_tills_share_the_same	Mae tiliau ychwanegol yn rhannu’r un llyfrau dros rwydwaith y siop.
+n_7_free_forever_locally	7 · AM DDIM AM BYTH YN LLEOL
+free_forever_on_your_devices	Am ddim am byth ar eich dyfeisiau.
+no_per_bill_charge	Dim tâl fesul bil
+no_fee_per_sale_medicine	Dim ffi fesul gwerthiant, meddyginiaeth, til na PIN staff ar y gosodiad lleol.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Yr un Tabiyat ar y ffôn ac ar y til bwrdd gwaith.
+optional_kumkaj_cloud	Kumkaj Cloud dewisol
+yearly_steady_6k_swift_12k	Steady ₹6k · Swift ₹14k · Priority ₹28k blynyddol heb dreth (neu ddyfynbris pwrpasol). Siopa yn /shop.
+n_8_start	8 · DECHRAU
+put_tabiyat_on_the_counter	Rhowch Tabiyat ar y cownter.
+download_free_or_whatsapp_for	Lawrlwythwch am ddim, neu anfonwch neges WhatsApp am daith drwyddo gyda’ch fferyllfa a’ch dinas.
+privacy	Preifatrwydd
+terms	Telerau
+cancellation	Canslo
+cloud_shop	Siop y cwmwl
+account	Cyfrif
+chapter_counter_sell	Gwerthu wrth y cownter
+chapter_barcode_salt	Cod bar a chynhwysyn gweithredol
+chapter_batch_expiry	Swp a dyddiad dod i ben
+chapter_khata	Llyfr dyledion
+chapter_extra_till	Til ychwanegol
+chapter_offline	All-lein
+chapter_start	Dechrau
+bill_selling	Yn gwerthu
+bill_settle	Setlo
+bill_paid	Wedi talu
+bill_next_line	Tapiwch i ychwanegu’r llinell nesaf
+bill_settle_hint	Tapiwch i setlo — arian parod neu UPI
+bill_upi_paid	UPI ₹ 162 · wedi talu
+bill_paid_line	Wedi talu · llyfr y dydd wedi’i ddiweddaru
+lan_eyebrow	6 · TIL YCHWANEGOL
+lan_title	Til arall ar Wi-Fi y siop.
+cta_installers_note	Bydd y gosodwyr yn ymddangos yma unwaith y bydd pob un yn pasio gosodiad ar beiriant glân. Tan hynny, gofynnwch am ddemo ar WhatsApp.
+cta_whatsapp_soon	Bydd llinell demo WhatsApp yn agor cyn bo hir. Bydd eich neges yn dweud: “{message}”.
+acct_page_title	Cyfrif — Tabiyat
+acct_lede	Un cyfrif ar gyfer y wefan a’r apiau — yr un ffurflen p’un a ydych yn newydd neu’n dychwelyd.
+acct_email	E-bost
+acct_name_optional	Enw (dewisol)
+acct_password	Cyfrinair
+acct_continue	Parhau
+acct_forgot	Wedi anghofio’r cyfrinair?
+acct_reset_hint	Byddwn yn e-bostio dolen ailosod. Defnyddiwch yr un cyfeiriad ag y gwnaethoch gofrestru ag ef.
+acct_send_reset	Anfon dolen ailosod
+acct_cancel	Canslo
+acct_or_continue	neu parhewch gyda
+acct_phone	Ffôn
+acct_mobile	Rhif ffôn symudol
+acct_send_sms	Anfon cod SMS
+acct_sms_code	Cod SMS
+acct_sms_expired	Mae sesiwn SMS wedi dod i ben — gofynnwch am god newydd.
+acct_auth_timeout	Methu cysylltu â’r gwasanaethau mewngofnodi. Gwiriwch eich cysylltiad rhyngrwyd ac adnewyddwch y dudalen.
+acct_confirm_code	Cadarnhau’r cod
+acct_signed_in	Wedi mewngofnodi
+acct_signed_in_as	Wedi mewngofnodi fel
+acct_status	Statws
+acct_sign_in_methods	Dulliau mewngofnodi
+acct_cloud_username	Enw defnyddiwr y cwmwl
+acct_plan	Cynllun
+acct_resend_verify	Ailanfon e-bost dilysu
+acct_sign_out	Allgofnodi
+acct_current_password	Cyfrinair presennol
+acct_email_for_password	E-bost ar gyfer mewngofnodi â chyfrinair
+acct_new_password	Cyfrinair newydd
+acct_confirm_new_password	Cadarnhewch y cyfrinair newydd
+acct_add_way	Ychwanegu ffordd arall o fewngofnodi
+acct_link_hint	Cysylltwch ddulliau â’r un cyfrif fel y gallwch adfer mynediad os bydd un yn methu.
+acct_link_google	Cysylltu Google
+acct_link_microsoft	Cysylltu Microsoft
+acct_link_github	Cysylltu GitHub
+acct_link_phone	Cysylltu ffôn
+acct_send_sms_link	Anfon SMS i gysylltu
+acct_confirm_link_phone	Cadarnhau a chysylltu ffôn
+shop_page_title	Siop — Tabiyat
+shop_lede	Cynlluniau cwmwl blynyddol — ychwanegir treth wrth dalu. Mae’r ap Tabiyat llawn ar eich dyfeisiau eich hun yn aros am ddim am byth, heb hysbysebion.
+shop_cart	Basged
+shop_cart_empty_hint	Mae eich basged yn wag. Ychwanegwch Steady, Swift neu Priority.
+shop_checkout	Talu
+shop_clear	Clirio
+shop_checkout_hint	Mae talu’n eich mewngofnodi ar dudalen eich cyfrif yn gyntaf, yna’n dechrau’r taliad.
+acct_billing_hint	Cynlluniau blynyddol — y porth talu sy’n ychwanegu treth wrth dalu. Mae defnydd lleol yn aros am ddim am byth. Dyfynbris yw’r cynllun pwrpasol (gall fod yn is na Steady neu’n uwch na Priority).
+shop_cloud_plans	Cynlluniau cwmwl
+acct_federated	Mewngofnodi ffederal
+acct_err_invalid_email	Rhowch gyfeiriad e-bost dilys.
+acct_err_weak_password	Defnyddiwch gyfrinair gydag o leiaf 6 nod.
+acct_err_wrong_password	Cyfrinair anghywir.
+acct_err_invalid_credential	Mae’r e-bost neu’r cyfrinair yn anghywir.
+acct_err_popup_closed	Caewyd y ffenestr mewngofnodi.
+acct_err_popup_cancelled	Canslwyd y mewngofnodi.
+acct_err_unauthorized_domain	Nid yw’r parth hwn wedi’i awdurdodi ar gyfer Firebase Auth.
+acct_err_method_disabled	Nid yw’r dull mewngofnodi hwnnw wedi’i alluogi eto.
+acct_err_too_many	Gormod o ymdrechion. Rhowch gynnig arall arni nes ymlaen.
+acct_err_phone_format	Defnyddiwch rif ffôn llawn gyda chod gwlad (e.e. +91…).
+acct_err_sms_code	Mae’r cod SMS hwnnw’n anghywir neu wedi dod i ben.
+acct_err_no_account	Does dim cyfrif gyda’r e-bost hwnnw. Parhewch i greu un, neu defnyddiwch ddull arall.
+acct_err_recent_login	Er diogelwch, mewngofnodwch eto, yna rhowch gynnig ar y newid hwn eto.
+acct_err_credential_in_use	Mae cyfrif arall eisoes yn defnyddio’r dull mewngofnodi hwnnw.
+acct_err_email_in_use	Mae cyfrif arall eisoes yn defnyddio’r e-bost hwnnw.
+acct_err_already_linked	Mae’r dull hwnnw eisoes wedi’i gysylltu â’r cyfrif hwn.
+acct_err_exists_other_method	Mae cyfrif eisoes yn bodoli gyda’r e-bost hwn ond â dull mewngofnodi gwahanol. Mewngofnodwch â’r dull hwnnw yn gyntaf, yna cysylltwch hwn o dudalen eich cyfrif.
+acct_err_generic	Aeth rhywbeth o’i le.
+acct_method_password	E-bost a chyfrinair
+acct_pw_hint_change	Newidiwch eich cyfrinair. Byddwch yn cadarnhau â’r un presennol.
+acct_pw_hint_add	Ychwanegwch gyfrinair er mwyn gallu mewngofnodi ag e-bost hefyd (defnyddiol os nad yw darparwr ar gael).
+acct_pw_change	Newid cyfrinair
+acct_pw_add	Ychwanegu cyfrinair
+acct_billing_off	Nid yw bilio wedi’i alluogi ar API y cwmwl eto.
+price_quote	Dyfynbris
+price_per_year	₹{amount}/blwyddyn heb dreth
+acct_pay_received	Taliad wedi’i dderbyn — yn adnewyddu eich cynllun…
+acct_pay_declined	Gwrthodwyd y taliad neu fe fethodd
+acct_pay_failed_detail	{detail}. Ni newidiwyd eich cynllun.
+acct_checkout_closed	Caewyd y talu — ni chwblhawyd unrhyw daliad. Mae eich cynllun heb newid.
+acct_checkout_failed	Methodd y talu
+acct_pay_with	Talu gyda {provider}
+acct_plan_until	{plan} · tan {date}
+acct_unavailable	Ddim ar gael
+acct_continue_hint	Parhewch ag e-bost, darparwr neu ffôn.
+acct_signed_in_fallback	(wedi mewngofnodi)
+acct_email_verified	E-bost wedi’i ddilysu
+acct_email_unverified	E-bost heb ei ddilysu eto — gwiriwch eich mewnflwch
+acct_signed_in_phone	Wedi mewngofnodi â ffôn
+acct_none_listed	Dim wedi’i restru eto
+acct_signed_in_status	Rydych wedi mewngofnodi.
+acct_created	Cyfrif wedi’i greu. Gwiriwch eich e-bost i’w ddilysu pan allwch chi.
+acct_reset_sent	Os oes cyfrif ar gyfer yr e-bost hwnnw, mae dolen ailosod ar ei ffordd. Gwiriwch eich mewnflwch.
+acct_another_method	dull arall
+acct_exists_via	Mae cyfrif ar gyfer {email} eisoes yn bodoli drwy {method}. Mewngofnodwch y ffordd honno yn gyntaf, yna cysylltwch y darparwr hwn o dudalen eich cyfrif.
+acct_enter_current_pw	Rhowch eich cyfrinair presennol.
+acct_relogin_retry	Allgofnodwch a mewngofnodwch eto, yna rhowch gynnig arall arni.
+acct_pw_mismatch	Nid yw’r cyfrinair newydd a’r cadarnhad yn cyfateb.
+acct_pw_updated	Cyfrinair wedi’i ddiweddaru.
+acct_enter_email_pw	Rhowch e-bost i’w ddefnyddio ar gyfer mewngofnodi â chyfrinair.
+acct_pw_added	Cyfrinair wedi’i ychwanegu. Gallwch fewngofnodi ag e-bost nawr hefyd.
+acct_method_linked	Dull mewngofnodi wedi’i gysylltu.
+acct_phone_linked	Ffôn wedi’i gysylltu â’r cyfrif hwn.
+acct_verify_sent	E-bost dilysu wedi’i anfon — gwiriwch eich mewnflwch.
+shop_pricing_soon	Prisiau’n dod yn fuan
+shop_request_quote	Gofyn am ddyfynbris
+shop_add_to_cart	Ychwanegu at y fasged
+shop_notify_later	Rhowch wybod i mi’n nes ymlaen
+shop_included	Wedi’i gynnwys
+shop_in_cart	Mae {plan} yn eich basged.
+shop_remove	Tynnu
+shop_cart_is_empty	Mae’r fasged yn wag.
+shop_prices_unpublished	Nid yw prisiau hunanwasanaeth wedi’u cyhoeddi ar gyfer y cynnyrch hwn eto. Gofynnwch am ddyfynbris pwrpasol neu dewch yn ôl yn nes ymlaen.
+shop_cart_cleared	Basged wedi’i chlirio.
+plan_free_title	Am ddim am byth
+plan_free_blurb	Y cynnyrch lleol llawn ar eich dyfeisiau. Dim ffi cwmwl.
+plan_steady_blurb	Cwmwl byw · 10 GB · lled band is
+plan_swift_blurb	Cwmwl byw · 25 GB · lled band canolig
+plan_priority_blurb	Cwmwl byw · 50 GB · y lled band safonol uchaf
+plan_custom_title	Pwrpasol
+plan_custom_blurb	Cwota a lled band wedi’u cytuno. Gall y dyfynbris fod yn is na Steady neu’n uwch na Priority.
+boot_loading	Wrthi’n llwytho…
+boot_starting	Wrthi’n cychwyn…
+boot_reload	Ail-lwytho
+boot_slow	Gall cysylltiad araf gymryd ychydig yn hirach.
+boot_load_failed	Methu llwytho’r dudalen hon. Gwiriwch y cysylltiad.
+boot_start_failed	Methu cychwyn y dudalen hon.
+boot_no_webgl	Mae angen WebGL ar y dudalen hon, ond mae wedi’i ddiffodd yn y porwr hwn.
+lang_search_placeholder	Chwilio drwy {n} o ieithoedd…
+lang_search_label	Chwilio ieithoedd
+lang_no_match	Dim yn cyfateb

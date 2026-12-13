@@ -1,0 +1,237 @@
+# Belarusian — Беларуская (be). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Прыклад
+download_free	Спампаваць бясплатна
+whatsapp_for_a_demo	Дэма ў WhatsApp
+free_on_android_windows_and	Бясплатна для Android, Windows і Linux.
+the_pharmacy_counter	аптэчны прылавак
+pharmacy_counter	Аптэчны прылавак
+tabiyat_the_pharmacy_counter	TABIYAT · АПТЭЧНЫ ПРЫЛАВАК
+pharmacy_counter_offline_your_books	Аптэчны прылавак. Без інтэрнэту. Вашы кнігі.
+medicines_barcode_and_salt_search	Лекі, пошук па штрых-кодзе і дзейным рэчыве, партыя і тэрмін прыдатнасці для вашага ўласнага ўліку — на вашых прыладах. Толькі пазнакі ўладальніка; ніякай фальшывай адпаведнасці Закону аб лекавых сродках.
+tap_the_bill_to_walk	Націсніце на рахунак, каб прайсці продаж на касе
+cash_memo	Таварны чэк
+ready	Гатова
+total	Разам
+tap_to_add_the_first	Націсніце, каб дадаць першы прэпарат
+example_pharmacy_lines_not_a	Прыкладныя радкі з аптэкі, не сапраўдная каса. Tabiyat ідзе тым жа шляхам: продаж → разлік → дзённая кніга.
+n_2_counter_sell	2 · ПРОДАЖ НА КАСЕ
+medicine_quantity_pay_three_taps	Прэпарат, колькасць, аплата — тры дотыкі.
+upi_qr_ready	UPI QR гатовы
+example_bill	Прыклад рахунку
+fast_counter_billing	Хуткі разлік на касе
+add_the_line_set_the	Дадайце радок, укажыце колькасць, разлічыцеся — наяўнымі, праз UPI або змешана.
+gst_tax_invoice_or_cash	Падатковы рахунак-фактура з GST або таварны чэк
+the_bill_lane_you_need	Той від рахунку, які патрэбны для продажу.
+day_book_follows	Дзённая кніга — следам
+every_tender_lands_in_books	Кожная аплата трапляе ў «Кнігі», калі вы закрываеце продаж.
+n_3_barcode_salt	3 · ШТРЫХ-КОД І ДЗЕЙНАЕ РЭЧЫВА
+scan_the_barcode_or_find	Сканіруйце штрых-код — або знайдзіце па дзейным рэчыве.
+search	Пошук
+composition_paracetamol_strip_of_10	Склад: парацэтамол · блістар з 10
+salt_amoxicillin	Дзейнае рэчыва: амаксіцылін
+ranks_barcode_name_and_composition	Улічвае штрых-код, назву і склад разам.
+wedge_scanner_or_type_enter	Сканер-клавіятура або Enter — радок трапляе ў рахунак.
+barcode_first	Спачатку штрых-код
+scan_or_paste_the_code	Сканіруйце або ўстаўце код — з’явіцца супадзенне з каталога.
+salt_composition	Дзейнае рэчыва / склад
+type_the_salt_when_the	Увядзіце дзейнае рэчыва, калі кліент назваў не гандлёвую назву.
+owner_rx_schedule_h_flags	Пазнакі ўладальніка: рэцэпт / Schedule H
+reminders_you_set_not_a	Напаміны, якія задаеце вы, — не афіцыйны рэестр і не медыцынская парада.
+n_4_batch_expiry	4 · ПАРТЫЯ І ТЭРМІН ПРЫДАТНАСЦІ
+batch_and_expiry_on_your	Партыя і тэрмін прыдатнасці ў вашым уліку — апавяшчэнні для ўладальніка.
+buy_batch_a12	Закупка · партыя A12
+expires_2027_03_alert_in	Тэрмін да 2027-03 · апавяшчэнне праз 7 дзён
+ors_sachets_batch_b04	Сашэ ORS · партыя B04
+expires_2026_11_near_expiry	Тэрмін да 2026-11 · паласа «тэрмін заканчваецца» ў «Кнігах»
+shop_bookkeeping_only_not_drugs	Толькі ўлік крамы — не адпаведнасць Закону аб лекавых сродках.
+batch_on_buy	Партыя пры закупцы
+record_batch_and_expiry_when	Запісвайце партыю і тэрмін прыдатнасці, калі прыходзіць тавар.
+near_expiry_alerts	Апавяшчэнні пра тэрмін, што заканчваецца
+books_and_sell_can_hint	«Кнігі» і «Прадаць» могуць падказаць, перш чым тэрмін міне.
+owner_practice	Практыка ўладальніка
+fefo_hints_and_rx_notes	Падказкі FEFO і нататкі пра рэцэпты — вам на выкананне: Tabiyat запісвае тое, што вы ўводзіце.
+n_5_khata	5 · ДАЎГАВЫ СШЫТАК
+customer_credit_and_supplier_dues	Крэдыт кліентам і даўгі пастаўшчыкам — у адной кнізе бакоў.
+mehta_clinic_customer	Клініка Мехта · Кліент
+due_from_earlier	Ранейшы доўг
+today_s_sale_due	+ сённяшні продаж (у доўг)
+balance	Баланс
+settle_later_part_cash_part	Разлічыцеся пазней — частку наяўнымі, частку праз UPI. Даўгі пастаўшчыкам — на тым жа экране «Бакі».
+due_on_the_bill	Доўг па рахунку
+leave_a_balance_on_khata	Пакіньце рэшту ў даўгавым сшытку без асобнай праграмы ўліку.
+supplier_buys_too	І закупкі ў пастаўшчыкоў
+who_you_owe_updates_when	Вашы даўгі абнаўляюцца, калі прыходзіць тавар.
+auditable	Празрыста
+who_when_and_how_much	Хто, калі і колькі — застаецца ў дзённай кнізе.
+n_6_internet_down	6 · ІНТЭРНЭТ ЗНІК?
+the_internet_drops_the_counter	Інтэрнэт знікае. Каса працягвае прадаваць.
+router_no_internet	Роўтар: няма інтэрнэту
+main_counter_selling_and_settling	Галоўная каса: прадае і разлічвае
+second_till_joined_on_your	Другая каса: падключана праз ваш уласны Wi-Fi
+books_live_on_the_shop	Кнігі захоўваюцца на прыладах крамы
+when_the_internet_drops_nothing	Калі інтэрнэт знікае, нішто ля аптэчнага прылаўка яго не чакае.
+one_server_lan_clients	Адзін сервер, кліенты ў LAN
+extra_tills_share_the_same	Дадатковыя касы карыстаюцца тымі ж кнігамі праз сетку крамы.
+n_7_free_forever_locally	7 · ЛАКАЛЬНА — БЯСПЛАТНА НАЗАЎСЁДЫ
+free_forever_on_your_devices	Бясплатна назаўсёды на вашых прыладах.
+no_per_bill_charge	Без платы за рахунак
+no_fee_per_sale_medicine	У лакальнай усталёўцы няма платы за продаж, прэпарат, касу або PIN супрацоўніка.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Той самы Tabiyat на тэлефоне і на настольнай касе.
+optional_kumkaj_cloud	Kumkaj Cloud па жаданні
+yearly_steady_6k_swift_12k	Гадавыя Steady ₹6k · Swift ₹14k · Priority ₹28k без падаткаў (або індывідуальная прапанова). Пакупка — у /shop.
+n_8_start	8 · ПАЧНІЦЕ
+put_tabiyat_on_the_counter	Пастаўце Tabiyat на прылавак.
+download_free_or_whatsapp_for	Спампуйце бясплатна або напішыце ў WhatsApp, каб атрымаць дэманстрацыю з улікам вашай аптэкі і горада.
+privacy	Канфідэнцыйнасць
+terms	Умовы
+cancellation	Скасаванне
+cloud_shop	Воблачная крама
+account	Уліковы запіс
+chapter_counter_sell	Продаж на касе
+chapter_barcode_salt	Штрых-код і дзейнае рэчыва
+chapter_batch_expiry	Партыя і тэрмін
+chapter_khata	Даўгавы сшытак
+chapter_extra_till	Дадатковая каса
+chapter_offline	Афлайн
+chapter_start	Пачатак
+bill_selling	Ідзе продаж
+bill_settle	Разлік
+bill_paid	Аплачана
+bill_next_line	Націсніце, каб дадаць наступны радок
+bill_settle_hint	Націсніце для разліку — наяўнымі або праз UPI
+bill_upi_paid	UPI ₹ 162 · аплачана
+bill_paid_line	Аплачана · дзённая кніга абноўлена
+lan_eyebrow	6 · ДАДАТКОВАЯ КАСА
+lan_title	Яшчэ адна каса ў Wi-Fi крамы.
+cta_installers_note	Усталёўшчыкі з’явяцца тут, як толькі кожны пройдзе праверку ўсталёўкі на чыстай машыне. А пакуль папрасіце дэма ў WhatsApp.
+cta_whatsapp_soon	Лінія дэма ў WhatsApp хутка адкрыецца. Ваша паведамленне будзе такім: «{message}».
+acct_page_title	Уліковы запіс — Tabiyat
+acct_lede	Адзін уліковы запіс для сайта і праграм — тая ж форма для новых і тых, хто вярнуўся.
+acct_email	Электронная пошта
+acct_name_optional	Імя (неабавязкова)
+acct_password	Пароль
+acct_continue	Працягнуць
+acct_forgot	Забылі пароль?
+acct_reset_hint	Мы адправім спасылку для скіду на пошту. Пазначце адрас, з якім вы рэгістраваліся.
+acct_send_reset	Адправіць спасылку для скіду
+acct_cancel	Адмяніць
+acct_or_continue	або працягнуць праз
+acct_phone	Тэлефон
+acct_mobile	Нумар мабільнага
+acct_send_sms	Адправіць SMS-код
+acct_sms_code	SMS-код
+acct_sms_expired	Сеанс SMS скончыўся — запытайце новы код.
+acct_auth_timeout	Не ўдалося звязацца са службамі ўваходу. Праверце злучэнне і абнавіце старонку.
+acct_confirm_code	Пацвердзіць код
+acct_signed_in	Уваход выкананы
+acct_signed_in_as	Вы ўвайшлі як
+acct_status	Статус
+acct_sign_in_methods	Спосабы ўваходу
+acct_cloud_username	Імя карыстальніка ў воблаку
+acct_plan	Тарыф
+acct_resend_verify	Адправіць ліст пацвярджэння яшчэ раз
+acct_sign_out	Выйсці
+acct_current_password	Бягучы пароль
+acct_email_for_password	Пошта для ўваходу па паролі
+acct_new_password	Новы пароль
+acct_confirm_new_password	Пацвердзіце новы пароль
+acct_add_way	Дадаць іншы спосаб уваходу
+acct_link_hint	Прывяжыце некалькі спосабаў да аднаго ўліковага запісу, каб аднавіць доступ, калі адзін з іх адмовіць.
+acct_link_google	Прывязаць Google
+acct_link_microsoft	Прывязаць Microsoft
+acct_link_github	Прывязаць GitHub
+acct_link_phone	Прывязаць тэлефон
+acct_send_sms_link	Адправіць SMS для прывязкі
+acct_confirm_link_phone	Пацвердзіць і прывязаць тэлефон
+shop_page_title	Крама — Tabiyat
+shop_lede	Гадавыя воблачныя тарыфы — падатак дадаецца пры афармленні. Поўная праграма Tabiyat на вашых уласных прыладах застаецца бясплатнай назаўсёды і без рэкламы.
+shop_cart	Кошык
+shop_cart_empty_hint	Кошык пусты. Дадайце Steady, Swift або Priority.
+shop_checkout	Аформіць
+shop_clear	Ачысціць
+shop_checkout_hint	Афармленне спачатку выконвае ўваход ва ўліковы запіс, потым запускае аплату.
+acct_billing_hint	Гадавыя тарыфы — падатак дадае плацежны шлюз пры аплаце. Лакальнае выкарыстанне застаецца бясплатным назаўсёды. Індывідуальны тарыф — па запыце (можа быць ніжэй за Steady або вышэй за Priority).
+shop_cloud_plans	Воблачныя тарыфы
+acct_federated	Федэратыўны ўваход
+acct_err_invalid_email	Увядзіце правільны адрас электроннай пошты.
+acct_err_weak_password	Выкарыстоўвайце пароль не карацейшы за 6 сімвалаў.
+acct_err_wrong_password	Няправільны пароль.
+acct_err_invalid_credential	Няправільная пошта або пароль.
+acct_err_popup_closed	Акно ўваходу было зачынена.
+acct_err_popup_cancelled	Уваход адменены.
+acct_err_unauthorized_domain	Гэты дамен не аўтарызаваны для Firebase Auth.
+acct_err_method_disabled	Гэты спосаб уваходу пакуль не ўключаны.
+acct_err_too_many	Занадта шмат спроб. Паўтарыце пазней.
+acct_err_phone_format	Пазначце поўны нумар тэлефона з кодам краіны (напрыклад, +91…).
+acct_err_sms_code	Гэты SMS-код няправільны або тэрмін яго дзеяння скончыўся.
+acct_err_no_account	Уліковага запісу з гэтай поштай няма. Працягніце, каб стварыць яго, або выкарыстайце іншы спосаб.
+acct_err_recent_login	Дзеля бяспекі ўвайдзіце зноў, потым паўтарыце гэтую змену.
+acct_err_credential_in_use	Гэты спосаб уваходу ўжо выкарыстоўваецца іншым уліковым запісам.
+acct_err_email_in_use	Гэтая пошта ўжо выкарыстоўваецца іншым уліковым запісам.
+acct_err_already_linked	Гэты спосаб ужо прывязаны да гэтага ўліковага запісу.
+acct_err_exists_other_method	Уліковы запіс з гэтай поштай ужо існуе, але з іншым спосабам уваходу. Спачатку ўвайдзіце тым спосабам, потым прывяжыце гэты на старонцы ўліковага запісу.
+acct_err_generic	Нешта пайшло не так.
+acct_method_password	Пошта і пароль
+acct_pw_hint_change	Змяніце пароль. Змену вы пацвердзіце бягучым паролем.
+acct_pw_hint_add	Дадайце пароль, каб уваходзіць і праз пошту (карысна, калі правайдар недаступны).
+acct_pw_change	Змяніць пароль
+acct_pw_add	Дадаць пароль
+acct_billing_off	Аплата ў воблачным API пакуль не ўключана.
+price_quote	Прапанова
+price_per_year	₹{amount}/год без падаткаў
+acct_pay_received	Аплата атрымана — абнаўляем ваш тарыф…
+acct_pay_declined	Аплата адхілена або не прайшла
+acct_pay_failed_detail	{detail}. Ваш тарыф не зменены.
+acct_checkout_closed	Афармленне зачынена — аплата не завершана. Ваш тарыф не змяніўся.
+acct_checkout_failed	Не ўдалося аформіць
+acct_pay_with	Аплаціць праз {provider}
+acct_plan_until	{plan} · да {date}
+acct_unavailable	Недаступна
+acct_continue_hint	Працягніце з поштай, праз правайдара або па тэлефоне.
+acct_signed_in_fallback	(уваход выкананы)
+acct_email_verified	Пошта пацверджана
+acct_email_unverified	Пошта яшчэ не пацверджана — праверце ўваходныя
+acct_signed_in_phone	Уваход па тэлефоне
+acct_none_listed	Пакуль нічога няма
+acct_signed_in_status	Вы ўвайшлі.
+acct_created	Уліковы запіс створаны. Калі зможаце, праверце пошту, каб пацвердзіць яго.
+acct_reset_sent	Калі для гэтай пошты ёсць уліковы запіс, спасылка для скіду ўжо ў дарозе. Праверце ўваходныя.
+acct_another_method	іншы спосаб
+acct_exists_via	Уліковы запіс для {email} ужо існуе праз {method}. Спачатку ўвайдзіце гэтым спосабам, потым прывяжыце гэтага правайдара на старонцы ўліковага запісу.
+acct_enter_current_pw	Увядзіце бягучы пароль.
+acct_relogin_retry	Выйдзіце і ўвайдзіце зноў, потым паўтарыце.
+acct_pw_mismatch	Новы пароль і пацвярджэнне не супадаюць.
+acct_pw_updated	Пароль абноўлены.
+acct_enter_email_pw	Увядзіце пошту для ўваходу па паролі.
+acct_pw_added	Пароль дададзены. Цяпер можна ўваходзіць і праз пошту.
+acct_method_linked	Спосаб уваходу прывязаны.
+acct_phone_linked	Тэлефон прывязаны да гэтага ўліковага запісу.
+acct_verify_sent	Ліст для пацвярджэння адпраўлены — праверце ўваходныя.
+shop_pricing_soon	Цэны хутка
+shop_request_quote	Запытаць прапанову
+shop_add_to_cart	Дадаць у кошык
+shop_notify_later	Паведаміць мне пазней
+shop_included	Уключана
+shop_in_cart	{plan} ужо ў вашым кошыку.
+shop_remove	Выдаліць
+shop_cart_is_empty	Кошык пусты.
+shop_prices_unpublished	Цэны для самастойнай пакупкі гэтага прадукту яшчэ не апублікаваны. Запытайце індывідуальную прапанову або зазірніце пазней.
+shop_cart_cleared	Кошык ачышчаны.
+plan_free_title	Бясплатна назаўсёды
+plan_free_blurb	Поўны лакальны прадукт на вашых прыладах. Без платы за воблака.
+plan_steady_blurb	Жывое воблака · 10 ГБ · ніжэйшая прапускная здольнасць
+plan_swift_blurb	Жывое воблака · 25 ГБ · сярэдняя прапускная здольнасць
+plan_priority_blurb	Жывое воблака · 50 ГБ · найвышэйшая стандартная прапускная здольнасць
+plan_custom_title	Індывідуальны
+plan_custom_blurb	Узгоднены аб’ём і прапускная здольнасць. Прапанова можа быць ніжэй за Steady або вышэй за Priority.
+boot_loading	Загрузка…
+boot_starting	Запуск…
+boot_reload	Перазагрузіць
+boot_slow	Пры павольным злучэнні загрузка можа заняць крыху больш часу.
+boot_load_failed	Не ўдалося загрузіць старонку. Праверце злучэнне.
+boot_start_failed	Не ўдалося запусціць старонку.
+boot_no_webgl	Гэтай старонцы патрэбны WebGL, але ў гэтым браўзеры ён адключаны.
+lang_search_placeholder	Пошук сярод {n} моў…
+lang_search_label	Пошук мовы
+lang_no_match	Няма супадзенняў

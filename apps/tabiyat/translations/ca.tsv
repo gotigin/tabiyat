@@ -1,0 +1,951 @@
+# Catalan — Català (ca). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Codi de barres / EAN
+composition_ph	Sal (química) / composició (cercable)
+schedule_h_off	Programa H: desactivat (bandera del propietari)
+schedule_h_on	Horari H: activat (bandera del propietari)
+rx_expected_off	S'esperava recepció: desactivada (bandera del propietari)
+rx_expected_on	S'esperava recepció: activada (marcador del propietari)
+rx_note_ph	Nota de recepta (opcional: la vostra redacció)
+batch_ph	Número de lot
+expiry_ph	Caducitat (AAAA-MM-DD)
+expiry_alerts	Alertes de caducitat (proper 7 dies)
+expiry_none	Cap lot caduca en els pròxims 7 dies.
+rx_nudge	El propietari ha marcat Rx / Schedule H: afegiu una nota si cal.
+unlock	Desbloqueja
+sell	Venda
+buy	Compra
+books	Llibre del dia
+books_help	La situació d'avui. Venda = diners que entren. Compra = compres i despeses. Parts = clients a crèdit i proveïdors.
+buy_help	Vals de despesa i factures de proveïdor (diners que surten). El que queda a compte resta al llibre de la part.
+sell_money_in	Vendre medicaments
+buy_money_out	Despesa / factura de proveïdor
+record_purchase	Registrar compra
+add_expense	Val de despesa
+bank_book	Llibre de banc
+credit_help	L'id de part és únic (els noms es poden repetir). Un client porta un compte khata (ens deu); un proveïdor ens ven estoc (li devem); tots dos és vàlid. Els llibres queden separats; els informes mostren el net.
+party_kind_ph	Rols: Client, Proveïdor, tots dos…
+reports_help	Llibre del dia, deutors i creditors, llibre de banc, vals de despesa, pèrdues i guanys.
+reports_today	Llibre del dia (avui)
+reports_month	Pèrdues i guanys (mes)
+reports_aging	Pendent / Deutor-Creditor
+reports_balance_sheet	Balanç
+reports	Llibre de banc i PiG
+undo	Desfés
+stock_minus	− Estoc
+stock_plus	+ Estoc
+settle_cash	Tanca en efectiu
+settle_card	Tanca amb targeta
+items	Medicaments
+nav_items	Medicaments
+items_help	Toca un element per editar-lo. L'element nou esborra el formulari. Cerqueu per nom o codi curt, estableixi un preu (0 està bé) i després Afegeix. Les vendes ja registrades conserven el nom amb què se'ls va carregar.
+add_item	Afegeix article
+new_item	Article nou
+adding_item	S'afegeix un article nou
+editing_item	Edició
+save	Desa
+remove	Treu
+removed_items	Articles trets
+removed_help	Restaurar torna a posar l'article a Elements exactament com era: preu, foto i categoria.
+restore_item	Restaura
+empty_catalog	Encara no hi ha medicaments.
+total	Total
+cash	Efectiu
+upi	UPI
+card	Targeta
+credit	Parts
+clear	Neteja
+today_prefix	Avui
+owed	pendent
+back	Enrere
+sold_out	No disponible
+restock	Reposa estoc
+not_tracked	Sense seguiment
+in_stock	en estoc
+marked_sold_out	Marcat com a no disponible
+qty	Pes/Qtat
+actual	Real
+applied	Aplicat
+note_ph	Nota (opcional)
+rounded	ARRODONIT
+split	Divideix
+bill_item_layout	Disposició de l'article
+bill_item_layout_columns	Columnes
+bill_item_layout_stacked	Apilat
+bill_item_header	Capçaleres de columna
+bill_item_name	Nom del medicament
+bill_item_qty	Qtat
+bill_item_price	Preu
+bill_item_amount	Import
+bill_item_note	Rx / nota de venda
+bill_item_col_sep	Línies de columna
+slip_col_width	Amplada (mm)
+paper_heading	Paper virtual
+paper_size	{w} × {h} mm
+paper_roll	rotlle de {w} mm
+paper_not_set	paper encara desconegut
+na	N/D
+virtual_width_mm	Amplada virtual (mm)
+virtual_length_mm	Llargada virtual (mm)
+reported_width_mm	Amplada informada (mm)
+reported_length_mm	Llargada informada (mm)
+reported_paper	Informat: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Informat és el paper al qual està ajustat el controlador d'aquesta impressora; l'app només el llegeix, i N/D vol dir que no hi ha cap controlador a qui preguntar. Virtual és el paper que tu dius que hi ha realment a la impressora, en mm; una llargada en blanc és un rotlle. La impressora imprimeix en el seu propi paper; el paper virtual diu a l'app quina part és paper real, per a la previsualització, la llargada de la pàgina i el lloc del tiquet. Troba impressores omple un paper virtual en blanc i no canvia mai el que has definit.
+preview_help	Aquest tiquet tal com s'imprimeix a la impressora triada a sota, a mida real sobre el seu paper virtual. El blanc és on imprimeix, el paper gris queda fora de l'abast de la impressora i la tinta esvaïda es talla. Els nou quadrats són el paper: toca on ha d'anar el tiquet. Un tiquet llarg continua en més pàgines. Triar una impressora només canvia la previsualització.
+slip_col_start	Espai inicial (px)
+slip_col_end	Espai final (px)
+slip_columns	Columnes
+slip_col_header	Capçalera
+slip_columns_help	L’amplada de cada columna inclou el seu espai inicial i final. El text s’ajusta dins la seva columna; el que sobrepassa l’amplada del contingut es retalla, en paper i a la previsualització.
+bill_total_qty_label	Etiqueta de qtat total
+bill_total_subtotal_label	Etiqueta de subtotal
+bill_total_grand_label	Etiqueta de total general
+bill_total_paid_label	Etiqueta de total pagat
+bill_meta_pair	Comparteix la línia amb
+bill_pair_alone	Sol
+bill_item_piece_on	Activat
+bill_item_piece_off	Desactivat
+bill_total_qty	Qtat total
+bill_total_subtotal	Subtotal
+bill_total_grand	Total general
+bill_total_number_under	Nombre sota
+bill_total_caption_under	Etiqueta sota
+bill_total_own_line	Línia pròpia
+bill_total_caption_with	Amb el nombre
+bill_total_caption_none	Sense etiqueta
+bill_total_place_help	Línia pròpia imprimeix aquest total tot sol. Sota una columna, el seu nombre s'imprimeix en aquella columna d'articles, amb la mida i el gruix d'aquesta línia; els totals comparteixen una fila fins que una columna queda ocupada, i llavors comença una fila nova. L'etiqueta va amb el nombre, sota una altra columna o s'omet. Les línies d'impost, servei, arrodoniment i pagament segueixen Subtotal.
+kot_unassigned	Sense assignar
+settings_hub_help	Obriu una àrea cada vegada — menys desplaçament, tries més clares.
+settings_sec_language	Llengua i moneda
+settings_sec_country	País i impost
+settings_sec_tills	Altres dispositius
+settings_sec_brand	La vostra marca
+settings_sec_units	Unitats i conversions
+settings_sec_pickers	Tipus impositius
+settings_sec_printers	Impressores
+settings_sec_bill	Format de factura i tiquet
+settings_sec_selling	Promocions i vendes
+settings_sec_alerts	Avisos
+alerts_help	Quant de temps romanen a la pantalla els missatges d'estat per a vós (aquest inici de sessió).
+snack_secs_ph	Segons (3–60, per defecte 10)
+snack_secs_save	Desa el temps d'avís
+snack_secs_saved	Temps d'avís desat — {n} segons
+settings_sec_backup	Còpia i restauració
+settings_sec_diag	Diagnòstic
+diag_privacy_help	Els registres queden en aquest dispositiu. Els secrets (PIN, contrasenyes) no s'emmagatzemen mai. Compartir un paquet fora del dispositiu demana la vostra aprovació explícita cada vegada — no es ven ni es dona a tercers.
+diag_level	Nivell de detall
+diag_level_error	Errors
+diag_level_warn	Advertiments
+diag_level_info	Info
+diag_level_debug	Depuració
+diag_support_start	Inicia una sessió de suport de 30 min
+diag_support_stop	Acaba la sessió de suport
+diag_support_started	Sessió de suport activa — detall de depuració durant 30 minuts
+diag_support_ended	Sessió de suport acabada
+diag_export_local	Exporta una còpia local
+diag_export_local_done	Diagnòstic local a punt a {path} — trieu on desar una còpia
+diag_approve_send	Aprova compartir fora d'aquest dispositiu
+diag_send_help	L'aprovació és per un paquet i després caduca. Temporal — només per corregir o millorar el producte. No es comparteix amb tercers. Funciona a Linux, Windows, macOS i Android.
+diag_send_approved	Compartició aprovada per un paquet (caduca aviat)
+diag_export_send	Crea el paquet per compartir (cal aprovació)
+diag_export_send_done	Paquet a punt a {path} — trieu on desar-lo i envieu-lo només al suport de Kumkaj
+diag_save_bundle	Desa la còpia de diagnòstic
+diag_bundle_saved	Còpia de diagnòstic desada a {path}
+diag_bundle_failed	No s'ha pogut desar la còpia de diagnòstic — torneu-ho a provar
+diag_clear	Neteja els registres de diagnòstic
+diag_cleared	Registres de diagnòstic netejats
+sidebar_settings	Barra lateral
+sidebar_settings_help	Les mateixes icones que el rail lateral. Arrossegueu una fila per reordenar. Gireu l'interruptor per mostrar o amagar. Ajustos i Bloqueig sempre queden a la barra.
+sidebar_always_on_short	Sempre actiu
+sidebar_menu_items	Articles
+sidebar_enable_all	Activa-ho tot
+sidebar_disable_all	Desactiva-ho tot
+sidebar_order_saved	Ordre de la barra lateral desat
+sidebar_visibility_saved	Visibilitat de la barra lateral desada
+sales	Vendes
+day_close	Tancament del dia
+reports_expenses	Llibre de banc i PiG
+nav_reports	Informes
+nav_settings	Ajustos
+nav_lock	Bloqueig
+all_items	Tots els articles
+frequent	Freqüents
+added_items	Article(s) afegit(s)
+added_items_empty	Encara no hi ha res en aquesta factura: afegiu un article de Tots els articles o d'una categoria.
+frequent_config_help	Articles més venuts dels rebuts completats. Configura quants dies mirar i quants articles mostrar.
+frequent_days_ph	Dies (1)
+frequent_limit_ph	Articles (24)
+frequent_apply	Aplica
+frequent_saved	Freqüent: últims {d} dia(s), més destacats {n} — {c} articles
+frequent_empty	Encara no hi ha vendes tancades en aquest període — tanqueu un compte (₹0 permès si Ajustos ho diu) i apareixeran aquí.
+zero_sales	Vendes de valor zero
+zero_sales_help	Permetre articles amb preu ₹0 i factures resoltes a ₹0 (complimentari / desig del propietari). Activat per defecte perquè les cobertes gratuïtes encara apareguin a freqüents i llibres diaris.
+zero_sales_on	Permet ₹0
+zero_sales_off	Exigeix preu
+zero_sales_saved_on	Vendes de valor zero permeses
+zero_sales_saved_off	Les vendes han de tenir un preu superior a ₹0
+added	Afegit
+owes_word	deu
+selected_word	Seleccionat
+chip_clear_credit	neteja — Crèdit o pren bestreta
+chip_missing_customer	Falta el client seleccionat — trieu-lo de nou
+chip_no_customer	Encara no hi ha client — escriviu un nom i toqueu Crèdit
+credit_summary_fmt	{} clients · crèdit obert {} · bestretes retingudes {}
+recent_label	Recents:
+inventory	Inventari
+branches	Sucursals
+credit_customers	Parts (khata i proveïdors)
+customer_name_ph	Nom de la part
+new_customer_ph	Nom de la part nova
+item_price_ph	Preu
+start_template	Producte
+team	Equip
+team_pins	Equip i PIN
+my_pin_settings	El meu PIN
+settings_hub_help_my_pin	Canvia el PIN de desbloqueig de la persona que ha iniciat sessió en aquest dispositiu.
+team_self_help	Un sol inici de sessió: un PIN nou, una contrasenya nova o tots dos. Deixeu una casella buida per conservar el que teniu. Demaneu al Propietari si necessiteu altres pantalles o drets.
+pick	Tria
+advance	Bestreta
+owner	Propietari
+staff	Personal
+photo	Foto
+ok	D'acord
+this_shop	Servidor
+extra_till	Client
+off	Desactivat
+server	Servidor
+client	Client
+language_currency	Llengua i moneda
+language	Llengua
+language_setup_hint	Seguiu la llengua d'aquest dispositiu o trieu-ne una vós.
+lang_follow_platform	Llengua del dispositiu
+lang_pick_user	Tria la llengua
+lang_platform_now	Llengua del dispositiu ara
+selected_language	Seleccionat
+this_device	AQUEST DISPOSITIU
+device_use_q	Com s'utilitzarà aquest dispositiu?
+choose_server	Trieu un servidor
+choose_server_hint	Obriu un servidor existent o creeu-ne un per a un altre negoci.
+create_new_server	Crea un servidor nou
+open_server	Obre
+new_server_name_ph	Nom del servidor nou (opcional)
+server_remove_pin_ph	PIN del propietari per treure un servidor
+only_owner_remove_server	Només el Propietari pot treure un servidor
+owner_pin_remove_server	Cal el PIN del propietari per treure aquest servidor
+device_setup_help	Aquest dispositiu pot ser la botiga (Servidor) o una caixa extra (Client). Obrir-ne un no esborra l’altre. Un Client aparellat recorda la botiga — sense codi d’aparellament a cada reinici. Sense Servidor encara, «Restaura la còpia» obre els llibres des d’un fitxer que trieu (mateixes comprovacions que Restaura a Configuració).
+currency	Moneda
+backup	Còpia
+use	Fes servir
+dont_use	No ho facis servir
+add_branch	Afegeix sucursal
+add_conversion	Afegeix conversió
+add_dishes_items	Afegir articles
+add_item_plain	Afegeix article
+add_note	Afegeix nota
+add_opening_balance	Afegeix saldo d'obertura
+add_staff	Afegeix personal
+add_unit	Afegeix unitat
+add_use_name	Afegeix / fes servir aquest nom
+allow_extra_tills	Permet caixes extra
+amend	Esmena
+apply_country_pack	Aplica el paquet de país
+datetime_appearance	Aspecte de data i hora
+datetime_appearance_help	Els llibres mantenen dins el format RFC3339 amb l'any primer. Aquestes només canvien com es veuen les dates i els rellotges a les factures, informes i la pantalla.
+datetime_example	Exemple ara: {ex}
+date_order	Ordre de la data
+date_order_dmy	D/M/A
+date_order_mdy	M/D/A
+date_order_ymd	A-M-D
+time_format	Rellotge
+time_format_24h	24 hores
+time_format_12h	12 hores
+attach_bill_photo	Adjunta foto del compte
+attach_pdf	Adjunta PDF
+attach_photo	Adjunta foto
+attachments_last_expense	Adjunts (darrera despesa)
+bank	Banc
+bank_in	Entrada a banc
+bank_out	Sortida de banc
+bank_reconciliation	Conciliació bancària
+bank_to_till	Banc → caixa
+book_add_dish	Llibre — afegir article
+book_opening_credit	Llibre — crèdit d'obertura
+branch_name_sell_ph	Nom de la sucursal des d'on es ven
+bring_my_book	Porta el meu llibre
+business_tax_id_ph	Id fiscal del negoci
+caption_bank	BANC
+caption_bills	COMPTES
+caption_outstanding	PENDENT
+caption_payments_today	PAGAMENTS D'AVUI
+caption_today	AVUI
+card_amount_ph	Import de targeta
+cash_amount_ph	Import en efectiu
+cash_memo	Nota d'efectiu
+choose_icon	Tria icona
+choose_logo	Tria logotip
+clear_icon	Treu la icona
+clear_photo	Treu la foto
+copy_day_book_csv	Copia el llibre del dia CSV
+copy_day_close	Copia el tancament del dia
+copy_items_csv	Copia articles CSV
+copy_outstanding_csv	Copia pendents CSV
+copy_parties_csv	Copia parts CSV
+copy_party_ledger_csv	Copia el llibre de la part CSV
+copy_receipt	Copia el rebut
+share_whatsapp	Comparteix per WhatsApp
+lan_pages_heading	Pàgines del client en Wi‐Fi
+lan_pages_help	A la Wi-Fi d'aquesta botiga, les pàgines dels clients funcionen per al tauler de visualització i comentaris. Les persones amb dades mòbils necessiten Cloud més tard. Un terminal de targeta o un enllaç de pagament és opcional i mai bloqueja el comptador.
+diag_send_heading	Comparteix fora d'aquest dispositiu
+crm_heading	Clients i missatges
+crm_help	Aniversari, fidelització, inactius i millors convidats — poseu a la cua intencions d'SMS o WhatsApp. Feu servir {name} i {points} al missatge. El propietari toca enviar; res no s'envia sol.
+crm_queue_sms	Posa SMS a la cua
+crm_queue_wa	Posa WhatsApp a la cua
+crm_seg_bday_week	Setmana d'aniversari
+crm_seg_bday_month	Mes d'aniversari
+crm_seg_phone	Amb telèfon
+crm_seg_loyalty	Fidelització
+crm_seg_inactive	Inactius
+crm_seg_top	Qui més gasta
+birthday_ph	Aniversari (MM-DD o YYYY-MM-DD)
+crm_message_ph	Per molts anys, {name}! Tens {points} punts.
+till_apply_redeem	Aplica al compte
+till_clear_redeem	Neteja el bescanvi
+till_wallet_topup	Recarrega la cartera
+till_issue_voucher	Emet un val
+till_points_ph	Punts a bescanviar
+till_wallet_ph	Import de la cartera a gastar
+till_voucher_code_ph	Codi del val
+till_voucher_amt_ph	Import del val (buit = tot)
+till_wallet_topup_ph	Import de recàrrega de la cartera
+till_voucher_issue_amt_ph	Import del val a emetre
+till_voucher_issue_code_ph	Codi del val nou
+bulk_price_apply	Aplica preu massiu
+copy_report	Copia l'informe
+counted_cash_ph	Efectiu comptat al calaix
+country_tax	País i impost
+create_backup	Crea una còpia
+credit_limit_heading	Límit de crèdit (part seleccionada / amb nom)
+delete_party	Elimina la part seleccionada
+done_open_books	Fet — obre els llibres
+drawer_count	Recompte del calaix (opcional)
+expense_heading	Despesa
+export_day	Exporta el dia
+extra_note_bill_ph	Nota extra en aquest compte / venda
+extra_tills_heading	Caixes extra
+other_devices_help_heading	Configura altres dispositius
+other_devices_help	En aquest dispositiu (servidor): Altres dispositius → Permetre caixes addicionals. Tingueu en compte el codi de vinculació i l'adreça Wi-Fi. Toqueu Permetre que altres dispositius es connectin si apareix. En un ordinador, toqueu Comença amb aquest ordinador. Als altres dispositius: instal·leu l'aplicació, trieu Mode client, Trobeu el servidor de la botiga (o escriviu l'adreça), introduïu el codi de vinculació, Vincula ara. Les comandes esperen al dispositiu si la Wi-Fi baixa i es desactiven quan el servidor torni a respondre. Les impressores addicionals s'estableixen al servidor (Configuració → Impressores): els caixes addicionals hi envien factures.
+forget_shop	Oblida aquesta botiga
+goods_received	Mercaderia rebuda
+import_day	Importa el dia
+import_items_csv_plain	Importa articles CSV…
+import_parties_csv	Importa parts CSV…
+item_name	Nom de l'article
+login_id_ph	Nom d'usuari
+mark_cleared	Marca com a conciliat
+new_party_clear	Part nova (buida el formulari)
+new_party_kind_supplier_ph	Tipus de part nova (Proveïdor)
+next_order	Comanda següent (buida el taulell)
+note_gstin_ph	Nota / GSTIN / recordatori d'acord
+notes_attach_party	Notes i adjunts (part seleccionada)
+notes_attach_sale	Notes i adjunts (venda seleccionada)
+on_account_ap	A compte (AP)
+org_optional_ph	Organització (opcional)
+paid_by	Pagat per
+paid_now	Pagat ara
+pair_now	Aparella ara
+pairing_code_ph	Codi d'aparellament
+party_name_selected_ph	Nom de la part (o fes servir la seleccionada)
+password_ph	Contrasenya
+pay_ap_card	Paga AP amb targeta
+pay_ap_cash	Paga AP en efectiu
+pay_ap_heading	Paga el que els devem (AP)
+pay_ap_upi	Paga AP amb UPI
+pay_selected_heading	Paga la selecció (salda el deute / pren bestreta)
+print_open	Imprimeix / obre
+reason_amend_ph	Motiu d'esmena / anul·lació / devolució
+reason_note_ph	Motiu / nota (minva, recompte, …)
+record_day_close	Registra el tancament del dia
+business_day	Quan es reinicia «Avui»?
+business_day_help	Amb «Fins al tancament del dia», «Llibre del dia» continua passada la mitjanit fins que registreu el tancament del dia. Amb «Mitjanit del calendari», el dia es talla a les 00:00, hora local.
+biz_day_until_close	Fins al tancament del dia
+biz_day_midnight	Mitjanit del calendari
+business_day_saved	Dia de negoci desat
+report_day_lens	Mostra «Avui» com a
+report_day_lens_help	Només canvia la vista: no canvia quan «Tancament del dia» reinicia «Avui». «Per tancament del dia» segueix l'últim tancament del dia; «Per mitjanit» talla a les 00:00, hora local.
+report_lens_day_close	Per tancament del dia
+report_lens_midnight	Per mitjanit
+refresh_from_shop	Actualitza des de la botiga
+refund	Devolució
+remove_selected	Treu la selecció
+request_bill	Demana el compte
+restaurant_name_ph	Nom de la botiga (opcional)
+restore_backup	Restaura la còpia
+role_both	Tots dos
+role_admin	Admin
+role_cashier	Caixer
+role_customer	Client
+role_manager	Encarregat
+history_retention	Historial comercial
+history_retention_help	Esborra automàticament les vendes antigues i els tiquets antics. Els medicaments, el personal i la configuració es mantenen. Esborrar ara esborra totes les files de comerç i manté la configuració.
+history_off	Conserva
+history_day_close	En tancar el dia
+history_after_hours	Al cap d'hores
+history_hours_ph	Hores (1–168, per defecte 4)
+history_hours_save	Desa les hores
+history_clear_now	Neteja l'historial ara
+history_hours_saved	Hores de l'historial desades
+rollup	Acumulat
+save_brand	Desa la marca
+save_business_id	Desa l'id del negoci
+save_features	Desa
+save_features_named	Desa {name}
+save_features_ok	Configuració desada per a {name}
+save_names	Desa els noms
+second_way	Segona via
+server_ip_ph	IP del servidor (p. ex. 192.168.1.10)
+set_credit_limit	Aplica el límit a la part
+set_login_selected	Aplica l'inici de sessió a la selecció
+set_login_named	Aplica l'inici de sessió a {name}
+shop	Botiga
+show	Mostra
+spreadsheet_csv	Full de càlcul (CSV)
+start_fresh	Comença de zero
+stop_extra_tills	Atura les caixes extra
+backup_auto	Còpia automàtica cada dia · darrera {when} · es conserven els darrers 14 dies a {dir}.
+backup_auto_none	Còpia automàtica cada dia — la primera es farà d'aquí a un moment.
+backup_copy_to	Les còpies també van a {dir}.
+backup_copy_btn	Copia també les còpies a una carpeta…
+autostart_off	Inicia amb aquest ordinador
+autostart_on	S'inicia amb aquest ordinador ✓ — toqueu per aturar
+autostart_done_on	Aquest ordinador ara obre l'app en arrencar — el servidor de la botiga torna després d'una tallada de corrent.
+autostart_done_off	Aquest ordinador ja no obre l'app en arrencar.
+device_forgotten	La botiga ha oblidat aquest dispositiu — torneu-lo a aparellar amb el codi actual. Les comandes que hi esperen es conserven.
+lan_offline	No es pot arribar al servidor de la botiga
+forget_device	Oblida
+last_seen	vist
+copy_pair_code	Copia el codi d'aparellament
+new_pair_code	Codi d'aparellament nou
+pair_finishing	S'acaba l'aparellament… s'apliquen els llibres de la botiga
+pair_opening	S'obre el caixa…
+lan_offline_waiting	No es pot arribar al servidor de la botiga · {n} en espera
+lan_connecting	Connectant amb la botiga…
+lan_live	En directe
+lan_sending	{n} enviant
+lan_sign_in_to_send	Torneu a iniciar sessió per enviar {n}
+lan_pair_again	Torneu a aparellar aquest dispositiu
+lan_update_app	Actualitzeu l'app — aquest dispositiu i el servidor de la botiga tenen versions diferents
+allow_firewall	Permet que altres dispositius es connectin
+firewall_blocked	El tallafoc d'aquest ordinador bloqueja altres dispositius — toqueu Permet que altres dispositius es connectin.
+firewall_waiting	S'espera l'avís de l'administrador…
+lan_join_help	A l'altre dispositiu: Mode client → Troba el servidor de la botiga (o escriviu {addr}) → codi d'aparellament {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Connecteu aquest dispositiu al Wi‑Fi per tenir una adreça.
+lan_not_listening	No s'accepten dispositius (el port {port} està ocupat). Reinicieu l'app.
+lan_tills_off	Les caixes extra estan desactivades. Permeteu-les perquè un altre dispositiu s'hi uneixi.
+paired_with	Aparellat · {url}
+not_paired	No aparellat
+choose_device_use	Trieu Servidor o Client.
+paired_note	Aparellat. Desbloquegeu per vendre, o Actualitza per tenir l'últim.
+last_update_at	Darrera actualització: {time}.
+pair_intro	Trobeu el servidor, o escriviu-ne l'adreça i el codi d'aparellament.
+queue_waiting	En espera d'arribar a la botiga ({n}):
+queue_tries	Intentat {n} vegades · darrera resposta: {e}
+save_backup_copy	Desa una còpia de seguretat…
+backup_copy_saved	Còpia de seguretat desada — guardeu-la fora d'aquest dispositiu (un USB o un altre dispositiu)
+backup_copy_overdue	Fa {n} dies que cap còpia no ha sortit d'aquest dispositiu — Ajustos → Còpia
+backup_copy_failed	La còpia de seguretat no s'hi ha pogut desar — trieu un altre lloc
+clock_off	El rellotge d'aquest dispositiu va {min} min desviat del servidor de la botiga — poseu l'hora correcta en aquest dispositiu
+printers_heading	Impressores
+printers_help	Troba impressores, toca-ne una per seleccionar-la, després Imprimeix una pàgina de prova només en aquest dispositiu. Impressores de rebut: Format de Rebut i Slip → Rebut.
+printers_host_only	Les impressores es configuren al dispositiu de la botiga (servidor). Aquesta caixa hi envia les factures i els tiquets antics — Troba / afegeix / assigna es queden al servidor. La pàgina de prova i la mida d'impressió de la factura van al servidor.
+printers_find_heading	Troba impressores
+printers_find_tip	Troba escaneja aquest dispositiu i manté la llista al dia.
+printers_pool_empty	(encara cap — toqueu Troba)
+printer_assign_dd	Impressora real: {place}
+printer_assign_pick	Selecciona la impressora real
+printer_profile_heading	Disposició
+vp_delivery_heading	Lliurament
+vp_delivery_help	Com aquesta impressora virtual envia els treballs: document del sistema operatiu, bytes en brut o ESC/POS. El contingut de la fitxa (mida del tipus, embolcall, marges) es decideix pel format de la factura/de la fitxa, no aquí.
+vp_delivery_spooler	Document del SO (cua del sistema)
+vp_delivery_escpos	Ordres tèrmiques ESC/POS
+virtual_printer_new	Impressora virtual nova
+virtual_printer_selected	S'edita «{name}» — toqueu-ne una altra de la llista per canviar
+config_layout_portrait	Vertical
+config_layout_landscape	Horitzontal
+config_send_os	Cua del sistema
+config_send_escpos	ESC/POS
+virtual_printers_heading	Impressores virtuals
+virtual_printers_empty	Encara no hi ha impressores virtuals — poseu els valors a sota i Desa. Quan n'hi hagi, toqueu-ne una de la llista per editar-la.
+virtual_printer_name_ph	Nom de la impressora virtual (opcional)
+virtual_printer_create	Crea una impressora virtual
+virtual_printer_save	Desa la impressora virtual
+virtual_printer_delete	Elimina la impressora virtual
+virtual_printer_created	Impressora virtual «{name}» creada
+virtual_printer_deleted	Impressora virtual «{name}» eliminada
+virtual_printer_updated	Impressora virtual actualitzada
+virtual_printer_updated_named	Impressora virtual «{name}» actualitzada
+virtual_draft_layout	Valors posats per a la propera impressora virtual
+virtual_need_real	Seleccioneu primer una impressora real
+virtual_need_select	Seleccioneu una impressora virtual per eliminar
+real_printer_selected	Seleccionada: {name}
+route_editing	Edició: {name}
+route_cleared	Netjat {name}
+route_tap_selected	seleccionat
+printer_target_ph	Nom de la impressora del sistema o host:9100
+printer_target_default	la impressora habitual d'aquest ordinador (adreça buida)
+route_bill	Compte
+station_print_pick_first	Trieu primer una secció del dispensari
+bill_printers_dd	Impressores del compte
+bill_printers_dd_n	{n} impressora(es) per al compte · toqueu per canviar
+printer_mode_first	La primera que funcioni
+printer_mode_all	Imprimeix a totes
+station_vp_attached	Impressora acoblada
+station_vp_detached	Impressora treta de l'estació
+print_test_page	Imprimeix una pàgina de prova
+no_printer_assigned	Sense impressora
+test_page_pick_first	Trieu primer impressora(es) per a una pàgina de prova — després Imprimeix una pàgina de prova
+test_printers_dd	Impressores per a una pàgina de prova
+test_printers_dd_n	{n} impressora(es) per a una pàgina de prova · toqueu per canviar
+test_printer_picked	Prova a: {name}
+test_printer_cleared	Sense prova a: {name}
+test_page_sent_n	Pàgina de prova enviada a {n} impressora(es)
+printers_saved	Desat
+test_page_sent_one	Pàgina de prova enviada a {name} — comproveu aquella impressora
+printers_found	Trobades {n}: {list}
+printers_find_synced	Trobades {n} — {new} noves
+printer_already_added	ja afegida
+printer_already_saved	Ja desada: {name}
+find_printers	Troba impressores
+printers_looking	S'està cercant…
+saving_printer	S'afegeix la impressora…
+cancelled	Anul·lat
+press_back_again_exit	Torneu a prémer Enrere per sortir
+printers_tap_find	Toqueu Troba per llistar les impressores que aquest dispositiu pot fer servir.
+printers_none_found	No se n'ha trobat cap — escriviu un nom d'impressora del sistema o una IP (p. ex. 192.168.1.50).
+printer_from_find	Afegida {name}
+queue_refused	La botiga no ho ha acceptat ({n}) — comproveu-ho cadascun al mostrador:
+clear_not_accepted	Comprovat — neteja aquesta llista
+device_name_ph	Nom d'aquest dispositiu
+lan_last_update	darrera actualització {time}
+lan_not_accepted	{n} no acceptat
+connected_now	connectat ara
+backup_failed	La darrera còpia automàtica ha fallat: {e}
+backup_overdue	Fa {n} dies sense còpia — deixeu l'app oberta en aquest dispositiu perquè en pugui fer.
+disk_low	Només queden {mb} MB lliures en aquest dispositiu — les còpies fallaran aviat. Allibereu espai.
+connection_to_shop	Connexió amb la botiga
+supplier_name_ph	Nom del proveïdor (o part)
+supplier_ph	Proveïdor
+switch_device	Canvia aquest dispositiu
+take_payment	Cobra
+tax_added_till	{tax} exclòs
+tax_inside_price	{tax} inclòs
+tax_invoice	Factura fiscal
+till_to_bank	Caixa → banc
+units_heading	Unitats
+unlock_after_pairing	Introduïu el PIN
+unlock_with_login	Desbloqueja amb l'inici de sessió
+unmark	Desmarca
+update_my_password	Actualitza la meva contrasenya
+update_my_pin	Actualitza el meu inici de sessió
+duress_heading	PIN de desbloqueig d'emergència (només el Propietari)
+duress_help	Opcional. Si s'escriu aquest PIN al desbloquejar en comptes del vostre, s'esborren totes les entrades dels llibres (vendes, llibres majors, historial) i la caixa s'obre com a Propietari amb un aspecte normal: els medicaments, els preus, els mostradors, el personal i la configuració es mantenen. L'esquema i la configuració no s'eliminen. Utilitzeu només si esteu obligats a desbloquejar. Deixa en blanc i desa per desactivar-lo. Mai és el mateix que el PIN de ningú.
+duress_pin_ph	PIN d'emergència (4–12 dígits)
+duress_confirm_ph	Torneu-lo a escriure per confirmar
+save_duress_pin	Desa el PIN d'emergència
+clear_duress_pin	Desactiva el PIN d'emergència
+duress_on	El PIN de desbloqueig d'emergència està activat
+duress_off	El PIN de desbloqueig d'emergència està desactivat
+duress_saved	PIN de desbloqueig d'emergència desat
+duress_cleared	PIN de desbloqueig d'emergència desactivat
+upi_amount_ph	Import UPI
+void	Anul·la
+write_off_ap	Cancel·la l'AP
+write_off_heading	Cancel·lació (neteja sense pagament)
+write_off_nil	Cancel·lació / saldo zero
+your_brand	La vostra marca (dins l'app)
+your_categories	Les vostres categories
+account_kind	Tipus de compte (toqueu-ne un)
+actual_total_cap	TOTAL REAL
+amend_help	Seleccioneu una venda per esmenar, anul·lar o tornar. Les esmenes conserven tot l'historial. El Total arrodonit comença igual que l'Aplicat — editeu-lo només per arrodonir. Anul·lar i tornar pot demanar un PIN de Propietari o Encarregat (escrit a dalt; queda registrat amb el vostre nom).
+applied_total_cap	TOTAL APLICAT
+bank_balance	Saldo bancari
+bank_net_today	Net bancari d'avui
+branch_export_help	L'exportació escriu branch_snapshot_CODE_DATE.json a la carpeta de còpies i el copia al porta-retalls. Per importar el dia d'un altre local, deseu-ne el fitxer com a import_branch_snapshot.json a la mateixa carpeta i toqueu Importa.
+brand_shown_help	Es mostra a les pantalles de dins l'app. El nom i la icona de l'app instal·lada en aquest dispositiu queden com a la fitxa de la plataforma.
+app_icon	Icona de l'app
+logo_help	Marca de botiga opcional a les pantalles de l'app.
+onboard_layout	Què obteniu
+item_photo_help	Opcional. Sense foto mostrem les inicials del nom de l'article.
+stamp_heading	Segell
+stamp_image_help	Imatge del segell opcional a les factures impreses i a la pantalla del client.
+payment_qr_heading	QR de pagament
+payment_qr_image_help	QR estàtic a les factures i a la pantalla del client; en cas contrari, per pagar s'utilitza un QR UPI dinàmic del VPA anterior.
+cash_in_hand	Efectiu en caixa
+change_my_pin_heading	El meu inici de sessió
+connect_to_server	Connecta amb el Servidor
+counter_locked	Mostrador 01 · Bloquejat
+country_pack_help	Un paquet de país posa el nom i el càlcul de l'impost, el rail de pagament instantani i l'id de negoci imprès als comptes. Kumkaj no presenta impostos ni emet factures electròniques oficials enlloc.
+currency_use_help	Desplaceu i toqueu Fes servir per a qualsevol moneda admesa.
+day_close_help	Registrar un tancament del dia desa aquest resum (i la diferència del calaix si s'ha comptat) al registre d'auditoria. No atura les vendes.
+expenses_word	Despeses
+feature_access_help	Què poden obrir — opcional; la feina de dalt ja posa un valor per defecte
+fresh_book_tabiyat	Fresc = catàleg buit (afegir articles més tard). Reserva = escriure l'estoc inicial i qui et deu a continuació.
+fresh_selected	Nou seleccionat — el catàleg queda buit. Toqueu Fet quan estigueu a punt.
+gross_word	Brut
+how_start	Com voleu començar?
+later_country_pack	Més endavant: Ajustos → apliqueu el paquet del vostre país per a les etiquetes d'impost i pagament.
+local_badge	LOCAL
+mix_type_hint_tabiyat	Dividiu entre efectiu / UPI / targeta / crèdit si cal. El crèdit necessita un client a dalt.
+money_in_sales	Diners que entren (vendes)
+net_word	Net
+offline_badge	SENSE XARXA
+optional_login_help	Inici de sessió opcional (id + contrasenya). El propietari el posa un cop; només l'usuari pot canviar la contrasenya després.
+or_unlock_login	O desbloquegeu amb id d'inici de sessió + contrasenya
+or_unlock_shop_login	O desbloquejar amb l'inici de sessió de la botiga
+shop_login_help	Opcional: desbloquejar amb el nom d'usuari i la contrasenya del personal d'aquesta botiga en lloc del PIN (funciona fora de línia).
+cloud_account_title	Compte de Tabiyat
+cloud_account_help	Registreu-vos o inicieu la sessió amb el mateix compte que tabiyat.shop/account. Crea el teu identificador de núvol i un pla gratuït.
+cloud_name_ph	Nom (opcional)
+cloud_email_ph	Correu electrònic
+cloud_password_ph	Contrasenya
+cloud_continue	Continua
+cloud_forgot	Heu oblidat la contrasenya?
+cloud_web_methods	Google i altres mètodes al lloc web
+cloud_signing_in	S'està iniciant la sessió...
+cloud_sending_reset	S'està enviant l'enllaç de restabliment...
+cloud_forgot_sent	Si aquest correu electrònic té un compte, hi ha un enllaç de restabliment en camí.
+cloud_welcome	S'ha iniciat la sessió com a {user} · {plan}
+cloud_created	Compte creat. Revisa el teu correu electrònic per verificar quan puguis.
+cloud_cancel	Cancel·la
+permission_preset	Feina
+product_only_tabiyat	Tabiyat és el sistema operatiu de la farmàcia: venda de medicaments, comptabilitat per lots/caducitat, crèdit i llibres, fora de línia als vostres dispositius. Les marques d'horari H / Rx són notes del propietari, no de compliment.
+purchases_cogs	Compres (COGS)
+restore_help	Restaura: trieu una còpia. Els llibres s'obren com eren llavors; els llibres d'ara es desen primer, així que es pot desfer.
+wipe_data_heading	Elimina les dades locals
+wipe_data_help	Només el propietari: les mateixes opcions que la desinstal·lació de Windows. Els registres empresarials esborran l'historial de negociació, però conserven els elements i la configuració (com el PIN de desbloqueig d'emergència). La configuració de la botiga elimina la base de dades de llibres. Les preferències de la pantalla esborran la finestra/idioma. Confirmeu amb el PIN del propietari. El PIN de desbloqueig d'emergència a l'equip és independent (neteja encoberta al desbloquejar).
+wipe_trading	Registres del negoci
+wipe_schema	Configuració de la botiga
+wipe_ui	Preferències de pantalla
+wipe_owner_pin_ph	PIN del propietari per eliminar
+wipe_delete_selected	Elimina la selecció
+wipe_owner_only	Només el Propietari pot eliminar les dades locals.
+restore_owner_only	Només el Propietari pot restaurar una còpia.
+wipe_owner_pin_needed	Introduïu el PIN del Propietari per eliminar les dades locals.
+wipe_nothing_selected	Trieu primer què eliminar.
+wipe_done	Dades locals seleccionades eliminades.
+wipe_schema_done	Configuració de la botiga esborrada — trieu Servidor o Client per continuar.
+rounded_total	Total arrodonit
+setup_app_tabiyat	Configura Tabiyat
+shop_logo_optional	Logotip de la botiga (opcional)
+stock_type_help	Escriviu el nom de l'article (en basta una part), una quantitat i després ajusteu. Els articles que encara no es compten necessiten Comença el seguiment un cop.
+team_owner_help	Deixeu la persona en blanc per afegir-ne una: nom, feina, nom d'usuari, PIN i una contrasenya opcional, després Afegeix. Trieu una persona per editar el mateix formulari — nom, nom d'usuari, contrasenya, pantalles i drets — i Desa. El vostre PIN i contrasenya són un sol inici de sessió a baix. El Propietari no canvia el PIN de ningú altre.
+staff_name_ph	Nom del personal
+staff_copy_hire_ph	Copia la configuració de (opcional)
+staff_copy_hire	Fes servir la configuració d'aquesta persona
+staff_edit_name_ph	Nom visible
+staff_rename	Desa el nom
+staff_copy_edit_ph	Copia la configuració d'una altra persona
+staff_copy_edit	Copia la seva configuració sobre la selecció
+staff_copy_edit_onto	Copia la seva configuració sobre {name}
+staff_deactivate_named	Treu {name}
+staff_renamed	Nom desat
+staff_setup_copied_hire	Configuració copiada de {name} — poseu un nom i un PIN nous i Afegeix personal
+staff_setup_copied_edit	Configuració de {from} copiada sobre {to}
+staff_copy_need_selected	Seleccioneu primer qui editar
+staff_copy_same	És la mateixa persona — trieu-ne una altra
+staff_rename_need_selected	Seleccioneu primer a qui canviar el nom
+team_pick_hint	Trieu qui voleu editar: les pantalles, els drets de diners i les estacions només apareixen per a aquesta persona.
+team_features_changed	Pantalles canviades — Desa la configuració d'aquesta persona
+team_rights_changed	Drets canviats — Desa la configuració d'aquesta persona
+they_owe_us	Ens deuen
+unit_at_cap	Unitat @
+units_help	Codis per a les etiquetes d'article (kg, peça, sac). Cada unitat s'ha d'enllaçar — directament o a través d'altres unitats — a un estàndard (kg · cm · ml · pc), p. ex. 1 caixa = 2 capses i 1 capsa = 20 cm. Conversions: 1 des de = factor cap a. Les monedes no són mai unitats.
+units_picker_help	Toqueu Activat/Desactivat per mostrar una unitat als selectors de Compra i articles. Les unitats desactivades encara es converteixen.
+unit_picker_on	Activat
+unit_picker_off	Desactivat
+we_owe_them	Els devem
+who_unlocking	Qui desbloqueja?
+locked_word	Bloquejat
+set_owner_pin	POSA EL PIN DEL PROPIETARI
+enter_owner_passcode	INTRODUEIX EL CODI DEL PROPIETARI
+enter_staff_passcode	INTRODUEIX EL CODI DEL PERSONAL
+pin_hint_choose	Trieu 4–12 dígits · Retorn o Desbloqueja per desar
+pin_hint_new	PIN de propietari nou de 4–12 dígits · Retorn o Desbloqueja
+pin_hint_shop_code	Dispositiu de la botiga · codi d'aparellament {}
+pin_hint_books	Aquest dispositiu guarda els llibres
+pin_hint_paired	Caixa extra aparellada — desbloquegeu per vendre
+pin_hint_pair_first	Caixa extra — aparelleu primer amb el dispositiu de la botiga
+unlock_to_continue	Desbloquegeu per continuar
+no_staff_yet	Encara no hi ha personal — desbloquegeu com a Propietari i després Equip
+icon_new_selected	Icona: fitxer nou seleccionat — toqueu Desa la marca
+icon_custom	Icona: marca pròpia del local
+icon_default	Icona: marca Kumkaj (per defecte) — trieu-ne una de pròpia
+logo_yours	Logotip: el de la vostra botiga — es mostra a les pantalles i als rebuts
+logo_default	Logotip: marca Kumkaj (per defecte) — poseu el vostre si en teniu
+setup_complete	Configuració completa
+onboard_fresh_tmpl	Nou · {} — el catàleg comença buit; afegiu articles a Articles i després Fet.
+onboard_book_tmpl	Llibre · {} — afegiu articles i crèdit d'obertura, després Fet.
+tmpl_blurb	Taulell de farmàcia: medicaments, lot/caducitat, khata, llibres.
+reports_facet_title	Informes
+reports_facet_help	Llibres del dia, antiguitat de parts, assentaments bancaris i PiG del període.
+against_bill_ph	Contra el compte núm. de dalt (opcional)
+aliases_ph	Àlies, noms curts — separats per comes
+amount_blank_full_ph	Import (buit = saldo sencer)
+amount_owed_ph	Import degut
+amount_ph	Import
+amount_received_ph	Import rebut
+amount_we_pay_ph	Import que paguem
+business_name_ph	Nom del negoci
+code_bag_ph	Codi (bag)
+conv_factor_ph	Factor (25 = 1 sac → 25 kg)
+country_code_ph	Codi de país, p. ex. IN, GB, US, AE, BR
+credit_khata_amount_ph	Import de crèdit / khata
+credit_limit_ph	Límit de crèdit (0 = cap)
+from_code_ph	Codi d'origen (bag)
+login_id_opt_ph	Nom d'usuari (obligatori, únic)
+manager_pin_ph	PIN d'encarregat per aprovar (només si no podeu anul·lar)
+new_branch_name_ph	Nom de la sucursal nova
+new_password_ph	Contrasenya nova (opcional)
+new_pin_ph	PIN nou (4–12 dígits)
+note_bank_ph	Nota (ingrés, retirada, …)
+note_buy_expense_ph	Nota (combustible, lloguer, …)
+options_tabiyat_ph	Options (Size*: Small=199, Large=399…)
+phone_ph	Telèfon
+place_name_ph	Nom d'aquest local
+qty_example_ph	Qtat (p. ex. 1,5 per a kg)
+quantity_ph	Quantitat
+reason_required_ph	Motiu (obligatori)
+service_pct_ph	Servei % opcional 0/10/12
+short_code_ph	Codi curt (MG02)
+starting_password_ph	Contrasenya inicial (opcional)
+starting_pin_ph	PIN inicial (4–12 dígits)
+tax_rate_ph	Nom del tipus impositiu o % — Estàndard, Reduït, 0, 5, 12, 18, 20
+to_code_ph	Codi de destí (kg)
+uncleared_no_ph	Núm. no conciliat de dalt
+unit_cost_ph	Cost unitari
+unit_name_bag_ph	Nom (Bag)
+unit_plate_ph	Unitat (buit = cada un)
+pay_credit	Crèdit
+book_kind_today	Llibres d'avui
+book_kind_month	Llibres d'aquest mes
+book_kind_aging	Pendent / deure-haver
+book_kind_balance	Balanç
+order_help	Toqueu un article per afegir-lo.
+categories_help	Toqueu Fes servir per classificar l'article de dalt en aquella categoria. La foto dona una imatge a la categoria; sense, en mostra les inicials.
+dish_search_ph	Cerca nom, sal o codi de barres...
+sizes_as_items_ph	Mides com a articles a part (opcional) — Half=120, Full=200
+dish_group_ph	Grup de força / paquet (opcional) — p. Tira de 500 mg
+discount	Descompte
+remove_discount	Treu el descompte
+apply_discount	Aplica el descompte
+save_opening_cash	Desa l'efectiu d'obertura
+close_shift_print	Tanca el torn i imprimeix el tiquet
+discount_ph	10% o 50
+discount_reason_ph	Motiu (p. ex. client habitual, menjar tard)
+opening_float_ph	Efectiu posat al calaix aquest matí
+shift_counted_ph	Efectiu comptat en el relleu
+opening_float	Efectiu d'obertura (fons de caixa)
+shift_handover	Relleu de torn
+shift_since	Aquest torn des de
+expected_in_drawer	Esperat al calaix
+right_discount	Fer un descompte
+new_category_row	Categoria nova — es crea en desar l'article
+your_category	La vostra categoria
+suggested_category	Suggerit: dels nostres articles
+category_search_ph	Categoria — cerqueu la vostra o escriviu-ne una de nova
+cancel_item_short	Anul·la
+return_to_customer	Torna al client
+short_by	Falta
+tip_not_sale	Propina (del personal, no és una venda)
+right_settle	Cobra
+right_allowed	Permès
+right_with_approval	Amb aprovació
+right_denied	No permès
+editing_staff	Edició
+finding_server	S'està cercant el servidor de la botiga en aquest Wi‑Fi…
+no_server_found	No se n'ha trobat cap. Al Servidor: Ajustos → Altres dispositius → Permet caixes extra (el mateix Wi‑Fi). O escriviu la IP que s'hi mostra.
+servers_found_pick	Toqueu la botiga a la qual us voleu connectar.
+server_host_selected	S'usa {host} — introduïu el codi d'aparellament i Aparella ara.
+approval_pin_ph	PIN d'encarregat (només si es demana)
+menu_search_ph	Cerca article o codi curt
+customer_paid_ph	El client ha pagat
+tip_ph	Propina
+find_server	Troba el servidor de la botiga
+bill_format	Format del compte
+bill_header_ph	Adreça | telèfon
+fssai_ph	Número de llicència de drogues (opcional — com tu vulguis)
+bill_footer_ph	Peu (p. ex. Gràcies, torneu)
+kot_field_on	mostra
+kot_field_off	amaga
+kot_field_show	Mostra
+kot_field_hide	Amaga
+bill_line_shop	Botiga
+bill_line_address	Adreça
+bill_line_fssai	FSSAI
+bill_line_title	Títol
+bill_line_customer	Client
+bill_line_bill_no	Núm. de compte
+bill_line_time	Hora
+bill_line_cashier	Caixer
+bill_line_items	Articles
+bill_line_total	Total
+bill_line_footer	Peu
+bill_line_upi	UPI
+kot_weight_light	Prima
+bill_kot_panel_help	Disseny de la factura i amplada del contingut. El caixer és qui ha emès o liquidat la factura — tota la història de la venda es manté en els registres.
+std_size_ph	p. ex. 18, 20, 26…
+kot_weight_regular	Normal
+kot_weight_bold	Negreta
+kot_align_start	Comença
+kot_align_center	Centre
+kot_align_end	Final
+content_width_bill	Amplada del contingut del compte (mm)
+content_width_ph	O escriviu una amplada de contingut, 40–210 mm
+content_width_bill_help	Quina amplitud s'imprimeix la factura del client. Per defecte 210 mm (pàgina). Lliscament estret de 58 mm, lliscament de 80 mm d'ample, 112 mm de 4 polzades, 210 mm d'ample A4. Escriviu qualsevol valor entre 40 i 210. Els bitllets tenen la seva pròpia amplada a la pestanya de resguard.
+vp_paper_width	Amplada del contingut (mm)
+vp_paper_width_ph	O escriviu una amplada de contingut, 40–210 mm
+vp_paper_width_help	L’amplada del contingut es configura sota Format Factura i Resguard — de manera separada per la factura (per defecte 210 mm) i per taló/ticket (per defecte 80 mm).
+std_size	Mida de lletra
+kot_copies	Còpies
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Compte de prova
+test_bill_sent	Vista prèvia del compte enviada
+test_print_no_printer	No hi ha impressora per a aquest treball — trieu-ne una en aquesta pantalla
+std_print	Mida d'impressió del compte
+std_print_help	Mida de la font per a treballs de rebut Standard Vertical i Horitzontal en impressores del SO / impresora de documents (introduïu punts — no Petit/Normal/Gran). Mateixa mida en ambdues orientacions.
+save_std_print	Desa la mida d'impressió del compte
+std_print_saved	Mida d'impressió del compte desada
+print_brand_kit	Imprimeix el kit de marca
+print_brand_kit_help	Imatges QR de segell i pagament opcionals a les cares de factura i a la pantalla del client de la LAN. El QR UPI dinàmic del VPA anterior encara funciona quan no s'ha establert cap imatge QR de pagament.
+choose_stamp	Tria el segell
+clear_stamp	Treu el segell
+stamp_set	Segell: a l'arxiu: es mostra a la pantalla del client i s'anomena a les factures impreses
+stamp_none	Segell: cap
+choose_payment_qr	Tria el QR de pagament
+clear_payment_qr	Treu el QR de pagament
+payment_qr_set	QR de pagament: al fitxer: es mostra a la pantalla del client (substitueix l'import UPI QR)
+payment_qr_none	QR de pagament: cap — QR de l'import des de l'ID UPI en pagar
+team_pick_ph	Personal a editar — nom, nom d'usuari o trieu
+select_staff	Selecciona aquest personal
+rights_help	Accions de diners per a aquesta persona — toca per canviar: Permès → Necessita PIN del cap → No permès. Torna a imprimir el rebut només són rebuts; les seccions són la llista de verificació a continuació.
+own_item_name	Fes servir això com a nom propi de l'article
+on_your_menu	A la llista de medicaments
+edit	Edita
+schemes	Promocions / ofertes
+schemes_help	Compra-un-obté-un, descompte percentual i paquets fixes. Exemple: Compra 2 paracetamols i obtén 1 vitamina.
+scheme_bogo_ph	Compra 2 paracetamols i obtén 1 vitamina
+add_scheme	Afegeix BOGO
+schedule_ph	Horari: de dilluns a divendres de 07:00 a 11:00 o tarda de 17:00 a 19:00 = 150
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	Nom del beneficiari UPI (opcional)
+show_upi_qr	Mostra el QR UPI
+close_upi_qr	Tanca
+upi_qr_help	El client escaneja i paga. Toca Cobra després que pagui. Segona pantalla: obrir URL del servidor /display a LAN.
+role_help_customer	Rol: Client — khata (ens deuen). La mateixa part també pot subministrar estoc.
+role_help_both	Rols: Client + Proveïdor — una part, llibres de khata i a pagar, net als Informes.
+role_help_supplier	Rol: Proveïdor — els devem les compres.
+price_ph	Preu
+price_ph_gst_inside	Preu ({tax} inclòs)
+taxable_value	Base imposable
+gst_inside_price_note	({tax} inclòs)
+template_heading	Elements d'inici
+template_info	Categories {c} i articles {d} amb fotos, a punt per afegir. Els preus comencen a partir de 0 ₹; després establiu el vostre.
+template_import	Importa la plantilla completa
+template_confirm	Afegir {d} articles amb les seves categories? Els articles que ja tens es mantenen com estan.
+template_yes	Sí, importa
+template_importing	S'estan important medicaments...
+template_import_progress	S'importa… {d}/{t}
+template_done	Cada article del nostre model està als teus articles.
+template_imported	S'han afegit {d} articles i {c} categories — ajusta els seus preus en aquesta pantalla
+client_template_heading	Importa el catàleg
+client_template_info	{title}: categories {c}, articles {d} amb preus, fotos i àlies. Només falten elements: els noms que ja teniu es mantenen.
+client_template_import	Importa aquests medicaments
+client_template_confirm	Afegir {d} articles de {title}? Els articles que ja tens es mantenen com estan.
+client_template_importing	S'importa {title}…
+client_template_done	Tots els articles de {title} estan als teus articles.
+client_template_imported	S'han afegit {d} articles i {c} categories de {title}
+app_template_heading	Plantilles de botiga
+app_template_blurb	Trieu un catàleg inicial i els ajustos de la botiga. «Omet de moment» deixa el prestatge buit.
+app_template_skip	Omet de moment
+app_template_status	Servidor a punt — importeu una plantilla o ometeu
+app_template_importing	S'aplica {title}…
+app_template_import_selected	Importa la seleccionada
+app_template_wipe_warn	Això esborra les dades comercials dels llibres (vendes, comptes) i aplica els ajustos de la botiga de la plantilla. Voleu continuar?
+app_template_wipe_continue	Continua
+app_template_wipe_cancel	Anul·la
+app_template_from_device	Importa des d'aquest dispositiu
+app_template_from_device_help	Trieu una carpeta que contingui template.json (i, opcionalment, shop_defaults.json).
+settings_app_tmpl_note	Paquets complets de botiga: catàleg i ajustos de la botiga. Tornar a importar-ne un esborra les vendes i els comptes, i després aplica els ajustos de la botiga del paquet.
+app_tmpl_named	Plantilla de botiga {name}
+cancel	Anul·la
+removing	S'està eliminant…
+removed	Eliminat
+updating_order	S'està actualitzant…
+order_updated	Comanda actualitzada
+opening_client	S'obre el client…
+preparing_desk	Es prepara el taulell…
+opening_server	S'obre el servidor…
+creating_server	Es crea el servidor…
+setup_restoring	S’està restaurant la còpia de seguretat…
+setup_restored	Restaurada — desbloquegeu amb el PIN de propietari d’aquesta còpia.
+add_dishes	Afegir medicaments
+order_so_far	En aquesta comanda: {n} · {total}
+no_dish_match	Cap article coincideix amb “{q}”
+pick_done	Fet
+dishes_n	Elements {n}
+reorder_ph	Torna a comprar a
+set_reorder	Posa el nivell de reposició
+low_stock_alert	S'està acabant — compreu aviat: {items}
+unpriced_note	Els articles {n} dels vostres articles encara no tenen preu; es facturen a 0 fins que en establiu un.
+show_unpriced	Mostra només articles sense preu
+show_all_dishes	Mostra tots els elements
+role_title_rest_ph	Títol del rol (p. ex. Capità, Cap de cuina)
+preset_help_rest	Caixer: vendre. Encarregat: vendre + articles + anul·lar/esmenar.
+kind_resale	Medicina comprada
+kind_dish	No comptar l’estoc
+buy_unit_ph	Unitat (kg, litre, pcs)
+add_another_way	+ Afegeix una altra via
+parts_status	Introduïts {a} de {b} · en queden {c}
+save_expense	Desa la despesa
+rest_ph	Resta
+low_badge	Baix
+stock_empty	Encara no hi ha res en estoc — el que enregistreu a Compra surt aquí.
+recent_changes	Canvis recents
+lane_declared_label	Factura fiscal
+lane_owner_label	Nota d'efectiu
+money_lane_bill	Compte: {lane}
+sel_copy	Copia
+sel_select_all	Selecciona-ho tot
+sel_copied	Copiat
+nav_loading	S'està carregant…
+bill_line_logo	Logotip
+bill_logo_picture	Imatge
+bill_logo_help	Amplada i alçada en px. El buit segueix la imatge: un buit en manté la forma, tots dos buits fan servir la seva mida; tots dos fixats la fan cabre a dins, mai estirada. Sense imatge: un logotip mostrat conserva l'alçada com a espai en blanc; Amaga el treu.
+bill_logo_choose	Tria una imatge
+bill_logo_remove	Treu la imatge
+bill_logo_none	Cap imatge
+bill_logo_unreadable	No és una imatge que l'aplicació pugui llegir
+bill_logo_width	Amplada (px)
+bill_logo_height	Alçada (px)
+bill_logo_tones	Grisos
+bill_logo_tones_help	Sòlid: cada punt negre o blanc, per a logotips nítids. Ombrejat: els grisos esdevenen trames de punts fins, per a fotos i ombres suaus.
+bill_logo_solid	Sòlid
+bill_logo_shaded	Ombrejat
+print_head_dots	Amplada del capçal d'impressió (punts)
+print_head_dots_help	Punts al llarg del capçal tèrmic: 384 a la majoria d'impressores de 58 mm, 576 a la majoria de 80 mm, 832 en algunes de 104 mm (consulteu el manual). Només per a ESC/POS. Un tiquet més ample es talla a la vora del capçal en lloc de continuar a la línia següent. En blanc: s'envia tal com es dibuixa.
+settings_sec_sms	SMS local
+sms_local_help	Al telèfon: obriu SMS Gateway, permeteu una app nova i escriviu el codi de 6 xifres. El mateix Wi-Fi. Sense telèfon, l'SMS queda a la cua i el taulell segueix.
+sms_local_code_ph	Codi de permís de 6 xifres
+sms_local_pair	Emparella el telèfon
+sms_local_forget	Oblida el telèfon
+sms_local_unpaired	Cap telèfon emparellat — l'SMS queda a la cua
+sms_local_paired	Emparellat: {url}
+sms_local_server_only	Emparelleu el telèfon SMS al dispositiu de la botiga
+sms_local_pairing	Cercant el telèfon a la Wi-Fi...
+sms_local_paired_ok	Telèfon emparellat. L'SMS en cua s'enviarà.
+sms_local_forgotten	Telèfon SMS oblidat. Els missatges queden a la cua.
+sms_local_bad_code	Escriviu el codi de 6 xifres de SMS Gateway
+sms_local_busy	Ja s'està cercant el telèfon
+sms_local_not_allowed	No podeu canviar l'emparellament SMS

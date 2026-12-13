@@ -1,0 +1,237 @@
+# Pashto — پښتو (ps). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	بېلګه
+download_free	وړیا ښکته کړئ
+whatsapp_for_a_demo	د ښودنې لپاره WhatsApp وکړئ
+free_on_android_windows_and	په Android، Windows او Linux کې وړیا.
+the_pharmacy_counter	د درملو پلورنځي کاونټر
+pharmacy_counter	د درملتون کاونټر
+tabiyat_the_pharmacy_counter	TABIYAT · د درملتون کاونټر
+pharmacy_counter_offline_your_books	د درملتون کاونټر. آفلاین. ستاسو حسابونه.
+medicines_barcode_and_salt_search	درمل، د بارکوډ او فعالو موادو له مخې لټون، ستاسو د خپلو حسابونو لپاره دسته او د پای نېټه — ستاسو په وسیلو کې. یوازې د مالک نښې؛ هېڅکله د درملو د قانون جعلي اطاعت نه.
+tap_the_bill_to_walk	بل وټکوئ چې د کاونټر یو پلور وګورئ
+cash_memo	نغد بل
+ready	چمتو
+total	ټول
+tap_to_add_the_first	د لومړي درمل د ورزیاتولو لپاره وټکوئ
+example_pharmacy_lines_not_a	د درملتون بېلګې کرښې، ژوندی صندوق نه دی. Tabiyat هماغه لار تعقیبوي: پلور ← تصفیه ← د ورځې کتاب.
+n_2_counter_sell	2 · د کاونټر پلور
+medicine_quantity_pay_three_taps	درمل، مقدار، ورکړه — درې ټکه.
+upi_qr_ready	UPI QR چمتو
+example_bill	د بل بېلګه
+fast_counter_billing	د کاونټر چټک بل جوړول
+add_the_line_set_the	کرښه ورزیاته کړئ، مقدار وټاکئ، تصفیه کړئ — نغدې، UPI یا وېشل شوې.
+gst_tax_invoice_or_cash	د GST مالیې انوایس یا نغد بل
+the_bill_lane_you_need	د پلور لپاره هغه بل ډول چې تاسو ورته اړتیا لرئ.
+day_book_follows	د ورځې کتاب ورپسې
+every_tender_lands_in_books	کله چې پلور بند کړئ، هره ورکړه حسابونو ته ځي.
+n_3_barcode_salt	3 · بارکوډ او فعال مواد
+scan_the_barcode_or_find	بارکوډ سکین کړئ — یا یې د فعالو موادو له مخې ومومئ.
+search	لټون
+composition_paracetamol_strip_of_10	ترکیب: پاراسیټامول · د 10 ګولیو پاڼه
+salt_amoxicillin	فعال مواد: اموکسیسیلین
+ranks_barcode_name_and_composition	بارکوډ، نوم او ترکیب یوځای درجه بندي کوي.
+wedge_scanner_or_type_enter	سکینر یا Enter ولیکئ — کرښه په بل کې ځای نیسي.
+barcode_first	لومړی بارکوډ
+scan_or_paste_the_code	کوډ سکین یا پیسټ کړئ؛ په کتلاګ کې سمون لرونکی توکی ښکاري.
+salt_composition	فعال مواد / ترکیب
+type_the_salt_when_the	کله چې د برانډ نوم هغه نه وي چې پیرودونکي وویل، فعال مواد ولیکئ.
+owner_rx_schedule_h_flags	د مالک Rx / Schedule H نښې
+reminders_you_set_not_a	هغه یادونې چې تاسو یې ټاکئ — قانوني ثبت نه دی، طبي مشوره نه ده.
+n_4_batch_expiry	4 · دسته او د پای نېټه
+batch_and_expiry_on_your	ستاسو په حسابونو کې دسته او د پای نېټه — مالک ته خبرتیاوې.
+buy_batch_a12	پېرود · دسته A12
+expires_2027_03_alert_in	2027-03 پای ته رسېږي · په 7 ورځو کې خبرتیا
+ors_sachets_batch_b04	د ORS پاکټونه · دسته B04
+expires_2026_11_near_expiry	2026-11 پای ته رسېږي · په حسابونو کې د پای ته نږدې کرښه
+shop_bookkeeping_only_not_drugs	یوازې د هټۍ حساب ساتنه — د درملو د قانون اطاعت نه.
+batch_on_buy	په پېرود کې دسته
+record_batch_and_expiry_when	کله چې ذخیره راشي، دسته او د پای نېټه ثبت کړئ.
+near_expiry_alerts	د پای ته نږدې خبرتیاوې
+books_and_sell_can_hint	حسابونه او پلور کولی شي د نېټې له تېرېدو مخکې اشاره وکړي.
+owner_practice	د مالک کړنلاره
+fefo_hints_and_rx_notes	د FEFO اشارې او Rx یادښتونه ستاسو پرېکړه ده چې تعقیب یې کړئ — Tabiyat هغه څه ثبتوي چې تاسو یې ولیکئ.
+n_5_khata	5 · د پور کتاب
+customer_credit_and_supplier_dues	د پیرودونکي پور او د عرضه کوونکي د ورکړې وړ پیسې په یوه کتاب کې.
+mehta_clinic_customer	مهتا کلینیک · پیرودونکی
+due_from_earlier	پخوانی پور
+today_s_sale_due	+ د نن پلور (پور)
+balance	پاتې
+settle_later_part_cash_part	وروسته تصفیه کړئ — څه نغدې، څه UPI. د عرضه کوونکي د ورکړې وړ پیسې هماغه د اړخونو پرده شریکوي.
+due_on_the_bill	په بل کې پور
+leave_a_balance_on_khata	له جلا لیجر اپ پرته د پور په کتاب کې پاتې پرېږدئ.
+supplier_buys_too	له عرضه کوونکي پېرود هم
+who_you_owe_updates_when	کله چې ذخیره راشي، هغه څوک چې پور ورکوئ تازه کېږي.
+auditable	د پلټنې وړ
+who_when_and_how_much	چا، کله او څومره د ورځې په کتاب کې پاتې کېږي.
+n_6_internet_down	6 · انټرنېټ پرې دی؟
+the_internet_drops_the_counter	انټرنېټ پرې کېږي. کاونټر پلور ته دوام ورکوي.
+router_no_internet	روټر: انټرنېټ نشته
+main_counter_selling_and_settling	اصلي کاونټر: پلور او تصفیه کوي
+second_till_joined_on_your	دوهم صندوق: ستاسو په خپل Wi-Fi نښلول شوی
+books_live_on_the_shop	حسابونه د هټۍ په وسیلو کې دي
+when_the_internet_drops_nothing	کله چې انټرنېټ پرې شي، د درملتون په کاونټر کې هېڅ شی ورته انتظار نه کوي.
+one_server_lan_clients	یو سرور، LAN مراجعین
+extra_tills_share_the_same	اضافي صندوقونه د هټۍ د شبکې له لارې هماغه حسابونه شریکوي.
+n_7_free_forever_locally	7 · په سیمه ییز ډول تل لپاره وړیا
+free_forever_on_your_devices	ستاسو په وسیلو کې تل لپاره وړیا.
+no_per_bill_charge	د هر بل فیس نشته
+no_fee_per_sale_medicine	په سیمه ییز نصب کې د هر پلور، درمل، صندوق یا کارکوونکي PIN فیس نشته.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	په تلیفون او د مېز صندوق دواړو کې هماغه Tabiyat.
+optional_kumkaj_cloud	اختیاري Kumkaj Cloud
+yearly_steady_6k_swift_12k	کلنی Steady ₹6k · Swift ₹14k · Priority ₹28k له مالیې پرته (یا ځانګړې بیه ټاکنه). په /shop کې یې واخلئ.
+n_8_start	8 · پیل
+put_tabiyat_on_the_counter	Tabiyat په کاونټر کېږدئ.
+download_free_or_whatsapp_for	وړیا یې ښکته کړئ، یا د خپل درملتون او ښار سره د ښودنې لپاره WhatsApp وکړئ.
+privacy	محرمیت
+terms	شرایط
+cancellation	لغوه کول
+cloud_shop	د کلاوډ پلورنځی
+account	حساب
+chapter_counter_sell	د کاونټر پلور
+chapter_barcode_salt	بارکوډ او فعال مواد
+chapter_batch_expiry	دسته او د پای نېټه
+chapter_khata	د پور کتاب
+chapter_extra_till	اضافي صندوق
+chapter_offline	آفلاین
+chapter_start	پیل
+bill_selling	پلور روان دی
+bill_settle	تصفیه
+bill_paid	ورکړل شوی
+bill_next_line	د بلې کرښې د ورزیاتولو لپاره وټکوئ
+bill_settle_hint	د تصفیې لپاره وټکوئ — نغدې یا UPI
+bill_upi_paid	UPI ₹ 162 · ورکړل شو
+bill_paid_line	ورکړل شو · د ورځې کتاب تازه شو
+lan_eyebrow	6 · اضافي صندوق
+lan_title	د هټۍ په Wi-Fi کې بل صندوق.
+cta_installers_note	نصبوونکي هغه وخت دلته ایښودل کېږي چې هر یو په پاک ماشین کې په بریالیتوب نصب شي. تر هغه پورې په WhatsApp کې د ښودنې غوښتنه وکړئ.
+cta_whatsapp_soon	د WhatsApp د ښودنې کرښه ژر پرانیستل کېږي. ستاسو پیغام به داسې وي: “{message}”.
+acct_page_title	حساب — Tabiyat
+acct_lede	د سایټ او اپونو لپاره یو حساب — هماغه فورمه که نوي یاست که بېرته راغلي.
+acct_email	برېښنالیک
+acct_name_optional	نوم (اختیاري)
+acct_password	رمز
+acct_continue	ادامه
+acct_forgot	رمز مو هېر شوی؟
+acct_reset_hint	موږ به د بیا تنظیم لینک برېښنالیک کړو. هماغه پته وکاروئ چې پرې مو نوم لیکنه کړې.
+acct_send_reset	د بیا تنظیم لینک ولېږئ
+acct_cancel	لغوه
+acct_or_continue	یا په دې سره ادامه ورکړئ
+acct_phone	تلیفون
+acct_mobile	د موبایل شمېره
+acct_send_sms	SMS کوډ ولېږئ
+acct_sms_code	SMS کوډ
+acct_sms_expired	د SMS ناسته پای ته ورسیده — نوی کوډ وغواړئ.
+acct_auth_timeout	د ننوتلو خدمتونو ته لاسرسی ونه شو. خپل انټرنېټ وګورئ او پاڼه تازه کړئ.
+acct_confirm_code	کوډ تایید کړئ
+acct_signed_in	ننوتلی
+acct_signed_in_as	ننوتلی حساب
+acct_status	حالت
+acct_sign_in_methods	د ننوتلو لارې
+acct_cloud_username	د کلاوډ کارن نوم
+acct_plan	پلان
+acct_resend_verify	د تایید برېښنالیک بیا ولېږئ
+acct_sign_out	وتل
+acct_current_password	اوسنی رمز
+acct_email_for_password	د رمز سره د ننوتلو برېښنالیک
+acct_new_password	نوی رمز
+acct_confirm_new_password	نوی رمز تایید کړئ
+acct_add_way	د ننوتلو بله لار ورزیاته کړئ
+acct_link_hint	لارې له هماغه حساب سره وتړئ ترڅو که یوه یې ناکامه شوه، لاسرسی بېرته ترلاسه کړئ.
+acct_link_google	Google وتړئ
+acct_link_microsoft	Microsoft وتړئ
+acct_link_github	GitHub وتړئ
+acct_link_phone	تلیفون وتړئ
+acct_send_sms_link	د تړلو لپاره SMS ولېږئ
+acct_confirm_link_phone	تایید او تلیفون وتړئ
+shop_page_title	پلورنځی — Tabiyat
+shop_lede	کلني کلاوډ پلانونه — مالیه د پیسو ورکولو پر مهال ورزیاتېږي. ستاسو په خپلو وسیلو کې بشپړ Tabiyat اپ تل لپاره وړیا پاتې کېږي، له اعلاناتو پرته.
+shop_cart	ټوکرۍ
+shop_cart_empty_hint	ستاسو ټوکرۍ خالي ده. Steady، Swift یا Priority ورزیات کړئ.
+shop_checkout	پیسې ورکول
+shop_clear	پاکول
+shop_checkout_hint	پیسې ورکول لومړی تاسو په حساب کې ننباسي، بیا ورکړه پیلوي.
+acct_billing_hint	کلني پلانونه — مالیه د پیسو ورکولو پر مهال د دروازې له خوا ورزیاتېږي. سیمه ییزه کارونه تل لپاره وړیا پاتې کېږي. ځانګړی پلان یوه بیه ټاکنه ده (کېدای شي له Steady ټیټه یا له Priority لوړه وي).
+shop_cloud_plans	کلاوډ پلانونه
+acct_federated	فدرالي ننوتل
+acct_err_invalid_email	یوه سمه برېښنالیک پته ولیکئ.
+acct_err_weak_password	لږ تر لږه 6 توري رمز وکاروئ.
+acct_err_wrong_password	رمز غلط دی.
+acct_err_invalid_credential	برېښنالیک یا رمز غلط دی.
+acct_err_popup_closed	د ننوتلو کړکۍ بنده شوه.
+acct_err_popup_cancelled	ننوتل لغوه شول.
+acct_err_unauthorized_domain	دا ډومین د Firebase Auth لپاره اجازه نلري.
+acct_err_method_disabled	د ننوتلو هغه لار لا فعاله شوې نه ده.
+acct_err_too_many	ډېرې هڅې. وروسته بیا هڅه وکړئ.
+acct_err_phone_format	د هېواد له کوډ سره بشپړه د تلیفون شمېره وکاروئ (لکه +91…).
+acct_err_sms_code	هغه SMS کوډ غلط یا پای ته رسېدلی دی.
+acct_err_no_account	په دې برېښنالیک هېڅ حساب نشته. د جوړولو لپاره ادامه ورکړئ، یا بله لار وکاروئ.
+acct_err_recent_login	د خوندیتوب لپاره بیا ننوځئ، بیا دا بدلون بیا هڅه کړئ.
+acct_err_credential_in_use	د ننوتلو دا لار دمخه بل حساب کاروي.
+acct_err_email_in_use	دا برېښنالیک دمخه بل حساب کاروي.
+acct_err_already_linked	دا لار دمخه له دې حساب سره تړل شوې.
+acct_err_exists_other_method	په دې برېښنالیک دمخه یو حساب شته چې د ننوتلو بله لار کاروي. لومړی په هغې لار ننوځئ، بیا دا لار د خپل حساب له پاڼې وتړئ.
+acct_err_generic	یوه ستونزه رامنځته شوه.
+acct_method_password	برېښنالیک او رمز
+acct_pw_hint_change	خپل رمز بدل کړئ. له اوسني رمز سره به یې تایید کړئ.
+acct_pw_hint_add	یو رمز ورزیات کړئ ترڅو په برېښنالیک هم ننوتلی شئ (ګټور دی که چمتو کوونکی شتون ونلري).
+acct_pw_change	رمز بدلول
+acct_pw_add	رمز ورزیاتول
+acct_billing_off	په کلاوډ API کې بلینګ لا فعال شوی نه دی.
+price_quote	بیه ټاکنه
+price_per_year	₹{amount}/کال له مالیې پرته
+acct_pay_received	ورکړه ترلاسه شوه — ستاسو پلان تازه کېږي…
+acct_pay_declined	ورکړه رد یا ناکامه شوه
+acct_pay_failed_detail	{detail}. ستاسو پلان بدل نه شو.
+acct_checkout_closed	د پیسو ورکولو پاڼه بنده شوه — هېڅ ورکړه بشپړه نه شوه. ستاسو پلان نه دی بدل شوی.
+acct_checkout_failed	پیسې ورکول ناکام شول
+acct_pay_with	په {provider} پیسې ورکړئ
+acct_plan_until	{plan} · تر {date} پورې
+acct_unavailable	شتون نلري
+acct_continue_hint	په برېښنالیک، چمتو کوونکي یا تلیفون ادامه ورکړئ.
+acct_signed_in_fallback	(ننوتلی)
+acct_email_verified	برېښنالیک تایید شو
+acct_email_unverified	برېښنالیک لا تایید شوی نه دی — خپل انباکس وګورئ
+acct_signed_in_phone	په تلیفون ننوتلی
+acct_none_listed	لا هېڅ نه دي لست شوي
+acct_signed_in_status	تاسو ننوتلي یاست.
+acct_created	حساب جوړ شو. کله چې وکولی شئ، د تایید لپاره خپل برېښنالیک وګورئ.
+acct_reset_sent	که د دې برېښنالیک لپاره حساب شتون ولري، د بیا تنظیم لینک په لاره دی. خپل انباکس وګورئ.
+acct_another_method	بله لار
+acct_exists_via	د {email} لپاره دمخه د {method} له لارې حساب شته. لومړی په هغې لار ننوځئ، بیا دا چمتو کوونکی د خپل حساب له پاڼې وتړئ.
+acct_enter_current_pw	خپل اوسنی رمز ولیکئ.
+acct_relogin_retry	ووځئ او بیا ننوځئ، بیا هڅه وکړئ.
+acct_pw_mismatch	نوی رمز او تایید یو له بل سره سمون نه خوري.
+acct_pw_updated	رمز تازه شو.
+acct_enter_email_pw	د رمز سره د ننوتلو لپاره یو برېښنالیک ولیکئ.
+acct_pw_added	رمز ورزیات شو. اوس په برېښنالیک هم ننوتلی شئ.
+acct_method_linked	د ننوتلو لار وتړل شوه.
+acct_phone_linked	تلیفون له دې حساب سره وتړل شو.
+acct_verify_sent	د تایید برېښنالیک ولېږل شو — خپل انباکس وګورئ.
+shop_pricing_soon	بیې ژر راځي
+shop_request_quote	د بیې غوښتنه
+shop_add_to_cart	ټوکرۍ ته ورزیات کړئ
+shop_notify_later	وروسته ما خبر کړئ
+shop_included	شامل
+shop_in_cart	{plan} ستاسو په ټوکرۍ کې دی.
+shop_remove	لرې کړئ
+shop_cart_is_empty	ټوکرۍ خالي ده.
+shop_prices_unpublished	د دې محصول د ځان خدمت بیې لا نه دي خپرې شوې. د ځانګړې بیې غوښتنه وکړئ یا وروسته بیا وګورئ.
+shop_cart_cleared	ټوکرۍ پاکه شوه.
+plan_free_title	تل لپاره وړیا
+plan_free_blurb	ستاسو په وسیلو کې بشپړ سیمه ییز محصول. د کلاوډ فیس نشته.
+plan_steady_blurb	ژوندی کلاوډ · 10 GB · ټیټ بینډوېډ
+plan_swift_blurb	ژوندی کلاوډ · 25 GB · منځنی بینډوېډ
+plan_priority_blurb	ژوندی کلاوډ · 50 GB · تر ټولو لوړ معیاري بینډوېډ
+plan_custom_title	ځانګړی
+plan_custom_blurb	موافقه شوې سهمیه او بینډوېډ. بیه ټاکنه کېدای شي له Steady ټیټه یا له Priority لوړه وي.
+boot_loading	بارېږي…
+boot_starting	پیلېږي…
+boot_reload	بیا بار کړئ
+boot_slow	په ورو اتصال کې ښايي لږ ډېر وخت ونیسي.
+boot_load_failed	دا پاڼه بار نه شوه. خپل انټرنېټ اتصال وګورئ.
+boot_start_failed	دا پاڼه پیل نه شوه.
+boot_no_webgl	دې پاڼې ته WebGL اړین دی، چې په دې براوزر کې بند شوی دی.
+lang_search_placeholder	په {n} ژبو کې ولټوئ…
+lang_search_label	ژبې ولټوئ
+lang_no_match	هېڅ ژبه سمون نه خوري

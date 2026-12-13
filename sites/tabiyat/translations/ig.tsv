@@ -1,0 +1,237 @@
+# Igbo — Igbo (ig). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Ọmụmaatụ
+download_free	Budata n’efu
+whatsapp_for_a_demo	Ngosi site na WhatsApp
+free_on_android_windows_and	N’efu na Android, Windows na Linux.
+the_pharmacy_counter	kaụnta ụlọ ahịa ọgwụ
+pharmacy_counter	Kaụnta ụlọ ahịa ọgwụ
+tabiyat_the_pharmacy_counter	TABIYAT · KAỤNTA ỤLỌ AHỊA ỌGWỤ
+pharmacy_counter_offline_your_books	Kaụnta ụlọ ahịa ọgwụ. Na-enweghị ịntanetị. Akwụkwọ ego gị.
+medicines_barcode_and_salt_search	Ọgwụ, nchọ barcode na ihe mejupụtara ọgwụ, nọmba otu na ụbọchị ngwụcha maka akwụkwọ ego gị — na ngwaọrụ gị. Akara onye nwe ya naanị; ọ dịghị mgbe a na-eme ka à ga-asị na a na-erube isi n’Iwu Ọgwụ.
+tap_the_bill_to_walk	Pịa ụgwọ ahụ ka i soro otu ire na kaụnta
+cash_memo	Rịsịt ego aka
+ready	Adịla njikere
+total	Ngụkọta
+tap_to_add_the_first	Pịa ka i tinye ọgwụ mbụ
+example_pharmacy_lines_not_a	Ọmụmaatụ ahịrị ụlọ ahịa ọgwụ, ọ bụghị ezigbo igbe ego. Tabiyat na-agbaso otu ụzọ ahụ: ree → nara ụgwọ → akwụkwọ ụbọchị.
+n_2_counter_sell	2 · IRE NA KAỤNTA
+medicine_quantity_pay_three_taps	Ọgwụ, ọnụọgụ, kwụọ — mpị atọ.
+upi_qr_ready	UPI QR dị njikere
+example_bill	Ọmụmaatụ ụgwọ
+fast_counter_billing	Ụgwọ ngwa ngwa na kaụnta
+add_the_line_set_the	Tinye ahịrị, dozie ọnụọgụ, nara ụgwọ — ego aka, UPI ma ọ bụ nkewa.
+gst_tax_invoice_or_cash	Akwụkwọ ụtụ isi GST ma ọ bụ rịsịt ego aka
+the_bill_lane_you_need	Ụdị ụgwọ ị chọrọ maka ire ahụ.
+day_book_follows	Akwụkwọ ụbọchị na-eso ya
+every_tender_lands_in_books	Ụzọ ịkwụ ụgwọ ọ bụla na-abanye n’Akwụkwọ ụbọchị mgbe i mechiri ire ahụ.
+n_3_barcode_salt	3 · BARCODE NA IHE MEJUPỤTARA YA
+scan_the_barcode_or_find	Nyochaa barcode — ma ọ bụ chọta ya site n’ihe mejupụtara ya.
+search	Chọọ
+composition_paracetamol_strip_of_10	Ihe mejupụtara ya: Paracetamol · mpempe nwere mkpụrụ 10
+salt_amoxicillin	Ihe dị n’ime ya: amoxicillin
+ranks_barcode_name_and_composition	Ọ na-ahazi barcode, aha na ihe mejupụtara ya ọnụ.
+wedge_scanner_or_type_enter	Igwe nnyocha barcode ma ọ bụ pịa Enter — ahịrị ahụ na-adaba n’ụgwọ.
+barcode_first	Barcode mbụ
+scan_or_paste_the_code	Nyochaa ma ọ bụ mado koodu ahụ; nke dabara na katalọgụ na-apụta.
+salt_composition	Ihe dị n’ime ya / ihe mejupụtara ya
+type_the_salt_when_the	Pịnye ihe dị n’ime ọgwụ mgbe aha ụlọ ọrụ abụghị ihe onye ahịa kwuru.
+owner_rx_schedule_h_flags	Akara onye nwe ya maka akwụkwọ dọkịta / Schedule H
+reminders_you_set_not_a	Ihe ncheta i debere — ọ bụghị ndekọ iwu, ọ bụghị ndụmọdụ ahụike.
+n_4_batch_expiry	4 · NỌMBA OTU NA ỤBỌCHỊ NGWỤCHA
+batch_and_expiry_on_your	Nọmba otu na ụbọchị ngwụcha n’akwụkwọ ego gị — ọkwa maka onye nwe ya.
+buy_batch_a12	Ịzụ · otu A12
+expires_2027_03_alert_in	Ọ ga-agwụ 2027-03 · ọkwa n’ime ụbọchị 7
+ors_sachets_batch_b04	Mkpọ ORS · otu B04
+expires_2026_11_near_expiry	Ọ ga-agwụ 2026-11 · ahịrị “ọ fọrọ obere ka ọ gwụ” n’Akwụkwọ ụbọchị
+shop_bookkeeping_only_not_drugs	Ndekọ ego ụlọ ahịa naanị — ọ bụghị nrubeisi n’Iwu Ọgwụ.
+batch_on_buy	Nọmba otu n’oge ịzụ
+record_batch_and_expiry_when	Dee nọmba otu na ụbọchị ngwụcha mgbe ngwaahịa bịarutere.
+near_expiry_alerts	Ọkwa ụbọchị ngwụcha dị nso
+books_and_sell_can_hint	Akwụkwọ ụbọchị na Ree nwere ike ịdọ aka na ntị tupu ụbọchị ahụ agafee.
+owner_practice	Omume onye nwe ya
+fefo_hints_and_rx_notes	Ndụmọdụ FEFO na ndetu akwụkwọ dọkịta bụ nke gị ịgbaso — Tabiyat na-edekọ ihe i tinyere.
+n_5_khata	5 · AKWỤKWỌ MBINYE
+customer_credit_and_supplier_dues	Mbinye ndị ahịa na ego i ji ndị na-ebunye n’otu akwụkwọ ndị mmekọ.
+mehta_clinic_customer	Ụlọ ọgwụ Mehta · Onye ahịa
+due_from_earlier	Ego a na-eji na mbụ
+today_s_sale_due	+ ahịa taa (ego a na-eji)
+balance	Ego fọdụrụ
+settle_later_part_cash_part	Kwụọ ya emechaa — ụfọdụ ego aka, ụfọdụ UPI. Ego i ji ndị na-ebunye na-anọ n’otu ihuenyo Ndị mmekọ ahụ.
+due_on_the_bill	Ego a na-eji n’ụgwọ
+leave_a_balance_on_khata	Hapụ ego fọdụrụ n’akwụkwọ mbinye n’enweghị ngwa akwụkwọ ego ọzọ.
+supplier_buys_too	Ịzụ n’aka ndị na-ebunye kwa
+who_you_owe_updates_when	Ndị i ji ego na-emelite mgbe ngwaahịa bịarutere.
+auditable	A pụrụ inyocha ya
+who_when_and_how_much	Onye, mgbe na ole na-anọ n’akwụkwọ ụbọchị.
+n_6_internet_down	6 · ỊNTANETỊ ANỌGHỊ?
+the_internet_drops_the_counter	Ịntanetị kwụsịrị. Kaụnta na-aga n’ihu na-ere.
+router_no_internet	Rawụta: enweghị ịntanetị
+main_counter_selling_and_settling	Kaụnta isi: na-ere ma na-anata ụgwọ
+second_till_joined_on_your	Igbe ego nke abụọ: jikọrọ na Wi-Fi gị
+books_live_on_the_shop	Akwụkwọ ego na-anọ na ngwaọrụ ụlọ ahịa
+when_the_internet_drops_nothing	Mgbe ịntanetị kwụsịrị, ọ dịghị ihe dị na kaụnta ụlọ ahịa ọgwụ na-eche ya.
+one_server_lan_clients	Otu sava, ngwaọrụ LAN
+extra_tills_share_the_same	Igbe ego ndị ọzọ na-ekerịta otu akwụkwọ ego site na netwọk ụlọ ahịa.
+n_7_free_forever_locally	7 · N’EFU RUO MGBE EBIGHỊ EBI NA NGWAỌRỤ GỊ
+free_forever_on_your_devices	N’efu ruo mgbe ebighị ebi na ngwaọrụ gị.
+no_per_bill_charge	Enweghị ụgwọ kwa akwụkwọ ụgwọ
+no_fee_per_sale_medicine	Enweghị ụgwọ kwa ire, ọgwụ, igbe ego ma ọ bụ PIN onye ọrụ na nrụnye na ngwaọrụ gị.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Otu Tabiyat ahụ n’ekwentị na n’igbe ego kọmputa.
+optional_kumkaj_cloud	Kumkaj Cloud nhọrọ
+yearly_steady_6k_swift_12k	Kwa afọ: Steady ₹6k · Swift ₹14k · Priority ₹28k na-agụnyeghị ụtụ isi (ma ọ bụ atụmatụ ọnụahịa ahaziri iche). Zụta na /shop.
+n_8_start	8 · MALITE
+put_tabiyat_on_the_counter	Tinye Tabiyat na kaụnta.
+download_free_or_whatsapp_for	Budata n’efu, ma ọ bụ zitere anyị ozi na WhatsApp maka ngosi dabara n’ụlọ ahịa ọgwụ gị na obodo gị.
+privacy	Nzuzo
+terms	Usoro
+cancellation	Nkagbu
+cloud_shop	Ụlọ ahịa igwe ojii
+account	Akaụntụ
+chapter_counter_sell	Ire na kaụnta
+chapter_barcode_salt	Barcode na ihe mejupụtara ya
+chapter_batch_expiry	Nọmba otu na ngwụcha
+chapter_khata	Akwụkwọ mbinye
+chapter_extra_till	Igbe ego ọzọ
+chapter_offline	Na-enweghị ịntanetị
+chapter_start	Malite
+bill_selling	Na-ere
+bill_settle	Nara ụgwọ
+bill_paid	Akwụrụ
+bill_next_line	Pịa ka i tinye ahịrị na-esote
+bill_settle_hint	Pịa ka i nara ụgwọ — ego aka ma ọ bụ UPI
+bill_upi_paid	UPI ₹ 162 · akwụrụ
+bill_paid_line	Akwụrụ · e melitere akwụkwọ ụbọchị
+lan_eyebrow	6 · IGBE EGO ỌZỌ
+lan_title	Igbe ego ọzọ na Wi-Fi ụlọ ahịa.
+cta_installers_note	A ga-etinye ihe nrụnye ebe a ozugbo nke ọ bụla gafere nrụnye na igwe ọhụrụ. Ruo mgbe ahụ, rịọ maka ngosi na WhatsApp.
+cta_whatsapp_soon	Ahịrị ngosi WhatsApp ga-emeghe n’oge na-adịghị anya. Ozi gị ga-abụ: “{message}”.
+acct_page_title	Akaụntụ — Tabiyat
+acct_lede	Otu akaụntụ maka saịtị na ngwa — otu fọm ahụ ma ị bụ onye ọhụrụ ma ọ bụ onye na-alọghachi.
+acct_email	Ozi-e
+acct_name_optional	Aha (nhọrọ)
+acct_password	Okwuntughe
+acct_continue	Gaa n’ihu
+acct_forgot	I chefuru okwuntughe?
+acct_reset_hint	Anyị ga-ezitere gị njikọ ntọgharị site n’ozi-e. Jiri otu adreesị ahụ i ji debanye aha.
+acct_send_reset	Ziga njikọ ntọgharị
+acct_cancel	Kagbuo
+acct_or_continue	ma ọ bụ gaa n’ihu na
+acct_phone	Ekwentị
+acct_mobile	Nọmba ekwentị
+acct_send_sms	Ziga koodu SMS
+acct_sms_code	Koodu SMS
+acct_sms_expired	Oge SMS agwụla — rịọ koodu ọhụrụ.
+acct_auth_timeout	Anyị enweghị ike iru ọrụ ịbanye. Lelee njikọ ịntanetị gị, wee mee ka ibe a dị ọhụrụ.
+acct_confirm_code	Kwado koodu
+acct_signed_in	Ị banyela
+acct_signed_in_as	Ị banyere dịka
+acct_status	Ọnọdụ
+acct_sign_in_methods	Ụzọ ịbanye
+acct_cloud_username	Aha njirimara igwe ojii
+acct_plan	Atụmatụ
+acct_resend_verify	Ziga ozi-e nkwenye ọzọ
+acct_sign_out	Pụọ
+acct_current_password	Okwuntughe dị ugbu a
+acct_email_for_password	Ozi-e maka ịbanye na okwuntughe
+acct_new_password	Okwuntughe ọhụrụ
+acct_confirm_new_password	Kwado okwuntughe ọhụrụ
+acct_add_way	Tinye ụzọ ọzọ isi banye
+acct_link_hint	Jikọọ ụzọ dị iche iche n’otu akaụntụ ka i nwee ike inweghachi ohere ma ọ bụrụ na otu adaa.
+acct_link_google	Jikọọ Google
+acct_link_microsoft	Jikọọ Microsoft
+acct_link_github	Jikọọ GitHub
+acct_link_phone	Jikọọ ekwentị
+acct_send_sms_link	Ziga SMS iji jikọọ
+acct_confirm_link_phone	Kwado ma jikọọ ekwentị
+shop_page_title	Ụlọ ahịa — Tabiyat
+shop_lede	Atụmatụ igwe ojii kwa afọ — a na-agbakwunye ụtụ isi n’oge ịkwụ ụgwọ. Ngwa Tabiyat zuru oke na ngwaọrụ gị na-anọgide n’efu ruo mgbe ebighị ebi, na-enweghị mgbasa ozi.
+shop_cart	Nkata
+shop_cart_empty_hint	Nkata gị tọgbọ chakoo. Tinye Steady, Swift ma ọ bụ Priority.
+shop_checkout	Kwụọ ụgwọ
+shop_clear	Hichapụ
+shop_checkout_hint	Ịkwụ ụgwọ na-abanye gị na Akaụntụ, wee bido ịkwụ ụgwọ.
+acct_billing_hint	Atụmatụ kwa afọ — ọnụ ụzọ ịkwụ ụgwọ na-agbakwunye ụtụ isi n’oge ịkwụ ụgwọ. Iji ya na ngwaọrụ gị na-anọgide n’efu ruo mgbe ebighị ebi. Nke ahaziri iche bụ atụmatụ ọnụahịa (ọ nwere ike ịdị ala karịa Steady ma ọ bụ ịdị elu karịa Priority).
+shop_cloud_plans	Atụmatụ igwe ojii
+acct_federated	Ịbanye site n’akaụntụ ọzọ
+acct_err_invalid_email	Tinye adreesị ozi-e ziri ezi.
+acct_err_weak_password	Jiri okwuntughe nwere opekata mpe mkpụrụedemede 6.
+acct_err_wrong_password	Okwuntughe ezighị ezi.
+acct_err_invalid_credential	Ozi-e ma ọ bụ okwuntughe ezighị ezi.
+acct_err_popup_closed	E mechiri windo ịbanye.
+acct_err_popup_cancelled	A kagburu ịbanye.
+acct_err_unauthorized_domain	A kwadoghị ngalaba a maka Firebase Auth.
+acct_err_method_disabled	A gbanyebeghị ụzọ ịbanye ahụ.
+acct_err_too_many	Ị nwaala ọtụtụ ugboro. Nwaa ọzọ emechaa.
+acct_err_phone_format	Jiri nọmba ekwentị zuru oke ya na koodu mba (dịka +91…).
+acct_err_sms_code	Koodu SMS ahụ ezighị ezi ma ọ bụ agwụla.
+acct_err_no_account	Ọ dịghị akaụntụ nwere ozi-e ahụ. Gaa n’ihu ka i mepụta otu, ma ọ bụ jiri ụzọ ọzọ.
+acct_err_recent_login	Maka nchekwa, banye ọzọ, wee nwaa mgbanwe a ọzọ.
+acct_err_credential_in_use	Akaụntụ ọzọ na-eji ụzọ ịbanye ahụ ugbu a.
+acct_err_email_in_use	Akaụntụ ọzọ na-eji ozi-e ahụ ugbu a.
+acct_err_already_linked	E jikọlarị ụzọ ahụ na akaụntụ a.
+acct_err_exists_other_method	Akaụntụ dị ugbu a nwere ozi-e a nke na-eji ụzọ ịbanye ọzọ. Jiri ụzọ ahụ banye mbụ, wee jikọọ nke a site na peeji akaụntụ gị.
+acct_err_generic	Ihe ezighị ezi mere.
+acct_method_password	Ozi-e na okwuntughe
+acct_pw_hint_change	Gbanwee okwuntughe gị. Ị ga-eji nke dị ugbu a kwado ya.
+acct_pw_hint_add	Tinye okwuntughe ka i nwekwa ike iji ozi-e banye (ọ bara uru ma ọ bụrụ na onye na-enye ọrụ ịbanye adịghị).
+acct_pw_change	Gbanwee okwuntughe
+acct_pw_add	Tinye okwuntughe
+acct_billing_off	A gbanyebeghị ịkwụ ụgwọ na API igwe ojii.
+price_quote	Atụmatụ ọnụahịa
+price_per_year	₹{amount}/afọ na-agụnyeghị ụtụ isi
+acct_pay_received	A natara ụgwọ — a na-emelite atụmatụ gị…
+acct_pay_declined	A jụrụ ịkwụ ụgwọ ahụ ma ọ bụ ọ dara
+acct_pay_failed_detail	{detail}. A gbanweghị atụmatụ gị.
+acct_checkout_closed	E mechiri ịkwụ ụgwọ — a kwụghị ụgwọ ọ bụla. Atụmatụ gị agbanweghị.
+acct_checkout_failed	Ịkwụ ụgwọ dara
+acct_pay_with	Kwụọ ụgwọ site na {provider}
+acct_plan_until	{plan} · ruo {date}
+acct_unavailable	Adịghị
+acct_continue_hint	Gaa n’ihu site n’ozi-e, onye na-enye ọrụ ịbanye, ma ọ bụ ekwentị.
+acct_signed_in_fallback	(ị banyela)
+acct_email_verified	E kwadoro ozi-e
+acct_email_unverified	A kwadobeghị ozi-e — lee igbe ozi gị
+acct_signed_in_phone	Ị banyere site n’ekwentị
+acct_none_listed	Ọ dịbeghị nke e depụtara
+acct_signed_in_status	Ị banyela.
+acct_created	E mepụtala akaụntụ. Lee ozi-e gị ka i kwado ya mgbe i nwere ohere.
+acct_reset_sent	Ọ bụrụ na akaụntụ dị maka ozi-e ahụ, njikọ ntọgharị nọ n’ụzọ. Lee igbe ozi gị.
+acct_another_method	ụzọ ọzọ
+acct_exists_via	Akaụntụ maka {email} dịlarị site na {method}. Jiri ụzọ ahụ banye mbụ, wee jikọọ onye na-enye ọrụ a site na peeji akaụntụ gị.
+acct_enter_current_pw	Tinye okwuntughe gị dị ugbu a.
+acct_relogin_retry	Pụọ ma banye ọzọ, wee nwaa ọzọ.
+acct_pw_mismatch	Okwuntughe ọhụrụ na nkwenye adabaghị.
+acct_pw_updated	E melitere okwuntughe.
+acct_enter_email_pw	Tinye ozi-e ị ga-eji maka ịbanye na okwuntughe.
+acct_pw_added	E tinyere okwuntughe. Ị nwekwara ike iji ozi-e banye ugbu a.
+acct_method_linked	E jikọrọ ụzọ ịbanye.
+acct_phone_linked	E jikọrọ ekwentị na akaụntụ a.
+acct_verify_sent	E zigara ozi-e nkwenye — lee igbe ozi gị.
+shop_pricing_soon	Ọnụahịa na-abịa n’oge na-adịghị anya
+shop_request_quote	Rịọ maka atụmatụ ọnụahịa
+shop_add_to_cart	Tinye na nkata
+shop_notify_later	Gwa m emechaa
+shop_included	Agụnyere
+shop_in_cart	{plan} dị na nkata gị.
+shop_remove	Wepụ
+shop_cart_is_empty	Nkata tọgbọ chakoo.
+shop_prices_unpublished	E bipụtabeghị ọnụahịa maka ịzụta ngwaahịa a n’onwe gị. Rịọ maka atụmatụ ọnụahịa ahaziri iche ma ọ bụ lọghachi emechaa.
+shop_cart_cleared	E hichapụrụ nkata.
+plan_free_title	N’efu ruo mgbe ebighị ebi
+plan_free_blurb	Ngwaahịa zuru oke na ngwaọrụ gị. Enweghị ụgwọ igwe ojii.
+plan_steady_blurb	Igwe ojii dị ndụ · 10 GB · ọsọ nnyefe data dị ala
+plan_swift_blurb	Igwe ojii dị ndụ · 25 GB · ọsọ nnyefe data etiti
+plan_priority_blurb	Igwe ojii dị ndụ · 50 GB · ọsọ nnyefe data nkịtị kachasị elu
+plan_custom_title	Ahaziri iche
+plan_custom_blurb	Oke na ọsọ nnyefe data e kwekọrịtara. Atụmatụ ọnụahịa nwere ike ịdị ala karịa Steady ma ọ bụ ịdị elu karịa Priority.
+boot_loading	Na-ebu…
+boot_starting	Na-amalite…
+boot_reload	Buo ọzọ
+boot_slow	Njikọ dị nwayọọ nwere ike iwe obere oge karịa.
+boot_load_failed	Enweghị ike ibu ibe a. Lelee njikọ ịntanetị gị.
+boot_start_failed	Ibe a enweghị ike ịmalite.
+boot_no_webgl	Ibe a chọrọ WebGL, nke a gbanyụrụ na ihe nchọgharị a.
+lang_search_placeholder	Chọọ n’ime asụsụ {n}…
+lang_search_label	Chọọ asụsụ
+lang_no_match	Ọ dịghị ihe dabara

@@ -1,0 +1,237 @@
+# Estonian — Eesti (et). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Näide
+download_free	Laadi tasuta alla
+whatsapp_for_a_demo	Demo WhatsAppis
+free_on_android_windows_and	Tasuta Androidile, Windowsile ja Linuxile.
+the_pharmacy_counter	apteegi lett
+pharmacy_counter	Apteegi lett
+tabiyat_the_pharmacy_counter	TABIYAT · APTEEGI LETT
+pharmacy_counter_offline_your_books	Apteegi lett. Võrguta. Sinu raamatupidamine.
+medicines_barcode_and_salt_search	Ravimid, otsing vöötkoodi ja toimeaine järgi, partii ja säilivusaeg sinu enda arvestuseks — sinu seadmetes. Ainult omaniku märked; kunagi mitte näiline ravimiseaduse järgimine.
+tap_the_bill_to_walk	Puuduta tšekki, et läbida letimüük
+cash_memo	Kassatšekk
+ready	Valmis
+total	Kokku
+tap_to_add_the_first	Puuduta, et lisada esimene ravim
+example_pharmacy_lines_not_a	Näidisread apteegist, mitte päris kassa. Tabiyat järgib sama teed: müük → arveldus → päevaraamat.
+n_2_counter_sell	2 · LETIMÜÜK
+medicine_quantity_pay_three_taps	Ravim, kogus, makse — kolm puudutust.
+upi_qr_ready	UPI QR valmis
+example_bill	Näidistšekk
+fast_counter_billing	Kiire arveldus leti juures
+add_the_line_set_the	Lisa rida, määra kogus, arvelda — sularaha, UPI või jagatud.
+gst_tax_invoice_or_cash	GST-maksuarve või kassatšekk
+the_bill_lane_you_need	Arve tüüp, mida müük vajab.
+day_book_follows	Päevaraamat järgneb
+every_tender_lands_in_books	Iga makse jõuab raamatupidamisse, kui müügi sulged.
+n_3_barcode_salt	3 · VÖÖTKOOD JA TOIMEAINE
+scan_the_barcode_or_find	Skanni vöötkood — või leia toimeaine järgi.
+search	Otsing
+composition_paracetamol_strip_of_10	Koostis: paratsetamool · 10-tableti blister
+salt_amoxicillin	Toimeaine: amoksitsilliin
+ranks_barcode_name_and_composition	Järjestab vöötkoodi, nime ja koostise koos.
+wedge_scanner_or_type_enter	Klaviatuurina töötav skanner või Enter — rida jõuab tšekile.
+barcode_first	Kõigepealt vöötkood
+scan_or_paste_the_code	Skanni või kleebi kood; ilmub kataloogi vaste.
+salt_composition	Toimeaine / koostis
+type_the_salt_when_the	Sisesta toimeaine, kui klient ei öelnud kaubanime.
+owner_rx_schedule_h_flags	Omaniku märked: retsept / Schedule H
+reminders_you_set_not_a	Sinu seatud meeldetuletused — mitte seadusjärgne register ega meditsiiniline nõuanne.
+n_4_batch_expiry	4 · PARTII JA SÄILIVUSAEG
+batch_and_expiry_on_your	Partii ja säilivusaeg sinu raamatupidamises — hoiatused omanikule.
+buy_batch_a12	Ost · partii A12
+expires_2027_03_alert_in	Aegub 2027-03 · hoiatus 7 päeva pärast
+ors_sachets_batch_b04	ORS-kotikesed · partii B04
+expires_2026_11_near_expiry	Aegub 2026-11 · „aegub peagi“ riba raamatupidamises
+shop_bookkeeping_only_not_drugs	Ainult poe raamatupidamine — mitte ravimiseaduse järgimine.
+batch_on_buy	Partii ostul
+record_batch_and_expiry_when	Salvesta partii ja säilivusaeg, kui kaup saabub.
+near_expiry_alerts	Aegumise hoiatused
+books_and_sell_can_hint	Raamatupidamine ja Müük võivad märku anda enne, kui kuupäev möödub.
+owner_practice	Omaniku praktika
+fefo_hints_and_rx_notes	FEFO vihjete ja retseptimärkuste järgimine on sinu otsustada — Tabiyat salvestab selle, mis sisestad.
+n_5_khata	5 · VÕLAVIHIK
+customer_credit_and_supplier_dues	Klientide krediit ja tarnijate võlad ühes osapoolte raamatus.
+mehta_clinic_customer	Mehta kliinik · Klient
+due_from_earlier	Varasem võlg
+today_s_sale_due	+ tänane ost (võlgu)
+balance	Saldo
+settle_later_part_cash_part	Arvelda hiljem — osaliselt sularahas, osaliselt UPI-ga. Tarnijate võlad on samas vaates Osapooled.
+due_on_the_bill	Tšeki võlgnevus
+leave_a_balance_on_khata	Jäta saldo võlavihikusse ilma eraldi raamatupidamisrakenduseta.
+supplier_buys_too	Ka ostud tarnijatelt
+who_you_owe_updates_when	Sinu võlad uuenevad, kui kaup saabub.
+auditable	Auditeeritav
+who_when_and_how_much	Kes, millal ja kui palju jääb päevaraamatusse.
+n_6_internet_down	6 · INTERNET MAAS?
+the_internet_drops_the_counter	Internet kaob. Kassa müüb edasi.
+router_no_internet	Ruuter: internetti pole
+main_counter_selling_and_settling	Peakassa: müüb ja arveldab
+second_till_joined_on_your	Teine kassa: ühendatud sinu enda Wi-Fi-võrku
+books_live_on_the_shop	Raamatupidamine asub poe seadmetes
+when_the_internet_drops_nothing	Kui internet kaob, ei jää apteegi leti juures miski seda ootama.
+one_server_lan_clients	Üks server, LAN-kliendid
+extra_tills_share_the_same	Lisakassad kasutavad poe võrgu kaudu sama raamatupidamist.
+n_7_free_forever_locally	7 · KOHAPEAL IGAVESTI TASUTA
+free_forever_on_your_devices	Igavesti tasuta sinu seadmetes.
+no_per_bill_charge	Tšekipõhist tasu pole
+no_fee_per_sale_medicine	Kohalikul paigaldusel pole tasu müügi, ravimi, kassa ega töötaja PIN-koodi kohta.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Sama Tabiyat telefonis ja lauaarvuti kassas.
+optional_kumkaj_cloud	Valikuline Kumkaj Cloud
+yearly_steady_6k_swift_12k	Aastas Steady ₹6k · Swift ₹14k · Priority ₹28k maksudeta (või kohandatud pakkumine). Ostmine: /shop.
+n_8_start	8 · ALUSTA
+put_tabiyat_on_the_counter	Pane Tabiyat letil tööle.
+download_free_or_whatsapp_for	Laadi tasuta alla või küsi WhatsAppis tutvustust, mis arvestab sinu apteeki ja linna.
+privacy	Privaatsus
+terms	Tingimused
+cancellation	Tühistamine
+cloud_shop	Pilvepood
+account	Konto
+chapter_counter_sell	Letimüük
+chapter_barcode_salt	Vöötkood ja toimeaine
+chapter_batch_expiry	Partii ja säilivusaeg
+chapter_khata	Võlavihik
+chapter_extra_till	Lisakassa
+chapter_offline	Võrguta
+chapter_start	Algus
+bill_selling	Müük käib
+bill_settle	Arveldus
+bill_paid	Makstud
+bill_next_line	Puuduta, et lisada järgmine rida
+bill_settle_hint	Puuduta arveldamiseks — sularaha või UPI
+bill_upi_paid	UPI ₹ 162 · makstud
+bill_paid_line	Makstud · päevaraamat uuendatud
+lan_eyebrow	6 · LISAKASSA
+lan_title	Veel üks kassa poe Wi-Fi-võrgus.
+cta_installers_note	Paigaldajad ilmuvad siia, kui igaüks on läbinud puhtas masinas paigaldamise testi. Seni küsi demo WhatsAppis.
+cta_whatsapp_soon	WhatsAppi demoliin avaneb peagi. Sinu sõnum on: „{message}“.
+acct_page_title	Konto — Tabiyat
+acct_lede	Üks konto saidi ja rakenduste jaoks — sama vorm, olgu sa uus või naasev kasutaja.
+acct_email	E-post
+acct_name_optional	Nimi (valikuline)
+acct_password	Parool
+acct_continue	Jätka
+acct_forgot	Unustasid parooli?
+acct_reset_hint	Saadame lähtestuslingi e-postiga. Kasuta sama aadressi, millega registreerusid.
+acct_send_reset	Saada lähtestuslink
+acct_cancel	Tühista
+acct_or_continue	või jätka teenusega
+acct_phone	Telefon
+acct_mobile	Mobiilinumber
+acct_send_sms	Saada SMS-kood
+acct_sms_code	SMS-kood
+acct_sms_expired	SMS-seanss aegus — taotle uus kood.
+acct_auth_timeout	Sisselogimisteenustega ei õnnestunud ühendust saada. Kontrolli internetiühendust ja värskenda lehte.
+acct_confirm_code	Kinnita kood
+acct_signed_in	Sisse logitud
+acct_signed_in_as	Sisse logitud kui
+acct_status	Olek
+acct_sign_in_methods	Sisselogimisviisid
+acct_cloud_username	Pilve kasutajanimi
+acct_plan	Pakett
+acct_resend_verify	Saada kinnitusmeil uuesti
+acct_sign_out	Logi välja
+acct_current_password	Praegune parool
+acct_email_for_password	E-post parooliga sisselogimiseks
+acct_new_password	Uus parool
+acct_confirm_new_password	Kinnita uus parool
+acct_add_way	Lisa veel üks sisselogimisviis
+acct_link_hint	Seo mitu viisi sama kontoga, et saaksid ligipääsu taastada, kui üks ei tööta.
+acct_link_google	Seo Google
+acct_link_microsoft	Seo Microsoft
+acct_link_github	Seo GitHub
+acct_link_phone	Seo telefon
+acct_send_sms_link	Saada sidumiseks SMS
+acct_confirm_link_phone	Kinnita ja seo telefon
+shop_page_title	Pood — Tabiyat
+shop_lede	Aastased pilvepaketid — maks lisandub maksmisel. Terve Tabiyat rakendus sinu enda seadmetes jääb igavesti tasuta ja reklaamideta.
+shop_cart	Ostukorv
+shop_cart_empty_hint	Sinu ostukorv on tühi. Lisa Steady, Swift või Priority.
+shop_checkout	Vormista ost
+shop_clear	Tühjenda
+shop_checkout_hint	Ostu vormistamisel logid esmalt lehel Konto sisse, seejärel algab makse.
+acct_billing_hint	Aastased paketid — maksu lisab makseteenus maksmisel. Kohalik kasutus jääb igavesti tasuta. Kohandatud pakett on pakkumise põhjal (võib olla alla Steady või üle Priority).
+shop_cloud_plans	Pilvepaketid
+acct_federated	Föderatiivne sisselogimine
+acct_err_invalid_email	Sisesta kehtiv e-posti aadress.
+acct_err_weak_password	Kasuta vähemalt 6 märgiga parooli.
+acct_err_wrong_password	Vale parool.
+acct_err_invalid_credential	E-post või parool on vale.
+acct_err_popup_closed	Sisselogimisaken suleti.
+acct_err_popup_cancelled	Sisselogimine tühistati.
+acct_err_unauthorized_domain	See domeen pole Firebase Authi jaoks volitatud.
+acct_err_method_disabled	See sisselogimisviis pole veel lubatud.
+acct_err_too_many	Liiga palju katseid. Proovi hiljem uuesti.
+acct_err_phone_format	Kasuta täielikku telefoninumbrit koos riigikoodiga (nt +91…).
+acct_err_sms_code	See SMS-kood on vale või aegunud.
+acct_err_no_account	Selle e-postiga kontot pole. Jätka, et see luua, või kasuta muud viisi.
+acct_err_recent_login	Turvalisuse huvides logi uuesti sisse ja proovi siis seda muudatust uuesti.
+acct_err_credential_in_use	Seda sisselogimisviisi kasutab juba teine konto.
+acct_err_email_in_use	Seda e-posti kasutab juba teine konto.
+acct_err_already_linked	See viis on selle kontoga juba seotud.
+acct_err_exists_other_method	Selle e-postiga konto on juba olemas, kuid teise sisselogimisviisiga. Logi esmalt sisse selle viisiga ja seo siis see konto lehel.
+acct_err_generic	Midagi läks valesti.
+acct_method_password	E-post ja parool
+acct_pw_hint_change	Muuda oma parooli. Kinnitad muudatuse praeguse parooliga.
+acct_pw_hint_add	Lisa parool, et saaksid sisse logida ka e-postiga (kasulik, kui mõni teenusepakkuja pole saadaval).
+acct_pw_change	Muuda parooli
+acct_pw_add	Lisa parool
+acct_billing_off	Arveldus pole pilve API-s veel lubatud.
+price_quote	Hinnapakkumine
+price_per_year	₹{amount}/aastas maksudeta
+acct_pay_received	Makse laekus — värskendame sinu paketti…
+acct_pay_declined	Makse lükati tagasi või see ebaõnnestus
+acct_pay_failed_detail	{detail}. Sinu paketti ei muudetud.
+acct_checkout_closed	Ostu vormistamine suleti — makset ei tehtud. Sinu pakett on muutmata.
+acct_checkout_failed	Ostu vormistamine ebaõnnestus
+acct_pay_with	Maksa teenusega {provider}
+acct_plan_until	{plan} · kuni {date}
+acct_unavailable	Pole saadaval
+acct_continue_hint	Jätka e-posti, teenusepakkuja või telefoniga.
+acct_signed_in_fallback	(sisse logitud)
+acct_email_verified	E-post kinnitatud
+acct_email_unverified	E-post pole veel kinnitatud — vaata postkasti
+acct_signed_in_phone	Sisse logitud telefoniga
+acct_none_listed	Veel pole ühtegi
+acct_signed_in_status	Oled sisse logitud.
+acct_created	Konto loodud. Kontrolli e-posti ja kinnita konto, kui saad.
+acct_reset_sent	Kui selle e-postiga on konto olemas, on lähtestuslink teel. Vaata postkasti.
+acct_another_method	muu viis
+acct_exists_via	Aadressi {email} jaoks on konto juba olemas viisiga {method}. Logi esmalt sisse sel viisil ja seo siis see teenusepakkuja konto lehel.
+acct_enter_current_pw	Sisesta praegune parool.
+acct_relogin_retry	Logi välja ja uuesti sisse, seejärel proovi uuesti.
+acct_pw_mismatch	Uus parool ja kinnitus ei ühti.
+acct_pw_updated	Parool uuendatud.
+acct_enter_email_pw	Sisesta e-post parooliga sisselogimiseks.
+acct_pw_added	Parool lisatud. Nüüd saad sisse logida ka e-postiga.
+acct_method_linked	Sisselogimisviis seotud.
+acct_phone_linked	Telefon on selle kontoga seotud.
+acct_verify_sent	Kinnitusmeil saadetud — vaata postkasti.
+shop_pricing_soon	Hinnad peagi
+shop_request_quote	Küsi hinnapakkumist
+shop_add_to_cart	Lisa ostukorvi
+shop_notify_later	Teavita mind hiljem
+shop_included	Sisaldub
+shop_in_cart	{plan} on sinu ostukorvis.
+shop_remove	Eemalda
+shop_cart_is_empty	Ostukorv on tühi.
+shop_prices_unpublished	Selle toote iseteenindushindu pole veel avaldatud. Küsi kohandatud hinnapakkumist või vaata hiljem uuesti.
+shop_cart_cleared	Ostukorv tühjendatud.
+plan_free_title	Igavesti tasuta
+plan_free_blurb	Kogu kohalik toode sinu seadmetes. Pilvetasu pole.
+plan_steady_blurb	Aktiivne pilv · 10 GB · väiksem ribalaius
+plan_swift_blurb	Aktiivne pilv · 25 GB · keskmine ribalaius
+plan_priority_blurb	Aktiivne pilv · 50 GB · suurim standardne ribalaius
+plan_custom_title	Kohandatud
+plan_custom_blurb	Kokkulepitud kvoot ja ribalaius. Pakkumine võib olla alla Steady või üle Priority.
+boot_loading	Laadimine…
+boot_starting	Käivitamine…
+boot_reload	Laadi uuesti
+boot_slow	Aeglase ühenduse korral võib see veidi kauem aega võtta.
+boot_load_failed	Seda lehte ei õnnestunud laadida. Kontrolli ühendust.
+boot_start_failed	Seda lehte ei õnnestunud käivitada.
+boot_no_webgl	See leht vajab WebGL-i, mis on selles brauseris välja lülitatud.
+lang_search_placeholder	Otsi {n} keele seast…
+lang_search_label	Keelte otsing
+lang_no_match	Ükski keel ei vasta

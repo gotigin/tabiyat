@@ -1,0 +1,951 @@
+# Lithuanian — Lietuvių (lt). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Brūkšninis kodas / EAN
+composition_ph	Druska / kompozicija (galima ieškoti)
+schedule_h_off	H tvarkaraštis – išjungta (savininko vėliavėlė)
+schedule_h_on	H tvarkaraštis – įjungta (savininko vėliavėlė)
+rx_expected_off	Tikimasi Rx – išjungta (savininko vėliavėlė)
+rx_expected_on	Tikimasi Rx – įjungta (savininko vėliavėlė)
+rx_note_ph	Recepto lapelis (neprivaloma – jūsų formuluotė)
+batch_ph	Partijos Nr.
+expiry_ph	Galiojimo laikas (YYYY-MM-DD)
+expiry_alerts	Įspėjimai apie galiojimo pabaigą (per kitas 7 dienas)
+expiry_none	Per kitas 7 dienas partijos nesibaigs.
+rx_nudge	Savininkas pažymėjo Rx / H tvarkaraštį – pridėkite pastabą, jei reikia.
+unlock	Atrakinti
+sell	Pardavimas
+buy	Pirkimas
+books	Dienos knyga
+books_help	Šios dienos padėtis. Pardavimas = pinigai į kasą. Pirkimas = pirkimai ir išlaidos. Šalys = kredito klientai ir tiekėjai.
+buy_help	Išlaidų orderiai ir tiekėjų sąskaitos (pinigai iš). Į sąskaitą lieka šalies knygoje.
+sell_money_in	Parduok vaistus
+buy_money_out	Išlaida / tiekėjo sąskaita
+record_purchase	Įrašyti pirkimą
+add_expense	Išlaidų orderis
+bank_book	Banko knyga
+credit_help	Šalies id unikalus (vardai gali kartotis). Klientas veda kredito sąskaitą (skolingas mums); tiekėjas parduoda mums atsargas (mes skolingi); abu tinka. Knygos lieka atskiros; ataskaitos rodo neto.
+party_kind_ph	Vaidmenys: Klientas, Tiekėjas, abu…
+reports_help	Dienos knyga, skolininkai ir kreditoriai, banko knyga, išlaidų orderiai, pelnas ir nuostolis.
+reports_today	Dienos knyga (šiandien)
+reports_month	Pelnas ir nuostolis (mėnuo)
+reports_aging	Neapmokėta / Dr-Cr
+reports_balance_sheet	Balansas
+reports	Banko knyga ir P/N
+undo	Anuliuoti
+stock_minus	− Atsargos
+stock_plus	+ Atsargos
+settle_cash	Uždaryti grynais
+settle_card	Uždaryti kortele
+items	Vaistai
+nav_items	Vaistai
+items_help	Norėdami redaguoti elementą, bakstelėkite jį. Naujas elementas išvalo formą. Ieškokite pagal pavadinimą arba trumpąjį kodą, nustatykite kainą (tinka 0), tada Pridėti. Jau užregistruoti pardavimai išlaiko vardą, kuriuo jie buvo apkaltinti.
+add_item	Pridėti prekę
+new_item	Nauja prekė
+adding_item	Pridedama nauja prekė
+editing_item	Redagavimas
+save	Išsaugoti
+remove	Pašalinti
+removed_items	Pašalintos prekės
+removed_help	Atkūrimas grąžina prekę į elementus tiksliai tokią, kokia ji buvo – kaina, nuotrauka ir kategorija.
+restore_item	Atkurti
+empty_catalog	Vaistų dar nėra.
+total	Iš viso
+cash	Grynais
+upi	UPI
+card	Kortelė
+credit	Šalys
+clear	Išvalyti
+today_prefix	Šiandien
+owed	neapmokėta
+back	Atgal
+sold_out	Nėra
+restock	Papildyti
+not_tracked	Nesekama
+in_stock	sandėlyje
+marked_sold_out	Pažymėta kaip nėra
+qty	Svoris/Kiekis
+actual	Faktinis
+applied	Pritaikyta
+note_ph	Pastaba (nebūtina)
+rounded	APVALINTA
+split	Dalinti
+bill_item_layout	Prekių išdėstymas
+bill_item_layout_columns	Stulpeliai
+bill_item_layout_stacked	Eilutėmis
+bill_item_header	Stulpelių antraštės
+bill_item_name	Vaisto pavadinimas
+bill_item_qty	Kiekis
+bill_item_price	Kaina
+bill_item_amount	Suma
+bill_item_note	Rx / pardavimo pastaba
+bill_item_col_sep	Stulpelių linijos
+slip_col_width	Plotis (mm)
+paper_heading	Virtualus popierius
+paper_size	{w} × {h} mm
+paper_roll	{w} mm ritinys
+paper_not_set	popierius dar nežinomas
+na	nėra
+virtual_width_mm	Virtualus plotis (mm)
+virtual_length_mm	Virtualus ilgis (mm)
+reported_width_mm	Praneštas plotis (mm)
+reported_length_mm	Praneštas ilgis (mm)
+reported_paper	Pranešta: {paper}
+virtual_paper	Virtualus: {paper}
+printer_paper_help	Praneštas – tai popierius, kuriam nustatyta šio spausdintuvo tvarkyklė; programa jį tik nuskaito, o „nėra“ reiškia, kad nėra tvarkyklės, kurios būtų galima paklausti. Virtualus – tai popierius, kuris, jūsų teigimu, iš tikrųjų yra spausdintuve, milimetrais; tuščias ilgis reiškia ritinį. Spausdintuvas spausdina ant savo popieriaus; virtualus popierius pasako programai, kiek jo yra tikras popierius – peržiūrai, puslapio ilgiui ir kvito vietai. Rasti spausdintuvus užpildo tuščią virtualų popierių ir niekada nekeičia jūsų nustatyto.
+preview_help	Šis kvitas toks, koks spausdinamas žemiau pasirinktu spausdintuvu, tikru dydžiu ant jo virtualaus popieriaus. Balta – kur spausdinama, pilko popieriaus spausdintuvas nepasiekia, o išblukęs rašalas nukerpamas. Devyni langeliai yra popierius: bakstelėkite ten, kur turi būti kvitas. Ilgas kvitas tęsiasi kituose puslapiuose. Spausdintuvo pasirinkimas keičia tik peržiūrą.
+slip_col_start	Pradžios tarpas (px)
+slip_col_end	Pabaigos tarpas (px)
+slip_columns	Stulpeliai
+slip_col_header	Antraštė
+slip_columns_help	Kiekvieno stulpelio plotis apima jo pradžios ir pabaigos tarpą. Tekstas laužomas savo stulpelio viduje; tai, kas išeina už turinio pločio, nukerpama – popieriuje ir peržiūroje.
+bill_total_qty_label	Bendro kiekio etiketė
+bill_total_subtotal_label	Tarpinės sumos etiketė
+bill_total_grand_label	Galutinės sumos etiketė
+bill_total_paid_label	Sumokėtos sumos etiketė
+bill_meta_pair	Dalintis eilute su
+bill_pair_alone	Viena
+bill_item_piece_on	Įjungta
+bill_item_piece_off	Išjungta
+bill_total_qty	Bendras kiekis
+bill_total_subtotal	Tarpinė suma
+bill_total_grand	Galutinė suma
+bill_total_number_under	Skaičius po
+bill_total_caption_under	Etiketė po
+bill_total_own_line	Atskira eilutė
+bill_total_caption_with	Prie skaičiaus
+bill_total_caption_none	Be etiketės
+bill_total_place_help	„Atskira eilutė“ spausdina šią sumą atskirai. Po stulpeliu jos skaičius spausdinamas tame prekių stulpelyje, šios eilutės dydžiu ir storiu; sumos dalijasi viena eile, kol kuris nors stulpelis užimamas, tada pradedama nauja eilė. Etiketė eina prie skaičiaus, po kitu stulpeliu arba praleidžiama. Mokesčio, aptarnavimo, apvalinimo ir mokėjimo eilutės seka „Tarpinė suma“.
+kot_unassigned	Nepriskirta
+settings_hub_help	Atidarykite po vieną sritį — mažiau slinkimo, aiškesni pasirinkimai.
+settings_sec_language	Kalba ir valiuta
+settings_sec_country	Šalis ir mokestis
+settings_sec_tills	Kiti įrenginiai
+settings_sec_brand	Jūsų prekės ženklas
+settings_sec_units	Vienetai ir perskaičiavimai
+settings_sec_pickers	Mokesčių tarifai
+settings_sec_printers	Spausdintuvai
+settings_sec_bill	Bill & Slip formatas
+settings_sec_selling	Schemos ir pardavimai
+settings_sec_alerts	Įspėjimai
+alerts_help	Kiek laiko būsenos pranešimai lieka ekrane jums (šis prisijungimas).
+snack_secs_ph	Sekundės (3–60, numatyta 10)
+snack_secs_save	Išsaugoti įspėjimo laiką
+snack_secs_saved	Įspėjimo laikas išsaugotas — {n} sekundės
+settings_sec_backup	Atsarginė kopija ir atkūrimas
+settings_sec_diag	Diagnostika
+diag_privacy_help	Žurnalai lieka šiame įrenginyje. Paslaptys (PIN, slaptažodžiai) niekada nesaugomos. Paketo bendrinimas už įrenginio ribų kiekvieną kartą reikalauja jūsų aiškaus sutikimo — niekada neparduodama ir neteikiama trečiosioms šalims.
+diag_level	Išsamumo lygis
+diag_level_error	Klaidos
+diag_level_warn	Įspėjimai
+diag_level_info	Informacija
+diag_level_debug	Derinimas
+diag_support_start	Pradėti 30 min. pagalbos seansą
+diag_support_stop	Baigti pagalbos seansą
+diag_support_started	Pagalbos seansas įjungtas — Derinimo detalės 30 minučių
+diag_support_ended	Pagalbos seansas baigtas
+diag_export_local	Eksportuoti vietinę kopiją
+diag_export_local_done	Vietinė diagnostika paruošta {path} — pasirinkite, kur išsaugoti kopiją
+diag_approve_send	Patvirtinti bendrinimą už įrenginio
+diag_send_help	Sutikimas vienam paketui, paskui baigiasi. Laikina — tik produktui taisyti ar gerinti. Nesidalijama su trečiosiomis šalimis. Veikia Linux, Windows, macOS ir Android.
+diag_send_approved	Bendrinimas patvirtintas vienam paketui (greit baigsis)
+diag_export_send	Sukurti bendrinimo paketą (reikia sutikimo)
+diag_export_send_done	Bendrinimo paketas paruoštas {path} — pasirinkite, kur išsaugoti, tada siųskite tik Kumkaj pagalbai
+diag_save_bundle	Išsaugoti diagnostikos kopiją
+diag_bundle_saved	Diagnostikos kopija išsaugota {path}
+diag_bundle_failed	Diagnostikos kopijos ten išsaugoti nepavyko — bandykite dar kartą
+diag_clear	Išvalyti diagnostikos žurnalus
+diag_cleared	Diagnostikos žurnalai išvalyti
+sidebar_settings	Šoninė juosta
+sidebar_settings_help	Tos pačios piktogramos kaip šoniniame bėgelyje. Vilkite eilutę, kad pertvarkytumėte. Perjunkite, kad rodytumėte ar slėptumėte. Nustatymai ir Užraktas visada lieka juostoje.
+sidebar_always_on_short	Visada įjungta
+sidebar_menu_items	Prekės
+sidebar_enable_all	Įjungti visus
+sidebar_disable_all	Išjungti visus
+sidebar_order_saved	Šoninės juostos tvarka išsaugota
+sidebar_visibility_saved	Šoninės juostos matomumas išsaugotas
+sales	Pardavimai
+day_close	Dienos uždarymas
+reports_expenses	Banko knyga ir P/N
+nav_reports	Ataskaitos
+nav_settings	Nustatymai
+nav_lock	Užrakinti
+all_items	Visos prekės
+frequent	Dažni
+added_items	Pridėta prekė(-ės)
+added_items_empty	Šioje sąskaitoje dar nieko nėra – pridėkite elementą iš Visos prekės arba kategorijos.
+frequent_config_help	Daugiausia parduotų prekių iš užpildytų sąskaitų. Nustatykite, kiek dienų žiūrėti ir kiek elementų rodyti.
+frequent_days_ph	Dienos (1)
+frequent_limit_ph	Prekės (24)
+frequent_apply	Taikyti
+frequent_saved	Dažnas: paskutinė (-os) {d} diena (-os), populiariausios {n} – {c} prekės
+frequent_empty	Šiuo laikotarpiu dar nėra užbaigtų pardavimų — uždarykite sąskaitą (₹0 leidžiama, jei Nustatymai taip sako) ir jos pasirodys čia.
+zero_sales	Nulinės vertės pardavimai
+zero_sales_help	Leisti prekes, kurių kaina yra 0 rupijų, o sąskaitas apmokėti 0 rupijų (nemokamai / savininko pageidavimu). Įjungta pagal numatytuosius nustatymus, todėl nemokami viršeliai vis tiek rodomi dažnose ir dieninėse knygose.
+zero_sales_on	Leisti ₹0
+zero_sales_off	Reikalauti kainos
+zero_sales_saved_on	Nulinės vertės pardavimai leidžiami
+zero_sales_saved_off	Pardavimai turi turėti kainą virš ₹0
+added	Pridėta
+owes_word	skolingas
+selected_word	Pasirinkta
+chip_clear_credit	išvalyti — Kreditas arba imti avansą
+chip_missing_customer	Pasirinkto kliento nėra — rinkitės dar kartą
+chip_no_customer	Kliento dar nėra — įveskite vardą, tada bakstelėkite Kreditas
+credit_summary_fmt	{} klientų · atviras kreditas {} · laikomi avansai {}
+recent_label	Naujausi:
+inventory	Atsargos
+branches	Filialai
+credit_customers	Šalys (kreditas ir tiekėjai)
+customer_name_ph	Šalies pavadinimas
+new_customer_ph	Naujas šalies pavadinimas
+item_price_ph	Kaina
+start_template	Produktas
+team	Komanda
+team_pins	Komanda ir PIN
+my_pin_settings	Mano PIN
+settings_hub_help_my_pin	Pakeiskite šiame įrenginyje prisijungusio asmens atrakinimo PIN.
+team_self_help	Vienas prisijungimas: naujas PIN, naujas slaptažodis arba abu. Palikite laukelį tuščią, kad išlaikytumėte tai, ką turite. Klauskite Savininko, jei reikia kitų ekranų ar teisių.
+pick	Rinktis
+advance	Avansas
+owner	Savininkas
+staff	Personalas
+photo	Nuotrauka
+ok	OK
+this_shop	Serveris
+extra_till	Klientas
+off	Išjungta
+server	Serveris
+client	Klientas
+language_currency	Kalba ir valiuta
+language	Kalba
+language_setup_hint	Sekite šio įrenginio kalba arba pasirinkite patys.
+lang_follow_platform	Įrenginio kalba
+lang_pick_user	Rinktis kalbą
+lang_platform_now	Įrenginio kalba dabar
+selected_language	Pasirinkta
+this_device	ŠIS ĮRENGINYS
+device_use_q	Kaip bus naudojamas šis įrenginys?
+choose_server	Pasirinkite serverį
+choose_server_hint	Atidarykite esamą serverį arba sukurkite kitam verslui.
+create_new_server	Sukurti naują serverį
+open_server	Atidaryti
+new_server_name_ph	Naujo serverio pavadinimas (nebūtina)
+server_remove_pin_ph	Savininko PIN serveriui pašalinti
+only_owner_remove_server	Tik Savininkas gali pašalinti serverį
+owner_pin_remove_server	Šiam serveriui pašalinti reikia savininko PIN
+device_setup_help	Šis įrenginys gali būti parduotuvė (Serveris) arba papildoma kasa (Klientas). Vieno atidarymas neištrina kito. Susietas Klientas prisimena parduotuvę — kiekvieno paleidimo iš naujo nereikia susiejimo kodo. Dar nėra Serverio — «Atkurti iš atsarginės kopijos» atidaro knygas iš pasirinkto failo (tie patys patikrinimai kaip Atkurti Nuostatose).
+currency	Valiuta
+backup	Atsarginė kopija
+use	Naudoti
+dont_use	Nenaudoti
+add_branch	Pridėti filialą
+add_conversion	Pridėti perskaičiavimą
+add_dishes_items	Pridėti elementus
+add_item_plain	Pridėti prekę
+add_note	Pridėti pastabą
+add_opening_balance	Pridėti pradinį likutį
+add_staff	Pridėti personalą
+add_unit	Pridėti vienetą
+add_use_name	Pridėti / naudoti šį vardą
+allow_extra_tills	Leisti papildomas kasas
+amend	Taisyti
+apply_country_pack	Taikyti šalies paketą
+datetime_appearance	Datos ir laiko išvaizda
+datetime_appearance_help	Knygos viduje laiko RFC3339 pirmuosius metus. Tai tik keičia tai, kaip datos ir laikrodžiai atrodo sąskaitose, ataskaitose ir ekrane.
+datetime_example	Pavyzdys dabar: {ex}
+date_order	Datos tvarka
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Laikrodis
+time_format_24h	24 valandos
+time_format_12h	12 valandų
+attach_bill_photo	Pridėti sąskaitos nuotrauką
+attach_pdf	Pridėti PDF
+attach_photo	Pridėti nuotrauką
+attachments_last_expense	Priedai (paskutinė išlaida)
+bank	Bankas
+bank_in	Į banką
+bank_out	Iš banko
+bank_reconciliation	Banko suderinimas
+bank_to_till	Bankas → kasa
+book_add_dish	Knyga — pridėti prekę
+book_opening_credit	Knyga — pradinis kreditas
+branch_name_sell_ph	Filialo, iš kurio parduodama, pavadinimas
+bring_my_book	Atnešti mano knygą
+business_tax_id_ph	Verslo mokesčio id
+caption_bank	BANKAS
+caption_bills	SĄSKAITOS
+caption_outstanding	NEAPMOKĖTA
+caption_payments_today	MOKĖJIMAI ŠIANDIEN
+caption_today	ŠIANDIEN
+card_amount_ph	Suma kortele
+cash_amount_ph	Suma grynais
+cash_memo	Kasos memorandumas
+choose_icon	Rinktis piktogramą
+choose_logo	Rinktis logotipą
+clear_icon	Išvalyti piktogramą
+clear_photo	Išvalyti nuotrauką
+copy_day_book_csv	Kopijuoti dienos knygą CSV
+copy_day_close	Kopijuoti dienos uždarymą
+copy_items_csv	Kopijuoti prekes CSV
+copy_outstanding_csv	Kopijuoti neapmokėtą CSV
+copy_parties_csv	Kopijuoti šalis CSV
+copy_party_ledger_csv	Kopijuoti šalies knygą CSV
+copy_receipt	Kopijuoti kvitą
+share_whatsapp	Bendrinti WhatsApp
+lan_pages_heading	Klientų puslapiai „Wi-Fi“.
+lan_pages_help	Šios parduotuvės „Wi-Fi“ tinkle klientų puslapiai tinka ekrano lentai ir atsiliepimams. Žmonėms, naudojantiems mobiliuosius duomenis, vėliau reikės debesies. Kortelių terminalas arba mokėjimo nuoroda yra neprivalomi ir niekada neužblokuoja skaitiklio.
+diag_send_heading	Bendrinti už įrenginio
+crm_heading	Klientai ir žinutės
+crm_help	Gimtadienis, lojalumas, neaktyvūs ir geriausi svečiai — SMS arba WhatsApp eilė. Žinutėje naudokite {name} ir {points}. Savininkas baksteli siųsti; niekas neišsiunčiama savaime.
+crm_queue_sms	Dėti į SMS eilę
+crm_queue_wa	Dėti į WhatsApp eilę
+crm_seg_bday_week	Gimtadienio savaitė
+crm_seg_bday_month	Gimtadienio mėnuo
+crm_seg_phone	Su telefonu
+crm_seg_loyalty	Lojalumas
+crm_seg_inactive	Neaktyvūs
+crm_seg_top	Daugiausiai išleidžiantys
+birthday_ph	Gimtadienis (MM-DD arba YYYY-MM-DD)
+crm_message_ph	Su gimtadieniu, {name}! Turite {points} taškų.
+till_apply_redeem	Taikyti sąskaitoje
+till_clear_redeem	Išvalyti išpirkimą
+till_wallet_topup	Papildyti piniginę
+till_issue_voucher	Išduoti kuponą
+till_points_ph	Taškai išpirkti
+till_wallet_ph	Piniginės suma išleisti
+till_voucher_code_ph	Kupono kodas
+till_voucher_amt_ph	Kupono suma (tuščia = visa)
+till_wallet_topup_ph	Piniginės papildymo suma
+till_voucher_issue_amt_ph	Išduodamo kupono suma
+till_voucher_issue_code_ph	Naujas kupono kodas
+bulk_price_apply	Taikyti bendrą kainą
+copy_report	Kopijuoti ataskaitą
+counted_cash_ph	Suskaičiuoti grynieji stalčiuje
+country_tax	Šalis ir mokestis
+create_backup	Sukurti atsarginę kopiją
+credit_limit_heading	Kredito riba (pasirinkta / įvardyta šalis)
+delete_party	Ištrinti pasirinktą šalį
+done_open_books	Atlikta — atidaryti knygas
+drawer_count	Stalčiaus skaičiavimas (nebūtina)
+expense_heading	Išlaida
+export_day	Eksportuoti dieną
+extra_note_bill_ph	Papildoma pastaba šiai sąskaitai / pardavimui
+extra_tills_heading	Papildomos kasos
+other_devices_help_heading	Nustatyti kitus įrenginius
+other_devices_help	Šiame įrenginyje (serveryje): Kiti įrenginiai → Leisti papildomas kasas. Atkreipkite dėmesį į susiejimo kodą ir „Wi-Fi“ adresą. Bakstelėkite Leisti kitiems įrenginiams prisijungti, jei jis pasirodo. Kompiuteryje bakstelėkite Pradėti naudojant šį kompiuterį. Kiekviename kitame įrenginyje: įdiekite programėlę, pasirinkite Kliento režimas, Raskite parduotuvės serverį (arba įveskite adresą), įveskite susiejimo kodą, Susieti dabar. Užsakymai laukia įrenginyje, jei „Wi-Fi“ nutrūksta, ir eina, kai serveris vėl atsiliepia. Papildomi spausdintuvai nustatomi serveryje (Nustatymai → Spausdintuvai) – ten papildomi kasos siunčia sąskaitas.
+forget_shop	Pamiršti šią parduotuvę
+goods_received	Gautos prekės
+import_day	Importuoti dieną
+import_items_csv_plain	Importuoti prekes CSV…
+import_parties_csv	Importuoti šalis CSV…
+item_name	Prekės pavadinimas
+login_id_ph	Naudotojo vardas
+mark_cleared	Pažymėti išvalyta
+new_party_clear	Nauja šalis (išvalyti formą)
+new_party_kind_supplier_ph	Naujos šalies rūšis (Tiekėjas)
+next_order	Kitas užsakymas (išvalyti stalą)
+note_gstin_ph	Pastaba / GSTIN / sutarties priminimas
+notes_attach_party	Pastabos ir priedai (pasirinkta šalis)
+notes_attach_sale	Pastabos ir priedai (pasirinktas pardavimas)
+on_account_ap	Į sąskaitą (AP)
+org_optional_ph	Organizacija (nebūtina)
+paid_by	Sumokėjo
+paid_now	Sumokėta dabar
+pair_now	Susieti dabar
+pairing_code_ph	Susiejimo kodas
+party_name_selected_ph	Šalies pavadinimas (arba naudoti pasirinktą)
+password_ph	Slaptažodis
+pay_ap_card	Mokėti AP kortele
+pay_ap_cash	Mokėti AP grynais
+pay_ap_heading	Mokėti, ką jiems skolingi (AP)
+pay_ap_upi	Mokėti AP per UPI
+pay_selected_heading	Mokėti pasirinktą (padengti skolą / imti avansą)
+print_open	Spausdinti / atidaryti
+reason_amend_ph	Priežastis taisyti / anuliuoti / grąžinti
+reason_note_ph	Priežastis / pastaba (nuostolis, skaičiavimas, …)
+record_day_close	Įrašyti dienos uždarymą
+business_day	Kada «Šiandien» prasideda iš naujo?
+business_day_help	Pasirinkus «Iki dienos uždarymo», «Dienos knyga» tęsiasi ir po vidurnakčio, kol užregistruosite dienos uždarymą. Pasirinkus «Kalendorinis vidurnaktis», diena baigiasi 00:00 vietos laiku.
+biz_day_until_close	Iki dienos uždarymo
+biz_day_midnight	Kalendorinis vidurnaktis
+business_day_saved	Darbo diena išsaugota
+report_day_lens	Rodyti «Šiandien» kaip
+report_day_lens_help	Tik rodinys — nekeičia, kada «Dienos uždarymas» pradeda «Šiandien» iš naujo. «Pagal dienos uždarymą» skaičiuoja nuo paskutinio dienos uždarymo; «Pagal vidurnaktį» nukerpa 00:00 vietos laiku.
+report_lens_day_close	Pagal dienos uždarymą
+report_lens_midnight	Pagal vidurnaktį
+refresh_from_shop	Atnaujinti iš parduotuvės
+refund	Grąžinimas
+remove_selected	Pašalinti pasirinktą
+request_bill	Prašyti sąskaitos
+restaurant_name_ph	Parduotuvės pavadinimas (neprivaloma)
+restore_backup	Atkurti iš atsarginės kopijos
+role_both	Abu
+role_admin	Administratorius
+role_cashier	Kasininkas
+role_customer	Klientas
+role_manager	Vadybininkas
+history_retention	Prekybos istorija
+history_retention_help	Automatiškai išvalykite senus išpardavimus ir senus bilietus. Vaistai, darbuotojai ir nustatymai lieka. Išvalyti dabar išvalo visas prekybos eilutes ir išlaiko sąranką.
+history_off	Saugoti
+history_day_close	Uždarius dieną
+history_after_hours	Po valandų
+history_hours_ph	Valandos (1–168, numatyta 4)
+history_hours_save	Išsaugoti valandas
+history_clear_now	Išvalyti istoriją dabar
+history_hours_saved	Istorijos valandos išsaugotos
+rollup	Suvestinė
+save_brand	Išsaugoti prekės ženklą
+save_business_id	Išsaugoti verslo id
+save_features	Išsaugoti
+save_features_named	Išsaugoti {name}
+save_features_ok	{name} sąranka išsaugota
+save_names	Išsaugoti vardus
+second_way	Antras būdas
+server_ip_ph	Serverio IP (pvz. 192.168.1.10)
+set_credit_limit	Taikyti ribą šaliai
+set_login_selected	Taikyti prisijungimą pasirinktam
+set_login_named	Taikyti prisijungimą {name}
+shop	Parduotuvė
+show	Rodyti
+spreadsheet_csv	Skaičiuoklė (CSV)
+start_fresh	Pradėti iš naujo
+stop_extra_tills	Sustabdyti papildomas kasas
+backup_auto	Automatinė atsarginė kopija kasdien · paskutinė {when} · paskutinės 14 dienų laikomos {dir}.
+backup_auto_none	Automatinė atsarginė kopija kasdien — pirmoji netrukus paleis.
+backup_copy_to	Kopijos taip pat eina į {dir}.
+backup_copy_btn	Atsargines kopijas kopijuoti ir į aplanką…
+autostart_off	Pradėti su šiuo kompiuteriu
+autostart_on	Paleidžiama su šiuo kompiuteriu ✓ — bakstelėkite, kad sustabdytumėte
+autostart_done_on	Šis kompiuteris dabar atidaro programą paleidžiant — parduotuvės serveris grįžta po elektros dingimo.
+autostart_done_off	Šis kompiuteris paleidžiant programos nebeatidaro.
+device_forgotten	Parduotuvė pamiršo šį įrenginį — susiekite iš naujo su dabartiniu parduotuvės kodu. Jame laukiantys užsakymai išlieka.
+lan_offline	Parduotuvės serveris nepasiekiamas
+forget_device	Pamiršti
+last_seen	matyta
+copy_pair_code	Kopijuoti susiejimo kodą
+new_pair_code	Naujas susiejimo kodas
+pair_finishing	Baigiamas susiejimas… taikomos parduotuvės knygos
+pair_opening	Kasa atidaroma…
+lan_offline_waiting	Serveris nepasiekiamas · {n} laukia
+lan_connecting	Jungiamasi prie parduotuvės…
+lan_live	Tiesiogiai
+lan_sending	{n} siunčiama
+lan_sign_in_to_send	Prisijunkite dar kartą, kad išsiųstumėte {n}
+lan_pair_again	Susiekite šį įrenginį dar kartą
+lan_update_app	Atnaujinkite programą — šio įrenginio ir parduotuvės serverio versijos skiriasi
+allow_firewall	Leisti kitiems įrenginiams jungtis
+firewall_blocked	Šio kompiuterio užkarda blokuoja kitus įrenginius — bakstelėkite Leisti kitiems įrenginiams jungtis.
+firewall_waiting	Laukiama administratoriaus užklausos…
+lan_join_help	Kitame įrenginyje: Kliento režimas → Raskite parduotuvės serverį (arba įveskite {addr}) → susiejimo kodas {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Prijunkite šį įrenginį prie Wi‑Fi, kad turėtų adresą.
+lan_not_listening	Nepriima įrenginių (prievadas {port} užimtas). Paleiskite programą iš naujo.
+lan_tills_off	Papildomos kasos išjungtos. Leiskite, kad kitas įrenginys prisijungtų.
+paired_with	Susieta · {url}
+not_paired	Nesusieta
+choose_device_use	Pasirinkite Serverį arba Klientą.
+paired_note	Susieta. Atrakinkite, kad parduotumėte, arba Atnaujinkite naujausiam.
+last_update_at	Paskutinis atnaujinimas: {time}.
+pair_intro	Raskite serverį arba įveskite adresą ir susiejimo kodą.
+queue_waiting	Laukia, kol pasieks parduotuvę ({n}):
+queue_tries	Bandyta {n} kartų · paskutinis atsakymas: {e}
+save_backup_copy	Išsaugoti atsarginę kopiją…
+backup_copy_saved	Atsarginė kopija išsaugota — laikykite ją ne šiame įrenginyje (USB arba kitas įrenginys)
+backup_copy_overdue	{n} dienų atsarginė kopija nepaliko šio įrenginio — Nustatymai → Atsarginė kopija
+backup_copy_failed	Atsarginės kopijos ten išsaugoti nepavyko — rinkitės kitą vietą
+clock_off	Šio įrenginio laikrodis {min} min skiriasi nuo parduotuvės serverio — nustatykite teisingą laiką
+printers_heading	Spausdintuvai
+printers_help	Raskite spausdintuvus, bakstelėkite vieną, kad jį pasirinktumėte, tada spausdinkite bandomąjį puslapį tik tame įrenginyje. Sąskaitų spausdintuvai: Bill & Slip formatas → Bill.
+printers_host_only	Spausdintuvai nustatyti parduotuvės įrenginyje (serveryje). Ši kasa ten siunčia sąskaitas ir senus bilietus – Raskite / pridėkite / priskirkite pasilikimą serveryje. Bandomasis puslapis ir sąskaitos spausdinimo dydis patenka į serverį.
+printers_find_heading	Rasti spausdintuvus
+printers_find_tip	Paieška nuskaito šį įrenginį ir laiko sąrašą atnaujintą.
+printers_pool_empty	(dar nėra — bakstelėkite Paieška)
+printer_assign_dd	Tikras spausdintuvas: {place}
+printer_assign_pick	Rinktis tikrą spausdintuvą
+printer_profile_heading	Išdėstymas
+vp_delivery_heading	Pristatymas
+vp_delivery_help	Kaip šis virtualus spausdintuvas siunčia užduotis – OS dokumentą, neapdorotus baitus arba ESC / POS. Lapelio turinys (tipo dydis, apvyniojimas, paraštės) nustatomas pagal sąskaitos / lapelio formatą, o ne čia.
+vp_delivery_spooler	OS dokumentas (sistemos kaupiklis)
+vp_delivery_escpos	ESC/POS terminės komandos
+virtual_printer_new	Naujas virtualus spausdintuvas
+virtual_printer_selected	Redaguojama „{name}“ — bakstelėkite kitą sąraše, kad perjungtumėte
+config_layout_portrait	Stačias
+config_layout_landscape	Gulsčias
+config_send_os	Sistemos kaupiklis
+config_send_escpos	ESC/POS
+virtual_printers_heading	Virtualūs spausdintuvai
+virtual_printers_empty	Virtualių spausdintuvų dar nėra — nustatykite reikšmes žemiau, tada Išsaugoti. Kai turėsite, bakstelėkite vieną sąraše, kad redaguotumėte.
+virtual_printer_name_ph	Virtualaus spausdintuvo pavadinimas (nebūtina)
+virtual_printer_create	Sukurti virtualų spausdintuvą
+virtual_printer_save	Išsaugoti virtualų spausdintuvą
+virtual_printer_delete	Ištrinti virtualų spausdintuvą
+virtual_printer_created	Virtualus spausdintuvas „{name}“ sukurtas
+virtual_printer_deleted	Ištrintas virtualus spausdintuvas „{name}“
+virtual_printer_updated	Virtualus spausdintuvas atnaujintas
+virtual_printer_updated_named	Virtualus spausdintuvas „{name}“ atnaujintas
+virtual_draft_layout	Reikšmės kitam virtualiam spausdintuvui
+virtual_need_real	Pirmiausia pasirinkite tikrą spausdintuvą
+virtual_need_select	Pasirinkite virtualų spausdintuvą, kurį ištrinsite
+real_printer_selected	Pasirinkta: {name}
+route_editing	Redaguojama: {name}
+route_cleared	Išvalyta {name}
+route_tap_selected	pasirinkta
+printer_target_ph	Sistemos spausdintuvo pavadinimas arba host:9100
+printer_target_default	įprastas šio kompiuterio spausdintuvas (tuščias adresas)
+route_bill	Sąskaita
+station_print_pick_first	Pirmiausia pasirinkite ambulatorijos skyrių
+bill_printers_dd	Sąskaitos spausdintuvai
+bill_printers_dd_n	{n} spausdintuvas(-ai) sąskaitai · bakstelėkite, kad pakeistumėte
+printer_mode_first	Pirmas, kuris veikia
+printer_mode_all	Spausdinti visuose
+station_vp_attached	Spausdintuvas prijungtas
+station_vp_detached	Spausdintuvas pašalintas iš stoties
+print_test_page	Spausdinti bandomąjį puslapį
+no_printer_assigned	Nėra spausdintuvo
+test_page_pick_first	Pirmiausia pasirinkite spausdintuvą(-us) bandomajam puslapiui — tada Spausdinti bandomąjį puslapį
+test_printers_dd	Bandomojo puslapio spausdintuvai
+test_printers_dd_n	{n} spausdintuvas(-ai) bandomajam puslapiui · bakstelėkite, kad pakeistumėte
+test_printer_picked	Bandymas: {name}
+test_printer_cleared	Nebandoma: {name}
+test_page_sent_n	Bandomasis puslapis išsiųstas {n} spausdintuvui(-ams)
+printers_saved	Išsaugota
+test_page_sent_one	Bandomasis puslapis išsiųstas į {name} — patikrinkite tą spausdintuvą
+printers_found	Rasta {n}: {list}
+printers_find_synced	Rasta {n} — {new} nauji
+printer_already_added	jau pridėta
+printer_already_saved	Jau išsaugota: {name}
+find_printers	Rasti spausdintuvus
+printers_looking	Ieškoma…
+saving_printer	Pridedamas spausdintuvas…
+cancelled	Atšaukta
+press_back_again_exit	Norėdami išeiti, dar kartą paspauskite „Atgal“
+printers_tap_find	Bakstelėkite Paieška, kad pamatytumėte spausdintuvus, kuriuos šis įrenginys gali naudoti.
+printers_none_found	Nieko nerasta — įveskite sistemos spausdintuvo pavadinimą arba IP (pvz. 192.168.1.50).
+printer_from_find	Pridėta {name}
+queue_refused	Parduotuvė nepriėmė ({n}) — patikrinkite kiekvieną kasoje:
+clear_not_accepted	Patikrinta — išvalykite šį sąrašą
+device_name_ph	Šio įrenginio pavadinimas
+lan_last_update	paskutinis atnaujinimas {time}
+lan_not_accepted	{n} nepriimta
+connected_now	dabar prisijungęs
+backup_failed	Paskutinė automatinė atsarginė kopija nepavyko: {e}
+backup_overdue	{n} dienų nėra atsarginės kopijos — laikykite programą atidarytą šiame įrenginyje, kad galėtų kopijuoti.
+disk_low	Šiame įrenginyje laisva tik {mb} MB — atsarginės kopijos greitai nepavyks. Atlaisvinkite vietos.
+connection_to_shop	Ryšys su parduotuve
+supplier_name_ph	Tiekėjo pavadinimas (arba šalis)
+supplier_ph	Tiekėjas
+switch_device	Perjungti šį įrenginį
+take_payment	Priimti mokėjimą
+tax_added_till	{tax} neįskaičiuota
+tax_inside_price	{tax} įskaičiuota
+tax_invoice	Mokesčių sąskaita faktūra
+till_to_bank	Kasa → bankas
+units_heading	Vienetai
+unlock_after_pairing	Įveskite PIN
+unlock_with_login	Atrakinti prisijungimu
+unmark	Nuimti žymą
+update_my_password	Atnaujinti mano slaptažodį
+update_my_pin	Atnaujinti mano prisijungimą
+duress_heading	Avarinis atrakinimo PIN (tik Savininkas)
+duress_help	Neprivaloma. Jei atrakinant įvedamas šis PIN kodas, o ne jūsų, visi knygų įrašai išvalomi (pardavimai, knygos, istorija) ir kasa atsidaro kaip savininkas, atrodo įprastai – vaistai, kainos, skaitikliai, darbuotojai ir nustatymai išlieka. Schema ir konfigūracija neištrinamos. Naudokite tik tada, kai esate priversti atrakinti. Palikite tuščią ir išsaugokite, kad išjungtumėte. Niekada nesutampa su kieno nors PIN.
+duress_pin_ph	Avarinis PIN (4–12 skaitmenų)
+duress_confirm_ph	Įveskite dar kartą patvirtinimui
+save_duress_pin	Išsaugoti avarinį PIN
+clear_duress_pin	Išjungti avarinį PIN
+duress_on	Avarinis atrakinimo PIN įjungtas
+duress_off	Avarinis atrakinimo PIN išjungtas
+duress_saved	Avarinis atrakinimo PIN išsaugotas
+duress_cleared	Avarinis atrakinimo PIN išjungtas
+upi_amount_ph	UPI suma
+void	Anuliuoti
+write_off_ap	Nurašyti AP
+write_off_heading	Nurašymas (išvalyti be mokėjimo)
+write_off_nil	Nurašymas / nulinis likutis
+your_brand	Jūsų prekės ženklas (programoje)
+your_categories	Jūsų kategorijos
+account_kind	Sąskaitos rūšis (bakstelėkite vieną)
+actual_total_cap	FAKTINĖ SUMA
+amend_help	Pasirinkite pardavimą taisyti, anuliuoti arba grąžinti. Pataisymai saugo visą istoriją. Suapvalinta Suma prasideda lygi Pritaikytai — redaguokite tik apvalinimui. Anuliavimui ir grąžinimui gali reikėti Savininko arba Vadovo PIN (įvestas aukščiau; įrašomas su jūsų vardu).
+applied_total_cap	PRITAIKYTA SUMA
+bank_balance	Banko likutis
+bank_net_today	Banko grynasis šiandien
+branch_export_help	Eksportas įrašo branch_snapshot_CODE_DATE.json į atsarginių kopijų aplanką ir nukopijuoja į iškarpinę. Kad importuotumėte kito padalinio dieną, išsaugokite jo failą kaip import_branch_snapshot.json tame pačiame aplanke, tada bakstelėkite Importuoti.
+brand_shown_help	Rodoma programos vidaus ekranuose. Šiame įrenginyje įdiegtos programos pavadinimas ir piktograma lieka tokie, kaip platformos sąraše.
+app_icon	Programos piktograma
+logo_help	Neprivalomas parduotuvės ženklas programos ekranuose.
+onboard_layout	Ką gaunate
+item_photo_help	Nebūtina. Be nuotraukos rodome prekės pavadinimo inicialus.
+stamp_heading	Antspaudas
+stamp_image_help	Neprivalomas antspaudo vaizdas ant spausdintų sąskaitų ir kliento ekrano.
+payment_qr_heading	Mokėjimo QR
+payment_qr_image_help	Statinis QR sąskaitų ir klientų ekrane; kitu atveju mokant naudojamas dinaminis UPI QR iš aukščiau pateikto VPA.
+cash_in_hand	Grynieji kasoje
+change_my_pin_heading	Mano prisijungimas
+connect_to_server	Prisijungti prie Serverio
+counter_locked	Kasa 01 · Užrakinta
+country_pack_help	Šalies paketas nustato mokesčio pavadinimą ir skaičiavimą, momentinio mokėjimo kanalą ir sąskaitose spausdinamą verslo identifikatorių. Kumkaj niekur neteikia mokesčių ir neišduoda valstybinių e. sąskaitų.
+currency_use_help	Slinkite ir bakstelėkite Naudoti bet kuriai palaikomai valiutai.
+day_close_help	Dienos uždarymo įrašymas išsaugo šią suvestinę (ir stalčiaus skirtumą, jei skaičiuota) audito žurnale. Tai nestabdo pardavimo.
+expenses_word	Išlaidos
+feature_access_help	Ką gali atidaryti — nebūtina; darbas aukščiau jau nustato numatytąjį
+fresh_book_tabiyat	Šviežia = tuščias katalogas (pridėkite elementus vėliau). Knyga = žemiau įveskite atidarymo akcijas ir kas jums skolingas.
+fresh_selected	Pasirinkta Fresh — katalogas lieka tuščias. Kai būsite pasiruošę, bakstelėkite Atlikta.
+gross_word	Bendras
+how_start	Kaip norite pradėti?
+later_country_pack	Vėliau: Nustatymai → pritaikykite šalies paketą mokesčio ir mokėjimo etiketėms.
+local_badge	VIETINIS
+mix_type_hint_tabiyat	Jei reikia, padalykite grynaisiais / UPI / kortele / kreditu. Kreditui reikia kliento aukščiau.
+money_in_sales	Pinigai į vidų (pardavimai)
+net_word	Grynasis
+offline_badge	NEPRISIJUNGĘS
+optional_login_help	Nebūtinas prisijungimas (id + slaptažodis). Savininkas nustato vieną kartą; vėliau slaptažodį gali keisti tik naudotojas.
+or_unlock_login	Arba atrakinkite prisijungimo id + slaptažodžiu
+or_unlock_shop_login	Arba atrakinkite prisijungę prie parduotuvės
+shop_login_help	Pasirenkama: atrakinkite naudodami šios parduotuvės personalo naudotojo vardą ir slaptažodį, o ne PIN kodą (veikia neprisijungus).
+cloud_account_title	Tabiyat paskyra
+cloud_account_help	Užsiregistruokite arba prisijunkite tuo pačiu paskyra kaip tabiyat.shop/account. Sukuria jūsų debesies id ir nemokamą planą.
+cloud_name_ph	Vardas (neprivaloma)
+cloud_email_ph	El. paštas
+cloud_password_ph	Slaptažodis
+cloud_continue	Tęsti
+cloud_forgot	Pamiršote slaptažodį?
+cloud_web_methods	Google ir kiti metodai svetainėje
+cloud_signing_in	Prisijungiama…
+cloud_sending_reset	Siunčiama nustatymo iš naujo nuoroda…
+cloud_forgot_sent	Jei tame el. laiške yra paskyra, bus pateikta nuoroda iš naujo.
+cloud_welcome	Prisijungta kaip {user} · {plan}
+cloud_created	Paskyra sukurta. Patikrinkite el. paštą, kad patvirtintumėte, kada galėsite.
+cloud_cancel	Atšaukti
+permission_preset	Darbas
+product_only_tabiyat	„Tabiyat“ yra vaistinės operacinė sistema: vaistų pardavimas, partijų / galiojimo pabaigos apskaita, kreditas ir knygos – neprisijungus jūsų įrenginiuose. Tvarkaraščio H / Rx vėliavėlės yra savininko pastabos, o ne atitiktis.
+purchases_cogs	Pirkimai (parduotų prekių savikaina)
+restore_help	Atkurti: pasirinkite atsarginę kopiją. Knygos atsidaro tokios, kokios buvo tada; dabartinės knygos pirmiausia išsaugomos, todėl tai galima atšaukti.
+wipe_data_heading	Ištrinti vietinius duomenis
+wipe_data_help	Tik savininkas – tokie patys pasirinkimai kaip ir „Windows“ pašalinimas. Verslo įrašai išvalo prekybos istoriją, bet išsaugo elementus ir sąranką (pvz., avarinio atrakinimo PIN kodą). Parduotuvės sąranka pašalina knygų duomenų bazę. Ekrano nuostatos išvalo langą / kalbą. Patvirtinkite naudodami savininko PIN kodą. Avarinio atrakinimo PIN kodas komandoje yra atskiras (atrakinant nuvalomas slaptas valymas).
+wipe_trading	Verslo įrašai
+wipe_schema	Parduotuvės sąranka
+wipe_ui	Ekrano nuostatos
+wipe_owner_pin_ph	Savininko PIN ištrynimui
+wipe_delete_selected	Ištrinti pasirinktą
+wipe_owner_only	Vietinius duomenis gali ištrinti tik Savininkas.
+restore_owner_only	Atsarginę kopiją gali atkurti tik Savininkas.
+wipe_owner_pin_needed	Įveskite Savininko PIN, kad ištrintumėte vietinius duomenis.
+wipe_nothing_selected	Pirmiausia pasirinkite, ką ištrinti.
+wipe_done	Pasirinkti vietiniai duomenys ištrinti.
+wipe_schema_done	Parduotuvės sąranka ištrinta — tęskite pasirinkę Serverį arba Klientą.
+rounded_total	Suapvalinta suma
+setup_app_tabiyat	Nustatykite „Tabiyat“.
+shop_logo_optional	Parduotuvės logotipas (nebūtina)
+stock_type_help	Įveskite prekės pavadinimą (pakanka dalies), kiekį, tada koreguokite. Dar neskaičiuojamoms prekėms vieną kartą reikia Pradėti sekimą.
+team_owner_help	Palikite asmenį tuščią, kad pridėtumėte ką nors: vardas, darbas, naudotojo vardas, PIN ir nebūtinas slaptažodis, tada Pridėti. Pasirinkite asmenį tai pačiai formai redaguoti — vardas, naudotojo vardas, slaptažodis, ekranai ir teisės — tada Išsaugoti. Jūsų PIN ir slaptažodis yra vienas prisijungimas apačioje. Savininkas nekeičia kito PIN.
+staff_name_ph	Darbuotojo vardas
+staff_copy_hire_ph	Kopijuoti sąranką iš (nebūtina)
+staff_copy_hire	Naudoti šio asmens sąranką
+staff_edit_name_ph	Rodomas vardas
+staff_rename	Išsaugoti vardą
+staff_copy_edit_ph	Kopijuoti sąranką iš kito asmens
+staff_copy_edit	Kopijuoti jų sąranką ant pasirinkto
+staff_copy_edit_onto	Kopijuoti jų sąranką ant {name}
+staff_deactivate_named	Pašalinti {name}
+staff_renamed	Vardas išsaugotas
+staff_setup_copied_hire	Sąranka nukopijuota iš {name} — nustatykite naują vardą ir PIN, tada Pridėti darbuotoją
+staff_setup_copied_edit	{from} sąranka nukopijuota ant {to}
+staff_copy_need_selected	Pirmiausia pasirinkite, ką redaguoti
+staff_copy_same	Tai tas pats asmuo — rinkitės kitą
+staff_rename_need_selected	Pirmiausia pasirinkite, kieno vardą keisti
+team_pick_hint	Pasirinkite, ką redaguoti – ekranai, pinigų teisės ir stotys rodomi tik tam asmeniui.
+team_features_changed	Ekranai pakeisti — Išsaugokite šio asmens sąranką
+team_rights_changed	Teisės pakeistos — Išsaugokite šio asmens sąranką
+they_owe_us	Jie mums skolingi
+unit_at_cap	Vienetas @
+units_help	Kodai prekių etiketėms (kg, vnt., maišas). Kiekvienas vienetas turi sietis — tiesiogiai arba per kitus vienetus — su standartu (kg · cm · ml · pc), pvz. 1 dėžė = 2 dėžutės ir 1 dėžutė = 20 cm. Perskaičiavimai: 1 iš = koeficientas į. Valiutos niekada nėra vienetai.
+units_picker_help	Bakstelėkite Įjungti/Išjungti, kad vienetas būtų rodomas Pirkimo ir Prekių rinkikliuose. Išjungti vienetai vis tiek konvertuojami.
+unit_picker_on	Įjungta
+unit_picker_off	Išjungta
+we_owe_them	Mes jiems skolingi
+who_unlocking	Kas atrakinėja?
+locked_word	Užrakinta
+set_owner_pin	NUSTATYTI SAVININKO PIN
+enter_owner_passcode	ĮVESKITE SAVININKO KODĄ
+enter_staff_passcode	ĮVESKITE PERSONALO KODĄ
+pin_hint_choose	Pasirinkite 4–12 skaitmenų · Enter arba Atrakinti, kad išsaugotumėte
+pin_hint_new	Naujas 4–12 skaitmenų Savininko PIN · Enter arba Atrakinti
+pin_hint_shop_code	Parduotuvės įrenginys · susiejimo kodas {}
+pin_hint_books	Šis įrenginys laiko knygas
+pin_hint_paired	Papildoma kasa susieta — atrakinkite, kad parduotumėte
+pin_hint_pair_first	Papildoma kasa — pirmiausia susiekite su parduotuvės įrenginiu
+unlock_to_continue	Atrakinkite, kad tęstumėte
+no_staff_yet	Darbuotojų dar nėra — atrakinkite kaip Savininkas, tada Komanda
+icon_new_selected	Piktograma: pasirinktas naujas failas — bakstelėkite Išsaugoti prekės ženklą
+icon_custom	Piktograma: pasirinktinis vietos ženklas
+icon_default	Piktograma: Kumkaj ženklas (numatytasis) — pasirinkite savo
+logo_yours	Logotipas: jūsų parduotuvės logotipas — rodomas ekranuose ir kvituose
+logo_default	Logotipas: Kumkaj ženklas (numatytasis) — jei turite, pasirinkite savo
+setup_complete	Sąranka baigta
+onboard_fresh_tmpl	Šviežia · {} — katalogas prasideda tuščias; pridėkite prekes Prekėse, tada Atlikta.
+onboard_book_tmpl	Knyga · {} — pridėkite prekes ir pradinį kreditą, tada Atlikta.
+tmpl_blurb	Vaistinės skaitiklis: vaistai, partija / galiojimo laikas, khata, knygos.
+reports_facet_title	Ataskaitos
+reports_facet_help	Dienos knygos, šalių senėjimas, banko įrašai ir laikotarpio pelnas bei nuostolis.
+against_bill_ph	Prie sąskaitos Nr. aukščiau (nebūtina)
+aliases_ph	Pseudonimai, trumpieji vardai – atskirti kableliais
+amount_blank_full_ph	Suma (tuščia = visas likutis)
+amount_owed_ph	Skolinga suma
+amount_ph	Suma
+amount_received_ph	Gauta suma
+amount_we_pay_ph	Suma, kurią mokame
+business_name_ph	Verslo pavadinimas
+code_bag_ph	Kodas (maišas)
+conv_factor_ph	Koeficientas (25 = 1 maišas → 25 kg)
+country_code_ph	Šalies kodas pvz. IN, GB, US, AE, BR
+credit_khata_amount_ph	Kreditas / sąskaitos suma
+credit_limit_ph	Kredito limitas (0 = nėra)
+from_code_ph	Iš kodo (maišas)
+login_id_opt_ph	Naudotojo vardas (privalomas, unikalus)
+manager_pin_ph	Vadovo PIN patvirtinimui (tik jei negalite anuliuoti)
+new_branch_name_ph	Naujo padalinio pavadinimas
+new_password_ph	Naujas slaptažodis (nebūtinas)
+new_pin_ph	Naujas PIN (4–12 skaitmenų)
+note_bank_ph	Pastaba (įnašas, išėmimas, …)
+note_buy_expense_ph	Pastaba (degalai, nuoma, …)
+options_tabiyat_ph	Parinktys — Dydis*: Mažas=199, Didelis=399…
+phone_ph	Telefonas
+place_name_ph	Šios vietos pavadinimas
+qty_example_ph	Kiekis (pvz. 1.5 už kg)
+quantity_ph	Kiekis
+reason_required_ph	Priežastis (privaloma)
+service_pct_ph	Aptarnavimas % nebūtinas 0/10/12
+short_code_ph	Trumpas kodas (MG02)
+starting_password_ph	Pradinis slaptažodis (nebūtinas)
+starting_pin_ph	Pradinis PIN (4–12 skaitmenų)
+tax_rate_ph	Mokesčio tarifo pavadinimas arba % — Standartinis, Sumažintas, 0, 5, 12, 18, 20
+to_code_ph	Į kodą (kg)
+uncleared_no_ph	Neišvalytas Nr. aukščiau
+unit_cost_ph	Vieneto savikaina
+unit_name_bag_ph	Pavadinimas (Maišas)
+unit_plate_ph	Vienetas (tuščia = kiekvienas)
+pay_credit	Kreditas
+book_kind_today	Šiandienos knygos
+book_kind_month	Šio mėnesio knygos
+book_kind_aging	Neapmokėta / debetas-kreditas
+book_kind_balance	Balansas
+order_help	Bakstelėkite prekę, kad pridėtumėte.
+categories_help	Bakstelėkite Naudoti, kad prekę viršuje įrašytumėte į tą kategoriją. Nuotrauka duoda kategorijai paveikslą; be jos rodomi inicialai.
+dish_search_ph	Ieškokite pavadinimo, druskos ar brūkšninio kodo…
+sizes_as_items_ph	Dydžiai kaip atskiros prekės (nebūtina) — Pusė=120, Pilnas=200
+dish_group_ph	Stiprumo / pakuotės grupė (neprivaloma) – pvz. 500 mg juostelė
+discount	Nuolaida
+remove_discount	Pašalinti nuolaidą
+apply_discount	Taikyti nuolaidą
+save_opening_cash	Išsaugoti pradinę kasą
+close_shift_print	Uždaryti pamainą ir spausdinti lapelį
+discount_ph	10% arba 50
+discount_reason_ph	Priežastis (pvz. nuolatinis svečias, vėlyvas maistas)
+opening_float_ph	Pinigai, šįryt įdėti į stalčių
+shift_counted_ph	Perdavimo metu suskaičiuoti pinigai
+opening_float	Pradinė kasa (avansas)
+shift_handover	Pamainos perdavimas
+shift_since	Ši pamaina nuo
+expected_in_drawer	Tikimasi stalčiuje
+right_discount	Duoti nuolaidą
+new_category_row	Nauja kategorija — sukuriama išsaugant prekę
+your_category	Jūsų kategorija
+suggested_category	Siūloma – iš mūsų prekių
+category_search_ph	Kategorija — ieškokite savų arba rašykite naują
+cancel_item_short	Atšaukti
+return_to_customer	Grąžinti klientui
+short_by	Trūksta
+tip_not_sale	Arbatpinigiai (personalo, ne pardavimas)
+right_settle	Priimti mokėjimą
+right_allowed	Leidžiama
+right_with_approval	Su patvirtinimu
+right_denied	Neleidžiama
+editing_staff	Redagavimas
+finding_server	Ieškoma parduotuvės serverio šiame Wi‑Fi…
+no_server_found	Nieko nerasta. Serveryje: Nustatymai → Kiti įrenginiai → Leisti papildomas kasas (tas pats Wi‑Fi). Arba įveskite ten rodomą IP.
+servers_found_pick	Bakstelėkite parduotuvę, prie kurios norite jungtis.
+server_host_selected	Naudojama {host} — įveskite susiejimo kodą, tada Susieti dabar.
+approval_pin_ph	Vadovo PIN (tik jei prašoma)
+menu_search_ph	Ieškoti prekės arba trumpo kodo
+customer_paid_ph	Klientas sumokėjo
+tip_ph	Arbatpinigiai
+find_server	Rasti parduotuvės serverį
+bill_format	Sąskaitos formatas
+bill_header_ph	Adresas | telefonas
+fssai_ph	Narkotikų licencija Nr. (neprivaloma – jūsų formuluotė)
+bill_footer_ph	Poraštė (pvz. Ačiū, apsilankykite dar)
+kot_field_on	rodyti
+kot_field_off	slėpti
+kot_field_show	Rodyti
+kot_field_hide	Slėpti
+bill_line_shop	Parduotuvė
+bill_line_address	Adresas
+bill_line_fssai	FSSAI
+bill_line_title	Antraštė
+bill_line_customer	Klientas
+bill_line_bill_no	Sąskaitos nr.
+bill_line_time	Laikas
+bill_line_cashier	Kasininkas
+bill_line_items	Prekės
+bill_line_total	Iš viso
+bill_line_footer	Poraštė
+bill_line_upi	UPI
+kot_weight_light	Plonas
+bill_kot_panel_help	Sąskaitos išdėstymas ir turinio plotis. Kasininkas yra tas, kuris išrašė ar apmokėjo sąskaitą – visa pardavimo istorija lieka knygose.
+std_size_ph	pvz. 18, 20, 26…
+kot_weight_regular	Įprastas
+kot_weight_bold	Pusjuodis
+kot_align_start	Pradėti
+kot_align_center	Centras
+kot_align_end	Pabaiga
+content_width_bill	Sąskaitos turinio plotis (mm)
+content_width_ph	Arba įveskite turinio plotį, 40–210 mm
+content_width_bill_help	Kokio pločio spausdinama kliento sąskaita. Numatytasis 210 mm (puslapis). 58 mm siauras, 80 mm pločio, 112 mm 4 colių, 210 mm A4 pločio. Įveskite bet kokią reikšmę nuo 40 iki 210. Bilietai turi savo plotį slydimo skirtuke.
+vp_paper_width	Turinio plotis (mm)
+vp_paper_width_ph	Arba įveskite turinio plotį, 40–210 mm
+vp_paper_width_help	Turinio plotis nustatomas Bill & Slip formatu – atskirai sąskaitai (numatytasis 210 mm) ir bilietui (numatytasis 80 mm).
+std_size	Šrifto dydis
+kot_copies	Kopijos
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Bandomoji sąskaita
+test_bill_sent	Sąskaitos peržiūra išsiųsta
+test_print_no_printer	Tai užduočiai nėra spausdintuvo — pasirinkite vieną šiame ekrane
+std_print	Sąskaitos spausdinimo dydis
+std_print_help	Šrifto dydis standartinėms stačioms ir gulsčioms sąskaitų užduotims OS / dokumentų spausdintuvuose (įveskite taškus – ne mažas / normalus / didelis). Vienodo dydžio abiem kryptimis.
+save_std_print	Išsaugoti sąskaitos spausdinimo dydį
+std_print_saved	Sąskaitos spausdinimo dydis išsaugotas
+print_brand_kit	Spausdinimo prekės ženklo rinkinys
+print_brand_kit_help	Pasirenkami antspaudų ir mokėjimo QR vaizdai sąskaitų paviršiuose ir LAN kliento ekrane. Dinaminis UPI QR iš anksčiau pateikto VPA vis tiek veikia, kai nenustatytas joks mokėjimo QR vaizdas.
+choose_stamp	Rinktis antspaudą
+clear_stamp	Išvalyti antspaudą
+stamp_set	Antspaudas: faile – rodomas kliento ekrane ir pavadintas spausdintose sąskaitose
+stamp_none	Antspaudas: nėra
+choose_payment_qr	Rinktis mokėjimo QR
+clear_payment_qr	Išvalyti mokėjimo QR
+payment_qr_set	Mokėjimo QR: faile – rodomas kliento ekrane (ten pakeičia UPI QR sumą)
+payment_qr_none	Mokėjimo QR: nėra — mokant sumos QR iš UPI ID
+team_pick_ph	Redaguojamas darbuotojas — vardas, naudotojo vardas arba pasirinkimas
+select_staff	Pasirinkti šį darbuotoją
+rights_help	Veiksmai su pinigais šiam asmeniui – palieskite, kad perjungtumėte: Leidžiama → Reikia viršininko PIN → Neleidžiama. Spausdinti sąskaitą vėl yra tik sąskaitos; skirsniai yra toliau pateiktas kontrolinis sąrašas.
+own_item_name	Naudoti tai kaip savo prekės pavadinimą
+on_your_menu	Vaistų sąraše
+edit	Redaguoti
+schemes	Schemos / pasiūlymai
+schemes_help	Pirkite vieną, gaukite vieną, procentinė nuolaida ir fiksuoti paketai. Pavyzdys: nusipirk 2 paracetamolius ir gauk 1 vitaminą.
+scheme_bogo_ph	Perkant 2 paracetamolius, gausite 1 vitaminą
+add_scheme	Pridėti BOGO
+schedule_ph	Valandos - P-P 07:00-11:00 arba vakare 17:00-19:00 = 150
+upi_vpa_ph	UPI identifikatorius (VPA)
+upi_payee_ph	UPI gavėjo vardas (nebūtina)
+show_upi_qr	Rodyti UPI QR
+close_upi_qr	Uždaryti
+upi_qr_help	Klientas nuskaito ir sumoka. Palieskite Imti mokėjimą, kai jie sumokės. Antrasis ekranas: atidarykite serverio URL / ekraną LAN.
+role_help_customer	Vaidmuo: Klientas — sąskaita (jie mums skolingi). Ta pati šalis gali ir tiekti atsargas.
+role_help_both	Vaidmenys: Klientas + Tiekėjas — viena šalis, sąskaita ir mokėtinos knygos, grynasis Ataskaitose.
+role_help_supplier	Vaidmuo: Tiekėjas — esame jiems skolingi už pirkimus.
+price_ph	Kaina
+price_ph_gst_inside	Kaina ({tax} įskaičiuota)
+taxable_value	Apmokestinamoji vertė
+gst_inside_price_note	({tax} įskaičiuota)
+template_heading	Pradedantys elementai
+template_info	{c} kategorijos ir {d} elementai su nuotraukomis, paruošti pridėti. Kainos prasideda nuo 0 rupijų – nustatykite savo kainas vėliau.
+template_import	Importuoti visą šabloną
+template_confirm	Pridėti {d} elementus su jų kategorijomis? Daiktai, kuriuos jau turite, lieka tokie, kokie yra.
+template_yes	Taip, importuoti
+template_importing	Importuojami vaistai…
+template_import_progress	Importuojama… {d}/{t}
+template_done	Kiekvienas elementas iš mūsų šablono yra ant jūsų prekių.
+template_imported	Pridėtos {d} prekės ir {c} kategorijos – nustatykite jų kainas šiame ekrane
+client_template_heading	Importuoti katalogą
+client_template_info	{title}: {c} kategorijos, {d} prekės su kainomis, nuotraukomis ir slapyvardžiais. Trūksta tik prekių – vardai, kuriuos jau turite, lieka.
+client_template_import	Importuokite šiuos vaistus
+client_template_confirm	Pridėti {d} elementus iš {title}? Daiktai, kuriuos jau turite, lieka tokie, kokie yra.
+client_template_importing	Importuojama {title}…
+client_template_done	Kiekviena {title} prekė yra ant jūsų prekių.
+client_template_imported	Pridėta {d} elementų ir {c} kategorijų iš {title}
+app_template_heading	Parduotuvės šablonai
+app_template_blurb	Pasirinkite pradinį katalogą ir parduotuvės nustatymus. «Kol kas praleisti» palieka lentyną tuščią.
+app_template_skip	Kol kas praleisti
+app_template_status	Serveris paruoštas — importuokite šabloną arba praleiskite
+app_template_importing	Taikoma {title}…
+app_template_import_selected	Importuoti pasirinktą
+app_template_wipe_warn	Tai išvalys prekybos duomenis apskaitoje (pardavimus, apskaitos knygas) ir pritaikys šablono parduotuvės nustatymus. Tęsti?
+app_template_wipe_continue	Tęsti
+app_template_wipe_cancel	Atšaukti
+app_template_from_device	Importuoti iš šio įrenginio
+app_template_from_device_help	Pasirinkite aplanką, kuriame yra template.json (ir, jei norite, shop_defaults.json).
+settings_app_tmpl_note	Pilni parduotuvės paketai: katalogas ir parduotuvės nustatymai. Pakartotinai importavus paketą, išvalomi pardavimai ir apskaitos knygos, tada pritaikomi paketo parduotuvės nustatymai.
+app_tmpl_named	Parduotuvės šablonas {name}
+cancel	Atšaukti
+removing	Šalinama…
+removed	Pašalinta
+updating_order	Atnaujinama…
+order_updated	Užsakymas atnaujintas
+opening_client	Atidaromas klientas…
+preparing_desk	Ruošiamas stalas…
+opening_server	Atidaromas serveris…
+creating_server	Kuriamas serveris…
+setup_restoring	Atkuriama atsarginė kopija…
+setup_restored	Atkurta — atrakinkite tos atsarginės kopijos savininko PIN.
+add_dishes	Pridėkite vaistų
+order_so_far	Šiame užsakyme: {n} · {total}
+no_dish_match	Nė vienas elementas neatitinka „{q}“
+pick_done	Atlikta
+dishes_n	{n} elementai
+reorder_ph	Pirkti daugiau nuo
+set_reorder	Nustatyti pakartotinio užsakymo lygį
+low_stock_alert	Baigiasi — greitai pirkite: {items}
+unpriced_note	{n} prekės, esančios jūsų prekėje, dar neturi kainos – jos apmokestinamos 0, kol jos nenustatysite.
+show_unpriced	Rodyti tik prekes be kainos
+show_all_dishes	Rodyti visus elementus
+role_title_rest_ph	Pareigų pavadinimas (pvz. Kapitonas, Vyriausiasis virėjas)
+preset_help_rest	Kasininkas: parduoda. Vadovas: pardavimas + prekės + anuliavimas/taisymas.
+kind_resale	Nusipirko vaistų
+kind_dish	Neskaičiuokite atsargų
+buy_unit_ph	Vienetas (kg, litras, vnt.)
+add_another_way	+ Pridėti kitą būdą
+parts_status	Įvesta {a} iš {b} · liko {c}
+save_expense	Išsaugoti išlaidą
+rest_ph	Likutis
+low_badge	Mažai
+stock_empty	Atsargų dar nėra — ką įrašote Pirkime, pasirodo čia.
+recent_changes	Naujausi pakeitimai
+lane_declared_label	Mokesčių sąskaita faktūra
+lane_owner_label	Kasos memorandumas
+money_lane_bill	Sąskaita: {lane}
+sel_copy	Kopijuoti
+sel_select_all	Pažymėti viską
+sel_copied	Nukopijuota
+nav_loading	Įkeliama…
+bill_line_logo	Logotipas
+bill_logo_picture	Paveikslėlis
+bill_logo_help	Plotis ir aukštis px. Tuščias seka paveikslėlį: vienas tuščias išlaiko formą, abu tušti naudoja jo dydį; abu nustatyti įtalpina jį viduje, niekada neištempia. Be paveikslėlio: rodomas logotipas palieka savo aukštį kaip tuščią vietą; Slėpti jį pašalina.
+bill_logo_choose	Pasirinkti paveikslėlį
+bill_logo_remove	Pašalinti paveikslėlį
+bill_logo_none	Paveikslėlio nėra
+bill_logo_unreadable	Tai ne paveikslėlis, kurį programa gali perskaityti
+bill_logo_width	Plotis (px)
+bill_logo_height	Aukštis (px)
+bill_logo_tones	Pilki tonai
+bill_logo_tones_help	Vientisas: kiekvienas taškas juodas arba baltas, ryškiems logotipams. Šešėliuotas: pilka tampa smulkių taškų raštu, nuotraukoms ir švelniems šešėliams.
+bill_logo_solid	Vientisas
+bill_logo_shaded	Šešėliuotas
+print_head_dots	Spausdinimo galvutės plotis (taškai)
+print_head_dots_help	Taškai per terminės galvutės plotį — 384 daugumoje 58 mm spausdintuvų, 576 daugumoje 80 mm, 832 kai kuriuose 104 mm (žr. instrukciją). Tik ESC/POS. Platesnis čekis nukerpamas galvutės krašte, o ne perkeliamas į kitą eilutę. Tuščia: siunčiama taip, kaip nupiešta.
+settings_sec_sms	Vietinis SMS
+sms_local_help	Telefone: atidarykite SMS Gateway, leiskite naują programą, įrašykite 6 skaitmenų kodą. Tas pats Wi-Fi. Be telefono SMS lieka eilėje, o kasos darbas tęsiasi.
+sms_local_code_ph	6 skaitmenų leidimo kodas
+sms_local_pair	Susieti telefoną
+sms_local_forget	Pamiršti telefoną
+sms_local_unpaired	Telefonas nesusietas — SMS lieka eilėje
+sms_local_paired	Susieta: {url}
+sms_local_server_only	Susiekite SMS telefoną parduotuvės įrenginyje
+sms_local_pairing	Ieškoma telefono per Wi-Fi...
+sms_local_paired_ok	Telefonas susietas. Eilėje esanti SMS išeis.
+sms_local_forgotten	SMS telefonas pamirštas. Žinutės lieka eilėje.
+sms_local_bad_code	Įrašykite 6 skaitmenų kodą iš SMS Gateway
+sms_local_busy	Telefonas jau ieškomas
+sms_local_not_allowed	SMS susiejimo keisti negalima

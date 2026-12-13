@@ -1,0 +1,237 @@
+# Filipino — Filipino (fil). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Halimbawa
+download_free	I-download nang libre
+whatsapp_for_a_demo	Mag-WhatsApp para sa demo
+free_on_android_windows_and	Libre sa Android, Windows at Linux.
+the_pharmacy_counter	ang kaunter ng botika
+pharmacy_counter	Kaunter ng botika
+tabiyat_the_pharmacy_counter	TABIYAT · ANG KAUNTER NG BOTIKA
+pharmacy_counter_offline_your_books	Kaunter ng botika. Walang linya. Ang mga libro mo.
+medicines_barcode_and_salt_search	Mga gamot, paghahanap ayon sa barcode at aktibong sangkap, lote at petsa ng pagkapaso para sa sarili mong mga libro — sa mga device mo. Palatandaan lang ng may-ari; hindi kailanman nagkukunwaring sumusunod sa Drugs Act.
+tap_the_bill_to_walk	Pindutin ang resibo para sundan ang isang benta sa kaunter
+cash_memo	Resibo sa cash
+ready	Handa na
+total	Kabuuan
+tap_to_add_the_first	Pindutin para idagdag ang unang gamot
+example_pharmacy_lines_not_a	Halimbawang linya ng botika, hindi totoong kaha. Pareho ang daan ng Tabiyat: magbenta → ayusin → talaan ng araw.
+n_2_counter_sell	2 · BENTA SA KAUNTER
+medicine_quantity_pay_three_taps	Gamot, dami, bayad — tatlong pindot.
+upi_qr_ready	Handa ang UPI QR
+example_bill	Halimbawang resibo
+fast_counter_billing	Mabilis na paniningil sa kaunter
+add_the_line_set_the	Idagdag ang linya, itakda ang dami, ayusin — cash, UPI o hati.
+gst_tax_invoice_or_cash	GST Tax invoice o resibo sa cash
+the_bill_lane_you_need	Ang uri ng singil na kailangan mo para sa benta.
+day_book_follows	Sumusunod ang talaan ng araw
+every_tender_lands_in_books	Napupunta sa Mga Libro ang bawat bayad kapag isinara mo ang benta.
+n_3_barcode_salt	3 · BARCODE AT AKTIBONG SANGKAP
+scan_the_barcode_or_find	I-scan ang barcode — o hanapin ayon sa aktibong sangkap.
+search	Hanapin
+composition_paracetamol_strip_of_10	Komposisyon: Paracetamol · strip ng 10
+salt_amoxicillin	Aktibong sangkap: amoxicillin
+ranks_barcode_name_and_composition	Sabay na niraranggo ang barcode, pangalan at komposisyon.
+wedge_scanner_or_type_enter	Scanner o i-type at Enter — mapupunta sa resibo ang linya.
+barcode_first	Barcode muna
+scan_or_paste_the_code	I-scan o i-paste ang code; lalabas ang katugma sa katalogo.
+salt_composition	Aktibong sangkap / komposisyon
+type_the_salt_when_the	I-type ang aktibong sangkap kapag hindi pangalan ng brand ang sinabi ng kostumer.
+owner_rx_schedule_h_flags	Mga palatandaang Rx / Schedule H ng may-ari
+reminders_you_set_not_a	Mga paalala na itinakda mo — hindi opisyal na rehistro, hindi payong medikal.
+n_4_batch_expiry	4 · LOTE AT PAGKAPASO
+batch_and_expiry_on_your	Lote at petsa ng pagkapaso sa mga libro mo — mga alerto para sa may-ari.
+buy_batch_a12	Bumili · lote A12
+expires_2027_03_alert_in	Mapapaso 2027-03 · alerto sa loob ng 7 araw
+ors_sachets_batch_b04	Mga sachet ng ORS · lote B04
+expires_2026_11_near_expiry	Mapapaso 2026-11 · strip ng malapit nang mapaso sa Mga Libro
+shop_bookkeeping_only_not_drugs	Pagtatala lang ng tindahan — hindi pagsunod sa Drugs Act.
+batch_on_buy	Lote sa pagbili
+record_batch_and_expiry_when	Itala ang lote at petsa ng pagkapaso pagdating ng stock.
+near_expiry_alerts	Mga alerto bago mapaso
+books_and_sell_can_hint	Makapagbibigay ng pahiwatig ang Mga Libro at Magbenta bago lumampas ang petsa.
+owner_practice	Kaugalian ng may-ari
+fefo_hints_and_rx_notes	Ikaw ang bahala kung susundin ang mga pahiwatig ng FEFO at tala ng Rx — itinatala ng Tabiyat ang inilalagay mo.
+n_5_khata	5 · LISTAHAN
+customer_credit_and_supplier_dues	Utang ng kostumer at bayarin sa tagatustos sa iisang libro ng account.
+mehta_clinic_customer	Mehta Clinic · Kostumer
+due_from_earlier	Dating utang
+today_s_sale_due	+ benta ngayon (utang)
+balance	Balanse
+settle_later_part_cash_part	Ayusin mamaya — bahagyang cash, bahagyang UPI. Iisang screen ng Mga account ang gamit ng bayarin sa tagatustos.
+due_on_the_bill	Utang sa resibo
+leave_a_balance_on_khata	Mag-iwan ng balanse sa listahan nang walang hiwalay na app ng ledger.
+supplier_buys_too	Pagbili sa tagatustos din
+who_you_owe_updates_when	Naa-update kung kanino ka may utang pagdating ng stock.
+auditable	Maaaring i-audit
+who_when_and_how_much	Nananatili sa talaan ng araw kung sino, kailan at magkano.
+n_6_internet_down	6 · WALANG INTERNET?
+the_internet_drops_the_counter	Nawala ang internet. Tuloy ang benta ng kaunter.
+router_no_internet	Router: walang internet
+main_counter_selling_and_settling	Pangunahing kaunter: nagbebenta at nag-aayos ng bayad
+second_till_joined_on_your	Ikalawang kaha: nakakonekta sa sarili mong Wi-Fi
+books_live_on_the_shop	Nasa mga device ng tindahan ang mga libro
+when_the_internet_drops_nothing	Kapag nawala ang internet, walang naghihintay sa kaunter ng botika.
+one_server_lan_clients	Isang server, mga kliyente sa LAN
+extra_tills_share_the_same	Iisang libro ang gamit ng mga dagdag na kaha sa network ng tindahan.
+n_7_free_forever_locally	7 · LIBRE HABAMBUHAY SA LOKAL
+free_forever_on_your_devices	Libre habambuhay sa mga device mo.
+no_per_bill_charge	Walang singil bawat resibo
+no_fee_per_sale_medicine	Walang bayad bawat benta, gamot, kaha o PIN ng tauhan sa lokal na install.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Parehong Tabiyat sa telepono at sa kaha sa desktop.
+optional_kumkaj_cloud	Opsyonal na Kumkaj Cloud
+yearly_steady_6k_swift_12k	Taunang Steady ₹6k · Swift ₹14k · Priority ₹28k, hindi kasama ang buwis (o kuwotasyong Pasadya). Bumili sa /shop.
+n_8_start	8 · SIMULA
+put_tabiyat_on_the_counter	Ilagay ang Tabiyat sa kaunter.
+download_free_or_whatsapp_for	I-download nang libre, o mag-WhatsApp para sa pagpapakita ayon sa botika at lungsod mo.
+privacy	Pagkapribado
+terms	Mga tuntunin
+cancellation	Pagkansela
+cloud_shop	Tindahan sa cloud
+account	Akawnt
+chapter_counter_sell	Benta sa kaunter
+chapter_barcode_salt	Barcode at aktibong sangkap
+chapter_batch_expiry	Lote at pagkapaso
+chapter_khata	Listahan
+chapter_extra_till	Dagdag na kaha
+chapter_offline	Walang linya
+chapter_start	Simula
+bill_selling	Nagbebenta
+bill_settle	Ayusin
+bill_paid	Bayad na
+bill_next_line	Pindutin para idagdag ang susunod na linya
+bill_settle_hint	Pindutin para magbayad — cash o UPI
+bill_upi_paid	UPI ₹ 162 · bayad na
+bill_paid_line	Bayad na · na-update ang talaan ng araw
+lan_eyebrow	6 · DAGDAG NA KAHA
+lan_title	Isa pang kaha sa Wi-Fi ng tindahan.
+cta_installers_note	Ilalagay dito ang mga installer kapag pumasa na ang bawat isa sa pag-install sa malinis na makina. Hanggang doon, humingi ng demo sa WhatsApp.
+cta_whatsapp_soon	Malapit nang magbukas ang linya ng demo sa WhatsApp. Ganito ang magiging mensahe mo: “{message}”.
+acct_page_title	Akawnt — Tabiyat
+acct_lede	Isang account para sa site at mga app — parehong form bago ka man o bumabalik.
+acct_email	E-mail
+acct_name_optional	Pangalan (opsyonal)
+acct_password	Kontrasenyas
+acct_continue	Magpatuloy
+acct_forgot	Nakalimutan ang kontrasenyas?
+acct_reset_hint	Magpapadala kami ng link para sa pag-reset sa e-mail. Gamitin ang parehong address na ginamit mo sa pag-sign up.
+acct_send_reset	Ipadala ang link sa pag-reset
+acct_cancel	Kanselahin
+acct_or_continue	o magpatuloy gamit ang
+acct_phone	Telepono
+acct_mobile	Numero ng mobile
+acct_send_sms	Ipadala ang SMS code
+acct_sms_code	Code sa SMS
+acct_sms_expired	Nag-expire na ang SMS session — humingi ng bagong code.
+acct_auth_timeout	Hindi makakonekta sa mga serbisyo ng pag-sign in. Tingnan ang koneksyon mo sa internet at i-refresh ang pahina.
+acct_confirm_code	Kumpirmahin ang code
+acct_signed_in	Naka-sign in
+acct_signed_in_as	Naka-sign in bilang
+acct_status	Katayuan
+acct_sign_in_methods	Mga paraan ng pag-sign in
+acct_cloud_username	Username sa cloud
+acct_plan	Plano
+acct_resend_verify	Ipadala muli ang e-mail ng beripikasyon
+acct_sign_out	Mag-sign out
+acct_current_password	Kasalukuyang kontrasenyas
+acct_email_for_password	E-mail para sa pag-sign in gamit ang kontrasenyas
+acct_new_password	Bagong kontrasenyas
+acct_confirm_new_password	Kumpirmahin ang bagong kontrasenyas
+acct_add_way	Magdagdag ng ibang paraan ng pag-sign in
+acct_link_hint	Iugnay ang mga paraan sa iisang account para mabawi mo ang access kung pumalya ang isa.
+acct_link_google	Iugnay ang Google
+acct_link_microsoft	Iugnay ang Microsoft
+acct_link_github	Iugnay ang GitHub
+acct_link_phone	Iugnay ang telepono
+acct_send_sms_link	Magpadala ng SMS para iugnay
+acct_confirm_link_phone	Kumpirmahin at iugnay ang telepono
+shop_page_title	Tindahan — Tabiyat
+shop_lede	Mga taunang plano sa cloud — idinadagdag ang buwis sa pagbabayad. Libre habambuhay ang buong Tabiyat app sa sarili mong mga device, walang ads.
+shop_cart	Kariton
+shop_cart_empty_hint	Walang laman ang kariton mo. Magdagdag ng Steady, Swift o Priority.
+shop_checkout	Magbayad
+shop_clear	Burahin
+shop_checkout_hint	Ipapasok ka muna ng pagbabayad sa Akawnt, saka sisimulan ang bayad.
+acct_billing_hint	Mga taunang plano — idinadagdag ng gateway ang buwis sa pagbabayad. Libre habambuhay ang lokal na paggamit. Ang Pasadya ay isang kuwotasyon (maaaring mas mababa sa Steady o mas mataas sa Priority).
+shop_cloud_plans	Mga plano sa cloud
+acct_federated	Pinagsanib na pag-sign in
+acct_err_invalid_email	Maglagay ng wastong e-mail address.
+acct_err_weak_password	Gumamit ng kontrasenyas na may hindi bababa sa 6 na karakter.
+acct_err_wrong_password	Mali ang kontrasenyas.
+acct_err_invalid_credential	Mali ang e-mail o kontrasenyas.
+acct_err_popup_closed	Nasara ang window ng pag-sign in.
+acct_err_popup_cancelled	Kinansela ang pag-sign in.
+acct_err_unauthorized_domain	Hindi awtorisado ang domain na ito para sa Firebase Auth.
+acct_err_method_disabled	Hindi pa naka-enable ang paraang iyon ng pag-sign in.
+acct_err_too_many	Masyadong maraming pagsubok. Subukang muli mamaya.
+acct_err_phone_format	Gumamit ng buong numero ng telepono na may code ng bansa (hal. +91…).
+acct_err_sms_code	Mali o expired na ang SMS code na iyon.
+acct_err_no_account	Walang account sa e-mail na iyon. Magpatuloy para gumawa ng isa, o gumamit ng ibang paraan.
+acct_err_recent_login	Para sa seguridad, mag-sign in muli, saka ulitin ang pagbabagong ito.
+acct_err_credential_in_use	Ginagamit na ng ibang account ang paraang iyon ng pag-sign in.
+acct_err_email_in_use	Ginagamit na ng ibang account ang e-mail na iyon.
+acct_err_already_linked	Nakaugnay na sa account na ito ang paraang iyon.
+acct_err_exists_other_method	May account nang gumagamit ng e-mail na ito sa ibang paraan ng pag-sign in. Mag-sign in muna gamit ang paraang iyon, saka iugnay ito mula sa pahina ng iyong account.
+acct_err_generic	May nangyaring mali.
+acct_method_password	E-mail at kontrasenyas
+acct_pw_hint_change	Palitan ang kontrasenyas mo. Kukumpirmahin mo ito gamit ang kasalukuyan.
+acct_pw_hint_add	Magdagdag ng kontrasenyas para makapag-sign in ka rin gamit ang e-mail (kapaki-pakinabang kung hindi magamit ang isang provider).
+acct_pw_change	Palitan ang kontrasenyas
+acct_pw_add	Magdagdag ng kontrasenyas
+acct_billing_off	Hindi pa naka-enable ang paniningil sa cloud API.
+price_quote	Kuwotasyon
+price_per_year	₹{amount}/taon, hindi kasama ang buwis
+acct_pay_received	Natanggap ang bayad — nire-refresh ang plano mo…
+acct_pay_declined	Tinanggihan o pumalya ang bayad
+acct_pay_failed_detail	{detail}. Hindi nabago ang plano mo.
+acct_checkout_closed	Isinara ang pagbabayad — walang natapos na bayad. Hindi nagbago ang plano mo.
+acct_checkout_failed	Pumalya ang pagbabayad
+acct_pay_with	Magbayad gamit ang {provider}
+acct_plan_until	{plan} · hanggang {date}
+acct_unavailable	Hindi available
+acct_continue_hint	Magpatuloy gamit ang e-mail, isang provider, o telepono.
+acct_signed_in_fallback	(naka-sign in)
+acct_email_verified	Na-verify ang e-mail
+acct_email_unverified	Hindi pa na-verify ang e-mail — tingnan ang inbox mo
+acct_signed_in_phone	Naka-sign in gamit ang telepono
+acct_none_listed	Wala pang nakalista
+acct_signed_in_status	Naka-sign in ka na.
+acct_created	Nagawa ang account. Tingnan ang e-mail mo para mag-verify kapag kaya mo na.
+acct_reset_sent	Kung may account para sa e-mail na iyon, papunta na ang link sa pag-reset. Tingnan ang inbox mo.
+acct_another_method	ibang paraan
+acct_exists_via	May account na para sa {email} sa pamamagitan ng {method}. Mag-sign in muna sa paraang iyon, saka iugnay ang provider na ito mula sa pahina ng iyong account.
+acct_enter_current_pw	Ilagay ang kasalukuyang kontrasenyas mo.
+acct_relogin_retry	Mag-sign out at mag-sign in muli, saka subukang muli.
+acct_pw_mismatch	Hindi magkatugma ang bagong kontrasenyas at ang kumpirmasyon.
+acct_pw_updated	Na-update ang kontrasenyas.
+acct_enter_email_pw	Maglagay ng e-mail na gagamitin sa pag-sign in gamit ang kontrasenyas.
+acct_pw_added	Naidagdag ang kontrasenyas. Makakapag-sign in ka na rin gamit ang e-mail.
+acct_method_linked	Naiugnay ang paraan ng pag-sign in.
+acct_phone_linked	Naiugnay ang telepono sa account na ito.
+acct_verify_sent	Naipadala ang e-mail ng beripikasyon — tingnan ang inbox mo.
+shop_pricing_soon	Paparating ang presyo
+shop_request_quote	Humingi ng kuwotasyon
+shop_add_to_cart	Idagdag sa kariton
+shop_notify_later	Abisuhan ako mamaya
+shop_included	Kasama
+shop_in_cart	Nasa kariton mo ang {plan}.
+shop_remove	Alisin
+shop_cart_is_empty	Walang laman ang kariton.
+shop_prices_unpublished	Hindi pa nailalathala ang presyong pang-self-serve para sa produktong ito. Humingi ng kuwotasyong Pasadya o bumalik mamaya.
+shop_cart_cleared	Nabura ang laman ng kariton.
+plan_free_title	Libre habambuhay
+plan_free_blurb	Buong lokal na produkto sa mga device mo. Walang bayad sa cloud.
+plan_steady_blurb	Live na cloud · 10 GB · mas mababang bandwidth
+plan_swift_blurb	Live na cloud · 25 GB · katamtamang bandwidth
+plan_priority_blurb	Live na cloud · 50 GB · pinakamataas na karaniwang bandwidth
+plan_custom_title	Pasadya
+plan_custom_blurb	Napagkasunduang quota at bandwidth. Maaaring mas mababa sa Steady o mas mataas sa Priority ang kuwotasyon.
+boot_loading	Nilo-load…
+boot_starting	Sinisimulan…
+boot_reload	I-reload
+boot_slow	Maaaring medyo matagalan kung mabagal ang koneksyon.
+boot_load_failed	Hindi ma-load ang pahinang ito. Tingnan ang koneksyon mo.
+boot_start_failed	Hindi masimulan ang pahinang ito.
+boot_no_webgl	Kailangan ng pahinang ito ang WebGL, na naka-off sa browser na ito.
+lang_search_placeholder	Maghanap sa {n} wika…
+lang_search_label	Maghanap ng wika
+lang_no_match	Walang tumutugma

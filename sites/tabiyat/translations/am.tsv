@@ -1,0 +1,237 @@
+# Amharic — አማርኛ (am). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ምሳሌ
+download_free	በነፃ ያውርዱ
+whatsapp_for_a_demo	ለማሳያ በWhatsApp
+free_on_android_windows_and	በAndroid፣ Windows እና Linux ላይ ነፃ።
+the_pharmacy_counter	የፋርማሲ ካውንተር
+pharmacy_counter	የፋርማሲ ካውንተር
+tabiyat_the_pharmacy_counter	TABIYAT · የፋርማሲ ካውንተር
+pharmacy_counter_offline_your_books	የፋርማሲ ካውንተር። ከመስመር ውጭ። የእርስዎ መዝገቦች።
+medicines_barcode_and_salt_search	መድኃኒቶች፣ በባርኮድ እና በንቁ ንጥረ ነገር ፍለጋ፣ ባች እና የሚያበቃበት ቀን ለራስዎ መዝገቦች — በመሣሪያዎችዎ ላይ። የባለቤት ምልክቶች ብቻ፤ የመድኃኒት ሕግ ተገዢነትን በጭራሽ አያስመስልም።
+tap_the_bill_to_walk	የካውንተር ሽያጭን ለመከተል ሂሳቡን ይንኩ
+cash_memo	የጥሬ ገንዘብ ደረሰኝ
+ready	ዝግጁ
+total	ድምር
+tap_to_add_the_first	የመጀመሪያውን መድኃኒት ለማከል ይንኩ
+example_pharmacy_lines_not_a	የፋርማሲ ምሳሌ መስመሮች እንጂ እውነተኛ ገንዘብ መቀበያ አይደሉም። Tabiyat ያንኑ መንገድ ይከተላል፦ ሽያጭ → ክፍያ → የቀን መዝገብ።
+n_2_counter_sell	2 · የካውንተር ሽያጭ
+medicine_quantity_pay_three_taps	መድኃኒት፣ ብዛት፣ ክፍያ — ሦስት ንክኪዎች።
+upi_qr_ready	UPI QR ዝግጁ ነው
+example_bill	የሂሳብ ምሳሌ
+fast_counter_billing	ፈጣን የካውንተር ሂሳብ
+add_the_line_set_the	መስመሩን ያክሉ፣ ብዛቱን ያዘጋጁ፣ ሂሳብ ይዝጉ — ጥሬ ገንዘብ፣ UPI ወይም የተከፋፈለ።
+gst_tax_invoice_or_cash	የGST የግብር ደረሰኝ ወይም የጥሬ ገንዘብ ደረሰኝ
+the_bill_lane_you_need	ለሽያጩ የሚያስፈልግዎ የሂሳብ አይነት።
+day_book_follows	የቀን መዝገቡ ይከተላል
+every_tender_lands_in_books	ሽያጩን ሲዘጉ እያንዳንዱ የክፍያ ዘዴ በ«የቀን መዝገብ» ውስጥ ይመዘገባል።
+n_3_barcode_salt	3 · ባርኮድ እና ንቁ ንጥረ ነገር
+scan_the_barcode_or_find	ባርኮዱን ይቃኙ — ወይም በንቁ ንጥረ ነገሩ ያግኙት።
+search	ፈልግ
+composition_paracetamol_strip_of_10	ይዘት፦ Paracetamol · 10 ኪኒን ያለው ፍሬ
+salt_amoxicillin	ንቁ ንጥረ ነገር፦ amoxicillin
+ranks_barcode_name_and_composition	ባርኮድን፣ ስምን እና ይዘትን በአንድ ላይ አገናዝቦ ውጤቶቹን በቅደም ተከተል ያሳያል።
+wedge_scanner_or_type_enter	የቁልፍ ሰሌዳ ስካነር ወይም Enter ይጫኑ — መስመሩ በሂሳቡ ላይ ይሰፍራል።
+barcode_first	መጀመሪያ ባርኮድ
+scan_or_paste_the_code	ኮዱን ይቃኙ ወይም ይለጥፉ፤ በካታሎጉ ውስጥ ተዛማጁ ይወጣል።
+salt_composition	ንቁ ንጥረ ነገር / ይዘት
+type_the_salt_when_the	የምርት ስሙ ደንበኛው ያለው ካልሆነ ንቁ ንጥረ ነገሩን ይጻፉ።
+owner_rx_schedule_h_flags	የባለቤት የሐኪም ማዘዣ / Schedule H ምልክቶች
+reminders_you_set_not_a	ያዘጋጇቸው አስታዋሾች — ሕጋዊ መዝገብ አይደሉም፣ የሕክምና ምክርም አይደሉም።
+n_4_batch_expiry	4 · ባች እና የሚያበቃበት ቀን
+batch_and_expiry_on_your	በመዝገቦችዎ ላይ ባች እና የሚያበቃበት ቀን — ለባለቤቱ ማንቂያዎች።
+buy_batch_a12	ግዢ · ባች A12
+expires_2027_03_alert_in	የሚያበቃው 2027-03 · ማንቂያ በ7 ቀናት ውስጥ
+ors_sachets_batch_b04	የORS ፓኬቶች · ባች B04
+expires_2026_11_near_expiry	የሚያበቃው 2026-11 · በ«የቀን መዝገብ» ላይ «ሊያበቃ የተቃረበ» መስመር
+shop_bookkeeping_only_not_drugs	የሱቅ ሂሳብ አያያዝ ብቻ — የመድኃኒት ሕግ ተገዢነት አይደለም።
+batch_on_buy	በግዢ ላይ ባች
+record_batch_and_expiry_when	ክምችት ሲገባ ባቹን እና የሚያበቃበትን ቀን ይመዝግቡ።
+near_expiry_alerts	ሊያበቃ ለተቃረበ መድኃኒት ማንቂያዎች
+books_and_sell_can_hint	«የቀን መዝገብ» እና «ሽያጭ» ቀኑ ከማለፉ በፊት ፍንጭ ሊሰጡ ይችላሉ።
+owner_practice	የባለቤቱ አሠራር
+fefo_hints_and_rx_notes	የFEFO ፍንጮች እና የሐኪም ማዘዣ ማስታወሻዎች እርስዎ የሚከተሏቸው ናቸው — Tabiyat ያስገቡትን ይመዘግባል።
+n_5_khata	5 · የዱቤ መዝገብ
+customer_credit_and_supplier_dues	የደንበኛ ዱቤ እና የአቅራቢ ዕዳ በአንድ የተዋዋዮች መዝገብ ውስጥ።
+mehta_clinic_customer	Mehta ክሊኒክ · ደንበኛ
+due_from_earlier	የቀድሞ ዱቤ
+today_s_sale_due	+ የዛሬ ሽያጭ (ዱቤ)
+balance	ቀሪ ሂሳብ
+settle_later_part_cash_part	በኋላ ሂሳቡን ይዝጉ — ከፊሉ በጥሬ ገንዘብ፣ ከፊሉ በUPI። የአቅራቢ ዕዳ በዚያው የተዋዋዮች ስክሪን ላይ ነው።
+due_on_the_bill	በሂሳቡ ላይ ዱቤ
+leave_a_balance_on_khata	የተለየ የሂሳብ መተግበሪያ ሳያስፈልግ ቀሪ ሂሳብን በዱቤ መዝገብ ላይ ይተዉ።
+supplier_buys_too	ከአቅራቢዎችም ግዢ
+who_you_owe_updates_when	ክምችት ሲደርስ ለማን ዕዳ እንዳለብዎት ይዘምናል።
+auditable	ሊመረመር የሚችል
+who_when_and_how_much	ማን፣ መቼ እና ስንት በቀን መዝገቡ ውስጥ ይቆያል።
+n_6_internet_down	6 · ኢንተርኔት ተቋርጧል?
+the_internet_drops_the_counter	ኢንተርኔቱ ይቋረጣል። ካውንተሩ መሸጡን ይቀጥላል።
+router_no_internet	ራውተር፦ ኢንተርኔት የለም
+main_counter_selling_and_settling	ዋናው ካውንተር፦ እየሸጠ ሂሳብ እየዘጋ
+second_till_joined_on_your	ሁለተኛው ገንዘብ መቀበያ፦ በራስዎ Wi-Fi ተገናኝቷል
+books_live_on_the_shop	መዝገቦች በሱቁ መሣሪያዎች ላይ ይኖራሉ
+when_the_internet_drops_nothing	ኢንተርኔት ሲቋረጥ በፋርማሲው ካውንተር ላይ ምንም ነገር አይጠብቀውም።
+one_server_lan_clients	አንድ ሰርቨር፣ በLAN የተገናኙ መሣሪያዎች
+extra_tills_share_the_same	ተጨማሪ ገንዘብ መቀበያዎች በሱቁ አውታረ መረብ ላይ ያንኑ መዝገብ ይጋራሉ።
+n_7_free_forever_locally	7 · በመሣሪያዎ ላይ ለዘላለም ነፃ
+free_forever_on_your_devices	በመሣሪያዎችዎ ላይ ለዘላለም ነፃ።
+no_per_bill_charge	በሂሳብ ክፍያ የለም
+no_fee_per_sale_medicine	በመሣሪያዎ ላይ በተጫነው ሥሪት በሽያጭ፣ በመድኃኒት፣ በገንዘብ መቀበያ ወይም በሰራተኛ PIN ክፍያ የለም።
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	በስልክ እና በዴስክቶፕ ገንዘብ መቀበያው ላይ ያው Tabiyat።
+optional_kumkaj_cloud	አማራጭ Kumkaj Cloud
+yearly_steady_6k_swift_12k	ዓመታዊ Steady ₹6k · Swift ₹14k · Priority ₹28k ግብርን ሳይጨምር (ወይም ብጁ የዋጋ ግምት)። በ/shop ይግዙ።
+n_8_start	8 · ይጀምሩ
+put_tabiyat_on_the_counter	Tabiyatን በካውንተሩ ላይ ያድርጉ።
+download_free_or_whatsapp_for	በነፃ ያውርዱ፣ ወይም ለፋርማሲዎ እና ለከተማዎ የሚስማማ ማሳያ ለማግኘት በWhatsApp ይጻፉልን።
+privacy	ግላዊነት
+terms	ውሎች
+cancellation	ስረዛ
+cloud_shop	የደመና ሱቅ
+account	መለያ
+chapter_counter_sell	የካውንተር ሽያጭ
+chapter_barcode_salt	ባርኮድ እና ንቁ ንጥረ ነገር
+chapter_batch_expiry	ባች እና የሚያበቃበት ቀን
+chapter_khata	የዱቤ መዝገብ
+chapter_extra_till	ተጨማሪ ገንዘብ መቀበያ
+chapter_offline	ከመስመር ውጭ
+chapter_start	ጀምር
+bill_selling	በመሸጥ ላይ
+bill_settle	ሂሳብ ዝጋ
+bill_paid	ተከፍሏል
+bill_next_line	ቀጣዩን መስመር ለማከል ይንኩ
+bill_settle_hint	ሂሳብ ለመዝጋት ይንኩ — ጥሬ ገንዘብ ወይም UPI
+bill_upi_paid	UPI ₹ 162 · ተከፍሏል
+bill_paid_line	ተከፍሏል · የቀን መዝገብ ተዘምኗል
+lan_eyebrow	6 · ተጨማሪ ገንዘብ መቀበያ
+lan_title	በሱቁ Wi-Fi ላይ ሌላ ገንዘብ መቀበያ።
+cta_installers_note	እያንዳንዱ ጫኚ በንጹህ ማሽን ላይ የመጫን ሙከራን ሲያልፍ እዚህ ይቀመጣል። እስከዚያው ድረስ በWhatsApp ማሳያ ይጠይቁ።
+cta_whatsapp_soon	የWhatsApp ማሳያ መስመሩ በቅርቡ ይከፈታል። መልእክትዎ እንዲህ ይላል፦ «{message}»።
+acct_page_title	መለያ — Tabiyat
+acct_lede	ለድረ-ገጹ እና ለመተግበሪያዎቹ አንድ መለያ — አዲስ ይሁኑ ተመላሽ ተመሳሳይ ቅጽ።
+acct_email	ኢሜይል
+acct_name_optional	ስም (አማራጭ)
+acct_password	የይለፍ ቃል
+acct_continue	ቀጥል
+acct_forgot	የይለፍ ቃልዎን ረሱ?
+acct_reset_hint	የዳግም ማስጀመሪያ አገናኝ በኢሜይል እንልካለን። የተመዘገቡበትን ተመሳሳይ አድራሻ ይጠቀሙ።
+acct_send_reset	የዳግም ማስጀመሪያ አገናኝ ላክ
+acct_cancel	ሰርዝ
+acct_or_continue	ወይም በዚህ ይቀጥሉ
+acct_phone	ስልክ
+acct_mobile	የሞባይል ቁጥር
+acct_send_sms	የSMS ኮድ ላክ
+acct_sms_code	የSMS ኮድ
+acct_sms_expired	የኤስኤምኤስ ክፍለ ጊዜ አብቅቷል — አዲስ ኮድ ይጠይቁ።
+acct_auth_timeout	ወደ መግቢያ አገልግሎቶች መድረስ አልተቻለም። የኢንተርኔት ግንኙነትዎን ያረጋግጡና ገጹን ያድሱ።
+acct_confirm_code	ኮዱን አረጋግጥ
+acct_signed_in	ገብተዋል
+acct_signed_in_as	በዚህ መለያ ገብተዋል፦
+acct_status	ሁኔታ
+acct_sign_in_methods	የመግቢያ ዘዴዎች
+acct_cloud_username	የደመና ተጠቃሚ ስም
+acct_plan	ዕቅድ
+acct_resend_verify	የማረጋገጫ ኢሜይሉን እንደገና ላክ
+acct_sign_out	ውጣ
+acct_current_password	የአሁኑ የይለፍ ቃል
+acct_email_for_password	በይለፍ ቃል ለመግባት ኢሜይል
+acct_new_password	አዲስ የይለፍ ቃል
+acct_confirm_new_password	አዲሱን የይለፍ ቃል አረጋግጥ
+acct_add_way	ሌላ የመግቢያ መንገድ አክል
+acct_link_hint	አንዱ ካልሰራ መዳረሻዎን መልሰው ማግኘት እንዲችሉ ዘዴዎችን ከተመሳሳይ መለያ ጋር ያገናኙ።
+acct_link_google	Googleን አገናኝ
+acct_link_microsoft	Microsoftን አገናኝ
+acct_link_github	GitHubን አገናኝ
+acct_link_phone	ስልክ አገናኝ
+acct_send_sms_link	ለማገናኘት SMS ላክ
+acct_confirm_link_phone	አረጋግጥ እና ስልኩን አገናኝ
+shop_page_title	ሱቅ — Tabiyat
+shop_lede	ዓመታዊ የደመና ዕቅዶች — ግብር በክፍያ ጊዜ ይታከላል። በራስዎ መሣሪያዎች ላይ ያለው ሙሉው የTabiyat መተግበሪያ ያለ ማስታወቂያ ለዘላለም ነፃ ሆኖ ይቆያል።
+shop_cart	ጋሪ
+shop_cart_empty_hint	ጋሪዎ ባዶ ነው። Steady፣ Swift ወይም Priority ያክሉ።
+shop_checkout	ክፍያ
+shop_clear	አጽዳ
+shop_checkout_hint	ክፍያ በመለያ ውስጥ ያስገባዎታል፣ ከዚያም ክፍያውን ይጀምራል።
+acct_billing_hint	ዓመታዊ ዕቅዶች — ግብር በክፍያ ጊዜ በክፍያ መግቢያው ይታከላል። በመሣሪያዎ ላይ መጠቀም ለዘላለም ነፃ ሆኖ ይቆያል። ብጁ ዕቅድ የዋጋ ግምት ነው (ከSteady በታች ወይም ከPriority በላይ ሊሆን ይችላል)።
+shop_cloud_plans	የደመና ዕቅዶች
+acct_federated	በሌላ መለያ መግባት
+acct_err_invalid_email	ትክክለኛ የኢሜይል አድራሻ ያስገቡ።
+acct_err_weak_password	ቢያንስ 6 ቁምፊዎች ያሉት የይለፍ ቃል ይጠቀሙ።
+acct_err_wrong_password	የተሳሳተ የይለፍ ቃል።
+acct_err_invalid_credential	ኢሜይሉ ወይም የይለፍ ቃሉ የተሳሳተ ነው።
+acct_err_popup_closed	የመግቢያ መስኮቱ ተዘግቷል።
+acct_err_popup_cancelled	መግባት ተሰርዟል።
+acct_err_unauthorized_domain	ይህ ጎራ ለFirebase Auth አልተፈቀደም።
+acct_err_method_disabled	ያ የመግቢያ ዘዴ ገና አልነቃም።
+acct_err_too_many	በጣም ብዙ ሙከራዎች። ቆይተው እንደገና ይሞክሩ።
+acct_err_phone_format	ሙሉ ስልክ ቁጥር ከሀገር ኮድ ጋር ይጠቀሙ (ለምሳሌ +91…)።
+acct_err_sms_code	ያ የSMS ኮድ የተሳሳተ ነው ወይም ጊዜው አልፎበታል።
+acct_err_no_account	በዚያ ኢሜይል መለያ የለም። አዲስ ለመፍጠር ይቀጥሉ፣ ወይም ሌላ ዘዴ ይጠቀሙ።
+acct_err_recent_login	ለደህንነት ሲባል እንደገና ይግቡ፣ ከዚያም ይህን ለውጥ እንደገና ይሞክሩ።
+acct_err_credential_in_use	ያ የመግቢያ ዘዴ በሌላ መለያ ጥቅም ላይ ውሏል።
+acct_err_email_in_use	ያ ኢሜይል በሌላ መለያ ጥቅም ላይ ውሏል።
+acct_err_already_linked	ያ ዘዴ ቀድሞውኑ ከዚህ መለያ ጋር ተገናኝቷል።
+acct_err_exists_other_method	በዚህ ኢሜይል ሌላ የመግቢያ ዘዴ የሚጠቀም መለያ አስቀድሞ አለ። መጀመሪያ በዚያ ዘዴ ይግቡ፣ ከዚያም ይህንን ከመለያ ገጽዎ ያገናኙ።
+acct_err_generic	የሆነ ችግር ተፈጥሯል።
+acct_method_password	ኢሜይል እና የይለፍ ቃል
+acct_pw_hint_change	የይለፍ ቃልዎን ይቀይሩ። በአሁኑ የይለፍ ቃል ያረጋግጣሉ።
+acct_pw_hint_add	በኢሜይልም መግባት እንዲችሉ የይለፍ ቃል ያክሉ (አቅራቢ በማይገኝበት ጊዜ ጠቃሚ ነው)።
+acct_pw_change	የይለፍ ቃል ቀይር
+acct_pw_add	የይለፍ ቃል አክል
+acct_billing_off	ክፍያ በደመና API ላይ ገና አልነቃም።
+price_quote	የዋጋ ግምት
+price_per_year	₹{amount}/በዓመት ግብርን ሳይጨምር
+acct_pay_received	ክፍያ ተቀብለናል — ዕቅድዎ እየታደሰ ነው…
+acct_pay_declined	ክፍያው ውድቅ ተደርጓል ወይም አልተሳካም
+acct_pay_failed_detail	{detail}። ዕቅድዎ አልተቀየረም።
+acct_checkout_closed	ክፍያው ተዘግቷል — ምንም ክፍያ አልተጠናቀቀም። ዕቅድዎ አልተቀየረም።
+acct_checkout_failed	ክፍያ አልተሳካም
+acct_pay_with	በ{provider} ይክፈሉ
+acct_plan_until	{plan} · እስከ {date}
+acct_unavailable	አይገኝም
+acct_continue_hint	በኢሜይል፣ በአቅራቢ ወይም በስልክ ይቀጥሉ።
+acct_signed_in_fallback	(ገብተዋል)
+acct_email_verified	ኢሜይል ተረጋግጧል
+acct_email_unverified	ኢሜይል ገና አልተረጋገጠም — የገቢ መልእክት ሳጥንዎን ይመልከቱ
+acct_signed_in_phone	በስልክ ገብተዋል
+acct_none_listed	እስካሁን ምንም አልተዘረዘረም
+acct_signed_in_status	ገብተዋል።
+acct_created	መለያ ተፈጥሯል። ሲመችዎ ለማረጋገጥ ኢሜይልዎን ይመልከቱ።
+acct_reset_sent	ለዚያ ኢሜይል መለያ ካለ፣ የዳግም ማስጀመሪያ አገናኝ በመንገድ ላይ ነው። የገቢ መልእክት ሳጥንዎን ይመልከቱ።
+acct_another_method	ሌላ ዘዴ
+acct_exists_via	ለ{email} መለያ በ{method} በኩል አስቀድሞ አለ። መጀመሪያ በዚያ መንገድ ይግቡ፣ ከዚያም ይህንን አቅራቢ ከመለያ ገጽዎ ያገናኙ።
+acct_enter_current_pw	የአሁኑን የይለፍ ቃልዎን ያስገቡ።
+acct_relogin_retry	ወጥተው እንደገና ይግቡ፣ ከዚያም እንደገና ይሞክሩ።
+acct_pw_mismatch	አዲሱ የይለፍ ቃል እና ማረጋገጫው አይዛመዱም።
+acct_pw_updated	የይለፍ ቃል ተዘምኗል።
+acct_enter_email_pw	በይለፍ ቃል ለመግባት የሚጠቀሙበትን ኢሜይል ያስገቡ።
+acct_pw_added	የይለፍ ቃል ታክሏል። አሁን በኢሜይልም መግባት ይችላሉ።
+acct_method_linked	የመግቢያ ዘዴ ተገናኝቷል።
+acct_phone_linked	ስልክ ከዚህ መለያ ጋር ተገናኝቷል።
+acct_verify_sent	የማረጋገጫ ኢሜይል ተልኳል — የገቢ መልእክት ሳጥንዎን ይመልከቱ።
+shop_pricing_soon	ዋጋ በቅርቡ ይወጣል
+shop_request_quote	የዋጋ ግምት ይጠይቁ
+shop_add_to_cart	ወደ ጋሪ አክል
+shop_notify_later	በኋላ አሳውቀኝ
+shop_included	ተካትቷል
+shop_in_cart	{plan} በጋሪዎ ውስጥ ነው።
+shop_remove	አስወግድ
+shop_cart_is_empty	ጋሪው ባዶ ነው።
+shop_prices_unpublished	ለዚህ ምርት በራስ የሚገዙበት ዋጋ ገና አልወጣም። ብጁ የዋጋ ግምት ይጠይቁ ወይም በኋላ ተመልሰው ይመልከቱ።
+shop_cart_cleared	ጋሪው ጸድቷል።
+plan_free_title	ለዘላለም ነፃ
+plan_free_blurb	በመሣሪያዎችዎ ላይ ሙሉ ምርት። የደመና ክፍያ የለም።
+plan_steady_blurb	ቀጥታ ደመና · 10 GB · ዝቅተኛ የመተላለፊያ ፍጥነት
+plan_swift_blurb	ቀጥታ ደመና · 25 GB · መካከለኛ የመተላለፊያ ፍጥነት
+plan_priority_blurb	ቀጥታ ደመና · 50 GB · ከፍተኛው መደበኛ የመተላለፊያ ፍጥነት
+plan_custom_title	ብጁ
+plan_custom_blurb	የተስማሙበት ኮታ እና የመተላለፊያ ፍጥነት። የዋጋ ግምቱ ከSteady በታች ወይም ከPriority በላይ ሊሆን ይችላል።
+boot_loading	በመጫን ላይ…
+boot_starting	በመጀመር ላይ…
+boot_reload	እንደገና ጫን
+boot_slow	ዘገምተኛ ግንኙነት ትንሽ ተጨማሪ ጊዜ ሊወስድ ይችላል።
+boot_load_failed	ይህ ገጽ ሊጫን አልቻለም። ግንኙነቱን ያረጋግጡ።
+boot_start_failed	ይህ ገጽ መጀመር አልቻለም።
+boot_no_webgl	ይህ ገጽ WebGL ያስፈልገዋል፤ ነገር ግን በዚህ አሳሽ ውስጥ ጠፍቷል።
+lang_search_placeholder	ከ{n} ቋንቋዎች መካከል ይፈልጉ…
+lang_search_label	ቋንቋዎችን ይፈልጉ
+lang_no_match	የሚዛመድ የለም

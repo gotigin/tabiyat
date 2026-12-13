@@ -1,0 +1,951 @@
+# Kokborok — ককবরক (trp). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	বারকোদ / EAN
+composition_ph	সালত / সৱনামজাক (নাইতুগৱি মানো)
+schedule_h_off	সৱংমুং হ — সৱকাকজাক (মালিকনি ফলাগ)
+schedule_h_on	সৱংমুং হ — সাকাও (মালিকনি ফলাগ)
+rx_expected_off	রক্স খাতুংজাক — ওফফ (মালিকনি ফলাগ)
+rx_expected_on	রক্স খাতুংজাক — সাকাও (মালিকনি ফলাগ)
+rx_note_ph	দাৱাই সৱিজাক কোকতৱমা (চাজাকয়া — নিনি কোকথাই)
+batch_ph	বাতচ নো.
+expiry_ph	জোরা পáইমানি (বগবগ-মম-ধ)
+expiry_alerts	এক্সপিরে কোক সানাই (কৱপলাইসা 7 সাল)
+expiry_none	সালনি বিসিংও বাতচ কৱরৱি.
+rx_nudge	রক্স / সচেদুলে হ নি ফলাগ রৱখা — নাংৱি তোংখে কাইসা নোতে রৱদি.
+unlock	লচক খুলকদি
+sell	ফালমানি
+buy	পাইদি
+books	সালনি বিজাপ
+books_help	তিনিনি থানি। ফালমানি = রাং হাবজা। পাইদি = পাইদি বাই খারজা। পার্টি = উধার গ্রাহক বাই সাপ্লায়ার।
+buy_help	খারচা খারমানি ভউচের তেই তুবুনাইরকনি বিল (রাং উংখা). ওন-খাতাও তংনাই পারতয় নি লেদগের ও.
+sell_money_in	দাৱাই ফালদি
+buy_money_out	খারচা/ফাইনাই বিল
+record_purchase	রেচরদ পাইমানি
+add_expense	খারজামানি ভউচের
+bank_book	বানক নি বিজাপ
+credit_help	পারতয় ইদ উংখা কুতাল (মুং তেই কাইসা উঙুই মান). খরকসা গরাহাক খাতা তাব (চুংন দেবত) চালাইও; কাইসা ফালনাই চুংন সতচক ফালনাই (চুং বোরকন দেবত রুনাই); ব কাহাম. লেদগেরক খে সুকাং সুকাং খে তংনাই; রিপরত রক নেত ফুনুক খা.
+party_kind_ph	সামুং: গরাহক, ফালনাই, খরকনুই...
+reports_help	সালনি বিজাপ, রাং রুনাইরক তেই রাং রুনাইরক, বানকনি বিজাপ, রাং খারমানি ভউচের, রাং আজিমানি তেই কুমাজাক.
+reports_today	সালনি বিজাপ (তিনি)
+reports_month	লামা & কুমাজাক (তাল)
+reports_aging	কুতাল / দর-চর
+reports_balance_sheet	বালানচে সুইজাক
+reports	বানক নি বিজাপ তেই প&ল
+undo	উনদ
+stock_minus	- সতক
+stock_plus	+ সতক
+settle_cash	রাং সেতলে
+settle_card	কারদ সুনামদি
+items	দাৱাই
+nav_items	দাৱাই
+items_help	এদিত খাইনা বাগৱি কাইসা মানৱি নো তাপ খাই দি. কৱতাল মানৱি ফোরম নো চলেআর খলাইও. মুচুংতৱি এবা চোদে বাই সেআরচ খাইদি, পরিচে সেত খাইদি (0 ৱংখা কাহাম), আবোনি উলো আদদ খাইদি. সালেস সৱকাংনি সিমিনো রেচোরদ খলাইজাক মুংনো বোহরোক চারগে খলাইজাকমানি.
+add_item	মানুই চাপদি
+new_item	কুতাল মানুই
+adding_item	কুতাল মানুই তুবুমানি
+editing_item	সুনামজাক
+save	মুথাংদি
+remove	কুথার খাইদি
+removed_items	কুমাজাক মানুইরক
+removed_help	রেসতোরে ৱংৱি মানৱি নো ইতেমস ও ৱংৱি তোংমানি হাই খেনো ৱংৱি থাংও — রাং, ফোতো তেই রাং.
+restore_item	কিফিলুই তুবুদি
+empty_catalog	তাবুকবো দাৱা কৱরৱি.
+total	জত
+cash	রাং
+upi	UPI
+card	কারদ
+credit	পার্টি
+clear	কুথার
+today_prefix	তিনি
+owed	কতর
+back	ফাই
+sold_out	মানুই মানলিয়া
+restock	সতচক তুবুদি
+not_tracked	তরাচক উংয়া খ
+in_stock	সতচক ও
+marked_sold_out	মানজাকয়া হুনুই মারক খাইজাক
+qty	উত/কুবাংমা
+actual	কুবুই
+applied	আপলয় খাইজাক
+note_ph	কক নারুকদি (চাজাকয়া)
+rounded	খুমুলুং
+split	খাকচাংমা
+bill_item_layout	মানুই নি লায়উত
+bill_item_layout_columns	খলম
+bill_item_layout_stacked	সতাচক খাইজাক
+bill_item_header	খলমনি বখরক
+bill_item_name	দাৱা মুং
+bill_item_qty	কুবাংমা
+bill_item_price	দাম
+bill_item_amount	রাং
+bill_item_note	রক্স / ফালমানি কোকতৱমা
+bill_item_col_sep	কলম নি কেরং
+slip_col_width	বাগা (mm)
+paper_heading	ভার্চুয়াল কাগজ
+paper_size	{w} × {h} mm
+paper_roll	{w} mm রোল
+paper_not_set	কাগজ তাবুক তাই নাইথি
+na	N/A
+virtual_width_mm	ভার্চুয়াল বাগা (mm)
+virtual_length_mm	ভার্চুয়াল কালাই (mm)
+reported_width_mm	রিপোর্ট খলাইমানি বাগা (mm)
+reported_length_mm	রিপোর্ট খলাইমানি কালাই (mm)
+reported_paper	রিপোর্ট খলাইমানি: {paper}
+virtual_paper	ভার্চুয়াল: {paper}
+printer_paper_help	রিপোর্ট খলাইমানি অর্থ ই প্রিন্টারনি ড্রাইভার ও থিক খলাইমানি কাগজ; আপ অ'ন পড়ি সাকসা, তেই N/A অর্থ সুংনানি ড্রাইভার কুরুই। ভার্চুয়াল অর্থ প্রিন্টার ও সত্যি তংগ হিনই নুং সামানি কাগজ, mm ও; কালাই কুসুক অর্থ রোল। প্রিন্টার বিনি কাগজ সাকাংও ছাপা খলাইয়ই; ভার্চুয়াল কাগজ আপ ন সায়ই অ'নি বিসুক সত্যি কাগজ, প্রিভিউ, পাতানি কালাই তেই স্লিপনি জাগা বাগই। পরিনতের নাইদি কুসুক ভার্চুয়াল কাগজ বুথুক তেই নুং থিক খলাইমানি কাগজ তাংখা সুইয়া।
+preview_help	ই স্লিপ য়াখুল নি সাইমানি প্রিন্টার ও ছাপা খলাইজাক বাগই, বিনি ভার্চুয়াল কাগজ সাকাংও সত্যি মাপ ও। কুফুর জাগা ও ছাপা খলাইয়ই, ধূসর কাগজ প্রিন্টার থাংমান য়া, তেই ফিকা কালি তান'জাক। চুকু বাক্স কাগজ: স্লিপ তংনানি জাগা ও তাপ দি। কালাই স্লিপ বেসি পাতা ও থাংগ। প্রিন্টার সাইখা খা প্রিভিউ সাকসা সুইয়ই।
+slip_col_start	সালকসা জায়গা (px)
+slip_col_end	তামাখালনি জায়গা (px)
+slip_columns	খলমরগ
+slip_col_header	বখরক
+slip_columns_help	খলম কাইসানি বাগা বিনি সালকসা বো তামাখালনি জায়গা সুমানি। সুংমা বিনি খলম সিনিসে সাপুইমানি; কাতারনি বাগা কাসানো বুসুক অ তাতা আছিক বো ফৗরৗননি সিনি তিকতুইমানি।
+bill_total_qty_label	জত কুতয় মুং
+bill_total_subtotal_label	সুব জত লাবেল
+bill_total_grand_label	কুপলাইসা বেবাক লেবেল
+bill_total_paid_label	জত লাবেল রাং রুজাক
+bill_meta_pair	লিনে বাই শারে খাইদি
+bill_pair_alone	খরকসা
+bill_item_piece_on	ওন
+bill_item_piece_off	ওফ
+bill_total_qty	জত কুতয়
+bill_total_subtotal	সুব জত
+bill_total_grand	জত কতর
+bill_total_number_under	লেখা ইনি তিসাও
+bill_total_caption_under	মুং ইনি তিসাও
+bill_total_own_line	বিনি লিনে
+bill_total_caption_with	লেখা বাই
+bill_total_caption_none	মুং কুরুই
+bill_total_place_help	“বিনি লিনে” ই জত ন সাকসা ছাপা খলাইয়ই। খলম নি তিসাও তংখা বিনি লেখা অ' মাল নি খলম ও, ই লিনে নি মাপ তেই বাতা বাই ছাপা খলাইজাক; খলম কাইসা পুরা মান য়াফুরু জতরগ শারি কাইসা ন শারে খাইয়ই, অ'নি উলো শারি কাতাল চেংগ। মুং লেখা বাই, খলম কুবুন নি তিসাও থাংগ, য়াবা তুবুজাক য়া। খাজনা, সেবা, রাউন্ডিং তেই রাং রিমানি লিনেরগ “সুব জত” ন নাইথক।
+kot_unassigned	সামুং রৱজাকয়া
+settings_hub_help	কাইসা জরাও কাইসা জাগান খলকদি — সচরল কুরুই, কলাইজাক চংমুং.
+settings_sec_language	কক & রাং
+settings_sec_country	হাসতে & তাক্ষ
+settings_sec_tills	কুবুন মানুইরক
+settings_sec_brand	নিনি মুং
+settings_sec_units	উনিত & সুলাইজাকমা
+settings_sec_pickers	তাক্ষ নি রাং
+settings_sec_printers	প্রিন্টার
+settings_sec_bill	বিলল তেই সলিপ নি মুং
+settings_sec_selling	সচেমে তেই ফালমানি
+settings_sec_alerts	সিচামুং
+alerts_help	নুংনি বাগুই সচরেএন ও বুসুক জরা তংনাই (ও লগিন).
+snack_secs_ph	সেকনদ (3-60, সুকাংনি 10)
+snack_secs_save	আলেরত জরা মুথাংদি
+snack_secs_saved	আলেরত জরা মুথাংজাক খা — {n} সেকন
+settings_sec_backup	বাচকুপ তেই কিফিলুই তুবুদি
+settings_sec_diag	বেমার সাইমানমানি
+diag_privacy_help	লগস রক ও দেভিচে ও তংনাই. সিরিজাক ককরক (PIN, ককথাইরক) উঙুই তংনাই. দেভিচে নি ফাতারনি পাচকাগে শারে খলাইনানি বাগুই নিনি সুকাংনি সুমাই তাংমানি নাংনাই জরা জরা — তেই কাইসা ফান ফালজাকয়া এবা খরকসা সুকন রুজাকয়া.
+diag_level	কুথার লেভেল
+diag_level_error	চবা
+diag_level_warn	হুসনিং
+diag_level_info	Info
+diag_level_debug	Debug
+diag_support_start	30-মিনিত চুবাচু জরা চেংদি
+diag_support_stop	চুবাচু পানদা পাই দি
+diag_support_started	চুবাচুনি জরা — Debug ককতুমা 30 মিনিতনি বাগুই
+diag_support_ended	চুবাচু পানদা পাই খা
+diag_export_local	ফাতারনি চপয় তুবুদি
+diag_export_local_done	{path} ও থানি-থানি থুংমুং তিয়ার উংখা — কাইসা চপয় ন বাহাই খে তনাই আবন চংদি
+diag_approve_send	ও মানুই ন শারে খাইনানি রুংদি
+diag_send_help	সুমাই উংখা কাইসা পাচকাগে, আবনি উল জরা পাইউই থাঙ. তেমপরারয় — আবন সুনামনা বাগুই এবা সুনামনা বাগুই সিমি সে সুনামজাক. তেই খরকসা বাই শারে খলাইজাকয়া. লিনুক্ষ, উইনদউস, মাচস, তেই আনদরইদ ও সামুং তাংনাই.
+diag_send_approved	কাইসা পাচকাগে নি বাগুই রুনা বাগুই সুমাই তাংজাক খা (কুপলাইসা জরা পাইনাই)
+diag_export_send	রুচাপমুং সুনামদি (সুনামজাকনা নাংনাই)
+diag_export_send_done	{path} ও পাচকাগে তিয়ার উংখা — বাহাই খে নারুকনা নাংন চং দি, আবনি উল Kumkaj চুবাচু ন সিমি রহর দি
+diag_save_bundle	নাইকলমানি চপয় ন মুথাংদি
+diag_bundle_saved	বেমার সুংমানি চপয় {path} ও মুথাংজাক খা
+diag_bundle_failed	দফানি চপয় ন মুথাঙুই মানলিয়া — তেইসা তরয় খাইদি
+diag_clear	কুচাক নাইমানি লগস
+diag_cleared	বেমার নাইমানি লগস সুকাকজাক খা
+sidebar_settings	সিদে বার
+sidebar_settings_help	সিদে নি রাইল নি হাই খেন ইচন রক. ওরদের খুলাইনা বাগুই কাইসা রউ দরাগ খাইদি. সুইতচ ন ফলিপ খাইউই ফুনুকদি এবা রুদি. সেতিং তেই লচক জত জরা বার ও তংনাই.
+sidebar_always_on_short	মুংথুং
+sidebar_menu_items	আইটেম
+sidebar_enable_all	জতন সুনামদি
+sidebar_disable_all	জত ন সুকাক দি
+sidebar_order_saved	সিদেবার নি দাগিমুং মুথাংজাক খা
+sidebar_visibility_saved	সিদেবার নুকজাকমা মুথাংজাক খা
+sales	ফালমানি
+day_close	সাল উংখা
+reports_expenses	বানক নি বিজাপ তেই প&ল
+nav_reports	রিপোর্ট
+nav_settings	সেটিং
+nav_lock	লচক
+all_items	জত মানুই
+frequent	কুবাংমা
+added_items	কুপলাইসা মানুই(রক)
+added_items_empty	ও বিলল ও মুংসা ফানো কৱরৱি — জোতো মানৱি এবা কাইসা চাতেগোরয় নি বিসিংও কাইসা মানৱি আদদ খলাই দি.
+frequent_config_help	কৱবাংমা মানৱি ফালজাক বিলল নি. সেত খাইদি বৱসৱক সাল নাইনা বাগৱি তেই বৱসৱক মানৱি ফুনুকনা বাগৱি.
+frequent_days_ph	সাল (1)
+frequent_limit_ph	মানুই (24)
+frequent_apply	আপলয় খাইদি
+frequent_saved	কৱবাংমা জোরা: পাইথাগো {d} সাল(রোক), সাকা {n} — {c} মানৱিরোক
+frequent_empty	ও জরাও ফালজাক য়া খ তাবুক জরা — বিল সেতলে খলাই দি (সেতিংস হাই হুনুই সা ফুরু ₹0 উঙুই মান) তেই বহরক ও জাগাও ফুনুকনাই.
+zero_sales	জের-মানুই ফালমানি
+zero_sales_help	₹0 রাংনি মানৱি তেই বিলল ₹0 ও সেততলে খাইদি (খাকচাংমা / মালখুংনি মুচুংতৱি). দেফাউলত বাই খে ওন ৱং খা আবোনি বাগৱিনো কৱবাংমা জোরা তেই সালনি বিজাপরোগো কৱরৱি চোভের তাবুকবো নুকজাগো.
+zero_sales_on	₹000 রুদি.
+zero_sales_off	মুচুংমা রাং
+zero_sales_saved_on	জের-মানুই ফালনানি রুংজাক
+zero_sales_saved_off	সালেস নি পরিচে ₹000 নি সাকা উংনা নাংনাই.
+added	সুবাংজাক
+owes_word	উংখা
+selected_word	চংজাক
+chip_clear_credit	চলেআর — করেদিত এবা সুকাং রুদি .
+chip_missing_customer	চংজাক বরক কুমাজাক — তেইসা তুবুদি
+chip_no_customer	তাবুক জরাও বরক কুরুই — মুং সুইদি, হাখে চরেদিত ন তাপ দি .
+credit_summary_fmt	{} বরক · রাং রুজাক {} · সুকাং রুজাক {}
+recent_label	তাবুকনি:
+inventory	ইনভেনটরি
+branches	বরানচ
+credit_customers	পারতয় রক (খাতা তেই মানুই তুবুনাই)
+customer_name_ph	পারতয় নি মুং
+new_customer_ph	কুতাল পারতয় নি মুং
+item_price_ph	দাম
+start_template	মানুই
+team	তেআম
+team_pins	তেআম ও PIN
+my_pin_settings	আনি PIN
+settings_hub_help_my_pin	ও দেভিচে ও সিগন খাইজাক বরকনি বাগুই উনলচক PIN সুলাই দি.
+team_self_help	কাইসা সিগন-ইন: কুতাল PIN, কুতাল পাসুওরদ, এবা খরকনুই. নিনি থানি তংমানি মানুইরকন রুনা বাগুই কাইসা বক্ষ বলানক খে তনুই রুদি. ওউনের ন সুংদি, নুং জুদা জুদা সচরেএন এবা রিঘতস নাংখা দে.
+pick	পিচক
+advance	আগাম
+owner	মালিক
+staff	কামবরক
+photo	ফত
+ok	OK
+this_shop	Server
+extra_till	Client
+off	ওফ
+server	Server
+client	Client
+language_currency	কক & রাং
+language	ককবরক
+language_setup_hint	ও দেভিচে’নি ককন তউইউই তংদি, এবা সাক সাক কাইসা চংদি.
+lang_follow_platform	সামান কক
+lang_pick_user	ককথাই চংদি
+lang_platform_now	দেভিচে নি কক তাবুক
+selected_language	চংজাক
+this_device	ওহ দেভিচে
+device_use_q	ও দেভিচে ন বাহাই খে উসে খলাই নাই?
+choose_server	সেরভের চংদি
+choose_server_hint	কাইসা তংনাই সেরভের ন খলক দি, এবা তেই কাইসা সামুংনি বাগুই কাইসা সুনাম দি.
+create_new_server	সেরভের কুতাল সুনামদি
+open_server	খলকদি
+new_server_name_ph	সেরভের নি মুং কুতাল (চাজাক)
+server_remove_pin_ph	মালিক PIN কাইসা সেরভের ন সুকাকনা বাগুই
+only_owner_remove_server	নকফাং সিমি সে সেরভের ন সুকাকুই মান
+owner_pin_remove_server	ও সেরভের ন সুকাকনা বাগুই মালিক PIN নাংনাই
+device_setup_help	ও ডিভাইস দোকান (সার্ভার) বা অতিরিক্ত টিল (ক্লায়েন্ট) ওনানা হাঙো। সাকে খুলিলে ওগোন মিয়া। জোড়া ক্লায়েন্ট দোকান মনত থাঙো — প্রত্যেক রিস্টার্টত জোড়ার কোড নাঙা। এবা সার্ভার নেলে «বাচকুপ কিফিলুই তুবুদি» নোং বাছানি ফাইল থানাই বহি খুলো (জাঞ্চ সেটিংস কিফিলুইবাদি)।
+currency	রাং
+backup	বাচকুপ
+use	বেবহার
+dont_use	তা উসে খাইদি
+add_branch	বরানচ চাপদি
+add_conversion	সুলাইমুং চাপদি
+add_dishes_items	সামুংরোক চাপদি
+add_item_plain	মানুই চাপদি
+add_note	নতে চাপদি
+add_opening_balance	কুতাল বালানচে তুবুদি
+add_staff	সামুং তাংনাইরক তুবুদি
+add_unit	উনিত চাপদি
+add_use_name	ও মুংন চাপদি / সুনামদি
+allow_extra_tills	কুবাংমা তিলস রুদি
+amend	সুলাইউই
+apply_country_pack	হাসতেনি পাচক রুদি
+datetime_appearance	সাল & জরা নুকজাকমা
+datetime_appearance_help	বুখুকরোক বিসি-নি সৱকাংনি RFC3339 নি বিসিংও তোনৱি তোংও. ওবো বিলল, রেপোরত, তেই সচরীন-ও সাল তেই জোরা বাহাই খে নুকজাক আবো সিমি সে সৱলাইৱি মানো.
+datetime_example	উধাহরন তাবুক: {ex}
+date_order	সাল ওরদের
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	জরা
+time_format_24h	24-ঘন
+time_format_12h	12-ঘন
+attach_bill_photo	বিল নি মাংপিলি চাপদি
+attach_pdf	কুথালাই দি PDF
+attach_photo	ফত চাপদি
+attachments_last_expense	কুথার মানুইরক (পাইথাগ রাং খারমানি)
+bank	বানক
+bank_in	বানক ও
+bank_out	বানক নি ফাতার
+bank_reconciliation	বানক নি কুথালাইমুং
+bank_to_till	বানক → জরা
+book_add_dish	বুখুক — মানৱি সৱনামদি
+book_opening_credit	বিজাপ — চরেদিত ফুআরমানি
+branch_name_sell_ph	বরানচ নি মুং ফালনানি
+bring_my_book	আনি বিজাপ তুবুদি
+business_tax_id_ph	বিসিংনি তাক্ষ ইদ
+caption_bank	বানক
+caption_bills	বিল
+caption_outstanding	খুমুলুং
+caption_payments_today	তিনি রাং খলাইজাক
+caption_today	তিনি
+card_amount_ph	চারদ নি রাং
+cash_amount_ph	রাংনি রাং
+cash_memo	রাং নি মেম
+choose_icon	ইচন ন চংদি
+choose_logo	লগ চংদি
+clear_icon	ইচন ন সুকাক দি
+clear_photo	কুথার ফত
+copy_day_book_csv	কপি সালনি বিজাপ CSV .
+copy_day_close	চপয় সাল উংখা
+copy_items_csv	কপি মানুই CSV
+copy_outstanding_csv	কপি কাহাম CSV
+copy_parties_csv	পারতয় রক CSV
+copy_party_ledger_csv	পারতয় নি বিজাপ কপি খাইদি CSV
+copy_receipt	রাসিত নি চপয়
+share_whatsapp	উহাতসাপ ন শারে খাইদি
+lan_pages_heading	ৱি‐ফি ও বোরোক নি পাগে
+lan_pages_help	ও দুকাননি ৱি‐ফি ও, রাংচাকনি পাগেরোক ফুনুকমানি বোআরদ তেই রাংচাকনি বাগৱি সামুং খলাইও. মোবিলে দাতা তোংনাই বোরোক রোকনো উলো চলৌদ নাংনাই. কারদ নি তেরমিনাল এবা রাং রৱনানি লিনক ৱংখা নিনি মুচুংতৱি তেই চৌনতের নো মুংসা জোরাবো বলোক খলাই য়া.
+diag_send_heading	ও মানুই ন শারে খাই দি
+crm_heading	গরাহোকরোক তেই কোকতৱমা
+crm_help	আচাইমা সাল, খাকচাংমা, সামুং খলাই য়া তেই কতর কতর ফাইনাইরক — কুএউএ SMS এবা উহাতসাপ নি মুচুংতুই. মেসাগে নি বিসিঙ {name} তেই {points} ন সুনামদি. মালিক তাপ রহরনাই; মুংসা ফান সাক বাই সাক বলাসত উং য়া.
+crm_queue_sms	খরাং SMS
+crm_queue_wa	উহাতসাপ নি কুএউএ
+crm_seg_bday_week	আচাইমা সাল হাপতা
+crm_seg_bday_month	আচাইমা সাল তাল
+crm_seg_phone	ফনে বাই
+crm_seg_loyalty	খাকচাংমা
+crm_seg_inactive	কুতাল উংয়া
+crm_seg_top	কাহাম রাং খারনাই
+birthday_ph	আচাইমা সাল (ম-দ এবা য়য়-ম-দ)
+crm_message_ph	খাপাং সরাঙুই আচাইমা সাল {name}! নুং {points} পইনত মানখা.
+till_apply_redeem	বিল নি সাকাও আপলয় খাইদি
+till_clear_redeem	কুথার রেদেএম
+till_wallet_topup	তপ উপ খাই দি
+till_issue_voucher	ভউচের রুদি
+till_points_ph	পইনত রক ন সুকাকনা বাগুই
+till_wallet_ph	উআলেত নি রাং খারুই নাই
+till_voucher_code_ph	বাউচের নি চদে
+till_voucher_amt_ph	ভউচের নি রাং (কুরুই = বেবাক)
+till_wallet_topup_ph	তপ-উপ রাংনি রাং
+till_voucher_issue_amt_ph	ভউচের নি রাং রুদি
+till_voucher_issue_code_ph	ভউচের নি কুতাল চদে
+bulk_price_apply	বুলক রাং রুদি
+copy_report	রিপরত চপয় খাইদি
+counted_cash_ph	দরাউএর ও রাং লেখাজাক
+country_tax	হাসতে & তাক্ষ
+create_backup	বাচকুপ সুনামদি
+credit_limit_heading	করেদিত নি সিমি (চংজাক / মুং রুজাক বরক)
+delete_party	চংজাক পারতয় ন সুকাক দি
+done_open_books	দনে — বিজাপ ফুআরুই .
+drawer_count	দরাউএর লেখামুং (চাজাক)
+expense_heading	খারজা
+export_day	ফাতার রহরমানি সাল
+extra_note_bill_ph	ও বিল/ফালমানি ককন তেইব সুইজাক
+extra_tills_heading	কুবাংমা তিলস
+other_devices_help_heading	কুবুন মানুইরক সেত খাইদি
+other_devices_help	ও মানৱি (সেরভের) নি সাকাও: কুবুন মানৱি → তিললস ৱংৱি মানো. পাইরিং নি চোদে তেই ৱি‐ফি নি কোক নো নাইৱি নাই. তাপ খাই দি, আবো নুকজাক খে তেই কুবুন দেভিচে রোক নো চোননেচত ৱংনা বাগৱি. কোমপিতার নি সাকাও, ও কোমপিতার বাই সৱকাং ৱংদি. তেই কাইসা কাইসা মানৱি-ও: আপপ ইনসতালল খলাই দি, চলিএনত মোদে চোং দি, দুকান নি সেরভের নো নাই দি (এবা আদদরেসস সৱি দি), পাইরিং চোদে রৱ দি, তাবুক পাইরিং খলাই দি. ৱি‐ফি ৱংৱি থাং খে ওরদের ৱংৱি তোংনাই তেই সেরভের তেই উáইসা আনসৱের রৱ খে থáংনাই. সেরভের ও কৱবাংমা পরিনতেররোক সেত খলাইজাক (সেততিংস → পরিনতাররোক) — কৱবাংমা তিললরোক আরো বিলল রোহোরনাই.
+forget_shop	ও দুকান ন পকদি
+goods_received	মানুই মানখা
+import_day	ফাইমানি সাল
+import_items_csv_plain	ফাইমানি মানুই CSV...
+import_parties_csv	পারতয় তুবুদি CSV...
+item_name	মানুই নি মুং
+login_id_ph	সুনামনাই মুং
+mark_cleared	মারক সুকাকজাক খা
+new_party_clear	কুতাল পারতয় (কুথার ফরম)
+new_party_kind_supplier_ph	কুতাল পারতয় নি (ফাইনাই)
+next_order	তেই কাইসা ওরদের (কুথার দেসক)
+note_gstin_ph	নতে / GSTIN / সুমাই তাংমানি মুইতু
+notes_attach_party	নতেস তেই চাপজাকমারক (চংজাক বরক)
+notes_attach_sale	নতেস তেই চাপজাকমারক (চংজাক ফালমানি)
+on_account_ap	খাতাও (আপ)
+org_optional_ph	দফা (চংমানি)
+paid_by	রাং রুজাক খা
+paid_now	তাবুক রাং রুজাক
+pair_now	পাইর তাবুক
+pairing_code_ph	কদ পাইজাক
+party_name_selected_ph	পারতয় নি মুং ( এবা চংজাক উসে)
+password_ph	পাসুওরদ
+pay_ap_card	আপ চারদ রাং রুদি
+pay_ap_cash	আপ ন রাং রুদি
+pay_ap_heading	চুং বহরকন তাম রুনা নাং আব রুদি (আপ)
+pay_ap_upi	আপ রাং রুদি UPI
+pay_selected_heading	চংজাক রাং রুদি (রাং রুমানি / সুকাং নাইমানি)
+print_open	পরিনত / ফিয়কদি
+reason_amend_ph	সুলাইমানি কারন / ভইদ / রাং কিফিলুই রুমানি
+reason_note_ph	কাহাম / ককতুমা (কুমাজাক, লেখাজাক, ...)
+record_day_close	রেচরদ সাল উংখা
+business_day	«তিনি» বুফুরু কুতাল ছুগো?
+business_day_help	«সাল উংখা জরা» বাসাগখে, নুং সাল উংখা রেকর্ড খলাইয়া জরা «সালনি বিজাপ» হর কেচার উলবো তংগো। «ক্যালেন্ডারনি হর কেচার» বাসাগখে, সাল লোকাল টাইম হর 00:00 ও পাইগো।
+biz_day_until_close	সাল উংখা জরা
+biz_day_midnight	ক্যালেন্ডারনি হর কেচার
+business_day_saved	বেপারনি সাল মুথাংজাক
+report_day_lens	«তিনি» ন অহাই নাইদি
+report_day_lens_help	নাইনা বাগুই সে — «সাল উংখা» বুফুরু «তিনি» ন কুতাল ছুগো আবন অব সলাইয়া। «সাল উংখা বাই» উলনি সাল উংখানি লেখাও; «হর কেচার বাই» লোকাল টাইম হর 00:00 ও পাইগো।
+report_lens_day_close	সাল উংখা বাই
+report_lens_midnight	হর কেচার বাই
+refresh_from_shop	দুকান নি কুতাল তুবুদি
+refund	রাং কিফিলুই রুদি
+remove_selected	চংজাকরকন সুকাকদি
+request_bill	বিল সানমানি
+restaurant_name_ph	দুকান নি মুং (চাজাক)
+restore_backup	বাচকুপ কিফিলুই তুবুদি
+role_both	বহরক
+role_admin	Admin
+role_cashier	রাং থুমনাই
+role_customer	গ্রাহক
+role_manager	মানাজের
+history_retention	বিয়ালনি ককতুমা
+history_retention_help	কৱমাজাক ফালমানি তেই কৱমাজাক তিকেতরোকনো আউতো-চলেআর খলাই দি. দাৱাই, সামুং তাংনাইরোক, তেই সেততিংরোক তোংৱি তোংও. তাবুক বেবাক সৱলাইমানি রোৱরোকনো সৱকাকদি তেই সেতুপ খলাইৱি তোনৱি তোংও.
+history_off	তংদি
+history_day_close	সাল কুমাজাক
+history_after_hours	জরা নি উল
+history_hours_ph	জরা (1-168, সুকাংনি 4)
+history_hours_save	জরা মুথাংদি
+history_clear_now	তাবুক হিসতরয় ন সুকাক দি
+history_hours_saved	হিসতরয় জরা মুথাংজাক
+rollup	রল উপ
+save_brand	বরানদ মুথাংদি
+save_business_id	বুসিনেস ইদ ন মুথাঙুই তন দি
+save_features	মুথাংদি
+save_features_named	মুথাংদি {name}
+save_features_ok	{name} নি বাগুই মুথাংজাক সেতুপ
+save_names	মুচুংতুই মুং মুথাংদি
+second_way	দফানি লামা
+server_ip_ph	ইপ (উ.গ. 192.168.1.10)
+set_credit_limit	পারতয় নি বাগুই লিমিত রুদি
+set_login_selected	চংজাকরকন লগিন খলাই দি
+set_login_named	{name} ও লগিন খাই দি
+shop	দুকানি
+show	পুইলা
+spreadsheet_csv	সুনামজাক বিজাপ (CSV)
+start_fresh	কুতাল খে চেংদি
+stop_extra_tills	এক্ষতরা তিলস রক ন রুদি
+backup_auto	সাল সালসা সাক বাই সাক বাচকুপ খলাইও · সুকাংনি {when} · সুকাংনি 14 সাল {dir} ও তনজাক.
+backup_auto_none	সালবরুম বাচকুপ উঙুই তংনাই — পুইলানি উঙুই তংনাই.
+backup_copy_to	চপয় রকব {dir} ও থাংনাই.
+backup_copy_btn	তেই বাচকুপ রক ন কাইসা ফলদা ও চপয় খাই দি...
+autostart_off	ও চমপুতের বাই চেংদি
+autostart_on	ও চমপুতের বাই চেংজাক ✓ — থুংনা বাগুই তাপ দি
+autostart_done_on	ও চমপুতের তাবুক আপ ন সুকাং সুকাং খে ফুআরুই রুখা — দুকান নি সেরভের পউএর চুত উংমানি উল কিফিলুই ফাইখা.
+autostart_done_off	ও চমপুতের আপ ন ​​সুনাম ফুরু খে আব ন সুনামুই মান.
+device_forgotten	দুকান ও দেভিচে ন মুইতু কুরুই উংখা — দকান নি তাবুক নি চদে বাই পাইরিং খলাই দি. ওরদের রক ন উআইত খাই তংমানি.
+lan_offline	দুকানি সেরভের সোক ফাই য়া
+forget_device	পগুই থাংদি
+last_seen	নুকজাক
+copy_pair_code	জত কথমা কপি খাই দি
+new_pair_code	কুতাল পাইরিং চদে
+pair_finishing	পাইর পাইউই... দকান নি বিজাপ ন সুনামুই
+pair_opening	তিল খুলাইজাক...
+lan_offline_waiting	দুকানি সেরভের সোক ফাই য়া · {n} নাইসিঙুই তংমানি
+lan_connecting	দুকান বাই কুরুঙুই তংখা...
+lan_live	কুথাং
+lan_sending	{n} রহরুই তঙ
+lan_sign_in_to_send	{n} রহরনা বাগুই তেইসা সিগন ইন খাইদি
+lan_pair_again	ও মানুই ন তেইসা পাই দি
+lan_update_app	আপ ন কুতাল খলাই দি — ও মানুই তেই দুকান নি সেরভের নি জুদা জুদা ভেরসিওন তঙ .
+allow_firewall	কুবুন দেভিচে ন জরা রুদি
+firewall_blocked	ও চমপুতের নি ফিরেউআল বুইনি মানুইরকন বলচক খলাইউই তঙ — তাপ দি তেই কুবুন মানুইরকন কুথা রুদি.
+firewall_waiting	আদমিন নি কক ন নাইসিঙুই তঙ...
+lan_join_help	তেই কাইসা মানুই-ও: Client মদে → দুকান নি সেরভের ন নাইদি (এবা {addr} সুইদি) → পাইরিং চদে {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	আদরেসনি বাগুই ও দেভিচে ন Wi‑Fi বাই কুরুঙুই রুদি.
+lan_not_listening	সামানরকন য়াচাকয়া (পরত {port} সামুং কুরুই). আপ ন ​​রেসতারত খাই দি.
+lan_tills_off	এক্ষতরা তিল রক ওফ উংখা. বহরক ন তেই কাইসা দেভিচে ন জইন খুলাইনা বাগুই রুদি.
+paired_with	জরা উংখা · {url}
+not_paired	পাইর উংয়া
+choose_device_use	Server এবা Client ন চংদি.
+paired_note	জরা উংখা. ফালনা বাগুই উনলচক খাইদি, এবা কুতাল উংনা বাগুই রেফরেশ খাইদি.
+last_update_at	পইত খলাইমানি: {time}.
+pair_intro	সেরভের ন নাইদি, এবা বিনি আদরেস তেই পাইরিং চদে ন সুইদি.
+queue_waiting	দুকান সোক ফাইনা বাগুই নাইসিঙুই তংমানি ({n}):
+queue_tries	{n} জরা তরয় খাইখা · পাইথাগ আনসুএর: {e}
+save_backup_copy	কাইসা বাচকুপ চপয় নারুকদি...
+backup_copy_saved	বাচকুপ চপয় উংখা — ও মানুই নি য়াকনি (USB সতিচক এবা তেই কাইসা মানুই) সুকাক দি.
+backup_copy_overdue	{n} সাল জরা বাচকুপ চপয় কুরুই উংখা — সেতিংস → বাচকুপ
+backup_copy_failed	বাচকুপ চপয় আর রুউই মানলিয়া — তেই কাইসা জাগা তুবুদি .
+clock_off	ও মানুই নি জরা {min} মিন দকান নি সেরভের নি ফাতার তঙ — ও মানুই নি জরা ন থিক খে সেত খাই দি
+printers_heading	প্রিন্টার
+printers_help	পরিনতের নো নাই দি, কাইসা নো তাপ খাই দি, আবোনি উলো তেসত পাগে নো আবো দেভিচে ও সিমি পরিনত খাই দি. বিল সৱিনাইরোক: বিল তেই সলিপ সৱনামমানি → বিল.
+printers_host_only	পরিনতের রোক নো দুকান নি মানৱি (সেরভের) ও সেত খাইজাক. ও তিলল বিলল তেই তিকেত কৱমাজাকরোকনো আরো রোহোরনাই — সেরভের-ও তোংনা বাগৱি মানৱি / রৱদি / রৱদি. তেসত খাইমানি পাগে তেই বিলল পরিনত ৱংমানি সিজে সেরভের ও থাংদি.
+printers_find_heading	পরিনতের নাইদি
+printers_find_tip	ও দেভিচে ন সচান খাইউই লিসত ন কুতাল খে তনুই তঙ.
+printers_pool_empty	(তাবুকব কুরুই — নাইদি হুনুই তাপ দি)
+printer_assign_dd	কুবুই সুইনাই: {place}
+printer_assign_pick	পরিনতের কুবুই চংদি
+printer_profile_heading	নকসা
+vp_delivery_heading	তুবুমানি
+vp_delivery_help	ও সৱকাংনি সৱকাংনি সৱিনাইরোক বাহাই খে সামুংরোকনো রোহোরনাই — OS নি সৱিজাক, কৱতাল বয়তে, এবা ESC/POS. সলিপ নি মানৱি (সৱকাংনি কোতোরমা, খুমুলৱংও, মারগিন) বিলল/সলিপ নি মুং বাই চোংজাক, ওরো য়া.
+vp_delivery_spooler	ওস নি সুইজাক (সিসতেম ন সুকাকনাই)
+vp_delivery_escpos	ESC/POS কুচাংমা দাগিমুং
+virtual_printer_new	কুতাল সুনামজাক পরিনতের
+virtual_printer_selected	“{name}” ন সুলাইউই — সুলাইনা বাগুই লিসত নি তেই কাইসা ন চলিচক খাই দি
+config_layout_portrait	মুতাই
+config_layout_landscape	হায়ুংনি নাইথকমা
+config_send_os	সিসতিম সুনামনাই
+config_send_escpos	ESC/POS
+virtual_printers_heading	কুথার চাপনাইরক
+virtual_printers_empty	তাবুক জরাও পরিনতের কুরুই — তলাও রাং রুদি, আবনি উল সাভে খলাই দি. নুং কিচিং কিচিং তংমানি উল, এদিত খুলাইনা বাগুই লিসত নি কাইসা তাপ খাইদি.
+virtual_printer_name_ph	কুথার পরিনতের মুং (চাজাকয়া)
+virtual_printer_create	কুতাল পরিনতের সুনামদি
+virtual_printer_save	ভিরতুআল পরিনতের ন মুথাঙুই তন দি
+virtual_printer_delete	ভিরতুআল পরিনতের ন সুকাক দি
+virtual_printer_created	“{name}” সুনামজাক খা
+virtual_printer_deleted	“{name}” হুনুই সুইজাক সুইজাক সুইজাক
+virtual_printer_updated	ভিরতুআল পরিনতের কুতাল উংখা
+virtual_printer_updated_named	কুতাল সুইজাক "{name}" কুতাল উংখা
+virtual_draft_layout	তেই কাইসা ভিরতুআল পরিনতের নি বাগুই রাং সেত খাইজাক
+virtual_need_real	পুইলা কাইসা কুবুই পরিনতের চংদি
+virtual_need_select	কুমাজাকনা বাগুই কাইসা সুকাংনি পরিনতের চংদি
+real_printer_selected	চংজাক: {name}
+route_editing	সুনামানি: {name}
+route_cleared	কুথার উংখা {name}
+route_tap_selected	চংজাক
+printer_target_ph	সিসতিম সুইনাই মুং এবা নকফাং:9100
+printer_target_default	ও চমপুতের নি সুকাংনি পরিনতের (কুমাজাক জাগা)
+route_bill	বিল
+station_print_pick_first	পুইলা কাইসা নারৱকমানি জাগা চোংদি
+bill_printers_dd	বিল নি বাগুই পরিনতের
+bill_printers_dd_n	{n} বিল নি বাগুই পরিনতের(রক) · সুলাইনা বাগুই তাপদি
+printer_mode_first	পুইলা আব সামুং তাংনাই
+printer_mode_all	জতন পরিনত খাইদি
+station_vp_attached	পরিনতের চাপজাক
+station_vp_detached	পরিনতের ন সতাতিওন নি সুকাকজাক খা
+print_test_page	তেসত পাগে পরিনত খাইদি
+no_printer_assigned	পরিনতের কুরুই
+test_page_pick_first	পুইলা তেসত পাগে নি বাগুই পরিনতের(রক) চংদি — আবনি উল তেসত পাগে পরিনত খাইদি
+test_printers_dd	তেসত পাগে নি বাগুই পরিনতের
+test_printers_dd_n	{n} সুংমুংনি পাগে নি বাগুই পরিনতের(রক) · সুলাইনা বাগুই তাপদি
+test_printer_picked	তেসত খাইদি: {name}
+test_printer_cleared	তেসত খলাইজাকয়া: {name}
+test_page_sent_n	তেসত পাগে {n} সুইনাই(রক) ন রহরজাক খা
+printers_saved	মুথাংজাক
+test_page_sent_one	তেসত পাগে {name} ও রহরজাক খা — আব পরিনতের ন নাইদি
+printers_found	মানজাক খা {n}: {list}
+printers_find_synced	ফউনদ {n} — {new} নেউ
+printer_already_added	সুকাংন আদ উংখা
+printer_already_saved	সুকাংনি মুথাংজাক: {name}
+find_printers	পরিনতের নাইদি
+printers_looking	নাইউই তংমানি...
+saving_printer	পরিনতের তুবুই তঙ...
+cancelled	চানচেল উংখা
+press_back_again_exit	ফাতার থাংনা বাগুই ফাই ন তেইসা দিপদি
+printers_tap_find	ও দেভিচে বাই সুনামজাক পরিনতের লিসত উংনা বাগুই ফিনদ ন তাপ খাই দি.
+printers_none_found	খরকসা ফান মানলিয়া — সয়সতেম নি পরিনতের নি মুং এবা ইপ (এ.গ. 192.168.1.50) সুইদি.
+printer_from_find	কুথার উংখা {name}
+queue_refused	দুকান নি থানি রুজাকয়া ({n}) — চউনতের ও খরকসা খরকসান নাই দি:
+clear_not_accepted	চেচক খাইখা — ও লিসত ন সুকাক খা
+device_name_ph	ও দেভিচে নি মুং
+lan_last_update	পাইথাগ কুতাল উংমানি {time}
+lan_not_accepted	{n} রুজাকয়া
+connected_now	তাবুক কুথালাইজাক
+backup_failed	পইতনি সাক বাই সাক বাচকুপ উংলিয়া: {e}
+backup_overdue	{n} সালনি বাগুই বাচকুপ কুরুই — ও আপ ন ও দেভিচে ও খুলাইউই তংদি আব বাই বাচকুপ উঙুই মান.
+disk_low	ও দেভিচে ও {mb} মব সিমি সে রাং রুজাক — বাচকুপ উঙুই থাংনাই. কুবাংমা জাগা ফরেএ খাইদি.
+connection_to_shop	দুকান বাই কুরুংজাক
+supplier_name_ph	ফালনাই নি মুং ( এবা পারতয়)
+supplier_ph	ফাইনাই
+switch_device	ও মানুই ন সুলাই দি
+take_payment	রাং রুদি
+tax_added_till	{tax} খাকচাংমা
+tax_inside_price	{tax} উঙুই
+tax_invoice	তাক্ষ নি রাং
+till_to_bank	জরা → বানক
+units_heading	উনিত
+unlock_after_pairing	PIN রুদি
+unlock_with_login	লগিন বাই লচক ফিয়কদি
+unmark	মারক খিবি দি
+update_my_password	আনি পাসুওরদ কুতাল খাইদি
+update_my_pin	আনি সিগন-ইন কুতাল খলাই দি
+duress_heading	খাকচাংমা জরাও ফিয়কদি PIN (মালিকনি সিমি)
+duress_help	ওপতিওনাল. ও PIN নো নিনি নি সলাই উনলোক ও তয়পে খাই খে, বেবাক বিজাপ নি সৱিজাকমা রোক নো ৱিপে খাই নাই (ফালমানি, বিজাপ নি বিজাপ, কোকতৱমা) তেই তিলল নো ওৱনের হাই খে ফুআরজাকনাই নোরমাল নুকজাক — দাৱাই, রাং, চৌনতের, সামুং তাংনাই রোক তেই সেততিংস তোংনাই. সচেমা তেই চোনফিগ নো সৱকাক নাই. উনলোক খাইনা বাগৱি ফোরচে খাইজাক খে সিমি উসে খাইদি. বলানক খে রৱৱি সাভে খাইৱি রৱদি. খোরোকসা সৱকনি PIN বাই সিমি ৱংয়া.
+duress_pin_ph	কুপলাইসা PIN (4-12 দিগিত)
+duress_confirm_ph	কুথার উংনা বাগুই তেইসা তয়পে খাই দি
+save_duress_pin	কুপলাইসা জরাও মুথাংদি PIN
+clear_duress_pin	এমেরগেনচয় ন সুকাক দি PIN
+duress_on	কুপলাইসা জরাও ফিয়কজাক PIN উংখা
+duress_off	কুপলাইসা জরাও ফিয়কমানি PIN ওফ উংখা
+duress_saved	কুপলাইসা জরাও খুলকজাক PIN মুথাংজাক
+duress_cleared	খাকচাংমা জরাও ফিয়কজাক PIN সুকাকজাক
+upi_amount_ph	UPI রাং
+void	ভইদ
+write_off_ap	আপ ন সুইউই রুদি
+write_off_heading	সুবাইউই রুদি (রাং রুয়াউই সুকাকদি)
+write_off_nil	সুবাইউই পাই দি / কুরুই
+your_brand	নিনি মুং (আপ নি বিসিঙ)
+your_categories	নিনি রুংথমা
+account_kind	খাতা নি মুং (কাইসা ন চলিচক)
+actual_total_cap	কুবুই জত
+amend_help	সুনামনা বাগুই, ভইদ খলাইনা বাগুই, এবা রাং কিফিলুই রুনা বাগুই কাইসা ফালমানি চংদি. আমেনদমেনত রক জতন হিসতরয় ন নারুকনাই. রউনদ উংমানি ততাল আপলিএদ বাই বাকসা উংনাই — রউনদ উংনা বাগুই সিমি সে এদিত খলাই দি. ভইদ তেই রাং রুনা বাগুই ওউনের এবা মানাগের PIN (উচুগ তয়পে খলাইজাক; নিনি মুং বাই সুইজাক) নাংনাই.
+applied_total_cap	জত আপলয় খলাইজাক
+bank_balance	বানক নি রাং
+bank_net_today	বানক নেত তিনি
+branch_export_help	এক্ষপরত খাইউই branch_snapshot_CODE_DATE.json সুইউই বাচকুপস নি জাগাও চপয় খাইউই রুদি. তেই কাইসা ওউতলেত নি সাল ন তুবুনা বাগুই, বিনি ফিলে ন import_branch_snapshot.json উঙুই আব হাই খেন সুনামদি, আবনি উল ইমপরত ন তাপ খাইদি.
+brand_shown_help	আপ নি বিসিঙ সচরেএন ও ফুনুকজাক. ও মানুই ও ইনসতাল খাইজাক আপ নি মুং তেই ইচন পলাতফরম নি মুং হাই খে তংনাই.
+app_icon	আপ নি মুখাং
+logo_help	আপ নি সচরেএন ও দুকান মারক খাই দি.
+onboard_layout	নুং তাম মানখা
+item_photo_help	চংমানি. ফত কুরুই খে চুং মানুই নি মুং নি সুকাংনি সুইমুং ন ফুনুকনাই.
+stamp_heading	সতামপ
+stamp_image_help	পরিবজাক বিলল তেই বোরোকনি ফুনুকমা সাকাও চোংজাক সতামপ নি মাংপিলি.
+payment_qr_heading	রাং রুমানি QR
+payment_qr_image_help	বিলল তেই বোরোকনি ফুনুকমা সাকাও সতাতিচ QR; আবো হাই ৱংয়া খে রাং রৱনা বাগৱি VPA নি সাকাও তোংনাই UPI QR নো উসে খলাইও.
+cash_in_hand	য়াগ রাং (জরা)
+change_my_pin_heading	আনি সিগন খাইমানি
+connect_to_server	Server বাই কুরুংদি
+counter_locked	লেখাজাক 01 · লচক উংখা
+country_pack_help	কাইসা হাসতেও পাচক খাইমানি মুং তেই রুংথমা, রাং রুনানি রেল, তেই বিল সাকাও সুইজাক সামুংনি ইদ সেত খলাইও. Kumkaj তাক্ষ ফিলে খলাই য়া এবা সরকারনি এ-ইনভইচে জে জাগাও ফান রু য়া.
+currency_use_help	সচরল খাইউই উসে খাইদি জেসা ফান সুপরত উংনাই রাংনি বাগুই.
+day_close_help	সালসা সুকাং সুইজাক খে ও ককতুমা ন (তেই লেখাজাক খে দরাউএর নি সুলাইমুং) আউদিত লগ ও তুবুও. আব সেল উঙুই তংনাই.
+expenses_word	খারজা
+feature_access_help	বহরক তাম উঙুই মান — উঙুই মান; সাকানি সামুং সুকাংনি সিমি সে সেত খাইজাক
+fresh_book_tabiyat	কৱতাল = চাতালোগ কৱরৱি (উáইসা মানৱিরোকনো রৱদি). বুখুক = তয়পে সৱকাংনি সতোক তেই সাবো নৱংনো রাং রৱনাই.
+fresh_selected	কুতাল খে চংজাক — কাতালগ কুরুই খে তংনাই. তিয়ার উং খে দনে ন তাপ খাই দি.
+gross_word	কুপলাইসা
+how_start	নুং বাহাই খে চেংনা মুচুং?
+later_country_pack	ফিয়াবা: সেতিংস → তাক্ষ তেই রাং রুমানি লাবেলনি বাগুই নিনি হাসতে পাচক ন সুনামদি.
+local_badge	থাংনি
+mix_type_hint_tabiyat	নাংখে রাং/UPI/চারদ/চরেদিত বাই বাকসা খে রুদি. চরেদিত নেএদস আ চুসতমের আবভে.
+money_in_sales	রাং উংখা (ফালমানি)
+net_word	নেত
+offline_badge	ওফলিনে
+optional_login_help	ওপতিওনাল লগিন (ইদ + পাসুওরদ). ওউনের কাইসা সেত খলাইও; ওনলয় থে উসের চান চাঙে পাসুওরদ লাতের.
+or_unlock_login	এবা লগিন ইদ + ককতুমা বাই লচক ফিয়গুই দি
+or_unlock_shop_login	নতবা দোকান লগইন বাগুই খুলি খাইদি
+shop_login_help	ঐচ্ছিক: PIN এর পরিবর্তে এই দোকানের কর্মীদের ব্যবহারকারীর নাম এবং পাসওয়ার্ড দিয়ে আনলক করুন (অফলাইনে কাজ করে)।
+cloud_account_title	তবিয়ত খাতা
+cloud_account_help	tabiyat.shop/account হিসাবে একই অ্যাকাউন্ট দিয়ে নিবন্ধন করুন বা সাইন ইন করুন। আপনার ক্লাউড আইডি এবং বিনামূল্যের পরিকল্পনা তৈরি করে।
+cloud_name_ph	নাম (ঐচ্ছিক)
+cloud_email_ph	ইমেইল
+cloud_password_ph	পাসওয়ার্ড
+cloud_continue	চালিয়ে যান
+cloud_forgot	পাসওয়ার্ড ভুলে গেছেন?
+cloud_web_methods	গুগল এবং ওয়েবসাইটে অন্যান্য পদ্ধতি
+cloud_signing_in	সাইন ইন করা হচ্ছে...
+cloud_sending_reset	রিসেট লিঙ্ক পাঠানো হচ্ছে...
+cloud_forgot_sent	যদি সেই ইমেলের একটি অ্যাকাউন্ট থাকে, একটি রিসেট লিঙ্ক পথে রয়েছে৷
+cloud_welcome	{user} · {plan} হিসাবে সাইন ইন করেছেন৷
+cloud_created	অ্যাকাউন্ট তৈরি করা হয়েছে। আপনি কখন পারেন তা যাচাই করতে আপনার ইমেল চেক করুন।
+cloud_cancel	বাতিল খাইদি
+permission_preset	সামুং
+product_only_tabiyat	তাবিয়াত ৱংখা ফারমাচয় সামুং তাংমানি সয়সতেম: দাৱা ফালমানি, বাতচ/কৱরৱংমানি বিজাপ নারৱকমানি, রাং রৱমানি তেই বিজাপ — নিনি মানৱিরোকনি সাকাও কৱরৱি. সৱংচারনি হ/রক্স ফলাগরোক ৱংখা মালখুংনি সৱিজাক, কেরোং খৱনামানি য়া.
+purchases_cogs	কিরিমানি (COGS)
+restore_help	ফিয়াবা: কাইসা বাচকুপ তুবুদি. বিজাপরক আব জরা-ও তংমানি হাই খেন ফুআরজাক; তাবুক তংমানি হাই খে বিজাপরক সুকাং মুথাংজাক, আবনি বাগুই ওমন উনদ খলাইউই মান.
+wipe_data_heading	লচাল নি দাতা ন সুকাক দি
+wipe_data_help	মালিকনি বোরোক সিমি — ৱিনদোৱস নো সৱকাকমানি হাই খেনো. সামুংনি সৱিজাক কোকতৱমারোক সামুংনি কোকতৱমা নো সৱকাকনাই ফিয়া মানৱিরোক তেই সেতুপ নো নারৱকনাই (জেসা খে নাংকুকমা জোরাও PIN ফিয়োগৱি মানো). দুকান সেতুপ খাইমানি বিসিংতৱি বুখুকরোকনি দাতাবাসে নো সৱকাকজাক. সচরীন নি হামজাকমারোক ৱিনদোৱ/কোকথাই নো সৱকাকনাই. মালিকনি PIN বাই সাইমানদি. তেআম নি এমেরগেনচয় খুলোকমানি PIN খাইতৱরৱং (কৱরৱং ফুরু খুকচাজাক ৱিপে).
+wipe_trading	বিসিংনি সুইজাক
+wipe_schema	দুকান সেতুপ
+wipe_ui	সচরেএন নি হামজাকমা
+wipe_owner_pin_ph	মালিক PIN ন সুকাকনা বাগুই
+wipe_delete_selected	দেলেতে খাইজাক
+wipe_owner_only	ওউনের সিমি সে থানি তংনাই দাতা ন দেলেতে খুলাইউই মান.
+restore_owner_only	ওউনের সিমি সে বাচকুপ উঙুই মান.
+wipe_owner_pin_needed	লচাল নি দাতা ন সুকাকনা বাগুই ওউনের PIN ন রুদি.
+wipe_nothing_selected	পুইলা তাম দেলেতে খুলাই নাই আবন চংদি.
+wipe_done	খাপাংনি দাতা ন সুকাকজাক খা.
+wipe_schema_done	দুকান নি সেতুপ উংখা — Server এবা Client ন চংদি.
+rounded_total	জত রউনদ খাইজাক
+setup_app_tabiyat	তাবিয়াত সৱনামদি
+shop_logo_optional	দুকান নি লগ (চাজাক)
+stock_type_help	তয়পে খাই দি মানুই নি মুং (আবনি পারত উংখা), কাইসা মানুই, আবনি উল আদজুসত খাই দি. তাবুক জরাও চউনত উংয়া মানুইরকন কাইসা জরা তরাচকিং চেংনানি নাংনাই.
+team_owner_help	খরকসা সুকন রুনা বাগুই বরকন বলানক খে তনুই রুদি: মুং, সামুং, মুং, PIN, তেই মুংসা সুক পাসুওরদ, আবনি উল আদ খলাই দি. আব হাই খেন ফরম ন সুলাইনা বাগুই খরকসা বরকন চংদি — মুং, মুং, মুং, সচরেএন, তেই হকরক — আবনি উল সাভে খলাই দি. নিনি সাকনি PIN তেই পাসুওরদ কাইসা সিগন-ইন উঙুই তঙ. ওউনের খে খরকসা সুক নি PIN ন সুলাইউই মান য়া.
+staff_name_ph	সামুং তাংনাইরকনি মুং
+staff_copy_hire_ph	সেতুপ নি চপয় খাইদি (চাজাক য়া)
+staff_copy_hire	ও বরক নি সেতুপ ন উসে খাইদি
+staff_edit_name_ph	মুং ফুনুকদি
+staff_rename	মুং মুথাংদি
+staff_copy_edit_ph	কুবুন বরক নি সেতুপ চপয় খাই দি
+staff_copy_edit	বহরকনি সেতুপ ন চংজাক জাগাও চপয় খাইদি
+staff_copy_edit_onto	বহরকনি সেতুপ ন {name} ও চপয় খাইদি
+staff_deactivate_named	কুথার {name}
+staff_renamed	মুচুংতুই মুথাংজাক খা
+staff_setup_copied_hire	{name} নি চপয় খলাইজাক সেতুপ — মুং কুতাল সেত খাই দি তেই PIN, আবনি উল সামুং তাংনাই রক ন চাপ দি
+staff_setup_copied_edit	{from} নি সেতুপ {to} ও চপয় খাইজাক
+staff_copy_need_selected	পুইলা সাবন এদিত খলাইনা নাংন চংদি
+staff_copy_same	আব উং খা খরকসা বরক — তেই খরকসান পিচক .
+staff_rename_need_selected	পুইলা সাবন মুং সুলাইনা নাংন চংদি
+team_pick_hint	সাবোনো এদিত খলাইনা বাগৱি চোংদি — সচরীন, রাংনি হোক, তেই সতাতিওনরোক আ বোরোকনি বাগৱি সিমি নুকজাকনাই.
+team_features_changed	সচরেএন সুলাইজাক — ও বরকনি বাগুই সেতুপ নারুকদি
+team_rights_changed	হকুম সুলাইজাক — ও বরকনি বাগুই সেতুপ মুথাংদি
+they_owe_us	বহরক চুংন দেবত উংখা
+unit_at_cap	উনিত @
+units_help	সামুংনি মুংনি বাগুই চদে (কগ, মানুই, বাগ). জত উনিত ন — কুচাক কুফুর খে এবা কুবুন উনিত নি বিসিংতুই — কাইসা সুংচারনি (কগ · চম · মল · পচ) বাই কুরুঙুই তংনা নাংনাই, এ.গ. 1 করেত = 2 বক্ষ তেই 1 বক্ষ = 20 চম. কুতাল উংমানি: 1 নি = ফাচতর নি. তাকার রক উনিত উংয়া.
+units_picker_help	ওন/ওফফ নো তাপ খাই দি, উনিত নো ফুনুকনা বাগৱি. ওফফ উনিত রোক তাবুকবো সৱলাইজাক.
+unit_picker_on	ওন
+unit_picker_off	ওফ
+we_owe_them	চুং বহরক ন দেবত উংখা
+who_unlocking	সাব লচক খাই তং?
+locked_word	লচক উংখা
+set_owner_pin	সেত নি মালিক PIN
+enter_owner_passcode	মালিকনি পাসচদে খলাইদি
+enter_staff_passcode	সাংনাই রকনি পাসচদে খলাইদি
+pin_hint_choose	4–12 দিগিত চংদি · সাভে খলাইনানি বাগুই তুবুদি এবা ফিয়কদি
+pin_hint_new	কুতাল 4–12 দিগিত মালিক PIN · কুতাল এবা ফিয়কদি
+pin_hint_shop_code	দুকানি মানুই · কুথালাইমানি চদে {}
+pin_hint_books	ও মানুই বিজাপরকন রমুই তঙ
+pin_hint_paired	জরা উংমা জরা তেইব — ফালনা বাগুই লচক ফিয়কদি
+pin_hint_pair_first	কুবাংমা জরা — সুকাং দুকানি মানুই বাই পাইর খলাই দি
+unlock_to_continue	তুলাংনা বাগুই লচক ফিয়ক দি
+no_staff_yet	তাবুক জরাও সামুং তাংনাইরক কুরুই — মালিক উঙুই ফুআরজাক, আবনি উল তেআম
+icon_new_selected	ইচন: কুতাল ফিলে চংজাক — বরানদ মুথাংদি
+icon_custom	ইচন: সুনামজাকমানি জাগানি মারি
+icon_default	ইচন: Kumkaj মারি (সুকাংনি) — কাইসা সুক চংদি
+logo_yours	লগ: নিনি দুকান নি লগ — সচরেএন ও ফুনুকজাক তেই রাং রুজাক
+logo_default	লগ: Kumkaj মারক (সুকাংনি) — নিনি থানি তংখে নিনি সাকনি চংদি
+setup_complete	সেতুপ উংখা
+onboard_fresh_tmpl	কুতাল · {} — কাতালগ উঙুই থাঙ; ইতেমস নি বিসিঙ মানুইরক আদ খাই দি, আবনি উল দনে খাই দি.
+onboard_book_tmpl	বুখুক · {} — মানুইরক তেই সুকাংনি চরেদিত রুদি, আবনি উল দনে উংখা.
+tmpl_blurb	দাৱাই দুকানো: দাৱাই, বাতচ/জোরা পáইনা, খাতা, বিজাপ.
+reports_facet_title	রিপোর্ট
+reports_facet_help	সালনি বিজাপ, পারতয় উংমানি, বানকনি পসত, তেই জরানি প&ল.
+against_bill_ph	বিল # সাকানি (চাজাকয়া)
+aliases_ph	মুচুংতৱি, মুং কৱচাক — চোমমা বাই সৱকাকজাক
+amount_blank_full_ph	রাং (কুরুই = বেবাক তংমানি)
+amount_owed_ph	রাং রুজাকমানি
+amount_ph	রাং
+amount_received_ph	রাং মানখা
+amount_we_pay_ph	চুং রাং রুনাই
+business_name_ph	বুসিনেস নি মুং
+code_bag_ph	কদ (বাগ)
+conv_factor_ph	কাহাম (25 = 1 বাগ → 25 কগ)
+country_code_ph	হাসতেনি কক এ.গ. ইন, গব, উস, আএ, বর
+credit_khata_amount_ph	করেদিত/খাতা রাং
+credit_limit_ph	করেদিত নি সিমি (0 = কুরুই)
+from_code_ph	কদ নি (বাগ)
+login_id_opt_ph	উসের নি মুং (নাংমানি, কুতাল)
+manager_pin_ph	মানাগের PIN সুমাই তাংনা বাগুই (নুং ভইদ খলাইউই মানলিয়া হুনখে সিমি)
+new_branch_name_ph	বরানচ কুতাল নি মুং
+new_password_ph	কুতাল পাসুওরদ (চাজাকয়া)
+new_pin_ph	কুতাল PIN (4-12 মুং)
+note_bank_ph	নতে (রাং রুমানি, রাং তুবুমানি, ...)
+note_buy_expense_ph	কক নারুকদি (থুং, রেনত, ...)
+options_tabiyat_ph	খাইরকমা — কুপলাইসা*: কুচাক=199, কুপলাইসা=399…
+phone_ph	ফোন
+place_name_ph	ও জাগা নি মুং
+qty_example_ph	কুবাংমা (উ.গ. কগ নি বাগুই 1.5)
+quantity_ph	কুবাংমা
+reason_required_ph	কাহাম (নাংমানি)
+service_pct_ph	সামুং % চংমানি 0/10/12
+short_code_ph	কুচাক কক (মগ02)
+starting_password_ph	পাসুওরদ চেংমানি (চাজাকয়া)
+starting_pin_ph	সুকাং PIN (4-12 মাং)
+tax_rate_ph	তাক্ষ নি মুং এবা % — কুমাজাক, কুমাজাক, 0, 5, 12, 18, 20
+to_code_ph	কদনি বাগুই (কগ)
+uncleared_no_ph	কুথার উংয়া # সাকানি
+unit_cost_ph	উনিত নি রাং
+unit_name_bag_ph	মুচুংমা (বাগ)
+unit_plate_ph	Unit (khwng = khangthang)
+pay_credit	করেদিত
+book_kind_today	তিনি বওকস
+book_kind_month	ও তালনি বিজাপরক
+book_kind_aging	কুতাল / দেবিত-করেদিত
+book_kind_balance	বালানচে সুইজাক
+order_help	আদ খাইনা বাগুই কাইসা মানুই ন তাপ খাই দি.
+categories_help	সাকাওনি মানুই বে ক্যাটাগরিত থানা বাগুই «বেবহার» তাপ খলাই দি। ফটো ক্যাটাগরি নো মুর্তি হোআরও; গৈয়াবলা গিবি আখর দিন্থি হোআরও।
+dish_search_ph	মুচুংতৱি মুং, সাল এবা বারকোদ...
+sizes_as_items_ph	সিজে রক জুদা জুদা মানুই হাই (চাজাকয়া) — খাকচাং=120, পুইলা=200
+dish_group_ph	কৱরাক / পাক ৱংৱি (চাজাক) — এ.গ. 500মগ খিবিজাক
+discount	দিসচউনত
+remove_discount	দিসচউনত সুকাকদি
+apply_discount	দিসচউনত খুলাই দি
+save_opening_cash	রাং ফুআরুই বাচাদি
+close_shift_print	শিফত খাইউই সলিপ চাপদি
+discount_ph	10% এবা 50
+discount_reason_ph	কাহাম (এ.গ. জরা জরা ফাইনাই, উল চামুং)
+opening_float_ph	তিনি সাল রাং দরাউএর ও তনখা
+shift_counted_ph	য়াফার ফুরু রাং লেখাজাক
+opening_float	রাং খুলাইমানি (ফলআত)
+shift_handover	শিফত য়াফারমানি
+shift_since	ও শিফত উংখা 1990 বিসিনি সিমি.
+expected_in_drawer	দরাউএর ও খাতুংজাক
+right_discount	দিসচউনত রুদি
+new_category_row	কুতাল খে — নুং মানুই ন মুথাঙুই তন ফুরু সুনামজাক .
+your_category	নিনি উংখা
+suggested_category	সুগগেসত ৱংখা — চিনি মানৱিরোকনি
+category_search_ph	চাতেগরয় — নিনি উঙুই নাই দি এবা কুতাল তয়পে খাই দি .
+cancel_item_short	বাতিল খাইদি
+return_to_customer	গরাহকনি থানি কিফিলুই ফাইদি
+short_by	কুচাক খে
+tip_not_sale	তিপ (সামুং তাংনাইরকনি, ফালজাক য়া)
+right_settle	রাং রুদি
+right_allowed	কুথার
+right_with_approval	সুনামজাকমা বাই
+right_denied	কুথার য়া
+editing_staff	সুনামজাক
+finding_server	ও Wi‑Fi ও দুকান নি সেরভের ন নাইতুক তংখা...
+no_server_found	খরকসা ফান মানলিয়া. Server নি সাকাও: সেতিংস → কুবুন মানুইরক → কুবাংমা তিলস রুনানি রুদি (আব হাই Wi‑Fi). ওব আর ফুনুকজাক ইপ ন তয়পে খাইদি.
+servers_found_pick	নুং চনেচত উংনা মুচুংমানি শপ ন তাপ খাই দি.
+server_host_selected	{host} ন সুনামুই — পাইরিং চদে রুদি, আবনি উল পাইর তাবুক রুদি.
+approval_pin_ph	মানাগের PIN (সুংজাক খে সিমি)
+menu_search_ph	মানুই এবা কুচাক চদে নাই দি
+customer_paid_ph	গরাহক রাং রুখা
+tip_ph	তিপ
+find_server	দুকান নি সেরভের ন নাইদি
+bill_format	বিল নি সুনামুং
+bill_header_ph	আদরেস নি কক | ফনে
+fssai_ph	দরুগস নি লাইচেনচে নো. (চাজাকয়া — নিনি কোকথাই)
+bill_footer_ph	য়াফাঙ (এ.গ. হামবাই য়াফার, তেইসা নাইদি)
+kot_field_on	ফুনুকদি
+kot_field_off	হুকদি
+kot_field_show	পুইলা
+kot_field_hide	হুকদি
+bill_line_shop	দুকানি
+bill_line_address	আদরেস নি কক
+bill_line_fssai	FSSAI
+bill_line_title	মুং
+bill_line_customer	গ্রাহক
+bill_line_bill_no	বিল নং
+bill_line_time	জরা
+bill_line_cashier	রাং থুমনাই
+bill_line_items	আইটেম
+bill_line_total	জত
+bill_line_footer	য়াফাঙ
+bill_line_upi	UPI
+kot_weight_light	পহর
+bill_kot_panel_help	বিলল নি সৱনামমুং তেই মানৱি নি কোতোরমা. চাশিএর ৱংখা বিলল রৱনাই এবা রৱনাই — ফালমানি কোকতৱমা বেবাক বোক-ও তোংৱি তোংও.
+std_size_ph	উ.গ. 18, 20, 26...
+kot_weight_regular	কুপলাইসা
+kot_weight_bold	বলদ
+kot_align_start	চেংদি
+kot_align_center	কুতাল
+kot_align_end	পাতিমুং
+content_width_bill	বিল নি মানুই নি কতরমা (ম)
+content_width_ph	এবা খে কাইসা মানুই কতরমা সুইদি, 40-210 ম
+content_width_bill_help	চুসতোমের নি বিলল বাহাই খে পরিনত ৱংখা. 210 মম নি সৱকাং (পাজাক). 58 মম কৱচার সলিপ, 80 মম কোতোর সলিপ, 112 মম 4-ইনচ, 210 মম আ4-কৱরাক. নি সিমি 210 জোরা জেসা ফানো রাং তয়পে খাই দি, সলিপ তাব ও তিকেত নি সাক সাকনি ৱিদথ তোংও.
+vp_paper_width	কুমাজাকনি কতরমা (ম)
+vp_paper_width_ph	এবা খে কাইসা মানুই কতরমা সুইদি, 40-210 ম
+vp_paper_width_help	বিলল & সলিপ নি ফোরমাত নি বিসিংতৱি মানৱিরোকনি কোতোরমা ৱংখা — বিলল (সৱকাংনি 210 মম) তেই তিকেতনি (সৱংচারনি 80 মম) নি বাগৱি কাইসা খে.
+std_size	ফনত কতরমা
+kot_copies	কপি
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	তেসত বিল
+test_bill_sent	বিল সুকাংনি নুকমুং রহরজাক খা
+test_print_no_printer	আ সামুংনি বাগুই পরিনতের কুরুই — ও সচরেএন-ও কাইসা চংদি .
+std_print	বিল সুইজাকমানি কতরমা
+std_print_help	OS / সৱিজাক সৱিনাইরোকনি সাকা-ও সৱকাংনি মাংপিলি তেই হায়ুংনি বিলল সামুংনি বাগৱি ফোনত কোতোরমা (পৈনতস সৱিদি — কৱচাক/কৱতাল/কৱপলাইসা য়া). বোহরোকনি সিজে কাইসা.
+save_std_print	বিল চাপমানি সিজে মুথাংদি
+std_print_saved	বিল সুইজাকমানি সিজে মুথাংজাক খা
+print_brand_kit	পরিপ খাই দি বরানদ কিত
+print_brand_kit_help	বিলল নি মৱখাংও তেই LAN নি বোরোক নি ফুনুকমা ও রাং রৱমানি সতামপ তেই রাং রৱমানি QR মাংপিলি. VPA নি দয়নামিচ UPI QR তাবুকবো সামুং খলাইও, রাং রৱমানি QR নি মাংপিলি সেত ৱংয়া খে.
+choose_stamp	সতামপ চংদি
+clear_stamp	সতামপ কুথার
+stamp_set	সতামপ: ফিলে-ও — বোরোকনি ফুনুকমা-ও ফুনুকজাক তেই সৱিজাক বিলল-ও মুং সৱিজাক
+stamp_none	সতামপ: কুরুই
+choose_payment_qr	রাং রুমানি চংদি QR
+clear_payment_qr	কুথার রাং রুমানি QR
+payment_qr_set	রাং রৱমানি QR: ফিলে-ও — বোরোকনি ফুনুকমা-ও ফুনুকজাক (আরো রাং UPI QR সৱলাইৱি রৱ-ও)
+payment_qr_none	রাং রুমানি QR: কুরুই — রাং রুমানি জরাও UPI ইদ নি সিমি রাং QR
+team_pick_ph	সতাফ ন সুলাইনা বাগুই — মুং, মুং, এবা পিচক
+select_staff	ও সতাফ ন চংদি
+rights_help	ও বোরোকনি বাগৱি রাংনি সামুংরোক — চয়চলে খলাইনা বাগৱি তাপ খাই দি: কৱথার → বোসস PIN নাংনাই → কৱথার য়া. বিলল পরিনত খাইমানি আবো বিলল সিমি সে; সেচতিওন রোক নো লিসত নি থানি রৱজাক.
+own_item_name	ওব নিনি সাকনি মানুই নি মুং উঙুই উসে খাইদি
+on_your_menu	দাৱাই লিসত ও
+edit	সুনামদি
+schemes	সকিম / য়াফারমুং
+schemes_help	পাইদি-কাইসা-মানদি-কাইসা, পেরচেনত ওফফ, তেই সৱলাইজাক বুনদলে. উধাহারানা: 2 পারাচেতামোল পাইখে 1 ভিতামিন মাননাই.
+scheme_bogo_ph	পারাচেতামোল 2 পাই খে 1 ভিতামিন মান নাই
+add_scheme	BOGO চাপদি
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI রাং মানাই মুং (চাজাক য়া)
+show_upi_qr	ফুনুকদি UPI QR
+close_upi_qr	খলবুই
+upi_qr_help	গরাহাক সচান খাইৱি রাং রৱখা. বোহরোক রাং রৱমানি উলো রাং রৱমানি তাকে নো তাপ খাই দি. তেই কাইসা সকরিন: সেরভের নি URL /LAN ও ফুনুকদি.
+role_help_customer	রল: গরাহক — খাতা (বহরক চুংন রাং রুনাই). সামে পারতয় ব সতচক সুপলয় খাই মান.
+role_help_both	সামুংরক: গরাহকনাই + ফালনাই — কাইসা পারতয়, খাতা তেই রাং রুনা নাংনাই, রেপরত-ও নেত.
+role_help_supplier	রলে: সুপলিএর — চুং বহরকন রাং রুনা বাগুই রাং রুনাই.
+price_ph	দাম
+price_ph_gst_inside	খরকসা খরকসানি রাং ({tax} বাই বাকসা)
+taxable_value	তাক্ষ উংনাই মানুই
+gst_inside_price_note	({tax} উঙুই)
+template_heading	সৱকাংনি মানৱিরোক
+template_info	{c} নি রাংচাক তেই {d} নি মানৱিরোক বাই ফোতো, রৱনা বাগৱি তিয়ার. পরিচে ₹0 নি সিমি চেংজাক — নিনি রাং নো সেত খাই দি.
+template_import	পুইলা তেমপলাতে তুবুদি
+template_confirm	{d} নি মানৱিরোক নো বোহরোকনি রাংচাক বাই আদদ খাই দি? ইতেমস নোরোক নি থানি তোংমানি আবো হাই খেনো তোংদি.
+template_yes	হই, তুবুমানি
+template_importing	ফাতারনি দাৱাই তুবুই...
+template_import_progress	ফাইমানি... {d}/{t}
+template_done	চিনি তেমপলাতে নি জোতো মানৱি নো নিনি মানৱি নি সাকাও তোংও.
+template_imported	{d} মানৱিরোক তেই {c} রাংচাকরোক রৱজাক খা — ও সচরীন-ও বóরোকনি রাংনো সেত খলাই দি
+client_template_heading	চাতালোগ তুবুদি
+client_template_info	{title}: {c} নি রাংচাক, {d} নি মানৱিরোক নি রাং, মাংপিলি, তেই মুং কৱতাল. মিসসিং ৱংমানি মানৱিরোক সিমি — মুংরোক নোরোক সৱকাংনি সিমি-নো তোংৱি মানো.
+client_template_import	ও নারৱকমুংরোকনো ফাতার তুবুদি
+client_template_confirm	{title} নি {d} নি মানৱিরোক নো সৱনামদি? ইতেমস নোরোক নি থানি তোংমানি আবো হাই খেনো তোংদি.
+client_template_importing	ফাইমানি {title}...
+client_template_done	{title} নি জোতো মানৱি নো নিনি মানৱি রোক নি সাকাও তোংও.
+client_template_imported	{title} নি {d} মানৱিরোক তেই {c} জাতরোক চাপজাক খা
+app_template_heading	দোকানি টেম্পলেটরগ
+app_template_blurb	ছুগমানি ক্যাটালগ তেই দোকানি সেটিং বাসাগদি। «তাবুকনি বাগুই সকিপ খাইদি» তাপ খাইখে শেল্ফ খালি তংনাই।
+app_template_skip	তাবুকনি বাগুই সকিপ খাইদি
+app_template_status	সার্ভার তৈয়ার — কাইসা টেম্পলেট তুবুই, তংমা নাইদি
+app_template_importing	সামুং খলাইও {title}...
+app_template_import_selected	বাসাগনাই তুবুই
+app_template_wipe_warn	অব বিজাপনি বেপার ডাটা (ফালমানি, খাতারগ) কুথার খলাইনাই তেই টেম্পলেটনি দোকানি সেটিং লাগু খলাইনাই। তুলাংনাই দে?
+app_template_wipe_continue	তুলাংদি
+app_template_wipe_cancel	বাতিল খাইদি
+app_template_from_device	অ ডিভাইসনি তুবুদি
+app_template_from_device_help	template.json তংনাই ফোল্ডার বাসাগদি (shop_defaults.json তংখে আবনো)।
+settings_app_tmpl_note	জত দোকানি পেকরগ: ক্যাটালগ তেই দোকানি সেটিং। পেক তেই তুবুইখে ফালমানি তেই খাতারগ কুথার উঙো, আবনি উল পেকনি দোকানি সেটিং লাগু উঙো।
+app_tmpl_named	{name} দোকানি টেম্পলেট
+cancel	বাতিল খাইদি
+removing	সিং তঙ…
+removed	সিংখা
+updating_order	আপডেট তঙ…
+order_updated	অর্ডার আপডেট জাকখা
+opening_client	চলিএনত খুলকজাক...
+preparing_desk	দেসক তিয়ার খলাইউই তঙ...
+opening_server	সেরভের খুলাইজাক...
+creating_server	সেরভের সুনামুই তঙ...
+setup_restoring	বেকাপ ফিরিয়া আনানি জারক…
+setup_restored	ফিরিয়া আনা জাইগৌ — ও বেকাপনি ওনার PIN বারে অনলক খালামদি।
+add_dishes	দাৱারোক রৱদি
+order_so_far	ও ককতুমা বাই: {n} · {total}
+no_dish_match	খোরোকসা ফানো মানৱি “{q}” বাই মালাইয়া
+pick_done	কুথার
+dishes_n	{n} মানৱিরোক
+reorder_ph	তেইব পাই দি
+set_reorder	লেভেল সুনামদি
+low_stock_alert	কুমাজাক — দাকতিন কিরিদি: {items}
+unpriced_note	নিনি মানৱিরোকনি {n} মানৱিরোকনি পরিচে তাবুক জোরা কৱরৱি — নৱং কাইসা সেত খলাই য়া সাক বোহরোক 0 ও বিলল খলাইও.
+show_unpriced	মানৱি রাং কৱরৱি খে সিমি সে ফুনুকদি
+show_all_dishes	জোতো মানৱি ফুনুকদি
+role_title_rest_ph	সামুংনি মুং (উ.গ. কাপতেন, বখরক চানাই)
+preset_help_rest	চাশিএর: ফালদি. মানাগের: ফালদি + মানুইরক + সুকাকজাক/সুনামদি.
+kind_resale	দাৱাই পাইখা
+kind_dish	সতোক তা লেখা দি
+buy_unit_ph	কাইসা (কগ, লিতার, পচস)
+add_another_way	+ তেই কাইসা লামা আদ
+parts_status	{b} নি {a} উংখা · {c} উংখা
+save_expense	খারজা বাচাদি
+rest_ph	খাকচাংমা
+low_badge	লউ
+stock_empty	তাবুক জরা সতচক ও মুংসা ফান কুরুই — বুয় ও রেচরদ খলাইমানি আব আর ফুনুকজাক.
+recent_changes	তাবুকনি সুলাইজাকমা
+lane_declared_label	তাক্ষ নি রাং
+lane_owner_label	রাং নি মেম
+money_lane_bill	বিল: {lane}
+sel_copy	চপয় খাইদি
+sel_select_all	জত বাছায় খাইদি
+sel_copied	চপয় খাইখা
+nav_loading	Load khlaiwi tongo…
+bill_line_logo	লগʼ
+bill_logo_picture	সাকা
+bill_logo_help	ফাঁ বো কখা px-ও। খুফুর থাংখে সাকা সিলিক: কাইসা খুফুর থাংখে বুকুনি রূপ থাংগো, কাইনৈ খুফুর থাংখে বিনি নাপ; কাইনৈ রুখে বিসিনি তুংগো, কঅরা তুকুই কিরি। সাকা কিরিখে: নুকজাকমা লগʼ বিনি কখা খুফুর জাগা বায়ই রাংগো; খুম্বারখে কুফুরথকগো।
+bill_logo_choose	সাকা বাসাগ
+bill_logo_remove	সাকা কুফুরথক
+bill_logo_none	সাকা কিরি
+bill_logo_unreadable	অ এপ্পে পরিওনো মান সাকা কিরি
+bill_logo_width	ফাঁ (px)
+bill_logo_height	কখা (px)
+bill_logo_tones	খুলুম রঙ
+bill_logo_tones_help	ককলক: বাগৈনি বিন্দু কচাক বা কুফুর, সাফা লগʼনি বাগি। বাখুলুম: খুলুম রঙ কিচিং বিন্দুনি নকশা অংগো, সাকা বো সুখুম বাখুলুমনি বাগি।
+bill_logo_solid	ককলক
+bill_logo_shaded	বাখুলুম
+print_head_dots	প্রিন্ট হেডর বাগা (ডট)
+print_head_dots_help	থার্মাল হেডর আড়াআড়ি ডটর সংখ্যা — বেশিরভাগ 58 mm প্রিন্টারে 384, বেশিরভাগ 80 mm এ 576, কিছু 104 mm এ 832 (ম্যানুয়াল চাওয়া)। ESC/POS অর বদলে খালি। অর চাইতে বাগা রসিদ হেডর কিনারায় কাটা অয়, পরের লাইনে মুড়া অয় না। ফাঁকা: আঁকা লাখান পাঠানো অয়।
+settings_sec_sms	লকাল SMS
+sms_local_help	ফোনও: SMS Gateway খুল, নোয়া এপ নু অনুমতি দি, ৬ টা সংখ্যা নু কোড লিখ. একই Wi-Fi. ফোন জুড়া নাইলে SMS সারিত থাকি, কাউন্টার চালতি থাকি.
+sms_local_code_ph	৬ টা সংখ্যা নু অনুমতি কোড
+sms_local_pair	ফোন জুড়া
+sms_local_forget	ফোন বাংলাই
+sms_local_unpaired	ফোন জুড়া নাই — SMS সারিত
+sms_local_paired	জুড়া হই: {url}
+sms_local_server_only	দোকান নু ডিভাইসও SMS ফোন জুড়া
+sms_local_pairing	Wi-Fi ও ফোন নাগাই...
+sms_local_paired_ok	ফোন জুড়া হই. সারি নু SMS যাই.
+sms_local_forgotten	SMS ফোন বাংলাই. খবর সারিত থাকি.
+sms_local_bad_code	SMS Gateway নু ৬ টা সংখ্যা নু কোড লিখ
+sms_local_busy	ফোন আগে থেং নাগাই
+sms_local_not_allowed	SMS জুড়া সলাই নু অনুমতি নাই

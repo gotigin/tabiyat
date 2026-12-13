@@ -1,0 +1,237 @@
+# Turkish — Türkçe (tr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Örnek
+download_free	Ücretsiz indir
+whatsapp_for_a_demo	Demo için WhatsApp'tan yazın
+free_on_android_windows_and	Android, Windows ve Linux'ta ücretsiz.
+the_pharmacy_counter	eczane tezgâhı
+pharmacy_counter	Eczane tezgâhı
+tabiyat_the_pharmacy_counter	TABIYAT · ECZANE TEZGÂHI
+pharmacy_counter_offline_your_books	Eczane tezgâhı. Çevrimdışı. Defterleriniz.
+medicines_barcode_and_salt_search	İlaçlar, barkod ve etken maddeyle arama, kendi defterleriniz için parti ve son kullanma — cihazlarınızda. Yalnızca sahibin işaretleri; asla sahte İlaç Kanunu uyumu yok.
+tap_the_bill_to_walk	Bir tezgâh satışını izlemek için fişe dokunun
+cash_memo	Nakit fişi
+ready	Hazır
+total	Toplam
+tap_to_add_the_first	İlk ilacı eklemek için dokunun
+example_pharmacy_lines_not_a	Örnek eczane satırları, gerçek bir kasa değil. Tabiyat aynı yolu izler: satış → kapanış → gün defteri.
+n_2_counter_sell	2 · TEZGÂH SATIŞI
+medicine_quantity_pay_three_taps	İlaç, miktar, ödeme — üç dokunuş.
+upi_qr_ready	UPI QR hazır
+example_bill	Örnek fiş
+fast_counter_billing	Hızlı tezgâh faturalama
+add_the_line_set_the	Satırı ekleyin, miktarı girin, kapatın — nakit, UPI ya da bölünmüş.
+gst_tax_invoice_or_cash	GST vergili fatura ya da nakit fişi
+the_bill_lane_you_need	Satış için ihtiyacınız olan fiş türü.
+day_book_follows	Gün defteri ardından gelir
+every_tender_lands_in_books	Satışı kapattığınızda her ödeme Defterler'e düşer.
+n_3_barcode_salt	3 · BARKOD VE ETKEN MADDE
+scan_the_barcode_or_find	Barkodu tarayın — ya da etken maddeyle bulun.
+search	Ara
+composition_paracetamol_strip_of_10	Bileşim: Parasetamol · 10'luk şerit
+salt_amoxicillin	Etken madde: amoksisilin
+ranks_barcode_name_and_composition	Barkodu, adı ve bileşimi birlikte sıralar.
+wedge_scanner_or_type_enter	Barkod okuyucu ya da yazıp Enter — satır fişe düşer.
+barcode_first	Önce barkod
+scan_or_paste_the_code	Kodu tarayın ya da yapıştırın; katalogdaki eşleşme çıkar.
+salt_composition	Etken madde / bileşim
+type_the_salt_when_the	Müşterinin söylediği ad marka adı değilse etken maddeyi yazın.
+owner_rx_schedule_h_flags	Sahibin reçete / Schedule H işaretleri
+reminders_you_set_not_a	Kendi kurduğunuz hatırlatıcılar — yasal kayıt değil, tıbbi tavsiye değil.
+n_4_batch_expiry	4 · PARTİ VE SON KULLANMA
+batch_and_expiry_on_your	Defterlerinizde parti ve son kullanma — sahibe uyarılar.
+buy_batch_a12	Alım · parti A12
+expires_2027_03_alert_in	Son kullanma 2027-03 · 7 gün içinde uyarı
+ors_sachets_batch_b04	ORS paketleri · parti B04
+expires_2026_11_near_expiry	Son kullanma 2026-11 · Defterler'de son kullanma yaklaşıyor şeridi
+shop_bookkeeping_only_not_drugs	Yalnızca dükkân defter tutma — İlaç Kanunu uyumu değil.
+batch_on_buy	Alımda parti
+record_batch_and_expiry_when	Stok geldiğinde parti ve son kullanma tarihini kaydedin.
+near_expiry_alerts	Son kullanma uyarıları
+books_and_sell_can_hint	Defterler ve Satış, tarih geçmeden önce uyarabilir.
+owner_practice	Sahibin uygulaması
+fefo_hints_and_rx_notes	FEFO ipuçlarına ve reçete notlarına uymak size kalmış — Tabiyat girdiğinizi kaydeder.
+n_5_khata	5 · VERESİYE DEFTERİ
+customer_credit_and_supplier_dues	Müşteri veresiyesi ve tedarikçi borçları tek bir taraf defterinde.
+mehta_clinic_customer	Mehta Kliniği · Müşteri
+due_from_earlier	Önceki borç
+today_s_sale_due	+ bugünkü satış (borç)
+balance	Bakiye
+settle_later_part_cash_part	Sonra kapatın — biraz nakit, biraz UPI. Tedarikçi borçları da aynı Taraflar ekranındadır.
+due_on_the_bill	Fişteki borç
+leave_a_balance_on_khata	Ayrı bir defter uygulaması olmadan veresiye defterinde bakiye bırakın.
+supplier_buys_too	Tedarikçi alımları da
+who_you_owe_updates_when	Stok geldiğinde kime borçlu olduğunuz güncellenir.
+auditable	Denetlenebilir
+who_when_and_how_much	Kim, ne zaman ve ne kadar gün defterinde kalır.
+n_6_internet_down	6 · İNTERNET GİTTİ Mİ?
+the_internet_drops_the_counter	İnternet kesilir. Tezgâh satmaya devam eder.
+router_no_internet	Modem: internet yok
+main_counter_selling_and_settling	Ana tezgâh: satıyor ve kapatıyor
+second_till_joined_on_your	İkinci kasa: kendi Wi-Fi'nize bağlı
+books_live_on_the_shop	Defterler dükkânın cihazlarında
+when_the_internet_drops_nothing	İnternet kesildiğinde eczane tezgâhında hiçbir şey onu beklemez.
+one_server_lan_clients	Tek sunucu, LAN istemcileri
+extra_tills_share_the_same	Ek kasalar aynı defterleri dükkân ağı üzerinden paylaşır.
+n_7_free_forever_locally	7 · YERELDE SONSUZA DEK ÜCRETSİZ
+free_forever_on_your_devices	Cihazlarınızda sonsuza dek ücretsiz.
+no_per_bill_charge	Fiş başı ücret yok
+no_fee_per_sale_medicine	Yerel kurulumda satış, ilaç, kasa ya da personel PIN'i başına ücret yok.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Telefonda da masaüstü kasada da aynı Tabiyat.
+optional_kumkaj_cloud	İsteğe bağlı Kumkaj Cloud
+yearly_steady_6k_swift_12k	Yıllık Steady ₹6k · Swift ₹14k · Priority ₹28k, vergi hariç (ya da özel teklif). /shop'tan alın.
+n_8_start	8 · BAŞLAYIN
+put_tabiyat_on_the_counter	Tabiyat'ı tezgâha koyun.
+download_free_or_whatsapp_for	Ücretsiz indirin ya da eczaneniz ve şehrinizle bir tanıtım için WhatsApp'tan yazın.
+privacy	Gizlilik
+terms	Koşullar
+cancellation	İptal
+cloud_shop	Bulut mağazası
+account	Hesap
+chapter_counter_sell	Tezgâh satışı
+chapter_barcode_salt	Barkod ve etken madde
+chapter_batch_expiry	Parti ve son kullanma
+chapter_khata	Veresiye defteri
+chapter_extra_till	Ek kasa
+chapter_offline	Çevrimdışı
+chapter_start	Başla
+bill_selling	Satış yapılıyor
+bill_settle	Kapat
+bill_paid	Ödendi
+bill_next_line	Sonraki satırı eklemek için dokunun
+bill_settle_hint	Kapatmak için dokunun — nakit ya da UPI
+bill_upi_paid	UPI ₹ 162 · ödendi
+bill_paid_line	Ödendi · gün defteri güncellendi
+lan_eyebrow	6 · EK KASA
+lan_title	Dükkânın Wi-Fi'sinde bir kasa daha.
+cta_installers_note	Kurulum dosyaları, her biri temiz bir makinede kurulum testini geçince buraya konacak. O zamana kadar WhatsApp'tan demo isteyin.
+cta_whatsapp_soon	WhatsApp demo hattı yakında açılıyor. Mesajınız şöyle olacak: “{message}”.
+acct_page_title	Hesap — Tabiyat
+acct_lede	Site ve uygulamalar için tek hesap — yeni de olsanız geri dönen de, aynı form.
+acct_email	E-posta
+acct_name_optional	Ad (isteğe bağlı)
+acct_password	Parola
+acct_continue	Devam
+acct_forgot	Parolanızı mı unuttunuz?
+acct_reset_hint	Sıfırlama bağlantısını e-postayla göndereceğiz. Kaydolduğunuz adresi kullanın.
+acct_send_reset	Sıfırlama bağlantısı gönder
+acct_cancel	İptal
+acct_or_continue	ya da şununla devam edin
+acct_phone	Telefon
+acct_mobile	Cep telefonu numarası
+acct_send_sms	SMS kodu gönder
+acct_sms_code	SMS kodu
+acct_sms_expired	SMS oturumunun süresi doldu — yeni kod isteyin.
+acct_auth_timeout	Giriş hizmetlerine ulaşılamadı. İnternet bağlantınızı kontrol edip sayfayı yenileyin.
+acct_confirm_code	Kodu onayla
+acct_signed_in	Giriş yapıldı
+acct_signed_in_as	Giriş yapan
+acct_status	Durum
+acct_sign_in_methods	Giriş yöntemleri
+acct_cloud_username	Bulut kullanıcı adı
+acct_plan	Paket
+acct_resend_verify	Doğrulama e-postasını yeniden gönder
+acct_sign_out	Çıkış yap
+acct_current_password	Mevcut parola
+acct_email_for_password	Parolayla giriş için e-posta
+acct_new_password	Yeni parola
+acct_confirm_new_password	Yeni parolayı onaylayın
+acct_add_way	Başka bir giriş yolu ekleyin
+acct_link_hint	Biri çalışmazsa erişimi geri alabilmek için yöntemleri aynı hesaba bağlayın.
+acct_link_google	Google'ı bağla
+acct_link_microsoft	Microsoft'u bağla
+acct_link_github	GitHub'ı bağla
+acct_link_phone	Telefonu bağla
+acct_send_sms_link	Bağlamak için SMS gönder
+acct_confirm_link_phone	Onayla ve telefonu bağla
+shop_page_title	Mağaza — Tabiyat
+shop_lede	Yıllık bulut paketleri — vergi ödemede eklenir. Kendi cihazlarınızdaki tam Tabiyat uygulaması sonsuza dek ücretsiz ve reklamsızdır.
+shop_cart	Sepet
+shop_cart_empty_hint	Sepetiniz boş. Steady, Swift ya da Priority ekleyin.
+shop_checkout	Ödeme
+shop_clear	Temizle
+shop_checkout_hint	Ödeme önce sizi Hesap'ta oturum açtırır, sonra ödemeyi başlatır.
+acct_billing_hint	Yıllık paketler — vergi ödemede ödeme altyapısı tarafından eklenir. Yerel kullanım sonsuza dek ücretsizdir. Özel paket bir fiyat teklifidir (Steady'nin altında ya da Priority'nin üstünde olabilir).
+shop_cloud_plans	Bulut paketleri
+acct_federated	Birleşik giriş
+acct_err_invalid_email	Geçerli bir e-posta adresi girin.
+acct_err_weak_password	En az 6 karakterli bir parola kullanın.
+acct_err_wrong_password	Parola yanlış.
+acct_err_invalid_credential	E-posta ya da parola yanlış.
+acct_err_popup_closed	Giriş penceresi kapatıldı.
+acct_err_popup_cancelled	Giriş iptal edildi.
+acct_err_unauthorized_domain	Bu alan adı Firebase Auth için yetkili değil.
+acct_err_method_disabled	Bu giriş yöntemi henüz etkin değil.
+acct_err_too_many	Çok fazla deneme. Daha sonra yeniden deneyin.
+acct_err_phone_format	Ülke koduyla birlikte tam telefon numarası kullanın (ör. +91…).
+acct_err_sms_code	Bu SMS kodu yanlış ya da süresi dolmuş.
+acct_err_no_account	Bu e-postayla bir hesap yok. Oluşturmak için devam edin ya da başka bir yöntem kullanın.
+acct_err_recent_login	Güvenliğiniz için yeniden giriş yapın, sonra bu değişikliği tekrar deneyin.
+acct_err_credential_in_use	Bu giriş yöntemi zaten başka bir hesapta kullanılıyor.
+acct_err_email_in_use	Bu e-posta zaten başka bir hesapta kullanılıyor.
+acct_err_already_linked	Bu yöntem zaten bu hesaba bağlı.
+acct_err_exists_other_method	Bu e-postayla farklı bir giriş yöntemi kullanan bir hesap zaten var. Önce o yöntemle giriş yapın, sonra bunu hesap sayfanızdan bağlayın.
+acct_err_generic	Bir şeyler ters gitti.
+acct_method_password	E-posta ve parola
+acct_pw_hint_change	Parolanızı değiştirin. Mevcut parolanızla onaylayacaksınız.
+acct_pw_hint_add	E-postayla da giriş yapabilmek için bir parola ekleyin (bir sağlayıcı kullanılamadığında işe yarar).
+acct_pw_change	Parolayı değiştir
+acct_pw_add	Parola ekle
+acct_billing_off	Bulut API'sinde faturalandırma henüz etkin değil.
+price_quote	Teklif
+price_per_year	₹{amount}/yıl, vergi hariç
+acct_pay_received	Ödeme alındı — paketiniz yenileniyor…
+acct_pay_declined	Ödeme reddedildi ya da başarısız oldu
+acct_pay_failed_detail	{detail}. Paketiniz değişmedi.
+acct_checkout_closed	Ödeme kapatıldı — tamamlanan ödeme yok. Paketiniz değişmedi.
+acct_checkout_failed	Ödeme başarısız
+acct_pay_with	{provider} ile öde
+acct_plan_until	{plan} · {date} tarihine kadar
+acct_unavailable	Kullanılamıyor
+acct_continue_hint	E-posta, bir sağlayıcı ya da telefonla devam edin.
+acct_signed_in_fallback	(giriş yapıldı)
+acct_email_verified	E-posta doğrulandı
+acct_email_unverified	E-posta henüz doğrulanmadı — gelen kutunuza bakın
+acct_signed_in_phone	Telefonla giriş yapıldı
+acct_none_listed	Henüz listelenen yok
+acct_signed_in_status	Giriş yaptınız.
+acct_created	Hesap oluşturuldu. Fırsat bulduğunuzda doğrulamak için e-postanıza bakın.
+acct_reset_sent	Bu e-posta için bir hesap varsa sıfırlama bağlantısı yolda. Gelen kutunuza bakın.
+acct_another_method	başka bir yöntem
+acct_exists_via	{email} için {method} üzerinden bir hesap zaten var. Önce o yolla giriş yapın, sonra bu sağlayıcıyı hesap sayfanızdan bağlayın.
+acct_enter_current_pw	Mevcut parolanızı girin.
+acct_relogin_retry	Çıkış yapıp yeniden giriş yapın, sonra tekrar deneyin.
+acct_pw_mismatch	Yeni parola ile onayı eşleşmiyor.
+acct_pw_updated	Parola güncellendi.
+acct_enter_email_pw	Parolayla girişte kullanılacak bir e-posta girin.
+acct_pw_added	Parola eklendi. Artık e-postayla da giriş yapabilirsiniz.
+acct_method_linked	Giriş yöntemi bağlandı.
+acct_phone_linked	Telefon bu hesaba bağlandı.
+acct_verify_sent	Doğrulama e-postası gönderildi — gelen kutunuza bakın.
+shop_pricing_soon	Fiyatlar yakında
+shop_request_quote	Teklif iste
+shop_add_to_cart	Sepete ekle
+shop_notify_later	Bana sonra haber ver
+shop_included	Dahil
+shop_in_cart	{plan} sepetinizde.
+shop_remove	Kaldır
+shop_cart_is_empty	Sepet boş.
+shop_prices_unpublished	Bu ürün için self servis fiyatları henüz yayınlanmadı. Özel teklif isteyin ya da daha sonra tekrar bakın.
+shop_cart_cleared	Sepet temizlendi.
+plan_free_title	Sonsuza dek ücretsiz
+plan_free_blurb	Cihazlarınızda tam yerel ürün. Bulut ücreti yok.
+plan_steady_blurb	Canlı bulut · 10 GB · düşük bant genişliği
+plan_swift_blurb	Canlı bulut · 25 GB · orta bant genişliği
+plan_priority_blurb	Canlı bulut · 50 GB · en yüksek standart bant genişliği
+plan_custom_title	Özel
+plan_custom_blurb	Üzerinde anlaşılan kota ve bant genişliği. Teklif Steady'nin altında ya da Priority'nin üstünde olabilir.
+boot_loading	Yükleniyor…
+boot_starting	Başlatılıyor…
+boot_reload	Yeniden yükle
+boot_slow	Yavaş bir bağlantıda bu biraz daha uzun sürebilir.
+boot_load_failed	Bu sayfa yüklenemedi. İnternet bağlantınızı kontrol edin.
+boot_start_failed	Bu sayfa başlatılamadı.
+boot_no_webgl	Bu sayfa için WebGL gerekli, ancak bu tarayıcıda kapalı.
+lang_search_placeholder	{n} dilde arayın…
+lang_search_label	Dil arayın
+lang_no_match	Eşleşme yok

@@ -1,0 +1,237 @@
+# Xhosa — isiXhosa (xh). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Isimzekelo
+download_free	Khuphela simahla
+whatsapp_for_a_demo	Umboniso nge-WhatsApp
+free_on_android_windows_and	Simahla kwi-Android, Windows ne-Linux.
+the_pharmacy_counter	ikhawuntara yekhemesti
+pharmacy_counter	Ikhawuntara yekhemesti
+tabiyat_the_pharmacy_counter	TABIYAT · IKHAWUNTARA YEKHEMESTI
+pharmacy_counter_offline_your_books	Ikhawuntara yekhemesti. Ngaphandle kwe-intanethi. Iincwadi zakho.
+medicines_barcode_and_salt_search	Amayeza, ukukhangela ngebhakhowudi nangesithako esisebenzayo, ibhetshi nomhla wokuphelelwa kwiincwadi zakho — kwizixhobo zakho. Iimpawu zomnini kuphela; akukho kuzenzisa ukuthobela uMthetho waMayeza.
+tap_the_bill_to_walk	Cofa ibhili ukuze ulandele intengiso kwikhawuntara
+cash_memo	Irisithi yemali ephathekayo
+ready	Ilungile
+total	Isixa
+tap_to_add_the_first	Cofa ukuze wongeze iyeza lokuqala
+example_pharmacy_lines_not_a	Imigca engumzekelo yekhemesti, hayi ikhawuntara yemali yokwenyani. I-Tabiyat ilandela indlela efanayo: thengisa → hlawulisa → incwadi yosuku.
+n_2_counter_sell	2 · UKUTHENGISA KWIKHAWUNTARA
+medicine_quantity_pay_three_taps	Iyeza, inani, hlawula — ukucofa kathathu.
+upi_qr_ready	I-UPI QR ilungile
+example_bill	Umzekelo webhili
+fast_counter_billing	Ukukhupha iibhili ngokukhawuleza kwikhawuntara
+add_the_line_set_the	Yongeza umgca, seta inani, hlawulisa — imali ephathekayo, i-UPI okanye ukwahlula.
+gst_tax_invoice_or_cash	I-invoyisi yerhafu ye-GST okanye irisithi yemali ephathekayo
+the_bill_lane_you_need	Uhlobo lwebhili olufunayo kwintengiso.
+day_book_follows	Incwadi yosuku iyalandela
+every_tender_lands_in_books	Yonke indlela yokuhlawula ingena kwincwadi yosuku xa uvala intengiso.
+n_3_barcode_salt	3 · IBHAKHOWUDI NESITHAKO ESISEBENZAYO
+scan_the_barcode_or_find	Skena ibhakhowudi — okanye uyifumane ngesithako esisebenzayo.
+search	Khangela
+composition_paracetamol_strip_of_10	Ukwakheka: Paracetamol · ipakethe yeepilisi ezili-10
+salt_amoxicillin	Isithako esisebenzayo: amoxicillin
+ranks_barcode_name_and_composition	Icwangcisa ibhakhowudi, igama nokwakheka kunye.
+wedge_scanner_or_type_enter	Iskena sekhibhodi okanye cinezela u-Enter — umgca uwela kwibhili.
+barcode_first	Ibhakhowudi kuqala
+scan_or_paste_the_code	Skena okanye uncamathisele ikhowudi; into ehambelanayo kwikhathalogu iyavela.
+salt_composition	Isithako esisebenzayo / ukwakheka
+type_the_salt_when_the	Chwetheza isithako esisebenzayo xa igama lemveliso lingelilo elithethwe ngumthengi.
+owner_rx_schedule_h_flags	Iimpawu zomnini zemiyalelo kagqirha / Schedule H
+reminders_you_set_not_a	Izikhumbuzo ozisetileyo — hayi irejista esemthethweni, hayi icebiso lezempilo.
+n_4_batch_expiry	4 · IBHETSHI NOKUPHELELWA
+batch_and_expiry_on_your	Ibhetshi nomhla wokuphelelwa kwiincwadi zakho — izilumkiso zomnini.
+buy_batch_a12	Ukuthenga · ibhetshi A12
+expires_2027_03_alert_in	Iphelelwa ngo-2027-03 · isilumkiso kwiintsuku ezi-7
+ors_sachets_batch_b04	Iipakethe ze-ORS · ibhetshi B04
+expires_2026_11_near_expiry	Iphelelwa ngo-2026-11 · umgca othi “kufutshane nokuphelelwa” kwincwadi yosuku
+shop_bookkeeping_only_not_drugs	Ukugcinwa kweencwadi zevenkile kuphela — hayi ukuthobela uMthetho waMayeza.
+batch_on_buy	Ibhetshi xa uthenga
+record_batch_and_expiry_when	Bhala ibhetshi nomhla wokuphelelwa xa isitokhwe singena.
+near_expiry_alerts	Izilumkiso zokuphelelwa okukufutshane
+books_and_sell_can_hint	Incwadi yosuku nesikrini sokuthengisa zinokukhumbuza phambi kokuba umhla udlule.
+owner_practice	Isiqhelo somnini
+fefo_hints_and_rx_notes	Iingcebiso ze-FEFO namanqaku emiyalelo kagqirha ngawakho ukuwalandela — i-Tabiyat ibhala oko ukufakayo.
+n_5_khata	5 · INCWADI YAMATYALA
+customer_credit_and_supplier_dues	Amatyala abathengi namatyala ababoneleli kwincwadi enye yabathengi nababoneleli.
+mehta_clinic_customer	Ikliniki kaMehta · Umthengi
+due_from_earlier	Ityala langaphambili
+today_s_sale_due	+ intengiso yanamhlanje (ityala)
+balance	Intsalela
+settle_later_part_cash_part	Hlawula kamva — inxalenye ngemali ephathekayo, inxalenye nge-UPI. Amatyala ababoneleli akwisikrini esifanayo sabathengi nababoneleli.
+due_on_the_bill	Ityala kwibhili
+leave_a_balance_on_khata	Shiya intsalela kwincwadi yamatyala ngaphandle kwenye i-app yeencwadi.
+supplier_buys_too	Ukuthenga kubaboneleli nako
+who_you_owe_updates_when	Abo ubatyalayo bayahlaziywa xa isitokhwe sifika.
+auditable	Kunokuphicothwa
+who_when_and_how_much	Ngubani, nini kwaye malini kuhlala kwincwadi yosuku.
+n_6_internet_down	6 · I-INTANETHI INQAMUKILE?
+the_internet_drops_the_counter	I-intanethi iyanqamuka. Ikhawuntara iqhubeka ithengisa.
+router_no_internet	I-router: akukho intanethi
+main_counter_selling_and_settling	Ikhawuntara enkulu: iyathengisa kwaye iyahlawulisa
+second_till_joined_on_your	Ikhawuntara yemali yesibini: iqhagamshelwe kwi-Wi-Fi yakho
+books_live_on_the_shop	Iincwadi zihlala kwizixhobo zevenkile
+when_the_internet_drops_nothing	Xa i-intanethi inqamuka, akukho nto kwikhawuntara yekhemesti eyilindileyo.
+one_server_lan_clients	Iseva enye, izixhobo ze-LAN
+extra_tills_share_the_same	Iikhawuntara zemali ezongezelelweyo zabelana ngeencwadi ezifanayo kuthungelwano lwevenkile.
+n_7_free_forever_locally	7 · SIMAHLA NGONAPHAKADE KWIZIXHOBO ZAKHO
+free_forever_on_your_devices	Simahla ngonaphakade kwizixhobo zakho.
+no_per_bill_charge	Akukho ntlawulo ngebhili
+no_fee_per_sale_medicine	Akukho mali ngentengiso, iyeza, ikhawuntara yemali okanye i-PIN yomsebenzi ekufakweni kwisixhobo sakho.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	I-Tabiyat efanayo kwifowuni nakwikhawuntara yemali yekhompyutha.
+optional_kumkaj_cloud	I-Kumkaj Cloud ozikhethelayo
+yearly_steady_6k_swift_12k	Ngonyaka: Steady ₹6k · Swift ₹14k · Priority ₹28k ngaphandle kwerhafu (okanye uqikelelo lwexabiso olwenziwe ngokwezifiso). Thenga kwi-/shop.
+n_8_start	8 · QALISA
+put_tabiyat_on_the_counter	Beka i-Tabiyat kwikhawuntara.
+download_free_or_whatsapp_for	Khuphela simahla, okanye usithumelele kwi-WhatsApp ukuze uboniswe ngokwekhemesti yakho nedolophu yakho.
+privacy	Ubumfihlo
+terms	Imiqathango
+cancellation	Ukurhoxisa
+cloud_shop	Ivenkile yelifu
+account	I-akhawunti
+chapter_counter_sell	Ukuthengisa kwikhawuntara
+chapter_barcode_salt	Ibhakhowudi nesithako esisebenzayo
+chapter_batch_expiry	Ibhetshi nokuphelelwa
+chapter_khata	Incwadi yamatyala
+chapter_extra_till	Ikhawuntara yemali eyongezelelweyo
+chapter_offline	Ngaphandle kwe-intanethi
+chapter_start	Qalisa
+bill_selling	Kuyathengiswa
+bill_settle	Hlawulisa
+bill_paid	Ihlawulwe
+bill_next_line	Cofa ukuze wongeze umgca olandelayo
+bill_settle_hint	Cofa ukuze uhlawulise — imali ephathekayo okanye i-UPI
+bill_upi_paid	I-UPI ₹ 162 · kuhlawulwe
+bill_paid_line	Kuhlawulwe · incwadi yosuku ihlaziyiwe
+lan_eyebrow	6 · IKHAWUNTARA YEMALI EYONGEZELELWEYO
+lan_title	Enye ikhawuntara yemali kwi-Wi-Fi yevenkile.
+cta_installers_note	Izifaki ziya kubekwa apha xa nganye iphumelele ukufakwa kumatshini omtsha. Okwangoku, cela umboniso kwi-WhatsApp.
+cta_whatsapp_soon	Umgca womboniso we-WhatsApp uza kuvuleka kungekudala. Umyalezo wakho uza kufundeka ngolu hlobo: “{message}”.
+acct_page_title	I-akhawunti — Tabiyat
+acct_lede	I-akhawunti enye yesayithi nee-app — ifomu efanayo nokuba umtsha okanye uyabuya.
+acct_email	I-imeyile
+acct_name_optional	Igama (ngokuzikhethela)
+acct_password	Igama lokugqitha
+acct_continue	Qhubeka
+acct_forgot	Ulilibele igama lokugqitha?
+acct_reset_hint	Siza kukuthumelela ikhonkco lokuseta kwakhona nge-imeyile. Sebenzisa idilesi efanayo obhalise ngayo.
+acct_send_reset	Thumela ikhonkco lokuseta kwakhona
+acct_cancel	Rhoxisa
+acct_or_continue	okanye qhubeka usebenzisa
+acct_phone	Ifowuni
+acct_mobile	Inombolo yeselula
+acct_send_sms	Thumela ikhowudi ye-SMS
+acct_sms_code	Ikhowudi ye-SMS
+acct_sms_expired	Iseshoni ye-SMS iphelile — cela ikhowudi entsha.
+acct_auth_timeout	Akukwazekanga ukufikelela kwiinkonzo zokungena. Khangela uqhagamshelo lwakho lwe-intanethi uze uhlaziye iphepha.
+acct_confirm_code	Qinisekisa ikhowudi
+acct_signed_in	Ungenile
+acct_signed_in_as	Ungene njengo
+acct_status	Isimo
+acct_sign_in_methods	Iindlela zokungena
+acct_cloud_username	Igama lomsebenzisi lelifu
+acct_plan	Isicwangciso
+acct_resend_verify	Phinda uthumele i-imeyile yokuqinisekisa
+acct_sign_out	Phuma
+acct_current_password	Igama lokugqitha langoku
+acct_email_for_password	I-imeyile yokungena ngegama lokugqitha
+acct_new_password	Igama lokugqitha elitsha
+acct_confirm_new_password	Qinisekisa igama lokugqitha elitsha
+acct_add_way	Yongeza enye indlela yokungena
+acct_link_hint	Qhagamshela iindlela kwi-akhawunti enye ukuze ukwazi ukubuyisela ukufikelela ukuba enye iyasilela.
+acct_link_google	Qhagamshela i-Google
+acct_link_microsoft	Qhagamshela i-Microsoft
+acct_link_github	Qhagamshela i-GitHub
+acct_link_phone	Qhagamshela ifowuni
+acct_send_sms_link	Thumela i-SMS ukuze uqhagamshele
+acct_confirm_link_phone	Qinisekisa uze uqhagamshele ifowuni
+shop_page_title	Ivenkile — Tabiyat
+shop_lede	Izicwangciso zelifu zonyaka — irhafu yongezwa xa uhlawula. I-app epheleleyo ye-Tabiyat kwizixhobo zakho ihlala isimahla ngonaphakade, ngaphandle kwezibhengezo.
+shop_cart	Inqwelo
+shop_cart_empty_hint	Inqwelo yakho ayinanto. Yongeza i-Steady, i-Swift okanye i-Priority.
+shop_checkout	Hlawula
+shop_clear	Cima
+shop_checkout_hint	Ukuhlawula kukungenisa kwiphepha le-akhawunti, emva koko kuqalise intlawulo.
+acct_billing_hint	Izicwangciso zonyaka — isango lokuhlawula longeza irhafu xa uhlawula. Ukusebenzisa kwisixhobo sakho kuhlala kusimahla ngonaphakade. Okwenziwe ngokwezifiso luqikelelo lwexabiso (lunokuba ngaphantsi kwe-Steady okanye ngaphezu kwe-Priority).
+shop_cloud_plans	Izicwangciso zelifu
+acct_federated	Ukungena ngenye i-akhawunti
+acct_err_invalid_email	Faka idilesi ye-imeyile esebenzayo.
+acct_err_weak_password	Sebenzisa igama lokugqitha elinoonobumba aba-6 ubuncinane.
+acct_err_wrong_password	Igama lokugqitha elingachanekanga.
+acct_err_invalid_credential	I-imeyile okanye igama lokugqitha alichanekanga.
+acct_err_popup_closed	Ifestile yokungena ivaliwe.
+acct_err_popup_cancelled	Ukungena kurhoxisiwe.
+acct_err_unauthorized_domain	Le domeyini ayigunyaziswanga kwi-Firebase Auth.
+acct_err_method_disabled	Loo ndlela yokungena ayikavulwa okwangoku.
+acct_err_too_many	Iinzame ezininzi kakhulu. Zama kwakhona kamva.
+acct_err_phone_format	Sebenzisa inombolo yefowuni epheleleyo enekhowudi yelizwe (umz. +91…).
+acct_err_sms_code	Loo khowudi ye-SMS ayichanekanga okanye iphelelwe lixesha.
+acct_err_no_account	Akukho akhawunti ine-imeyile leyo. Qhubeka ukuze uyenze, okanye usebenzise enye indlela.
+acct_err_recent_login	Ngenxa yokhuseleko, ngena kwakhona, emva koko uzame olu tshintsho kwakhona.
+acct_err_credential_in_use	Loo ndlela yokungena sele isetyenziswa yenye i-akhawunti.
+acct_err_email_in_use	Loo imeyile sele isetyenziswa yenye i-akhawunti.
+acct_err_already_linked	Loo ndlela sele iqhagamshelwe kule akhawunti.
+acct_err_exists_other_method	Sele ikho i-akhawunti ene-imeyile le esebenzisa enye indlela yokungena. Ngena ngaloo ndlela kuqala, uze uqhagamshele le kwiphepha le-akhawunti yakho.
+acct_err_generic	Kukho into engahambanga kakuhle.
+acct_method_password	I-imeyile negama lokugqitha
+acct_pw_hint_change	Tshintsha igama lakho lokugqitha. Uza kuqinisekisa ngelangoku.
+acct_pw_hint_add	Yongeza igama lokugqitha ukuze ukwazi ukungena nange-imeyile (kuluncedo ukuba umboneleli akafumaneki).
+acct_pw_change	Tshintsha igama lokugqitha
+acct_pw_add	Yongeza igama lokugqitha
+acct_billing_off	Ukuhlawula akukavulwa kwi-API yelifu okwangoku.
+price_quote	Uqikelelo lwexabiso
+price_per_year	₹{amount}/ngonyaka ngaphandle kwerhafu
+acct_pay_received	Intlawulo ifunyenwe — kuhlaziywa isicwangciso sakho…
+acct_pay_declined	Intlawulo yaliwe okanye ayiphumelelanga
+acct_pay_failed_detail	{detail}. Isicwangciso sakho asitshintshwanga.
+acct_checkout_closed	Ukuhlawula kuvaliwe — akukho ntlawulo igqityiweyo. Isicwangciso sakho asitshintshanga.
+acct_checkout_failed	Ukuhlawula akuphumelelanga
+acct_pay_with	Hlawula nge-{provider}
+acct_plan_until	{plan} · kude kube ngu-{date}
+acct_unavailable	Akufumaneki
+acct_continue_hint	Qhubeka nge-imeyile, umboneleli, okanye ifowuni.
+acct_signed_in_fallback	(ungenile)
+acct_email_verified	I-imeyile iqinisekisiwe
+acct_email_unverified	I-imeyile ayikaqinisekiswa — jonga ibhokisi lakho lemiyalezo
+acct_signed_in_phone	Ungene ngefowuni
+acct_none_listed	Akukho nto idwelisiweyo okwangoku
+acct_signed_in_status	Ungenile.
+acct_created	I-akhawunti yenziwe. Jonga i-imeyile yakho ukuze uqinisekise xa ufumana ithuba.
+acct_reset_sent	Ukuba ikho i-akhawunti yaloo imeyile, ikhonkco lokuseta kwakhona lisendleleni. Jonga ibhokisi lakho lemiyalezo.
+acct_another_method	enye indlela
+acct_exists_via	I-akhawunti ka-{email} sele ikho nge-{method}. Ngena ngaloo ndlela kuqala, uze uqhagamshele lo mboneleli kwiphepha le-akhawunti yakho.
+acct_enter_current_pw	Faka igama lakho lokugqitha langoku.
+acct_relogin_retry	Phuma uze ungene kwakhona, emva koko uzame kwakhona.
+acct_pw_mismatch	Igama lokugqitha elitsha nesiqinisekiso azihambelani.
+acct_pw_updated	Igama lokugqitha lihlaziyiwe.
+acct_enter_email_pw	Faka i-imeyile oza kuyisebenzisa ukungena ngegama lokugqitha.
+acct_pw_added	Igama lokugqitha longeziwe. Ngoku unokungena nange-imeyile.
+acct_method_linked	Indlela yokungena iqhagamshelwe.
+acct_phone_linked	Ifowuni iqhagamshelwe kule akhawunti.
+acct_verify_sent	I-imeyile yokuqinisekisa ithunyelwe — jonga ibhokisi lakho lemiyalezo.
+shop_pricing_soon	Amaxabiso aza kufika kungekudala
+shop_request_quote	Cela uqikelelo lwexabiso
+shop_add_to_cart	Faka enqwelweni
+shop_notify_later	Ndazise kamva
+shop_included	Kuqukiwe
+shop_in_cart	I-{plan} isenqwelweni yakho.
+shop_remove	Susa
+shop_cart_is_empty	Inqwelo ayinanto.
+shop_prices_unpublished	Amaxabiso okuzithengela akakapapashwa kule mveliso. Cela uqikelelo lwexabiso olwenziwe ngokwezifiso okanye ubuye kamva.
+shop_cart_cleared	Inqwelo icinyiwe.
+plan_free_title	Simahla ngonaphakade
+plan_free_blurb	Imveliso epheleleyo kwizixhobo zakho. Akukho mali yelifu.
+plan_steady_blurb	Ilifu eliphilayo · 10 GB · isantya sokudlulisa esiphantsi
+plan_swift_blurb	Ilifu eliphilayo · 25 GB · isantya sokudlulisa esiphakathi
+plan_priority_blurb	Ilifu eliphilayo · 50 GB · isantya sokudlulisa esiphezulu kakhulu
+plan_custom_title	Okwenziwe ngokwezifiso
+plan_custom_blurb	Isabelo nesantya sokudlulisa ekuvunyelwene ngaso. Uqikelelo lwexabiso lunokuba ngaphantsi kwe-Steady okanye ngaphezu kwe-Priority.
+boot_loading	Kulayishwa…
+boot_starting	Kuyaqaliswa…
+boot_reload	Layisha kwakhona
+boot_slow	Uqhagamshelo olucothayo lungathatha ixesha elide kancinci.
+boot_load_failed	Eli phepha alikwazanga ukulayishwa. Khangela uqhagamshelo lwakho lwe-intanethi.
+boot_start_failed	Eli phepha alikwazanga ukuqalisa.
+boot_no_webgl	Eli phepha lifuna i-WebGL, evaliweyo kwesi sikhangeli.
+lang_search_placeholder	Khangela iilwimi ezili-{n}…
+lang_search_label	Khangela iilwimi
+lang_no_match	Akukho nto ihambelanayo

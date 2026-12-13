@@ -1,0 +1,237 @@
+# Punjabi — ਪੰਜਾਬੀ (pa). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ਮਿਸਾਲ
+download_free	ਮੁਫ਼ਤ ਡਾਊਨਲੋਡ ਕਰੋ
+whatsapp_for_a_demo	ਡੈਮੋ ਲਈ WhatsApp ਕਰੋ
+free_on_android_windows_and	Android, Windows ਅਤੇ Linux ਉੱਤੇ ਮੁਫ਼ਤ।
+the_pharmacy_counter	ਫ਼ਾਰਮੇਸੀ ਕਾਊਂਟਰ
+pharmacy_counter	ਫ਼ਾਰਮੇਸੀ ਕਾਊਂਟਰ
+tabiyat_the_pharmacy_counter	TABIYAT · ਫ਼ਾਰਮੇਸੀ ਕਾਊਂਟਰ
+pharmacy_counter_offline_your_books	ਫ਼ਾਰਮੇਸੀ ਕਾਊਂਟਰ। ਆਫ਼ਲਾਈਨ। ਤੁਹਾਡੇ ਆਪਣੇ ਵਹੀ-ਖਾਤੇ।
+medicines_barcode_and_salt_search	ਦਵਾਈਆਂ, ਬਾਰਕੋਡ ਅਤੇ ਸਾਲਟ ਨਾਲ ਖੋਜ, ਬੈਚ ਅਤੇ ਮਿਆਦ — ਤੁਹਾਡੇ ਆਪਣੇ ਵਹੀ-ਖਾਤਿਆਂ ਲਈ, ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ। ਨਿਸ਼ਾਨ ਸਿਰਫ਼ ਮਾਲਕ ਲਈ; ਡਰੱਗਜ਼ ਐਕਟ ਦੀ ਪਾਲਣਾ ਦਾ ਦਿਖਾਵਾ ਕਦੇ ਨਹੀਂ।
+tap_the_bill_to_walk	ਕਾਊਂਟਰ ਦੀ ਇੱਕ ਵਿਕਰੀ ਵੇਖਣ ਲਈ ਬਿੱਲ ਉੱਤੇ ਟੈਪ ਕਰੋ
+cash_memo	ਕੈਸ਼ ਮੀਮੋ
+ready	ਤਿਆਰ
+total	ਕੁੱਲ
+tap_to_add_the_first	ਪਹਿਲੀ ਦਵਾਈ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ
+example_pharmacy_lines_not_a	ਮਿਸਾਲੀ ਫ਼ਾਰਮੇਸੀ ਲਾਈਨਾਂ, ਅਸਲੀ ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਨਹੀਂ। Tabiyat ਵੀ ਇਹੀ ਰਾਹ ਫੜਦਾ ਹੈ: ਵਿਕਰੀ → ਹਿਸਾਬ → ਰੋਜ਼ ਬਹੀ।
+n_2_counter_sell	2 · ਕਾਊਂਟਰ ਵਿਕਰੀ
+medicine_quantity_pay_three_taps	ਦਵਾਈ, ਮਾਤਰਾ, ਭੁਗਤਾਨ — ਤਿੰਨ ਟੈਪ।
+upi_qr_ready	UPI QR ਤਿਆਰ
+example_bill	ਮਿਸਾਲੀ ਬਿੱਲ
+fast_counter_billing	ਤੇਜ਼ ਕਾਊਂਟਰ ਬਿਲਿੰਗ
+add_the_line_set_the	ਲਾਈਨ ਜੋੜੋ, ਮਾਤਰਾ ਪਾਓ, ਹਿਸਾਬ ਨਿਬੇੜੋ — ਨਕਦ, UPI ਜਾਂ ਵੰਡ ਕੇ।
+gst_tax_invoice_or_cash	GST ਟੈਕਸ ਇਨਵੌਇਸ ਜਾਂ ਕੈਸ਼ ਮੀਮੋ
+the_bill_lane_you_need	ਵਿਕਰੀ ਲਈ ਜੋ ਬਿੱਲ ਚਾਹੀਦਾ ਹੈ, ਉਹੀ।
+day_book_follows	ਰੋਜ਼ ਬਹੀ ਨਾਲ ਚੱਲਦੀ ਹੈ
+every_tender_lands_in_books	ਵਿਕਰੀ ਪੂਰੀ ਹੁੰਦੇ ਹੀ ਹਰ ਭੁਗਤਾਨ ਰੋਜ਼ ਬਹੀ ਵਿੱਚ ਦਰਜ ਹੋ ਜਾਂਦਾ ਹੈ।
+n_3_barcode_salt	3 · ਬਾਰਕੋਡ ਅਤੇ ਸਾਲਟ
+scan_the_barcode_or_find	ਬਾਰਕੋਡ ਸਕੈਨ ਕਰੋ — ਜਾਂ ਸਾਲਟ ਨਾਲ ਲੱਭੋ।
+search	ਖੋਜੋ
+composition_paracetamol_strip_of_10	ਬਣਤਰ: Paracetamol · 10 ਗੋਲੀਆਂ ਦੀ ਪੱਤੀ
+salt_amoxicillin	ਸਾਲਟ: amoxicillin
+ranks_barcode_name_and_composition	ਬਾਰਕੋਡ, ਨਾਂ ਅਤੇ ਬਣਤਰ ਨੂੰ ਇਕੱਠੇ ਤਰਤੀਬ ਦਿੰਦਾ ਹੈ।
+wedge_scanner_or_type_enter	ਵੈੱਜ ਸਕੈਨਰ ਜਾਂ Enter ਦਬਾਓ — ਲਾਈਨ ਬਿੱਲ ਉੱਤੇ ਆ ਜਾਂਦੀ ਹੈ।
+barcode_first	ਪਹਿਲਾਂ ਬਾਰਕੋਡ
+scan_or_paste_the_code	ਕੋਡ ਸਕੈਨ ਜਾਂ ਪੇਸਟ ਕਰੋ; ਕੈਟਾਲਾਗ ਵਿੱਚੋਂ ਮਿਲਦੀ ਦਵਾਈ ਸਾਹਮਣੇ ਆ ਜਾਂਦੀ ਹੈ।
+salt_composition	ਸਾਲਟ / ਬਣਤਰ
+type_the_salt_when_the	ਜਦੋਂ ਗਾਹਕ ਨੇ ਬ੍ਰਾਂਡ ਦਾ ਨਾਂ ਨਾ ਦੱਸਿਆ ਹੋਵੇ, ਤਾਂ ਸਾਲਟ ਲਿਖੋ।
+owner_rx_schedule_h_flags	ਮਾਲਕ ਦੇ Rx / Schedule H ਨਿਸ਼ਾਨ
+reminders_you_set_not_a	ਤੁਹਾਡੇ ਲਾਏ ਰਿਮਾਈਂਡਰ — ਕੋਈ ਕਾਨੂੰਨੀ ਰਜਿਸਟਰ ਨਹੀਂ, ਕੋਈ ਡਾਕਟਰੀ ਸਲਾਹ ਨਹੀਂ।
+n_4_batch_expiry	4 · ਬੈਚ ਅਤੇ ਮਿਆਦ
+batch_and_expiry_on_your	ਤੁਹਾਡੇ ਵਹੀ-ਖਾਤਿਆਂ ਵਿੱਚ ਬੈਚ ਅਤੇ ਮਿਆਦ — ਮਾਲਕ ਲਈ ਚੇਤਾਵਨੀਆਂ।
+buy_batch_a12	ਖਰੀਦ · ਬੈਚ A12
+expires_2027_03_alert_in	ਮਿਆਦ 2027-03 · 7 ਦਿਨਾਂ ਵਿੱਚ ਚੇਤਾਵਨੀ
+ors_sachets_batch_b04	ORS ਪੈਕੇਟ · ਬੈਚ B04
+expires_2026_11_near_expiry	ਮਿਆਦ 2026-11 · ਰੋਜ਼ ਬਹੀ ਉੱਤੇ ਮਿਆਦ ਨੇੜੇ ਹੋਣ ਦੀ ਪੱਟੀ
+shop_bookkeeping_only_not_drugs	ਸਿਰਫ਼ ਦੁਕਾਨ ਦਾ ਹਿਸਾਬ-ਕਿਤਾਬ — ਡਰੱਗਜ਼ ਐਕਟ ਦੀ ਪਾਲਣਾ ਨਹੀਂ।
+batch_on_buy	ਖਰੀਦ ਉੱਤੇ ਬੈਚ
+record_batch_and_expiry_when	ਸਟਾਕ ਆਉਣ ਉੱਤੇ ਬੈਚ ਅਤੇ ਮਿਆਦ ਦਰਜ ਕਰੋ।
+near_expiry_alerts	ਮਿਆਦ ਨੇੜੇ ਹੋਣ ਦੀਆਂ ਚੇਤਾਵਨੀਆਂ
+books_and_sell_can_hint	ਤਾਰੀਖ ਲੰਘਣ ਤੋਂ ਪਹਿਲਾਂ ਰੋਜ਼ ਬਹੀ ਅਤੇ ਵਿਕਰੀ ਸਕ੍ਰੀਨ ਇਸ਼ਾਰਾ ਦੇ ਸਕਦੀਆਂ ਹਨ।
+owner_practice	ਮਾਲਕ ਦਾ ਤਰੀਕਾ
+fefo_hints_and_rx_notes	FEFO ਇਸ਼ਾਰੇ ਅਤੇ Rx ਨੋਟ ਮੰਨਣਾ ਤੁਹਾਡੇ ਹੱਥ ਹੈ — Tabiyat ਉਹੀ ਦਰਜ ਕਰਦਾ ਹੈ ਜੋ ਤੁਸੀਂ ਪਾਉਂਦੇ ਹੋ।
+n_5_khata	5 · ਖਾਤਾ
+customer_credit_and_supplier_dues	ਗਾਹਕ ਦਾ ਉਧਾਰ ਅਤੇ ਸਪਲਾਇਰ ਦਾ ਬਕਾਇਆ ਇੱਕੋ ਪਾਰਟੀ ਵਹੀ ਵਿੱਚ।
+mehta_clinic_customer	ਮਹਿਤਾ ਕਲੀਨਿਕ · ਗਾਹਕ
+due_from_earlier	ਪਿਛਲਾ ਬਕਾਇਆ
+today_s_sale_due	+ ਅੱਜ ਦੀ ਵਿਕਰੀ (ਉਧਾਰ)
+balance	ਬਾਕੀ
+settle_later_part_cash_part	ਬਾਅਦ ਵਿੱਚ ਹਿਸਾਬ ਨਿਬੇੜੋ — ਕੁਝ ਨਕਦ, ਕੁਝ UPI। ਸਪਲਾਇਰ ਦਾ ਦੇਣਯੋਗ (AP) ਵੀ ਉਸੇ ਪਾਰਟੀਆਂ ਵਾਲੀ ਸਕ੍ਰੀਨ ਉੱਤੇ।
+due_on_the_bill	ਬਿੱਲ ਉੱਤੇ ਉਧਾਰ
+leave_a_balance_on_khata	ਵੱਖਰੀ ਲੇਜਰ ਐਪ ਤੋਂ ਬਿਨਾਂ ਖਾਤੇ ਵਿੱਚ ਬਾਕੀ ਛੱਡੋ।
+supplier_buys_too	ਸਪਲਾਇਰ ਤੋਂ ਖਰੀਦ ਵੀ
+who_you_owe_updates_when	ਸਟਾਕ ਆਉਂਦੇ ਹੀ ਤੁਸੀਂ ਕਿਸ ਦੇ ਦੇਣਦਾਰ ਹੋ, ਇਹ ਅੱਪਡੇਟ ਹੋ ਜਾਂਦਾ ਹੈ।
+auditable	ਜਾਂਚਣਯੋਗ
+who_when_and_how_much	ਕਿਸ ਨੇ, ਕਦੋਂ ਅਤੇ ਕਿੰਨਾ — ਸਭ ਰੋਜ਼ ਬਹੀ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।
+n_6_internet_down	6 · ਇੰਟਰਨੈੱਟ ਬੰਦ?
+the_internet_drops_the_counter	ਇੰਟਰਨੈੱਟ ਚਲਾ ਜਾਂਦਾ ਹੈ। ਕਾਊਂਟਰ ਵੇਚਦਾ ਰਹਿੰਦਾ ਹੈ।
+router_no_internet	ਰਾਊਟਰ: ਇੰਟਰਨੈੱਟ ਨਹੀਂ
+main_counter_selling_and_settling	ਮੁੱਖ ਕਾਊਂਟਰ: ਵਿਕਰੀ ਅਤੇ ਹਿਸਾਬ ਜਾਰੀ
+second_till_joined_on_your	ਦੂਜਾ ਬਿਲਿੰਗ ਕਾਊਂਟਰ: ਤੁਹਾਡੇ ਆਪਣੇ Wi-Fi ਉੱਤੇ ਜੁੜਿਆ
+books_live_on_the_shop	ਵਹੀ-ਖਾਤੇ ਦੁਕਾਨ ਦੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ
+when_the_internet_drops_nothing	ਇੰਟਰਨੈੱਟ ਚਲਾ ਜਾਵੇ ਤਾਂ ਫ਼ਾਰਮੇਸੀ ਕਾਊਂਟਰ ਉੱਤੇ ਕੁਝ ਵੀ ਉਸ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਦਾ।
+one_server_lan_clients	ਇੱਕ ਸਰਵਰ, LAN ਕਲਾਇੰਟ
+extra_tills_share_the_same	ਵਾਧੂ ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਦੁਕਾਨ ਦੇ ਨੈੱਟਵਰਕ ਉੱਤੇ ਉਹੀ ਵਹੀ-ਖਾਤੇ ਸਾਂਝੇ ਕਰਦੇ ਹਨ।
+n_7_free_forever_locally	7 · ਲੋਕਲ ਉੱਤੇ ਸਦਾ ਲਈ ਮੁਫ਼ਤ
+free_forever_on_your_devices	ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਸਦਾ ਲਈ ਮੁਫ਼ਤ।
+no_per_bill_charge	ਪ੍ਰਤੀ ਬਿੱਲ ਕੋਈ ਖਰਚਾ ਨਹੀਂ
+no_fee_per_sale_medicine	ਲੋਕਲ ਇੰਸਟਾਲ ਉੱਤੇ ਵਿਕਰੀ, ਦਵਾਈ, ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਜਾਂ ਸਟਾਫ਼ PIN ਉੱਤੇ ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	ਫ਼ੋਨ ਅਤੇ ਡੈਸਕਟਾਪ ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਉੱਤੇ ਉਹੀ Tabiyat।
+optional_kumkaj_cloud	ਵਿਕਲਪਿਕ Kumkaj Cloud
+yearly_steady_6k_swift_12k	ਸਾਲਾਨਾ Steady ₹6k · Swift ₹14k · Priority ₹28k, ਟੈਕਸ ਤੋਂ ਬਿਨਾਂ (ਜਾਂ ਕਸਟਮ ਕੋਟੇਸ਼ਨ)। /shop ਉੱਤੇ ਖਰੀਦੋ।
+n_8_start	8 · ਸ਼ੁਰੂ ਕਰੋ
+put_tabiyat_on_the_counter	Tabiyat ਨੂੰ ਕਾਊਂਟਰ ਉੱਤੇ ਲਿਆਓ।
+download_free_or_whatsapp_for	ਮੁਫ਼ਤ ਡਾਊਨਲੋਡ ਕਰੋ, ਜਾਂ ਆਪਣੀ ਫ਼ਾਰਮੇਸੀ ਅਤੇ ਸ਼ਹਿਰ ਦੱਸ ਕੇ ਪੂਰੇ ਡੈਮੋ ਲਈ WhatsApp ਕਰੋ।
+privacy	ਪਰਦੇਦਾਰੀ
+terms	ਸ਼ਰਤਾਂ
+cancellation	ਰੱਦ ਕਰਨ ਦੀ ਨੀਤੀ
+cloud_shop	ਕਲਾਊਡ ਸ਼ਾਪ
+account	ਖਾਤਾ
+chapter_counter_sell	ਕਾਊਂਟਰ ਵਿਕਰੀ
+chapter_barcode_salt	ਬਾਰਕੋਡ ਅਤੇ ਸਾਲਟ
+chapter_batch_expiry	ਬੈਚ ਅਤੇ ਮਿਆਦ
+chapter_khata	ਖਾਤਾ
+chapter_extra_till	ਵਾਧੂ ਬਿਲਿੰਗ ਕਾਊਂਟਰ
+chapter_offline	ਆਫ਼ਲਾਈਨ
+chapter_start	ਸ਼ੁਰੂ ਕਰੋ
+bill_selling	ਵਿਕਰੀ ਜਾਰੀ
+bill_settle	ਭੁਗਤਾਨ
+bill_paid	ਭੁਗਤਾਨ ਹੋਇਆ
+bill_next_line	ਅਗਲੀ ਲਾਈਨ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ
+bill_settle_hint	ਭੁਗਤਾਨ ਲਈ ਟੈਪ ਕਰੋ — ਨਕਦ ਜਾਂ UPI
+bill_upi_paid	UPI ₹ 162 · ਭੁਗਤਾਨ ਹੋਇਆ
+bill_paid_line	ਭੁਗਤਾਨ ਹੋਇਆ · ਰੋਜ਼ ਬਹੀ ਅੱਪਡੇਟ
+lan_eyebrow	6 · ਵਾਧੂ ਬਿਲਿੰਗ ਕਾਊਂਟਰ
+lan_title	ਦੁਕਾਨ ਦੇ Wi-Fi ਉੱਤੇ ਇੱਕ ਹੋਰ ਬਿਲਿੰਗ ਕਾਊਂਟਰ।
+cta_installers_note	ਹਰ ਇੰਸਟਾਲਰ ਸਾਫ਼ ਮਸ਼ੀਨ ਉੱਤੇ ਇੰਸਟਾਲ ਦੀ ਜਾਂਚ ਪਾਸ ਕਰਦੇ ਹੀ ਇੱਥੇ ਆਵੇਗਾ। ਉਦੋਂ ਤੱਕ WhatsApp ਉੱਤੇ ਡੈਮੋ ਮੰਗੋ।
+cta_whatsapp_soon	WhatsApp ਡੈਮੋ ਲਾਈਨ ਜਲਦੀ ਖੁੱਲ੍ਹੇਗੀ। ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਇਹ ਹੋਵੇਗਾ: “{message}”।
+acct_page_title	ਖਾਤਾ — Tabiyat
+acct_lede	ਸਾਈਟ ਅਤੇ ਐਪਾਂ ਲਈ ਇੱਕੋ ਖਾਤਾ — ਨਵੇਂ ਹੋਵੋ ਜਾਂ ਵਾਪਸ ਆਏ, ਫ਼ਾਰਮ ਉਹੀ।
+acct_email	ਈਮੇਲ
+acct_name_optional	ਨਾਂ (ਵਿਕਲਪਿਕ)
+acct_password	ਪਾਸਵਰਡ
+acct_continue	ਅੱਗੇ ਵਧੋ
+acct_forgot	ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?
+acct_reset_hint	ਅਸੀਂ ਰੀਸੈੱਟ ਲਿੰਕ ਈਮੇਲ ਕਰਾਂਗੇ। ਉਹੀ ਪਤਾ ਵਰਤੋ ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਸਾਈਨ ਅੱਪ ਕੀਤਾ ਸੀ।
+acct_send_reset	ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜੋ
+acct_cancel	ਰੱਦ
+acct_or_continue	ਜਾਂ ਇਸ ਨਾਲ ਅੱਗੇ ਵਧੋ
+acct_phone	ਫ਼ੋਨ
+acct_mobile	ਮੋਬਾਈਲ ਨੰਬਰ
+acct_send_sms	SMS ਕੋਡ ਭੇਜੋ
+acct_sms_code	SMS ਕੋਡ
+acct_sms_expired	SMS ਸੈਸ਼ਨ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ — ਨਵਾਂ ਕੋਡ ਮੰਗੋ।
+acct_auth_timeout	ਸਾਈਨ-ਇਨ ਸੇਵਾਵਾਂ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਪੰਨਾ ਤਾਜ਼ਾ ਕਰੋ।
+acct_confirm_code	ਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ
+acct_signed_in	ਸਾਈਨ ਇਨ ਹੈ
+acct_signed_in_as	ਸਾਈਨ ਇਨ ਕੀਤਾ ਖਾਤਾ
+acct_status	ਸਥਿਤੀ
+acct_sign_in_methods	ਸਾਈਨ-ਇਨ ਦੇ ਤਰੀਕੇ
+acct_cloud_username	ਕਲਾਊਡ ਯੂਜ਼ਰਨੇਮ
+acct_plan	ਪਲਾਨ
+acct_resend_verify	ਪੁਸ਼ਟੀ ਈਮੇਲ ਦੁਬਾਰਾ ਭੇਜੋ
+acct_sign_out	ਸਾਈਨ ਆਊਟ
+acct_current_password	ਮੌਜੂਦਾ ਪਾਸਵਰਡ
+acct_email_for_password	ਪਾਸਵਰਡ ਸਾਈਨ-ਇਨ ਲਈ ਈਮੇਲ
+acct_new_password	ਨਵਾਂ ਪਾਸਵਰਡ
+acct_confirm_new_password	ਨਵੇਂ ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ
+acct_add_way	ਸਾਈਨ ਇਨ ਦਾ ਇੱਕ ਹੋਰ ਤਰੀਕਾ ਜੋੜੋ
+acct_link_hint	ਤਰੀਕਿਆਂ ਨੂੰ ਇੱਕੋ ਖਾਤੇ ਨਾਲ ਜੋੜੋ, ਤਾਂ ਜੋ ਇੱਕ ਨਾ ਚੱਲੇ ਤਾਂ ਵੀ ਪਹੁੰਚ ਵਾਪਸ ਮਿਲ ਸਕੇ।
+acct_link_google	Google ਜੋੜੋ
+acct_link_microsoft	Microsoft ਜੋੜੋ
+acct_link_github	GitHub ਜੋੜੋ
+acct_link_phone	ਫ਼ੋਨ ਜੋੜੋ
+acct_send_sms_link	ਜੋੜਨ ਲਈ SMS ਭੇਜੋ
+acct_confirm_link_phone	ਪੁਸ਼ਟੀ ਕਰਕੇ ਫ਼ੋਨ ਜੋੜੋ
+shop_page_title	ਸ਼ਾਪ — Tabiyat
+shop_lede	ਸਾਲਾਨਾ ਕਲਾਊਡ ਪਲਾਨ — ਟੈਕਸ ਚੈੱਕਆਊਟ ਵੇਲੇ ਜੁੜਦਾ ਹੈ। ਤੁਹਾਡੇ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਪੂਰੀ Tabiyat ਐਪ ਸਦਾ ਲਈ ਮੁਫ਼ਤ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਦੇ।
+shop_cart	ਕਾਰਟ
+shop_cart_empty_hint	ਤੁਹਾਡਾ ਕਾਰਟ ਖਾਲੀ ਹੈ। Steady, Swift ਜਾਂ Priority ਜੋੜੋ।
+shop_checkout	ਚੈੱਕਆਊਟ
+shop_clear	ਸਾਫ਼ ਕਰੋ
+shop_checkout_hint	ਚੈੱਕਆਊਟ ਤੁਹਾਨੂੰ ਖਾਤੇ ਉੱਤੇ ਸਾਈਨ ਇਨ ਕਰਾਉਂਦਾ ਹੈ, ਫਿਰ ਭੁਗਤਾਨ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ।
+acct_billing_hint	ਸਾਲਾਨਾ ਪਲਾਨ — ਚੈੱਕਆਊਟ ਵੇਲੇ ਗੇਟਵੇ ਟੈਕਸ ਜੋੜਦਾ ਹੈ। ਲੋਕਲ ਵਰਤੋਂ ਸਦਾ ਲਈ ਮੁਫ਼ਤ। ਕਸਟਮ ਦਾ ਕੋਟੇਸ਼ਨ ਮਿਲਦਾ ਹੈ (Steady ਤੋਂ ਘੱਟ ਜਾਂ Priority ਤੋਂ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ)।
+shop_cloud_plans	ਕਲਾਊਡ ਪਲਾਨ
+acct_federated	ਫ਼ੈਡਰੇਟਿਡ ਸਾਈਨ-ਇਨ
+acct_err_invalid_email	ਸਹੀ ਈਮੇਲ ਪਤਾ ਪਾਓ।
+acct_err_weak_password	ਘੱਟੋ-ਘੱਟ 6 ਅੱਖਰਾਂ ਵਾਲਾ ਪਾਸਵਰਡ ਵਰਤੋ।
+acct_err_wrong_password	ਪਾਸਵਰਡ ਗਲਤ ਹੈ।
+acct_err_invalid_credential	ਈਮੇਲ ਜਾਂ ਪਾਸਵਰਡ ਗਲਤ ਹੈ।
+acct_err_popup_closed	ਸਾਈਨ-ਇਨ ਵਿੰਡੋ ਬੰਦ ਹੋ ਗਈ।
+acct_err_popup_cancelled	ਸਾਈਨ-ਇਨ ਰੱਦ ਹੋ ਗਿਆ।
+acct_err_unauthorized_domain	ਇਹ ਡੋਮੇਨ Firebase Auth ਲਈ ਅਧਿਕਾਰਤ ਨਹੀਂ ਹੈ।
+acct_err_method_disabled	ਸਾਈਨ-ਇਨ ਦਾ ਇਹ ਤਰੀਕਾ ਅਜੇ ਚਾਲੂ ਨਹੀਂ।
+acct_err_too_many	ਬਹੁਤ ਜ਼ਿਆਦਾ ਕੋਸ਼ਿਸ਼ਾਂ। ਬਾਅਦ ਵਿੱਚ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+acct_err_phone_format	ਦੇਸ਼ ਕੋਡ ਸਮੇਤ ਪੂਰਾ ਫ਼ੋਨ ਨੰਬਰ ਪਾਓ (ਜਿਵੇਂ +91…)।
+acct_err_sms_code	ਇਹ SMS ਕੋਡ ਗਲਤ ਹੈ ਜਾਂ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ।
+acct_err_no_account	ਇਸ ਈਮੇਲ ਦਾ ਕੋਈ ਖਾਤਾ ਨਹੀਂ। ਨਵਾਂ ਬਣਾਉਣ ਲਈ ਅੱਗੇ ਵਧੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਤਰੀਕਾ ਵਰਤੋ।
+acct_err_recent_login	ਸੁਰੱਖਿਆ ਲਈ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਇਹ ਤਬਦੀਲੀ ਦੁਬਾਰਾ ਕਰੋ।
+acct_err_credential_in_use	ਸਾਈਨ-ਇਨ ਦਾ ਇਹ ਤਰੀਕਾ ਪਹਿਲਾਂ ਹੀ ਕਿਸੇ ਹੋਰ ਖਾਤੇ ਵਿੱਚ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ।
+acct_err_email_in_use	ਇਹ ਈਮੇਲ ਪਹਿਲਾਂ ਹੀ ਕਿਸੇ ਹੋਰ ਖਾਤੇ ਵਿੱਚ ਵਰਤੀ ਜਾ ਰਹੀ ਹੈ।
+acct_err_already_linked	ਇਹ ਤਰੀਕਾ ਪਹਿਲਾਂ ਹੀ ਇਸ ਖਾਤੇ ਨਾਲ ਜੁੜਿਆ ਹੈ।
+acct_err_exists_other_method	ਇਸ ਈਮੇਲ ਨਾਲ ਕਿਸੇ ਹੋਰ ਸਾਈਨ-ਇਨ ਤਰੀਕੇ ਵਾਲਾ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ। ਪਹਿਲਾਂ ਉਸੇ ਤਰੀਕੇ ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਆਪਣੇ ਖਾਤੇ ਦੇ ਪੰਨੇ ਤੋਂ ਇਹ ਤਰੀਕਾ ਜੋੜੋ।
+acct_err_generic	ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ।
+acct_method_password	ਈਮੇਲ ਅਤੇ ਪਾਸਵਰਡ
+acct_pw_hint_change	ਆਪਣਾ ਪਾਸਵਰਡ ਬਦਲੋ। ਪੁਸ਼ਟੀ ਮੌਜੂਦਾ ਪਾਸਵਰਡ ਨਾਲ ਹੋਵੇਗੀ।
+acct_pw_hint_add	ਪਾਸਵਰਡ ਜੋੜੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਈਮੇਲ ਨਾਲ ਵੀ ਸਾਈਨ ਇਨ ਕਰ ਸਕੋ (ਜਦੋਂ ਕੋਈ ਪ੍ਰਦਾਤਾ ਉਪਲਬਧ ਨਾ ਹੋਵੇ ਤਾਂ ਕੰਮ ਆਉਂਦਾ ਹੈ)।
+acct_pw_change	ਪਾਸਵਰਡ ਬਦਲੋ
+acct_pw_add	ਪਾਸਵਰਡ ਜੋੜੋ
+acct_billing_off	ਕਲਾਊਡ API ਉੱਤੇ ਬਿਲਿੰਗ ਅਜੇ ਚਾਲੂ ਨਹੀਂ।
+price_quote	ਕੋਟੇਸ਼ਨ
+price_per_year	₹{amount}/ਸਾਲ, ਟੈਕਸ ਤੋਂ ਬਿਨਾਂ
+acct_pay_received	ਭੁਗਤਾਨ ਮਿਲ ਗਿਆ — ਤੁਹਾਡਾ ਪਲਾਨ ਤਾਜ਼ਾ ਹੋ ਰਿਹਾ ਹੈ…
+acct_pay_declined	ਭੁਗਤਾਨ ਨਾਮਨਜ਼ੂਰ ਹੋਇਆ ਜਾਂ ਅਸਫਲ ਰਿਹਾ
+acct_pay_failed_detail	{detail}। ਤੁਹਾਡਾ ਪਲਾਨ ਨਹੀਂ ਬਦਲਿਆ।
+acct_checkout_closed	ਚੈੱਕਆਊਟ ਬੰਦ ਹੋਇਆ — ਕੋਈ ਭੁਗਤਾਨ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ। ਤੁਹਾਡਾ ਪਲਾਨ ਉਹੀ ਹੈ।
+acct_checkout_failed	ਚੈੱਕਆਊਟ ਅਸਫਲ
+acct_pay_with	{provider} ਨਾਲ ਭੁਗਤਾਨ ਕਰੋ
+acct_plan_until	{plan} · {date} ਤੱਕ
+acct_unavailable	ਉਪਲਬਧ ਨਹੀਂ
+acct_continue_hint	ਈਮੇਲ, ਕਿਸੇ ਪ੍ਰਦਾਤਾ ਜਾਂ ਫ਼ੋਨ ਨਾਲ ਅੱਗੇ ਵਧੋ।
+acct_signed_in_fallback	(ਸਾਈਨ ਇਨ ਹੈ)
+acct_email_verified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ
+acct_email_unverified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਅਜੇ ਨਹੀਂ ਹੋਈ — ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ
+acct_signed_in_phone	ਫ਼ੋਨ ਨਾਲ ਸਾਈਨ ਇਨ ਹੈ
+acct_none_listed	ਅਜੇ ਕੋਈ ਨਹੀਂ
+acct_signed_in_status	ਤੁਸੀਂ ਸਾਈਨ ਇਨ ਹੋ।
+acct_created	ਖਾਤਾ ਬਣ ਗਿਆ। ਸਮਾਂ ਮਿਲਣ ਉੱਤੇ ਪੁਸ਼ਟੀ ਲਈ ਆਪਣੀ ਈਮੇਲ ਵੇਖੋ।
+acct_reset_sent	ਜੇ ਇਸ ਈਮੇਲ ਦਾ ਖਾਤਾ ਹੈ, ਤਾਂ ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ।
+acct_another_method	ਕੋਈ ਹੋਰ ਤਰੀਕਾ
+acct_exists_via	{email} ਦਾ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ {method} ਰਾਹੀਂ ਮੌਜੂਦ ਹੈ। ਪਹਿਲਾਂ ਉਸੇ ਤਰ੍ਹਾਂ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਆਪਣੇ ਖਾਤੇ ਦੇ ਪੰਨੇ ਤੋਂ ਇਹ ਪ੍ਰਦਾਤਾ ਜੋੜੋ।
+acct_enter_current_pw	ਆਪਣਾ ਮੌਜੂਦਾ ਪਾਸਵਰਡ ਪਾਓ।
+acct_relogin_retry	ਸਾਈਨ ਆਊਟ ਕਰਕੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+acct_pw_mismatch	ਨਵਾਂ ਪਾਸਵਰਡ ਅਤੇ ਪੁਸ਼ਟੀ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ।
+acct_pw_updated	ਪਾਸਵਰਡ ਬਦਲ ਗਿਆ।
+acct_enter_email_pw	ਪਾਸਵਰਡ ਸਾਈਨ-ਇਨ ਲਈ ਇੱਕ ਈਮੇਲ ਪਾਓ।
+acct_pw_added	ਪਾਸਵਰਡ ਜੁੜ ਗਿਆ। ਹੁਣ ਤੁਸੀਂ ਈਮੇਲ ਨਾਲ ਵੀ ਸਾਈਨ ਇਨ ਕਰ ਸਕਦੇ ਹੋ।
+acct_method_linked	ਸਾਈਨ-ਇਨ ਤਰੀਕਾ ਜੁੜ ਗਿਆ।
+acct_phone_linked	ਫ਼ੋਨ ਇਸ ਖਾਤੇ ਨਾਲ ਜੁੜ ਗਿਆ।
+acct_verify_sent	ਪੁਸ਼ਟੀ ਈਮੇਲ ਭੇਜ ਦਿੱਤੀ — ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ।
+shop_pricing_soon	ਕੀਮਤਾਂ ਜਲਦੀ ਆ ਰਹੀਆਂ ਹਨ
+shop_request_quote	ਕੋਟੇਸ਼ਨ ਮੰਗੋ
+shop_add_to_cart	ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ
+shop_notify_later	ਬਾਅਦ ਵਿੱਚ ਦੱਸਣਾ
+shop_included	ਸ਼ਾਮਲ
+shop_in_cart	{plan} ਤੁਹਾਡੇ ਕਾਰਟ ਵਿੱਚ ਹੈ।
+shop_remove	ਹਟਾਓ
+shop_cart_is_empty	ਕਾਰਟ ਖਾਲੀ ਹੈ।
+shop_prices_unpublished	ਇਸ ਉਤਪਾਦ ਦੀਆਂ ਸੈਲਫ਼-ਸਰਵ ਕੀਮਤਾਂ ਅਜੇ ਪ੍ਰਕਾਸ਼ਿਤ ਨਹੀਂ ਹੋਈਆਂ। ਕਸਟਮ ਕੋਟੇਸ਼ਨ ਮੰਗੋ ਜਾਂ ਬਾਅਦ ਵਿੱਚ ਵੇਖੋ।
+shop_cart_cleared	ਕਾਰਟ ਸਾਫ਼ ਹੋ ਗਿਆ।
+plan_free_title	ਸਦਾ ਲਈ ਮੁਫ਼ਤ
+plan_free_blurb	ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਪੂਰਾ ਲੋਕਲ ਉਤਪਾਦ। ਕਲਾਊਡ ਦੀ ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।
+plan_steady_blurb	ਲਾਈਵ ਕਲਾਊਡ · 10 GB · ਘੱਟ ਬੈਂਡਵਿਡਥ
+plan_swift_blurb	ਲਾਈਵ ਕਲਾਊਡ · 25 GB · ਦਰਮਿਆਨੀ ਬੈਂਡਵਿਡਥ
+plan_priority_blurb	ਲਾਈਵ ਕਲਾਊਡ · 50 GB · ਸਭ ਤੋਂ ਉੱਚੀ ਮਿਆਰੀ ਬੈਂਡਵਿਡਥ
+plan_custom_title	ਕਸਟਮ
+plan_custom_blurb	ਤੈਅ ਕੋਟਾ ਅਤੇ ਬੈਂਡਵਿਡਥ। ਕੋਟੇਸ਼ਨ Steady ਤੋਂ ਘੱਟ ਜਾਂ Priority ਤੋਂ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ।
+boot_loading	ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…
+boot_starting	ਸ਼ੁਰੂ ਹੋ ਰਿਹਾ ਹੈ…
+boot_reload	ਮੁੜ-ਲੋਡ ਕਰੋ
+boot_slow	ਹੌਲੀ ਕਨੈਕਸ਼ਨ ਉੱਤੇ ਥੋੜ੍ਹਾ ਵੱਧ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।
+boot_load_failed	ਇਹ ਪੰਨਾ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਆਪਣਾ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ।
+boot_start_failed	ਇਹ ਪੰਨਾ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ।
+boot_no_webgl	ਇਸ ਪੰਨੇ ਨੂੰ WebGL ਦੀ ਲੋੜ ਹੈ, ਪਰ ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਇਹ ਬੰਦ ਹੈ।
+lang_search_placeholder	{n} ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਖੋਜੋ…
+lang_search_label	ਭਾਸ਼ਾਵਾਂ ਖੋਜੋ
+lang_no_match	ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ

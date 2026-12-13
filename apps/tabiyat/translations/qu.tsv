@@ -1,0 +1,951 @@
+# Quechua — Runa Simi (qu). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Código de barras / EAN nisqa
+composition_ph	Kachi / composición (maskanapaq) .
+schedule_h_off	Horario H — apagasqa (dueñopa bandera) .
+schedule_h_on	Horario H — on (dueñopa bandera) .
+rx_expected_off	Rx suyasqa — apagasqa (dueñopa bandera) .
+rx_expected_on	Rx suyasqa — on (dueño bandera) .
+rx_note_ph	Recetamanta willakuy (munasqa — rimayniyki) .
+batch_ph	Lote no.
+expiry_ph	Vencido (YYYY-MM-DD) nisqa.
+expiry_alerts	Alertas de vencimiento (qhipa 7 p'unchawkuna) .
+expiry_none	Mana lotekuna tukukuq hamuq 7 p'unchawkunapi.
+rx_nudge	Dueño banderayuq Rx / Horario H — yapay huk notata necesitaptin.
+unlock	Desbloquear
+sell	Rantikuy
+buy	Rantiy
+books	P’unchaw hatun qillqa
+books_help	Kunan p’unchaw posición. Venta = qullqi in. Rantiy = rantiy & gastokuna. Rantinakuqkuna = manukuy rantiqkuna & suministradorkuna.
+buy_help	Gasto recibokuna chaymanta proveedor invitado facturakuna (qullqi lluqsisqa). Cuenta kaqpi qhipakuykunata rantiq utaq suministrador libro mayor kaqpi.
+sell_money_in	Hampikunata rantikuy
+buy_money_out	Gasto / proveedor invitado factura
+record_purchase	Rantisqaykita waqaychay
+add_expense	Gastokuna chaskiy
+bank_book	Bancopa hatun qillqa maytun
+credit_help	Cliente utaq proveedor id sapalla (sutikuna yapamanta kanman). Huk Cliente huk libro mayor de crédito nisqa purichin (noqaykuman manukun); huk Proveedor stockta ranqhawanchik (paykunaman manunchik); iskayninkupas allinmi. Libro mayor nisqakunaqa sapaqchasqam qipanku; willakuykunaqa puchuqtam qawachin.
+party_kind_ph	Ruwaykuna: Cliente, Proveedor, iskayninku...
+reports_help	P’unchaw hatun qillqa, manukuq & manukuq, qullqi waqaychaq qillqa, gasto chaskiy, ganancia & chinkachiy.
+reports_today	P'unchaw hatun qillqa (kunan) .
+reports_month	Ganancia & perdida (killapi) .
+reports_aging	Pendiente / débito-crédito nisqa
+reports_balance_sheet	Qullqi tupunakuy
+reports	Banco mayor & P&L
+undo	Deshacer
+stock_minus	− Waqay
+stock_plus	+ Waqay
+settle_cash	Qullqita allichay
+settle_card	Tarjeta de arreglo
+items	Hampikuna
+nav_items	Hampikuna
+items_help	Imatapas ñit’iy chayta allichanaykipaq. Musuq imapas formulariota chuyanchan. Sutiwan utaq pisi codigowan maskay, huk chanin churay (0 allinmi), chaymanta Yanapay. Grabasqaña rantikuykunaqa cargochasqa kasqanku sutitam waqaychanku.
+add_item	Menú nisqapi kaq elementota yapay
+new_item	Musuq menú nisqapi kaq
+adding_item	Musuq menú nisqapi kaq elementota yapay
+editing_item	Llamk'apuy
+save	Waqaychay
+remove	Qulluy
+removed_items	Menú nisqapi kaqkunamanta hurqusqa
+removed_help	Kutichiy chay elementota Items kaqpi kutichin imaynachus karqan hina — chanin, foto chaymanta categoría.
+restore_item	Kutichiy
+empty_catalog	Manaraqmi hampikuna kanchu.
+total	Llapan
+cash	Qullqi
+upi	UPI
+card	Tarjeta
+credit	Rantinakuqkuna
+clear	Chuya
+today_prefix	Kunan punchaw
+owed	pendiente
+back	Kutiy
+sold_out	Mana tarikuq
+restock	Restock nisqa
+not_tracked	Mana qatipasqachu
+in_stock	en stock
+marked_sold_out	Mana tarikuq nispa markasqa
+qty	Llasa/Yupay
+actual	Chiqap kaq
+applied	Aplicasqa
+note_ph	Qhaway (munasqa) .
+rounded	MUYUQA
+split	Rakisqa
+bill_item_layout	Menú nisqapi elementokuna churay
+bill_item_layout_columns	Columnakuna
+bill_item_layout_stacked	Apilado
+bill_item_header	Sapanchasqa umalliqkuna
+bill_item_name	Hampi suti
+bill_item_qty	Yupay
+bill_item_price	Precio
+bill_item_amount	Cantidad nisqa
+bill_item_note	Rx / rantiymanta willakuy
+bill_item_col_sep	Columna kamachiykuna
+slip_col_width	Kinray (mm)
+paper_heading	Virtual rapi
+paper_size	{w} × {h} mm
+paper_roll	{w} mm muyuq
+paper_not_set	rapiqa manaraq yachasqachu
+na	Mana
+virtual_width_mm	Virtual kinray (mm)
+virtual_length_mm	Virtual suni (mm)
+reported_width_mm	Willasqa kinray (mm)
+reported_length_mm	Willasqa suni (mm)
+reported_paper	Willasqa: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Willasqaqa kay impresorap drivernin churasqa rapim; appqa ñawinchallanmi, “Mana” niyqa mana tapunapaq driver kanchu ninanmi. Virtualqa impresorapi chiqapta kachkan nispa nisqayki rapim, mm-pi; ch'usaq suniqa muyuqmi. Impresoraqa kikin rapinpi imprimin; virtual rapiqa appman willan hayk'a chiqap rapi kasqanta, ñawpaq qhawaypaq, rapip suninpaq, boletap kananpaqpas. Impresorakunata maskay ch'usaq virtual rapita hunt'achin, manataq hayk'appas churasqaykita tikranchu.
+preview_help	Kay boletaqa uraypi akllasqa impresorapi imprimikusqanman hina, virtual rapinpi chiqap sayayninpi. Yuraqpi imprimin, uqi rapimanqa impresora mana chayanchu, pisi rikukuq tintataq kuchusqa. Isqun t'aqakunaqa rapim: boleta kanan kaqpi ñit'iy. Suni boletaqa astawan rapikunaman rin. Impresorata akllayqa ñawpaq qhawayllatan tikran.
+slip_col_start	Qallariy chusaq (px)
+slip_col_end	Tukukuy chusaq (px)
+slip_columns	Columnakuna
+slip_col_header	Umalliq
+slip_columns_help	Sapa columnap kinraynin qallariy chusaqta tukukuy chusaqta ima hap’in. Qillqaqa columnan ukhupi muyun; contenidop kinraynin hawan kaqqa p’anqapi qhawarichiypi ima kuchusqa kanqa.
+bill_total_qty_label	Total qty etiqueta
+bill_total_subtotal_label	Sub total etiqueta
+bill_total_grand_label	Grand total nisqa etiqueta
+bill_total_paid_label	Pagasqa llapan etiqueta
+bill_meta_pair	Compartir linea con
+bill_pair_alone	Sapallan
+bill_item_piece_on	Kichasqa
+bill_item_piece_off	Wichqasqa
+bill_total_qty	Llapan yupay
+bill_total_subtotal	Uray llapan
+bill_total_grand	Gran total
+bill_total_number_under	Yupay kaypa uranpi
+bill_total_caption_under	Etiqueta kaypa uranpi
+bill_total_own_line	Kikin linea
+bill_total_caption_with	Yupaywan kuska
+bill_total_caption_none	Mana etiquetayuq
+bill_total_place_help	Kikin linea kay llapanta sapallanta imprimin. Columnap uranpi kaptinqa, yupayninqa chay imakunap columnanpi imprimikun, kay lineap sayayninpi rakhunpipas; llapankunaqa huk filallata rakinakunku huk columna hunt'akunankama, chaymantaqa musuq fila qallarin. Etiquetaqa yupaywan kuska, huk columnap uranpi rin, utaq mana churakunchu. Impuesto, servicio, redondeo, pago lineakunaqa Uray llapan nisqata qatinku.
+kot_unassigned	Mana asignasqa
+settings_hub_help	Huk kitita huk kutipi kichay — pisi kuyuy, aswan sut'i akllanakuna.
+settings_sec_language	Simi & qullqi
+settings_sec_country	Llaqta & impuesto
+settings_sec_tills	Huk aparatokuna
+settings_sec_brand	Markayki
+settings_sec_units	Unidades & conversiones nisqakuna
+settings_sec_pickers	Tasas tributarias nisqakuna
+settings_sec_printers	Impresorakuna
+settings_sec_bill	Bill & Slip nisqa formato
+settings_sec_selling	Esquemas & rantiy
+settings_sec_alerts	Alertakuna
+alerts_help	Hayka unaytaq estado willakuy pantallapi qampaq qhipakunku (kay yaykuy).
+snack_secs_ph	Segundakuna (3–60, ñawpaqmanta 10) .
+snack_secs_save	Alerta tiempota waqaychay
+snack_secs_saved	Alerta pacha waqaychasqa — {n} segundos
+settings_sec_backup	Copia de seguridad & kutichiy
+settings_sec_diag	Diagnósticos nisqakuna
+diag_privacy_help	Logs kay dispositivopi qhipakunku. Pakasqakuna (PIN, contraseñakuna) mana hayk'aqpas waqaychasqachu. Dispositivomanta huk paqueteta rakiyqa sapa kuti sut'i aprobacionniyki necesitan — mana hayk'aqpas ranqhasqachu utaq kimsa kaqkunaman qusqachu.
+diag_level	Nivel de detalle
+diag_level_error	Pantasqakuna
+diag_level_warn	Advertenciakuna
+diag_level_info	Willay
+diag_level_debug	Pantasqa allichay
+diag_support_start	30 min yanapakuy sesión qallariy
+diag_support_stop	Yanapakuy huñunakuy tukuchiy
+diag_support_started	Yanapakuy tiyay on — Debug detalle 30 minutokuna allichay
+diag_support_ended	Yanapakuy sesión tukukurqa
+diag_export_local	Llaqtamanta copiata hawa llaqtakunaman apachiy
+diag_export_local_done	Llaqta diagnosticokuna listo {path} kaqpi — akllay maypi huk copiata waqaychayta
+diag_approve_send	Kay dispositivomanta rakinakuy aprobay
+diag_send_help	Aprobacionqa huk paquetem, chaymanta tukukun. Huk pachapaq — ruru allichaypaq utaq allinchaypaqlla llamk'achisqa. Mana kimsa kaqkunawan rakisqa. Linux, Windows, macOS, Android nisqakunapi llamk'an.
+diag_send_approved	Huk paquetepaq rakinakuy aprobasqa (usqhaylla tukukun)
+diag_export_send	Ruway rakina paquete (aprobacionta necesitan) .
+diag_export_send_done	{path} kaqpi wakichisqa paquete rakiy — maypi waqaychayta akllay, chaymanta Kumkaj yanapakuymanlla apachiy
+diag_save_bundle	Diagnósticos copiata waqaychay
+diag_bundle_saved	Diagnósticos copia waqaychasqa {path} .
+diag_bundle_failed	Diagnosticokuna copiata mana waqaychayta atirqanchu — wakmanta kallpachakuy
+diag_clear	Diagnóstico registrokunata chuyanchay
+diag_cleared	Diagnóstico registrokuna chuyanchasqa
+sidebar_settings	Lado Barra
+sidebar_settings_help	Kikin iconokuna lado riel hina. Huk filata aysay musuqmanta ordenanaykipaq. Interruptorta tikray qawachinaykipaq utaq pakanaykipaq. Ajustes chaymanta Bloqueo sapa kuti barrapi qhipakunku.
+sidebar_always_on_short	Siempre on
+sidebar_menu_items	Imakuna
+sidebar_enable_all	Tukuy atichiy
+sidebar_disable_all	Tukuy mana llamk'achiy
+sidebar_order_saved	Lado barra orden waqaychasqa
+sidebar_visibility_saved	Lado barra rikuy waqaychasqa
+sales	Qhatuy
+day_close	P’unchaw wichq’ay
+reports_expenses	Banco mayor & P&L
+nav_reports	Willakuykuna
+nav_settings	Ajustes nisqa
+nav_lock	Cerradura
+all_items	Tukuy menú nisqapi kaqkuna
+frequent	Sapa kuti
+added_items	Menú nisqapi kaq elementokuna yapasqa
+added_items_empty	Mana imapas kay facturapi kunankama — yapay huk imata Llapan imakunamanta utaq huk categoría kaqmanta.
+frequent_config_help	Yaqa llapan rantisqa imakuna hunt’asqa facturakunamanta. Hayka punchaw qawanaykipaq hinaspa hayka imakunatapas qawachinaykipaq churay.
+frequent_days_ph	P'unchawkuna (1) .
+frequent_limit_ph	Menú nisqapi kaqkuna (24) .
+frequent_apply	Aplicay
+frequent_saved	Sapa kuti: qhipa {d} p'unchaw(kuna), pata {n} — {c} imakuna
+frequent_empty	Mana tukusqa rantiy kay pachapi kunankama — huk invitado qullqita allichay (₹0 saqisqa mayk'aq Ajustes chayta niptin) chaymanta kaypi rikuchinku.
+zero_sales	Cero valorniyuq rantikuy
+zero_sales_help	Permitir imakuna ₹0 chaninniyuq chaymanta facturakuna ₹0 kaqpi allichasqa (gratis / dueño munaynin). On by default chaymi gratis tapakuna rikurinraq Sapa kuti hinaspa punchaw librokunapi.
+zero_sales_on	Permitir ₹0
+zero_sales_off	Preciota mañakuy
+zero_sales_saved_on	Cero valorniyuq rantiyqa saqisqa
+zero_sales_saved_off	Qhatuyqa ₹0manta aswan chaninniyuqmi kanan
+added	Yapachisqa
+owes_word	manukuna
+selected_word	Akllasqa
+chip_clear_credit	chuya — Crédito utaq ñawpaqmanta hapiy
+chip_missing_customer	Akllasqa rantiq chinkasqa — yapamanta akllay
+chip_no_customer	Manaraq rantiq — sutita qillqay, chaymanta Crédito ñit'iy
+credit_summary_fmt	{} rantiqkuna · kichasqa qullqi quy {} · ñawpaq qullqikuna hap'isqa {} .
+recent_label	Kunan pacha:
+inventory	Inventario nisqa
+branches	Ramakuna
+credit_customers	Clientekuna chaymanta suministradores (cuentas de crédito) .
+customer_name_ph	Cliente utaq suministradorpa sutin
+new_customer_ph	Musuq rantiqpa utaq suministradorpa sutin
+item_price_ph	Precio
+start_template	Ruru
+team	Equipo
+team_pins	Equipo & PINs
+my_pin_settings	Mi PIN .
+settings_hub_help_my_pin	Kay dispositivopi yaykusqa runapaq kichay PIN tikray.
+team_self_help	Huk yaykuy: musuq PIN, musuq yaykuna rimay, utaq iskaynin. Huk cajata ch’usaqllata saqey ima kapuqniykipas waqaychanaykipaq. Dueñota tapuy sichus hukniray pantallakunata otaq derechokunata necesitanki.
+pick	Pikllay
+advance	Ñawpaq qullqi
+owner	Dueño
+staff	Personal
+photo	Foto
+ok	OK
+this_shop	Servidorpa modo
+extra_till	Modo cliente kaqmanta
+off	Wichqasqa
+server	Servidorpa modo
+client	Modo cliente kaqmanta
+language_currency	Simi & qullqi
+language	Simi
+language_setup_hint	Kay aparatopa rimayninta qatipay, utaq kikiyki hukninta akllay.
+lang_follow_platform	Dispositivo simi
+lang_pick_user	Simita akllay
+lang_platform_now	Dispositivo simi kunan
+selected_language	Akllasqa
+this_device	KAY DISPOSITIVO
+device_use_q	¿Imaynatataq kay aparatota apaykachakunqa?
+choose_server	Huk sirwiqta akllay
+choose_server_hint	Huk kachkaq servidorta kichay, utaq huk negociopaq hukta ruway.
+create_new_server	Musuq sirwiqta paqarichiy
+open_server	Kichay
+new_server_name_ph	Musuq sirwiq suti (munasqa) .
+server_remove_pin_ph	Dueño PIN huk servidorta hurqunapaq
+only_owner_remove_server	Dueñollam huk sirwiqta hurquyta atin
+owner_pin_remove_server	Dueño PIN kay sirwiqta hurqunapaq mañasqa
+device_setup_help	Kay dispositivo tiendan (Servidor) utaq yapasqa caja (Cliente) kanman. Hukta kichay mana hukta chinkachinchu. T’inkinakuq Cliente tiendata yuyarin — mana código t’inkinapaq sapa qallariypi. Servidor manaraq kaptin, «Waqaychasqa waqaychasqata kutichiy» archivomanta libros kichan ajllasqaykimanta (kikin chequeos Restaurar Configuración nisqapi).
+currency	Qullqi
+backup	Copia de seguridad
+use	Utilizar
+dont_use	Ama llamk'achiychu
+add_branch	Rama yapay
+add_conversion	Tikrayta yapay
+add_dishes_items	Imakunatapas yapay
+add_item_plain	Menú nisqapi kaq elementota yapay
+add_note	Nota yapay
+add_opening_balance	Kicharina balanzata yapay
+add_staff	Llamk’aqkunata yapay
+add_unit	Unidadta yapay
+add_use_name	Kay sutita yapay / llamk'achiy
+allow_extra_tills	Permitir extra caja registradoras nisqakunata
+amend	Enmienda
+apply_country_pack	Paquete de país nisqawan churay
+datetime_appearance	P’unchaw & pacha rikhuriynin
+datetime_appearance_help	Librokuna wata-primero RFC3339 ukhupi waqaychan. Chaykunaqa cambianmi imayna fechakuna hinaspa relojkuna facturakunapi, informekunapi hinaspa pantallapi qawakusqankuta.
+datetime_example	Kunan ejemplo: {ex} .
+date_order	Punchaw kamachiy
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Reloj
+time_format_24h	24 pacha
+time_format_12h	12-hora
+attach_bill_photo	Invitado factura fotota k’askachiy
+attach_pdf	K'askachiy PDF .
+attach_photo	Fotota k’askachiy
+attachments_last_expense	Adjuntos (qhipa gasto) .
+bank	Banco
+bank_in	Banco in
+bank_out	Bancomanta qullqi lluqsichiy
+bank_reconciliation	Bancopi allipunachiy
+bank_to_till	Banco → qullqi waqaychaq
+book_add_dish	Libro — imapas yapay
+book_opening_credit	Libro mayor — kichay qullqi
+branch_name_sell_ph	Sucursalpa sutinmanta rantikunapaq
+bring_my_book	Libro mayorniyta apamuy
+business_tax_id_ph	Impuesto empresarial nisqamanta id
+caption_bank	BANCO
+caption_bills	BILLS nisqa
+caption_outstanding	DESPENDADO
+caption_payments_today	KUNAN PAGOS
+caption_today	KUNAN PUNCHAW
+card_amount_ph	Tarjetapa chanin
+cash_amount_ph	Qullqipa chanin
+cash_memo	Memo de efectivo nisqa
+choose_icon	Icono nisqa akllay
+choose_logo	Logotipo nisqa akllay
+clear_icon	Ch’uyanchana icono
+clear_photo	Fotota chuyanchay
+copy_day_book_csv	Copia p'unchaw hatun qillqa CSV .
+copy_day_close	Copia punchaw wichqay
+copy_items_csv	Menú nisqapi kaqkunata copiay CSV .
+copy_outstanding_csv	Copia pendiente CSV .
+copy_parties_csv	Copia rantiqkuna hinaspa suministradorkuna CSV .
+copy_party_ledger_csv	Copia libro mayor de clientes CSV .
+copy_receipt	Recibota copiay
+share_whatsapp	Compartir WhatsApp .
+lan_pages_heading	Wi‐Fi nisqapi rantiqpa p’anqankuna
+lan_pages_help	Kay tiendapa Wi‐Fi kaqpi, rantiqpa p’anqankuna qhawana tablapaq chaymanta yuyaypaq llamk’anku. Datos móviles kaqpi runakunaqa Cloud qhipaman necesitanku. Tarjeta terminal utaq pago enlace opcional chaymanta mana hayk'aqpas contador hark'anchu.
+diag_send_heading	Kay aparatomanta rakinakuy
+crm_heading	Clientekuna & willakuykunata
+crm_help	Cumpleaños, hunt'aq kay, mana ruwaq chaymanta aswan hatun invitadokuna — fila SMS utaq WhatsApp intenciones. Willakuypi {name} hinaspa {points} nisqawan yanapachikuy. Dueño grifokuna apachin; mana imapas sapallanmanta phatarinchu.
+crm_queue_sms	Fila SMS .
+crm_queue_wa	Fila WhatsApp .
+crm_seg_bday_week	Cumpleaños semana
+crm_seg_bday_month	P’unchaw p’unchaw killa
+crm_seg_phone	Telefonowan
+crm_seg_loyalty	Hunt’aq sonqo kay
+crm_seg_inactive	Mana llamk’aq
+crm_seg_top	Aswan hatun gastaqkuna
+birthday_ph	P'unchaw p'unchaw (MM-DD icha YYYY-MM-DD) .
+crm_message_ph	¡Allin p'unchaw {name}! Qamqa {points} puntoyuqmi kanki.
+till_apply_redeem	Invitadokunaq facturanpi mañakuy
+till_clear_redeem	Chuya kacharichiy
+till_wallet_topup	Cartera de recarga
+till_issue_voucher	Valeta quy
+till_points_ph	Puntokuna kutichipunapaq
+till_wallet_ph	Billetera qullqi gastanapaq
+till_voucher_code_ph	Código de vales nisqa
+till_voucher_amt_ph	Vale qullqi (ch'usaq = llapan) .
+till_wallet_topup_ph	Recarga de billetera qullqita
+till_voucher_issue_amt_ph	Vale qullqita quy
+till_voucher_issue_code_ph	Musuq vale nisqa código
+bulk_price_apply	Aplicar precio a granel nisqa
+copy_report	Willakuyta copiay
+counted_cash_ph	Yupasqa qolqe cajonpi
+country_tax	Llaqta & impuesto
+create_backup	Copia de seguridad nisqa ruway
+credit_limit_heading	Límite de crédito (akllasqa rantiq utaq suministrador) .
+delete_party	Akllasqa rantiq utaq suministradorta qulluy
+done_open_books	Rurasqa — kichasqa hatun qillqakuna
+drawer_count	Cajón yupay (munasqa) .
+expense_heading	Qullqi lluqsisqa
+export_day	Hawa llaqtakunaman apachiy p’unchaw
+extra_note_bill_ph	Kay invitado factura / rantiymanta extra nota
+extra_tills_heading	Yapa qullqi waqaychanakuna
+other_devices_help_heading	Huk aparatokunata churay
+other_devices_help	Kay dispositivopi (Servidor): Huk dispositivokuna → Yapa cajakunata saqiy. Reparay codigo de pareja chaymanta Wi‐Fi direccionta. Huk dispositivokuna tinkinankupaq saqiy niqpi ñitiy. Computadorapi, kay computadorawan qallariy ñit’iy. Huknin dispositivopi: ruwana churay, Modo Cliente akllay, Tiendapa servidorninta maskay (utaq direccionta qillqay), tupachiy códigota qillqay, Kunan paris. Mañakuykuna dispositivopi suyanku sichus Wi‐Fi urmamun chaymanta rinku mayk'aq Servidor wakmanta kutichin. Yapa impresorakuna Servidor kaqpi churasqa kanku (Ajustes → Impresorakuna) — yapasqa cajakuna chayman facturakunata apachinku.
+forget_shop	Kay tiendata qunqay
+goods_received	Chaskisqa bienes
+import_day	Punchawta yaykuchiy
+import_items_csv_plain	Menú nisqapi kaqkunata hawamanta apamuy CSV...
+import_parties_csv	Rantiqkunata hinaspa qhatuqkunata CSV yaykuchiy…
+item_name	Menú nisqapi elemento suti
+login_id_ph	Ruraqpa sutin
+mark_cleared	Marcosqa ch’uyancharqan
+new_party_clear	Musuq rantiq utaq suministrador (ch'uya formulario) .
+new_party_kind_supplier_ph	Musuq rantiq utaq suministrador laya (Proveedor) .
+next_order	Qatiqnin mañakuy (ch'uya escritorio) .
+note_gstin_ph	Nota / GSTIN / rimanakuy yuyarichiy
+notes_attach_party	Notas chaymanta adjuntos (akllasqa rantiq utaq suministrador) .
+notes_attach_sale	Notas & adjuntos (akllasqa rantiy) .
+on_account_ap	Cuenta (AP) nisqapi.
+org_optional_ph	Organización (munasqa) .
+paid_by	Pagado por
+paid_now	Kunan pagasqa
+pair_now	Kunan pariskuy
+pairing_code_ph	Codigo de pareja
+party_name_selected_ph	Cliente utaq suministradorpa sutin (utaq akllasqa llamk'achiyta) .
+password_ph	Yaykuna rimay
+pay_ap_card	Tarjeta AP nisqawan pagay
+pay_ap_cash	AP qullqita pagay
+pay_ap_heading	Paykunaman manusqanchikta pagay (AP) .
+pay_ap_upi	Pagay AP UPI .
+pay_selected_heading	Akllasqa qullqita quy (manukuyta allichay / ñawpaqmanta hapiy) .
+print_open	Imprimiy / kichay
+reason_amend_ph	Razón enmienda / anulado / devolución
+reason_note_ph	Razón / nota (desperdicio, yupay, ...) .
+record_day_close	P’unchay qayllapi waqaychay
+business_day	¿Hayk'aqmi «Kunan punchaw» musuqmantam qallarin?
+business_day_help	«P’unchaw wichq’ay kama» akllaspaqa «P’unchaw hatun qillqa» chawpi tutamanta qatiykachan, punchaw wichq'ayta qillqanki kama. «Calendario chawpi tuta» akllaspaqa punchaw local 00:00 tutapi kutin.
+biz_day_until_close	P’unchaw wichq’ay kama
+biz_day_midnight	Calendario chawpi tuta
+business_day_saved	Negocio punchaw waqaychasqa
+report_day_lens	«Kunan punchaw» kay hina qhaway
+report_day_lens_help	Qhawayllam — manam tikranchu «P’unchaw wichq’ay» hayk'aq «Kunan punchaw» musuqyachin. «P’unchaw wichq’ay hina» qhipa punchaw wichq'aymanta yupay; «Chawpi tuta hina» local 00:00 tutapi kutin.
+report_lens_day_close	P’unchaw wichq’ay hina
+report_lens_midnight	Chawpi tuta hina
+refresh_from_shop	Tiendamanta musuqyachiy
+refund	Kutichiy
+remove_selected	Akllasqata hurquy
+request_bill	Invitado facturata mañakuy
+restaurant_name_ph	Tienda suti (munasqa) .
+restore_backup	Waqaychasqa waqaychasqata kutichiy
+role_both	Iskayninku
+role_admin	Admin
+role_cashier	Cajero
+role_customer	Cliente
+role_manager	Gerente
+history_retention	Qhatuymanta willakuy
+history_retention_help	Auto-clear mawk’a rantiykunata, mawk’a boletokunatapas. Hampikuna, llamkaqkuna, churanakuna ima qhipakunku. Clear kunan llapa qhatuy filakunata pichan chaymanta churayta waqaychan.
+history_off	Waqaychay
+history_day_close	P’unchay qayllapi
+history_after_hours	Horas nisqamanta qhipaman
+history_hours_ph	Horas (1–168, ñawpaqmanta 4) .
+history_hours_save	Horakunata waqaychay
+history_clear_now	Kunanqa historiata ch’uyanchay
+history_hours_saved	Historia pachakuna waqaychasqa
+rollup	Resumen rollo nisqa
+save_brand	Marka waqaychay
+save_business_id	Waqaychay negocio id
+save_features	Waqaychay
+save_features_named	Waqaychay {name} .
+save_features_ok	{name} nisqapaq waqaychasqa churay.
+save_names	Sutikunata waqaychay
+second_way	Iskay kaq ñan
+server_ip_ph	Servidor IP (e.g. 192.168.1.10) .
+set_credit_limit	Clienteman utaq proveedorman límiteta churay
+set_login_selected	Akllasqaman yaykuyta churay
+set_login_named	{name} nisqaman yaykuyta churay.
+shop	Tienda
+show	Qhawachiy
+spreadsheet_csv	Raphi de cálculo (CSV) .
+start_fresh	Musuqmanta qallariy
+stop_extra_tills	Yapa caja registradorakunata sayachiy
+backup_auto	Sapa p'unchaw kikillanmanta waqaychasqa · qhipa {when} · qhipa 14 p'unchawkuna {dir} kaqpi waqaychasqa.
+backup_auto_none	Sapa p'unchaw kikillanmanta waqaychasqa — ñawpaq kaq huk ratullapi purin.
+backup_copy_to	Copiakunapas {dir} nisqamanmi rin.
+backup_copy_btn	Hinallataq huk carpetaman copia de seguridadkunata copiay...
+autostart_off	Kay computadorawan qallariy
+autostart_on	Kay computadorawan qallarikun ✓ — ñit’iy sayachinaykipaq
+autostart_done_on	Kay computadora kunan kichan appta qallariptin — tiendapa servidornin kutimun huk kallpa kuchusqamanta.
+autostart_done_off	Kay computadoraqa manañam kichanchu appta qallariptin.
+device_forgotten	Tienda kay dispositivota qunqasqa — hukmanta tupachiy tiendapa kunan codigonwan. Chaypi suyaq kamachikuykunaqa waqaychasqam kachkan.
+lan_offline	Tienda servidor mana chayay atina
+forget_device	Qunqay
+last_seen	rikusqa
+copy_pair_code	Copiar codigo de pareja
+new_pair_code	Musuq tupachiy código
+pair_finishing	Paris tukuchiy... tiendapa libro mayorninkunata churaspa
+pair_opening	Qullqi waqaychana wasi kichaspa...
+lan_offline_waiting	Tienda servidor mana chayay atina · {n} suyachkan
+lan_connecting	Tiendaman tinkuchispa...
+lan_live	Kawsay
+lan_sending	{n} kachaspa
+lan_sign_in_to_send	Yapamanta yaykuy {n} kachanaykipaq.
+lan_pair_again	Kay aparatota yapamanta tupachiy
+lan_update_app	Appta musuqyachiy — kay dispositivo chaymanta tiendapa servidornin hukniray layakunayuq kanku
+allow_firewall	Huk dispositivokuna tinkinankupaq saqiy
+firewall_blocked	Kay computadorap nina cortafuegos wak dispositivokunata hark'achkan — ñit'iy Huk dispositivokuna tinkiyta saqiy.
+firewall_waiting	Suyachkani adminpa tapuyninta...
+lan_join_help	Huknin dispositivopi: Modo Cliente → Tiendapa servidorninta tariy (utaq {addr} qillqay) → codigo de pareja {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Kay aparatota Wi‑Fi nisqaman huk direccionpaq tinkuchiy.
+lan_not_listening	Dispositivokuna mana chaskispa (puerto {port} ocupado). Appta wakmanta qallariy.
+lan_tills_off	Extra caja registradoras nisqakunan manaña kashanchu. Saqiy huk aparatota hukllawanankupaq saqiy.
+paired_with	Parisqa · {url} .
+not_paired	Mana parischasqachu
+choose_device_use	Servidor utaq Cliente nisqapi akllay.
+paired_note	Iskay iskaymanta. Vendenapaq kichay, utaq Refresh qhipa kaqpaq.
+last_update_at	Qhipa kaq musuqyachiy: {time}.
+pair_intro	Servidorta maskay, utaq direccionninta chaymanta tupachiy códigonta qillqay.
+queue_waiting	Tiendaman chayanata suyaspa ({n}):
+queue_tries	{n} kuti kallpachakusqa · qhipa kutichiy: {e}
+save_backup_copy	Huk copia de seguridadta waqaychay...
+backup_copy_saved	Waqaychasqa copia waqaychasqa — kay dispositivomanta (huk USB stick utaq wak dispositivo) waqaychay
+backup_copy_overdue	Mana huk copia de seguridad kay dispositivomanta lluqsirqachu {n} p'unchawkuna — Ajustes → Copia de seguridad
+backup_copy_failed	Waqaychasqa copiaqa manam chaypi waqaychayta atirqanchu — huk sitiota akllay
+clock_off	Kay dispositivopa relojninqa {min} min tiendapa servidorninmanta — kay dispositivopi allin pachata churay
+printers_heading	Impresorakuna
+printers_help	Impresorakunata maskhay, hukninta ñit’iy akllanaykipaq, chaymanta Chay dispositivollapi prueba p’anqata imprimiy. Factura impresorakuna: Bill & Slip formato → Bill.
+printers_host_only	Impresorakuna tienda dispositivopi (Servidor) churasqa kanku. Kay till chaypi facturakunata chaymanta mawk'a boletokunata apachin — Tariy / yapay / Servidorpi qhipakuy asignay. Prueba p'anqa chaymanta factura impreso sayaynin Servidorman rinku.
+printers_find_heading	Impresorakunata maskay
+printers_find_tip	Tariy kay dispositivota escanean chaymanta listata kunankama waqaychan.
+printers_pool_empty	(manaraqmi — Tariy ñit'iy)
+printer_assign_dd	Chiqap impresora: {place} .
+printer_assign_pick	Chiqap impresora akllay
+printer_profile_heading	Diseño
+vp_delivery_heading	Entrega
+vp_delivery_help	Imayna kay virtual impresora llamkanakunata kachan — OS qillqa, raw bytes utaq ESC/POS. Slip contenido (tipo sayay, wrap, margenkuna) factura / Slip formato kaqwan tanteasqa, mana kaypichu.
+vp_delivery_spooler	OS qillqa (sistema spooler) .
+vp_delivery_escpos	ESC/POS ruphay kamachiykuna
+virtual_printer_new	Musuq virtual impresora
+virtual_printer_selected	“{name}” allichay — hukta ñit’iy lista kaqpi tikranaykipaq
+config_layout_portrait	Retrato
+config_layout_landscape	Paisaje
+config_send_os	Sistema spooler nisqa
+config_send_escpos	ESC/POS
+virtual_printers_heading	Virtual impresorakuna
+virtual_printers_empty	Manaraqmi virtual impresorakuna kanchu — uraypi chanikunata churay, chaymanta Waqaychay. Wakinta hap’ispaykiqa, listapi hukninta ñit’iy allichanaykipaq.
+virtual_printer_name_ph	Virtual impresora suti (munasqa) .
+virtual_printer_create	Virtual impresorata ruway
+virtual_printer_save	Virtual impresorata waqaychay
+virtual_printer_delete	Impresora virtual nisqa qulluy
+virtual_printer_created	Impresora virtual “{name}” nisqa ruwasqa
+virtual_printer_deleted	Impresora virtual “{name}” nisqa qullusqa.
+virtual_printer_updated	Virtual impresora musuqchasqa
+virtual_printer_updated_named	Impresora virtual “{name}” musuqchasqa
+virtual_draft_layout	Qatiqnin virtual impresorapaq churasqa chanikuna
+virtual_need_real	Ñawpaqtaqa chiqap impresorata akllay
+virtual_need_select	Huk virtual impresora akllay qullunaykipaq
+real_printer_selected	Akllasqa: {name} .
+route_editing	Llamk'apuy: {name}
+route_cleared	Ch'uyanchasqa {name} .
+route_tap_selected	akllasqa
+printer_target_ph	Llamkana impresora suti utaq qutu:9100
+printer_target_default	kay computadorapa sapa kuti impresora (ch'usaq dirección) .
+route_bill	Factura
+station_print_pick_first	Ñawpaqtaqa dispensario nisqa t’aqata akllay
+bill_printers_dd	Invitado qullqipaq impresorakuna
+bill_printers_dd_n	{n} impresorakuna invitado qullqipaq · ñit'iy tikranaykipaq
+printer_mode_first	Ñawpaqtaqa chaymi llamkan
+printer_mode_all	Tukuypi imprimiy
+station_vp_attached	Impresora k’askasqa
+station_vp_detached	Impresora estacionmanta hurqusqa
+print_test_page	Prueba p’anqata imprimiy
+no_printer_assigned	Mana impresorayuq
+test_page_pick_first	Ñawpaqta prueba p'anqapaq impresorakunata akllay — chaymanta prueba p'anqata imprimiy
+test_printers_dd	Prueba p'anqapaq impresorakuna
+test_printers_dd_n	{n} impresorakuna prueba p'anqapaq · ñit'iy tikranaykipaq
+test_printer_picked	Prueba kay: {name} .
+test_printer_cleared	Mana pruebasqachu kaypi: {name} .
+test_page_sent_n	Prueba p'anqa {n} impresorakunaman apachisqa
+printers_saved	Waqaychasqa
+test_page_sent_one	Prueba p'anqa {name} kaqman apachisqa — chay impresorata qhaway
+printers_found	Tarisqa {n}: {list} .
+printers_find_synced	Tarisqa {n} — {new} musuq
+printer_already_added	yapasqaña
+printer_already_saved	Ña waqaychasqaña: {name}
+find_printers	Impresorakunata maskay
+printers_looking	Qhawaspa...
+saving_printer	Impresora yapaspa...
+cancelled	Cancelado
+press_back_again_exit	«Kutiy» nisqata yapamanta ñit’iy lluqsinaykipaq
+printers_tap_find	Maskay ñit’iy kay dispositivo llamk’achiyta atin impresorakunata listanaykipaq.
+printers_none_found	Mana mayqinpas tarisqachu — huk llamkana impresora sutita utaq huk IP qillqay (e.g. 192.168.1.50).
+printer_from_find	Yapachisqa {name}
+queue_refused	Tiendapa mana chaskisqan ({n}) — sapankanta qhaway mostradorpi:
+clear_not_accepted	Checked — kay listata ch'uyanchay
+device_name_ph	Kay aparatopa sutin
+lan_last_update	qhipa musuqchasqa {time}
+lan_not_accepted	{n} mana chaskisqachu
+connected_now	kunan t’inkisqa
+backup_failed	Qhipa kaq kikillanmanta waqaychasqa mana atirqanchu: {e} .
+backup_overdue	Mana {n} p'unchawkunapaq waqaychasqa — kay dispositivopi app kichasqata waqaychay chaymanta copia de seguridad ruwayta atin.
+disk_low	Kay dispositivopi {mb} MB gratislla — waqaychasqakuna pisimanta pisi mana allinchu kanqa. Wakin espaciota kachariy.
+connection_to_shop	Tiendaman tinkuchiy
+supplier_name_ph	Suministradorpa sutin (utaq rantiq) .
+supplier_ph	Proveedor
+switch_device	Kay aparatota tikray
+take_payment	Pagota hapiy
+tax_added_till	{tax} exclusivo nisqa
+tax_inside_price	{tax} llapanpaq
+tax_invoice	Impuesto nisqamanta factura
+till_to_bank	Qullqi waqaychaq → banco
+units_heading	Unidades nisqakuna
+unlock_after_pairing	Yaykuy PIN .
+unlock_with_login	Yaykuywan kichay
+unmark	Qhichuy
+update_my_password	Contraseñayta musuqyachiy
+update_my_pin	Yaykusqayta musuqyachiy
+duress_heading	Desbloqueo de emergencia PIN (Dueñolla) .
+duress_help	Akllanapaq. Sichus kay PIN kichaypi qillqasqa kachkan qampa rantinpi, llapa librokuna yaykuykuna pichasqa kanku (rantiy, libro mayor, historia) chaymanta till kichakun Dueño normal hina qhaway — hampikuna, chaninkuna, contadorkuna, llamkaqkuna chaymanta churanakuna qhipakunku. Esquema chaymanta config mana qullusqachu. Kichayta obligasqa kaspalla llamk'achiy. Ch’usaqllata saqispa wañuchinaykipaq waqaychay. Mana hayk'aqpas piqpa PIN nisqawan kaqllachu.
+duress_pin_ph	Emergencia PIN (4–12 yupaykuna) .
+duress_confirm_ph	Hukmanta qillqay takyachinaykipaq
+save_duress_pin	Waqaychay emergencia PIN .
+clear_duress_pin	Emergenciata wañuchiy PIN .
+duress_on	Desbloqueo de emergencia PIN llamk'achkan
+duress_off	Desbloqueo de emergencia PIN apagasqa kachkan
+duress_saved	Emergencia kichariy PIN waqaychasqa
+duress_cleared	Desbloqueo de emergencia PIN apagasqa
+upi_amount_ph	UPI qullqi
+void	Void rantiy
+write_off_ap	AP nisqamanta qillqay
+write_off_heading	Qillqay (mana qullqita quspa chuya) .
+write_off_nil	Qillqay / nil balance
+your_brand	Markayki (in-app) .
+your_categories	Categorías nisqaykikuna
+account_kind	Cuenta clase (hukninta ñit’iy) .
+actual_total_cap	TOTAL ACTUAL nisqa
+amend_help	Huk rantiyta akllay allichanaykipaq, mana valechinaykipaq utaq kutichipunaykipaq. Enmiendas nisqakunaqa hunt’asqa historiatan waqaychan. Muyuchisqa Llapan qallarikun Aplicado nisqawan kaqlla — muyuchisqalla llamk'apuy. Void chaymanta qullqi kutichiy huk Dueño utaq Gerente PIN (hanaqpi qillqasqa; sutiykiwan qillqasqa).
+applied_total_cap	TOTAL APLICADO nisqa
+bank_balance	Bancopi saldo
+bank_net_today	Banco neto kunan punchaw
+branch_export_help	Hawaman apachiyqa branch_snapshot_CODE_DATE.json nisqatam qillqan, waqaychasqakuna qillqana mayt'uman, chaymantataqmi portapapeles nisqaman copian. Huk lluqsiy p'unchawta hawaman apamunaykipaq, willañiqinta import_branch_snapshot.json hina kikin qillqana mayt'upi waqaychay, chaymanta Yaykuchiy ñit'iy.
+brand_shown_help	App ukhupi pantallakunapi rikuchikun. Kay dispositivopi churasqa app suti chaymanta icono plataforma lista hina qhipakunku.
+app_icon	App nisqa icono
+logo_help	Opcional tienda marca pantallakunapi app kaqpi.
+onboard_layout	Imatachus jap’inki
+item_photo_help	Munasqa. Mana fotoyuq kaptinqa menú nisqapi kaqpa sutinmanta qallariy qillqakunatam qawachinchik.
+stamp_heading	Sello
+stamp_image_help	Impreso facturakunapi chaymanta rantiqpa qawachiyninpi sello munasqa.
+payment_qr_heading	Pago QR
+payment_qr_image_help	QR estático facturakunapi chaymanta rantiqpa rikuchiyninpi; mana hina kaqtinqa qullqi quyqa huk UPI QR dinámico kaqwan VPA patamanta llamk'achin.
+cash_in_hand	Makipi qullqi (qullqi waqaychaq) .
+change_my_pin_heading	Ñoqaq haykuyniy
+connect_to_server	Servidor nisqawan tinkiy
+counter_locked	Qhatu 01 · Wichqasqa
+country_pack_help	Huk suyu paquete impuesto sutita chaymanta matemáticas, instant-pay riel, chaymanta negocio id invitado facturakunapi imprimisqa churan. Kumkaj mana maypipas impuestokunata churanchu nitaq facturas electrónicas gubernamentales nisqakunatapas qonchu.
+currency_use_help	Ima yanapasqa qullqipaqpas llamk'achiyta ñit'iy.
+day_close_help	Huk p'unchaw wichq'ay qillqayqa kay resumen (hinallataq cajón variancia yupasqa kaqtin) auditoría registroman waqaychan. Manan vendeyta saqenchu.
+expenses_word	Qullqi lluqsisqakuna
+feature_access_help	Imakunatachus kichariyta atinku — munasqa; hawapi llamk'ayqa ñawpaqmanta churasqañam churan
+fresh_book_tabiyat	Musuq = ch'usaq catálogo (qhipaman imakunatapas yapay). Libro = qillqay kichariy stockta chaymanta pichus qullqiwan kapusunki uraypi.
+fresh_selected	Musuq akllasqa — catálogo ch'usaq qhipakuchkan. Listoña kashaspaqa Rurasqa niqpi ñit’iy.
+gross_word	Bruto nisqa
+how_start	¿Imaynatataq qallariyta munanki?
+later_country_pack	Qhipaman: Ajustes → suyu paqueteyki impuestopaq chaymanta qullqi quypaq etiquetakuna churay.
+local_badge	KAYPI
+mix_type_hint_tabiyat	Qullqiwan rakiy / UPI / tarjeta / crédito necesitakuptin. Crédito necesitan huk cliente hawapi.
+money_in_sales	Qullqipi (rantiy) .
+net_word	Llika
+offline_badge	Mana internetniyuq
+optional_login_help	Munasqa yaykuy (id + contraseña). Dueñoqa huk kutillatam churan; ruwaqllam qhipaman yaykuna rimata tikrayta atin.
+or_unlock_login	Utaq yaykuy id + contraseñawan kichay
+or_unlock_shop_login	Utaq tienda yaykuyninwan kichay
+shop_login_help	Akllanapaq: PIN ranti kay tiendapa llamkaq sutinwan, contrapasewan kichay (offline llank’an).
+cloud_account_title	Tabiyat yupay
+cloud_account_help	tabiyat.shop/account kaqlla yupaywan qillqakuy utaq yaykuy. Phuyu id-niykita chaymanta yanqa plan-ta ruwan.
+cloud_name_ph	Suti (akllanapaq)
+cloud_email_ph	Correo
+cloud_password_ph	Contraseña
+cloud_continue	Qatiykachay
+cloud_forgot	¿Contraseñata qunqarqanki?
+cloud_web_methods	Google hinaspa huk ñankuna webpi
+cloud_signing_in	Yaykuchkan…
+cloud_sending_reset	Musuqmanta churay link kachachkan…
+cloud_forgot_sent	Chay correo yupayniyuq kaptin, musuqmanta churay link ñanpi kachkan.
+cloud_welcome	{user} · {plan} hinam yaykurqanki
+cloud_created	Yupay ruwakun. Correoykita qhawariy chiqaqchayta atispayki.
+cloud_cancel	Chinkachiy
+permission_preset	Llamkana
+product_only_tabiyat	Tabiyat farmacia llamkana sistema kaq: hampi rantiy, lote/vencido librokuna waqaychay, crédito chaymanta librokuna — mana tinkisqa dispositivokunaykipi. Horario H / Rx banderakunaqa dueñopa notankunam, manam hunt'ayninchu.
+purchases_cogs	Rantiykuna (COGS) .
+restore_help	Kutichiy: huk waqaychasqata akllay. Libro mayorkunaqa chaypacha imayna kasqanman hinan kicharikun; kunan kasqanman hina hatun qillqakuna ñawpaqta waqaychasqa kanku, chaymi kayta kutichiyta atikunman.
+wipe_data_heading	Llaqtamanta willakuykunata qulluy
+wipe_data_help	Dueñolla — kikin akllanakuna Windows mana churay hina. Negocio registrokuna qhatuymanta historiata ch'uyanchan ichaqa imakuna chaymanta churayta waqaychan (imaynachus PIN kichay emergencia kaqpi). Tienda churayqa librokuna willakuypa waqaychananta hurqun. Pantalla munasqakuna ventana/simita chuyanchan. Dueño PIN nisqawan takyachiy. Equipo kaqpi PIN kichay emergencia kaqpi sapaq kachkan (kichaypi pakasqa pichay).
+wipe_trading	Negociokunamanta registrokuna
+wipe_schema	Tienda churay
+wipe_ui	Pantalla munasqakuna
+wipe_owner_pin_ph	Dueño PIN chinkachinapaq
+wipe_delete_selected	Akllasqa qulluy
+wipe_owner_only	Dueñollan llaqta willayta qulluyta atin.
+restore_owner_only	Dueñollan huk waqaychasqata kutichiyta atin.
+wipe_owner_pin_needed	Dueño PIN nisqaman qillqay, llaqta willakuykunata chinkachinaykipaq.
+wipe_nothing_selected	Ñawpaqta imatachus chinkachinaykipaq akllay.
+wipe_done	Akllasqa llaqta willay qullusqa.
+wipe_schema_done	Tienda churay pichasqa — Servidor utaq Cliente akllay hinalla ruwanaykipaq.
+rounded_total	Muyuchisqa Total
+setup_app_tabiyat	Tabiyat llaqtata churay
+shop_logo_optional	Tiendapa logotipon (munasqa) .
+stock_type_help	Menú nisqapi kaqpa sutinta qillqay (huk partenmi suficiente), hayka kasqanmanta, chaymanta allichay. Menú kaqpi imakuna manaraq yupasqachu necesitanku Huk kuti qatiyta qallariy.
+team_owner_help	Runata ch'usaq saqiy pitapas yapanaykipaq: suti, llamk'ana, username, PIN, chaymanta huk munasqa contraseña, chaymanta Yanapay. Huk runata akllay chay kikin laya formulariota llamk'achinanpaq — suti, username, contraseña, pantallakuna chaymanta derechokuna — chaymanta Waqaychay. Kikin PIN chaymanta contraseña huk yaykuymi uraypi. Dueñoqa manan hukpa PIN nisqataqa cambianchu.
+staff_name_ph	Llamkaqkunapa sutin
+staff_copy_hire_ph	(munasqa) nisqamanta churayta copiay.
+staff_copy_hire	Kay runap churayninta llamk'achiy
+staff_edit_name_ph	Suti rikuchiy
+staff_rename	Sutita waqaychay
+staff_copy_edit_ph	Huk runamanta churayta copiay
+staff_copy_edit	Copia paykunaq churasqankuta akllasqaman
+staff_copy_edit_onto	Paykunapa churasqankuta {name} nisqaman copiay.
+staff_deactivate_named	Qulluy {name} .
+staff_renamed	Suti waqaychasqa
+staff_setup_copied_hire	{name}manta copiasqa churay — musuq sutita churay chaymanta PIN, chaymanta Llamk'aqkunata yapay
+staff_setup_copied_edit	{from}pa churayninta {to} nisqaman copiasqa.
+staff_copy_need_selected	Pikunata ñawpaqta llamk'achinaykipaq akllay
+staff_copy_same	Chayqa kikin runa — hukta akllay
+staff_rename_need_selected	Ñawpaqta pikunatachus sutichanaykita akllay
+team_pick_hint	Pikunata llamk'achinaykipaq akllay — pantallakuna, qullqi derechokuna, chaymanta estacionkuna chay runapaqlla rikurinku.
+team_features_changed	Pantallakuna tikrasqa — Kay runapaq churayta waqaychay
+team_rights_changed	Derechokuna tikrasqa — Kay runapaq churayta waqaychay
+they_owe_us	Paykunaqa manuwanchismi
+unit_at_cap	Unidad @ .
+units_help	Menú elemento etiquetakunapaq códigokuna (kg, pedazo, bolsa). Sapa unidadqa t'inkina tiyan — chiqalla icha wak unidadkunawan — huk kamachiyman (kg · cm · ml · pc), p.h. 1 caja = 2 caja y 1 caja = 20 cm. Tikraykuna: 1manta = factormanta. Qullqikunaqa manam haykapipas unidadchu.
+units_picker_help	On/Off ñit’iy huk unidadta Rantinapaq chaymanta Artículos akllanakunapi rikuchinaykipaq. Unidades off nisqakuna tikrakunraqmi.
+unit_picker_on	Kichasqa
+unit_picker_off	Wichqasqa
+we_owe_them	Paykunamanmi manukunchik
+who_unlocking	¿Pitaq kicharichkan?
+locked_word	Wichqasqa
+set_owner_pin	Kamayuqpa PIN-ta churay
+enter_owner_passcode	ENTER DUEÑOPA CÓDIGO DE PASO
+enter_staff_passcode	ENTRADA DEL PERSONAL nisqa
+pin_hint_choose	4–12 yupaykunata akllay · Waqaychanaykipaq yaykuchiy utaq kichay
+pin_hint_new	Musuq 4–12 yupayniyuq Dueño PIN · Yaykuy utaq Kichay
+pin_hint_shop_code	Tienda aparato · tupachiy código {} .
+pin_hint_books	Kay aparatoqa hatun qillqakunatam hapin
+pin_hint_paired	Yapa caja registradora parisqa — kichay ranqhanapaq
+pin_hint_pair_first	Yapa qullqi waqaychaq — ñawpaqta tienda dispositivoman parischay
+unlock_to_continue	Kichayta hinalla ruwanaykipaq
+no_staff_yet	Manaraq llamk'aq — Dueño hina kichay, chaymanta Equipo
+icon_new_selected	Icono: musuq willañiqi akllasqa — Marka waqaychay ñit'iy
+icon_custom	Icono: marca de lugar personalizado
+icon_default	Icon: Kumkaj marka (ñawpaqmanta) — huk sapanchasqa akllay
+logo_yours	Logotipo: tiendaykipa logotipon — pantallakunapi chaymanta recibokunapi rikuchisqa
+logo_default	Logotipo: Kumkaj marka (ñawpaqmanta) — qampaq akllay sichus hukniyuq kanki
+setup_complete	Configuración hunt’asqa
+onboard_fresh_tmpl	Musuq · {} — catálogo ch’usaq qallarikun; menú elementokunata yapay Menú elementokunapi, chaymanta Ruwasqa.
+onboard_book_tmpl	Libro mayor · {} — menú elementokunata yapay chaymanta kichay crédito, chaymanta Ruwasqa.
+tmpl_blurb	Farmacia rantiq: hampikuna, lote/vencido, khata, librokuna.
+reports_facet_title	Willakuykuna
+reports_facet_help	P'unchaw hatun qillqakuna, rantiq utaq suministrador machuyay, bancopi qillqakuna, chaymanta pacha P&L.
+against_bill_ph	Contra invitado factura # hawapi (munasqa) .
+aliases_ph	Alias, pisi sutikuna — chikuwan t'aqasqa
+amount_blank_full_ph	Qullqi (ch'usaq = hunt'asqa saldo) .
+amount_owed_ph	Debesqa qolqe
+amount_ph	Cantidad nisqa
+amount_received_ph	Chaskisqa qolqe
+amount_we_pay_ph	Qolqe qosqanchis qolqe
+business_name_ph	Negocio suti
+code_bag_ph	Código (bolsa) .
+conv_factor_ph	Factor (25 = 1 bolsa → 25 kg) .
+country_code_ph	Llaqtap yupaynin p.h. IN, GB, EE.UU., AE, BR
+credit_khata_amount_ph	Crédito / crédito libro mayor qullqi
+credit_limit_ph	Límite de crédito (0 = mana imapas) .
+from_code_ph	Código (bolsa) nisqamanta.
+login_id_opt_ph	Ruraqpa sutin (mañasqa, sapalla) .
+manager_pin_ph	Gerente PIN aprobananpaq (mana anulayta atispalla) .
+new_branch_name_ph	Musuq sucursal suti
+new_password_ph	Musuq yaykuna rimay (munasqa) .
+new_pin_ph	Musuq PIN (4–12 yupaykuna)
+note_bank_ph	Nota (depósito, retiro, ...) .
+note_buy_expense_ph	Nota (combustible, alquiler, ...) .
+options_tabiyat_ph	Options (Size*: Small=199, Large=399…)
+phone_ph	Teléfono nisqawan
+place_name_ph	Kay kitipa sutin
+qty_example_ph	Yupay (ahinataq 1,5 kgpaq)
+quantity_ph	Cantidad nisqa
+reason_required_ph	Razón (necesario) .
+service_pct_ph	Servicio % munasqa 0/10/12
+short_code_ph	Pisi qillqa (MG02) .
+starting_password_ph	Yaykuna rimay qallariy (munasqa) .
+starting_pin_ph	Qallariy PIN (4–12 yupaykuna)
+tax_rate_ph	Tasa tributaria suti utaq % — Estándar, Reducido, 0, 5, 12, 18, 20
+to_code_ph	Codificanapaq (kg) .
+uncleared_no_ph	Mana ch'uyanchasqa # hawapi
+unit_cost_ph	Unidadpa chanin
+unit_name_bag_ph	Suti (Bolsa) .
+unit_plate_ph	Unidad (vacío = sapa)
+pay_credit	Cuentamanta
+book_kind_today	Kunan pacha hatun qillqakuna
+book_kind_month	Kay killapi hatun qillqakuna
+book_kind_aging	Pendiente / débito-crédito nisqa
+book_kind_balance	Qullqi tupunakuy
+order_help	Huk menú nisqapi ñit’iy chayta yapanaykipaq.
+categories_help	«Utilizar» nisqata ñit’iy hanaq kaqta chay categoría ukhman churaypaq. Foto categoría man imagenta qun; mana kaqtinqa ñaupa qillqakunata rikuchin.
+dish_search_ph	Maskay suti, kachi utaq código de barras...
+sizes_as_items_ph	Sapaq menú elementokuna hina hatun kayninkuna (munasqa) — Half=120, Full=200 .
+dish_group_ph	Kallpa / paquete qutu (munasqa) — p.h. 500mg tira
+discount	Descuento nisqa
+remove_discount	Descuentota hurquy
+apply_discount	Descuentota churay
+save_opening_cash	Kicharina qullqita waqaychay
+close_shift_print	Turno wichqay hinaspa imprimiy slip
+discount_ph	10% utaq 50
+discount_reason_ph	Razón (e.g. invitado regular, tarde mikhuy) .
+opening_float_ph	Kunan paqarin cajónman qolqe churasqa
+shift_counted_ph	Qullqi yupasqa entregaypi
+opening_float	Kicharina qullqi (flotar) .
+shift_handover	Turno entregakuy
+shift_since	Kay tikrayqa chaymanta pacha
+expected_in_drawer	Cajón nisqapi suyasqa
+right_discount	Descuentota quy
+new_category_row	Musuq categoría — ruwasqa mayk'aq menú elementota waqaychanki
+your_category	Categoría nisqayki
+suggested_category	Yuyaychasqa — imapas ruwasqaykumanta
+category_search_ph	Kategoria — maskay qampaq icha musuq qillqay
+cancel_item_short	Chinkachiy
+return_to_customer	Clienteman kutiy
+short_by	Pisi rimayllapi
+tip_not_sale	Consejo (personalpa, mana rantikuychu) .
+right_settle	Pagota hapiy
+right_allowed	Permitisqa
+right_with_approval	Aprobacionwan
+right_denied	Mana saqisqachu
+editing_staff	Llamk'apuy
+finding_server	Kay Wi‑Fi... nisqapi tiendapa servidorninta maskaspa...
+no_server_found	Mana mayqinpas tarisqachu. Servidorpi: Ajustes → Huk dispositivokuna → Yapa caja registradorakunata saqiy (kikillan Wi‑Fi). Utaq chaypi rikuchisqa IP nisqa qillqay.
+servers_found_pick	Chay tiendaman ñit’iy mayqinmanchus tinkiyta munanki.
+server_host_selected	{host} llamk'achispa — tupachiy codigota qillqay, chaymanta kunan Pair.
+approval_pin_ph	Kamachiq PIN (tapusqalla) .
+menu_search_ph	Maskay menú elemento utaq pisi código
+customer_paid_ph	Cliente pagasqa
+tip_ph	Añay qullqi
+find_server	Tiendapa servidorninta maskay
+bill_format	Invitado factura formato
+bill_header_ph	Dirección | telefonowan
+fssai_ph	Droga licencia no. (munasqa — rimayniyki)
+bill_footer_ph	Chaki qillqa (e.g. Gracias, yapamanta watukuy)
+kot_field_on	rikuchiy
+kot_field_off	pakay
+kot_field_show	Qhawachiy
+kot_field_hide	Pakakuy
+bill_line_shop	Tienda
+bill_line_address	Dirección
+bill_line_fssai	FSSAI
+bill_line_title	Titulo
+bill_line_customer	Cliente
+bill_line_bill_no	Factura N.º
+bill_line_time	Tiempo
+bill_line_cashier	Cajero
+bill_line_items	Imakuna
+bill_line_total	Llapan
+bill_line_footer	Chaki qillqa
+bill_line_upi	UPI
+kot_weight_light	K’anchay
+bill_kot_panel_help	Factura nisqapa churakuynin hinaspa contenidopa anchun. Cajeroqa pichus chay facturata qurqan utaq allicharqan — hunt'asqa rantiy willakuyqa librokunapi qhipan.
+std_size_ph	p.h. 18, 20, 26...
+kot_weight_regular	Sapa kuti
+kot_weight_bold	Mana manchakuq
+kot_align_start	Qallariy
+kot_align_center	Chawpi
+kot_align_end	Tukuchiy
+content_width_bill	Invitado factura contenido ancho (mm) .
+content_width_ph	Utaq huk contenido anchota qillqay, 40–210 mm .
+content_width_bill_help	Mayna anchotataq chay cliente factura imprimin. Ñawpaqmanta churasqa 210 mm (p'anqa). 58 mm k’iti llimp’iyuq, 80 mm anchoyuq llimp’iyuq, 112 mm 4 pulgadayuq, 210 mm A4 anchoyuq. Ima chanitapas qillqay 40manta 210. Boletokunaqa kikin anchoyuqmi slip tablapi.
+vp_paper_width	Contenido anchun (mm) .
+vp_paper_width_ph	Utaq huk contenido anchota qillqay, 40–210 mm .
+vp_paper_width_help	Contenido ancho Bill & Slip formato kaqpi churasqa — sapanchasqa facturapaq (ñawpaqmanta 210 mm) chaymanta boletopaq (ñawpaqmanta 80 mm).
+std_size	Fuente nisqapa sayaynin
+kot_copies	Copiakuna
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Factura prueba
+test_bill_sent	Invitado factura ñawpaq qhaway apachisqa
+test_print_no_printer	Mana chay llamkanapaq impresora — kay pantallapi hukta akllay
+std_print	Invitado factura impreso sayaynin
+std_print_help	Retrato estándar chaymanta Paisaje factura llamkanakuna OS / qillqa impresorakunapi qillqap sayaynin (puntokuna yaykuy — mana Huch'uy/Normal/Hatunchu). Iskaynin orientacionkunapi kaqlla sayayniyuq.
+save_std_print	Invitado factura impreso sayayninta waqaychay
+std_print_saved	Invitado factura impreso sayay waqaychasqa
+print_brand_kit	Kit de marca de impresión
+print_brand_kit_help	Sello munasqa chaymanta qullqi quy QR siq'ikuna factura uyakunapi chaymanta LAN rantiqpa qhawayninpi. UPI QR dinámico VPA patamanta llamk'anraq mana qullqi quy QR siq'i churasqa kaqtin.
+choose_stamp	Sello akllay
+clear_stamp	Sello chuya
+stamp_set	Sello: archivopi — rikuchisqa rantiqpa qhawayninpi chaymanta sutichasqa impreso facturakunapi
+stamp_none	Sello: mana imapas
+choose_payment_qr	Akllay paganapaq QR
+clear_payment_qr	Pago chuya QR
+payment_qr_set	Pagay QR: archivopi — rikuchisqa rantiqpa qhawayninpi (chaypi UPI QR qullqita tikran)
+payment_qr_none	Pagay QR: mana imapas — qullqi QRmanta UPI ID qullqita quchkaspa
+team_pick_ph	Llamk'anapaq llamk'aqkuna — suti, llamk'achiqpa sutin, icha akllana
+select_staff	Kay llamkaqkunata akllay
+rights_help	Kay runapaq qullqi ruwaykuna — ñit'iy cicloman: Saqisqa → Jefe PIN necesitan → Mana saqisqachu. Imprimiy factura yapamanta facturakunalla; t’aqakunaqa uraypi qhawarinapaq lista kashan.
+own_item_name	Kayta kikiykipa menú elemento sutiyki hina llamk'achiy
+on_your_menu	Hampikuna lista nisqapi
+edit	Llamk'apuy
+schemes	Esquemas / ofrecimientos nisqakuna
+schemes_help	Huk rantiy-hukta-hukta tariy, pachakmanta huknin qullqita, chaymanta takyasqa paquetes. Ejemplo: 2 paracetamol rantiy 1 vitaminata chaskiy.
+scheme_bogo_ph	2 paracetamol rantiy 1 vitaminata tariy
+add_scheme	Yapay BOGO .
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI pagaqpa sutin (munasqa) .
+show_upi_qr	Qawachiy UPI QR
+close_upi_qr	Wichqay
+upi_qr_help	Cliente escanean hinaspa pagan. Pagasqanku qhepaman Pagota hap’iy nisqapi ñit’iy. Iskay kaq pantalla: kichay Servidor URL /rikuchiy LAN kaqpi.
+role_help_customer	Papel: Cliente — libro mayor de crédito (paykuna manuwayku). Kikin rantiq utaq suministradorpas stock nisqatam suministrayta atin.
+role_help_both	Ruwaykuna: Cliente + Suministrador — huk rantiq utaq suministrador, qullqi mayt'u chaymanta paganapaq hatun qillqakuna, Willakuykunapi puchuq.
+role_help_supplier	Ruway: Suministrador — rantisqaykumanta paykunaman manuyku.
+price_ph	Precio
+price_ph_gst_inside	Precio ({tax} nisqawan)
+taxable_value	Valor imponible nisqa
+gst_inside_price_note	({tax} llapanpi)
+template_heading	Qallariy imakuna
+template_info	{c} categoríakuna chaymanta {d} imakuna fotokunawan, yapanapaq wakichisqa. Preciokuna ₹0manta qallarinku — qampaq kaqta churay qhipaman.
+template_import	Hunt'a plantillata yaykuchiy
+template_confirm	¿{d} nisqa kaqkunata categoría nisqakunawan yapay? Imakunaña kapuqniykiqa kasqanman hinam qipan.
+template_yes	Arí, apamuy
+template_importing	Hampikunata hawa llaqtakunamanta apamuspa...
+template_import_progress	Hawamanta apamuspa... {d}/{t}
+template_done	Sapa imapas plantillaykumanta imapas kaqniykikunapim kachkan.
+template_imported	Yapachisqa {d} imakuna chaymanta {c} categoríakuna — kay pantallapi chaninkunata churay
+client_template_heading	Catálogo de importación nisqa
+client_template_info	{title}: {c} categoríakuna, {d} imakuna chaninkuna, fotokuna, chaymanta aliaskunayuq. Chinkasqa imakunalla — sutikuna qampaqña qhipakunku.
+client_template_import	Kay hampikunata hawa mamallaktamanta apamuy
+client_template_confirm	{title}manta {d} nisqakunata yapay? Imakunaña kapuqniykiqa kasqanman hinam qipan.
+client_template_importing	Hawamanta apamuspa {title}...
+client_template_done	{title} nisqamanta sapa imapas ruwasqaykikunapim kachkan.
+client_template_imported	{d} elementokuna chaymanta {c} categoríakuna {title} kaqmanta yapasqa
+app_template_heading	Tiendap plantillankuna
+app_template_blurb	Qallariy catálogo chaymanta tienda allichaykunata akllay. «Kunankamaqa saltay» ñit'iptinqa estante ch'usaqmi kanqa.
+app_template_skip	Kunankamaqa saltay
+app_template_status	Servidor listoña — plantillata apamuy, utaq saltay
+app_template_importing	Aplicaspa {title}...
+app_template_import_selected	Akllasqata apamuy
+app_template_wipe_warn	Kayqa qillqa rantiy willakunata (rantiykuna, qillqakuna) ch'usaqyachin, plantilla tienda allichaykunatataq churan. ¿Qatiykachanki?
+app_template_wipe_continue	Hinallayá ruway
+app_template_wipe_cancel	Chinkachiy
+app_template_from_device	Kay dispositivomanta apaykachay
+app_template_from_device_help	template.json kaq carpeta akllay (shop_defaults.json kan chayqa chaytapas).
+settings_app_tmpl_note	Hunt'a tienda plantillakuna: catálogo chaymanta tienda allichaykuna. Musuqmanta apaykachayqa rantiykunata qillqakunatapas ch'usaqyachin, chaymanta plantilla tienda allichaykunata churan.
+app_tmpl_named	{name} tienda plantilla
+cancel	Chinkachiy
+removing	Qichuchkan…
+removed	Qichusqa
+updating_order	Musuqchachkan…
+order_updated	Mañakuy musuqchasqa
+opening_client	Kichariy cliente...
+preparing_desk	Wakichiy mesa...
+opening_server	Servidor kichay...
+creating_server	Servidorta paqarichispa...
+setup_restoring	Iskaychasqa kutichikuchkan…
+setup_restored	Kutichisqa — chay iskaychasqamanta Dueño PIN-wan kichay.
+add_dishes	Hampikunata yapay
+order_so_far	Kay mañakuypi: {n} · {total}
+no_dish_match	Mana ima imapas “{q}” nisqawan tupanchu.
+pick_done	Rurasqa
+dishes_n	{n} nisqa imakuna
+reorder_ph	Astawan rantiy kaypi
+set_reorder	Reorder nisqa nivelta churay
+low_stock_alert	Pisillaña — usqhaylla rantiy: {items}
+unpriced_note	{n} imakuna imakunaykipi manaraq chaninniyuqchu — 0 kaqpi facturanku hukta churanaykikama.
+show_unpriced	Mana chaninniyuq kaqkunatalla rikuchiy
+show_all_dishes	Tukuy imakunatapas rikuchiy
+role_title_rest_ph	Ruwaypa sutin (e.g. Capitán, Uma yanukuq) .
+preset_help_rest	Cajero: rantikuy. Kamachiq: rantiy + menú nisqapi kaqkuna + ch'usaq/allinchay.
+kind_resale	Hampita rantisqa
+kind_dish	Ama stockta yupaychu
+buy_unit_ph	Unidad (kg, litro, pcs) nisqa.
+add_another_way	+ Huk ñanta yapay
+parts_status	Yaykusqa {a} de {b} · {c} lluq'i
+save_expense	Qullqi lluqsisqata waqaychay
+rest_ph	Samay
+low_badge	Pisi
+stock_empty	Manaraqmi imapas stockpichu — imachus Rantiypi grabasqayki kaypi rikukun.
+recent_changes	Kunan pacha tikrakuykuna
+lane_declared_label	Impuesto nisqamanta factura
+lane_owner_label	Memo de efectivo nisqa
+money_lane_bill	Invitado qullqi: {lane}
+sel_copy	Copiay
+sel_select_all	Llapanta akllay
+sel_copied	Copiasqañam
+nav_loading	Cargachkan…
+bill_line_logo	Logo
+bill_logo_picture	Siq'i
+bill_logo_help	Kinra sayaypas px nisqapi. Ch'usaq siq'ita qatin: huk ch'usaq kaqtin rikchayninta waqaychan, iskaynin ch'usaq kaqtin kikin sayayninta llamk'achin; iskaynin churasqa kaqtin ukhunman yaykuchin, manam hayk'appas chutaykunchu. Mana siq'iyuq: rikuchisqa logo sayayninta ch'usaq kitita hina waqaychan; Pakay qichun.
+bill_logo_choose	Siq'ita akllay
+bill_logo_remove	Siq'ita qichuy
+bill_logo_none	Mana siq'ichu
+bill_logo_unreadable	Manam app ñawinchayta atinan siq'ichu
+bill_logo_width	Kinra (px)
+bill_logo_height	Sayay (px)
+bill_logo_tones	Uqi llimpikuna
+bill_logo_tones_help	Sinchi: sapa t'iqa yana utaq yuraq, sut'i logokunapaq. Llanthuyuq: uqi llimpikuna ñañu t'iqakunaman tukun, siq'ikunapaq llamp'u llanthupaqpas.
+bill_logo_solid	Sinchi
+bill_logo_shaded	Llanthuyuq
+print_head_dots	Printana umaq anchuynin (ñit'ikuna)
+print_head_dots_help	Ñit'ikuna thermal uma anchuypi — achka 58 mm impresorakunapi 384, achka 80 mm-pi 576, wakin 104 mm-pi 832 (manualta qhaway). ESC/POS-llapaq. Aswan anchu qillqa umap k'uchunpi ñitisqa kan, qatiq siqipi mana tinkuchisqachu. Ch'usaq: imayna siq'isqa chhaynata kachasqa.
+settings_sec_sms	Kay llaqtapi SMS
+sms_local_help	Telefonoqpi: SMS Gateway kichay, musuq app huñichiy, 6 yupay codigo qillqay. Ka Wi-Fi. Telefonoyuq mana kashaqtinqa SMS siqipi qipan, mostradorqa purinmi.
+sms_local_code_ph	6 yupay huñi codigo
+sms_local_pair	Telefonota tinkuchiy
+sms_local_forget	Telefonota qunqay
+sms_local_unpaired	Mana telefonoyuq tinkusqa — SMS siqipi
+sms_local_paired	Tinkusqa: {url}
+sms_local_server_only	Tiyana aparatopi SMS telefonota tinkuchiy
+sms_local_pairing	Wi-Fipi telefonota maskachkan...
+sms_local_paired_ok	Telefono tinkusqa. Siqipi SMS rinqa.
+sms_local_forgotten	SMS telefono qunqasqa. Willakuykuna siqipi qipan.
+sms_local_bad_code	SMS Gatewaymanta 6 yupay codigo qillqay
+sms_local_busy	Telefonotaña maskachkan
+sms_local_not_allowed	SMS tinkuchiyta tikrayta manam atiychu

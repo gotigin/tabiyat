@@ -1,0 +1,951 @@
+# Punjabi — ਪੰਜਾਬੀ (pa). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	ਬਾਰਕੋਡ / EAN
+composition_ph	ਸਾਲਟ / ਬਣਤਰ (ਲੱਭਣਯੋਗ)
+schedule_h_off	ਸ਼ਡਿਊਲ H — ਬੰਦ (ਮਾਲਕ ਦਾ ਨਿਸ਼ਾਨ)
+schedule_h_on	ਸ਼ਡਿਊਲ H — ਚਾਲੂ (ਮਾਲਕ ਦਾ ਨਿਸ਼ਾਨ)
+rx_expected_off	Rx ਉਮੀਦ — ਬੰਦ (ਮਾਲਕ ਦਾ ਨਿਸ਼ਾਨ)
+rx_expected_on	Rx ਉਮੀਦ — ਚਾਲੂ (ਮਾਲਕ ਦਾ ਨਿਸ਼ਾਨ)
+rx_note_ph	ਨੁਸਖ਼ੇ ਦਾ ਨੋਟ (ਵਿਕਲਪਿਕ — ਤੁਹਾਡੇ ਸ਼ਬਦ)
+batch_ph	ਬੈਚ ਨੰ.
+expiry_ph	ਮਿਆਦ (YYYY-MM-DD)
+expiry_alerts	ਮਿਆਦ ਚੇਤਾਵਨੀਆਂ (ਅਗਲੇ 7 ਦਿਨ)
+expiry_none	ਅਗਲੇ 7 ਦਿਨਾਂ ਵਿੱਚ ਕਿਸੇ ਬੈਚ ਦੀ ਮਿਆਦ ਨਹੀਂ ਮੁੱਕ ਰਹੀ।
+rx_nudge	ਮਾਲਕ ਨੇ Rx / ਸ਼ਡਿਊਲ H ਨਿਸ਼ਾਨ ਲਾਇਆ — ਲੋੜ ਹੋਵੇ ਤਾਂ ਨੋਟ ਜੋੜੋ।
+unlock	ਅਨਲਾਕ
+sell	ਵਿਕਰੀ
+buy	ਖਰੀਦ
+books	ਰੋਜ਼ ਬਹੀ
+books_help	ਅੱਜ ਦੀ ਸਥਿਤੀ। ਵਿਕਰੀ = ਆਇਆ ਪੈਸਾ। ਖਰੀਦ = ਖਰੀਦ ਤੇ ਖਰਚੇ। ਧਿਰਾਂ = ਉਧਾਰ ਗਾਹਕ ਤੇ ਸਪਲਾਇਰ।
+buy_help	ਖਰਚ ਵਾਊਚਰ ਅਤੇ ਸਪਲਾਇਰ ਬਿੱਲ (ਪੈਸਾ ਬਾਹਰ)। ਖਾਤੇ 'ਤੇ ਵਾਲਾ ਪਾਰਟੀ ਖਾਤੇ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।
+sell_money_in	ਦਵਾਈਆਂ ਵੇਚੋ
+buy_money_out	ਖਰਚ / ਸਪਲਾਇਰ ਬਿੱਲ
+record_purchase	ਖਰੀਦ ਦਰਜ
+add_expense	ਖਰਚ ਵਾਊਚਰ
+bank_book	ਬੈਂਕ ਬਹੀ
+credit_help	ਪਾਰਟੀ ਆਈਡੀ ਵਿਲੱਖਣ ਹੈ (ਨਾਂ ਦੁਹਰਾਏ ਜਾ ਸਕਦੇ ਹਨ)। ਗਾਹਕ ਖਾਤਾ ਚਲਾਉਂਦਾ ਹੈ (ਸਾਡਾ ਕਰਜ਼ਦਾਰ); ਸਪਲਾਇਰ ਸਾਨੂੰ ਸਾਮਾਨ ਵੇਚਦਾ ਹੈ (ਅਸੀਂ ਉਸਦੇ ਕਰਜ਼ਦਾਰ); ਦੋਵੇਂ ਠੀਕ ਹਨ। ਖਾਤੇ ਵੱਖ ਰਹਿੰਦੇ ਹਨ; ਰਿਪੋਰਟ ਨੈੱਟ ਦਿਖਾਉਂਦੀ ਹੈ।
+party_kind_ph	ਭੂਮਿਕਾਵਾਂ: ਗਾਹਕ, ਸਪਲਾਇਰ, ਦੋਵੇਂ…
+reports_help	ਰੋਜ਼ ਬਹੀ, ਦੇਣਦਾਰ ਤੇ ਲੈਣਦਾਰ, ਬੈਂਕ ਬਹੀ, ਖਰਚ ਵਾਊਚਰ, ਲਾਭ ਤੇ ਨੁਕਸਾਨ।
+reports_today	ਰੋਜ਼ ਬਹੀ (ਅੱਜ)
+reports_month	ਲਾਭ ਤੇ ਨੁਕਸਾਨ (ਮਹੀਨਾ)
+reports_aging	ਬਕਾਇਆ / Dr-Cr
+reports_balance_sheet	ਬੈਲੈਂਸ ਸ਼ੀਟ
+reports	ਰਿਪੋਰਟ
+undo	ਵਾਪਸ
+stock_minus	− ਸਟਾਕ
+stock_plus	+ ਸਟਾਕ
+settle_cash	ਨਕਦ ਚੁਕਾਓ
+settle_card	ਕਾਰਡ ਨਾਲ ਚੁਕਾਓ
+items	ਦਵਾਈਆਂ
+nav_items	ਦਵਾਈਆਂ
+items_help	ਸੋਧਣ ਲਈ ਆਈਟਮ ਦਬਾਓ। ਨਵੀਂ ਆਈਟਮ ਫ਼ਾਰਮ ਖਾਲੀ ਕਰਦੀ ਹੈ। ਨਾਮ ਜਾਂ ਛੋਟੇ ਕੋਡ ਨਾਲ ਲੱਭੋ, ਕੀਮਤ ਦਿਓ (0 ਵੀ ਚੱਲੇਗਾ), ਫਿਰ ਜੋੜੋ। ਪਹਿਲਾਂ ਦਰਜ ਵਿਕਰੀ ਉਸੇ ਨਾਮ ਨਾਲ ਰਹਿੰਦੀ ਹੈ ਜਿਸ ਨਾਲ ਬਿੱਲ ਬਣਿਆ ਸੀ।
+add_item	ਆਈਟਮ ਜੋੜੋ
+new_item	ਨਵੀਂ ਆਈਟਮ
+adding_item	ਨਵੀਂ ਆਈਟਮ ਜੋੜ ਰਿਹਾ ਹੈ
+editing_item	ਸੋਧ
+save	ਸੇਵ ਕਰੋ
+remove	ਹਟਾਓ
+removed_items	ਹਟਾਈਆਂ ਆਈਟਮਾਂ
+removed_help	ਬਹਾਲ ਕਰਨਾ ਆਈਟਮ ਨੂੰ ਆਈਟਮਾਂ ਵਿੱਚ ਬਿਲਕੁਲ ਪਹਿਲਾਂ ਵਾਂਗ ਵਾਪਸ ਲਿਆਉਂਦਾ ਹੈ — ਕੀਮਤ, ਫ਼ੋਟੋ ਤੇ ਸ਼੍ਰੇਣੀ।
+restore_item	ਵਾਪਸ ਲਿਆਓ
+empty_catalog	ਹਾਲੇ ਦਵਾਈ ਨਹੀਂ।
+total	ਕੁੱਲ
+cash	ਨਕਦ
+upi	UPI
+card	ਕਾਰਡ
+credit	ਪਾਰਟੀਆਂ
+clear	ਸਾਫ਼
+today_prefix	ਅੱਜ
+owed	ਬਾਕੀ
+back	ਪਿੱਛੇ
+sold_out	ਵਿਕ ਗਿਆ
+restock	ਸਟਾਕ ਭਰੋ
+not_tracked	ਗਿਣਤੀ ਨਹੀਂ
+in_stock	ਸਟਾਕ ਵਿੱਚ
+marked_sold_out	ਵਿਕ ਗਿਆ ਚਿੰਨ੍ਹ
+qty	ਗਿਣਤੀ
+actual	ਅਸਲ
+applied	ਲਾਗੂ
+note_ph	ਨੋਟ (ਵਿਕਲਪਿਕ)
+rounded	ਰਾਊਂਡ
+split	ਵੰਡੋ
+bill_item_layout	ਆਈਟਮ ਲੇਆਉਟ
+bill_item_layout_columns	ਕਾਲਮ
+bill_item_layout_stacked	ਕਤਾਰਾਂ
+bill_item_header	ਕਾਲਮ ਸਿਰਲੇਖ
+bill_item_name	ਦਵਾਈ ਦਾ ਨਾਮ
+bill_item_qty	ਮਾਤਰਾ
+bill_item_price	ਦਰ
+bill_item_amount	ਰਕਮ
+bill_item_note	Rx / ਵਿਕਰੀ ਨੋਟ
+bill_item_col_sep	ਕਾਲਮ ਰੇਖਾ
+slip_col_width	ਚੌੜਾਈ (mm)
+paper_heading	ਵਰਚੁਅਲ ਕਾਗਜ਼
+paper_size	{w} × {h} mm
+paper_roll	{w} mm ਰੋਲ
+paper_not_set	ਕਾਗਜ਼ ਅਜੇ ਪਤਾ ਨਹੀਂ
+na	ਨਹੀਂ
+virtual_width_mm	ਵਰਚੁਅਲ ਚੌੜਾਈ (mm)
+virtual_length_mm	ਵਰਚੁਅਲ ਲੰਬਾਈ (mm)
+reported_width_mm	ਦੱਸੀ ਗਈ ਚੌੜਾਈ (mm)
+reported_length_mm	ਦੱਸੀ ਗਈ ਲੰਬਾਈ (mm)
+reported_paper	ਦੱਸਿਆ ਗਿਆ: {paper}
+virtual_paper	ਵਰਚੁਅਲ: {paper}
+printer_paper_help	ਦੱਸਿਆ ਗਿਆ ਉਹ ਕਾਗਜ਼ ਹੈ ਜਿਸ ਉੱਤੇ ਇਸ ਪ੍ਰਿੰਟਰ ਦਾ ਡਰਾਈਵਰ ਸੈੱਟ ਹੈ; ਐਪ ਇਸਨੂੰ ਸਿਰਫ਼ ਪੜ੍ਹਦੀ ਹੈ, ਅਤੇ “ਨਹੀਂ” ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਪੁੱਛਣ ਲਈ ਕੋਈ ਡਰਾਈਵਰ ਨਹੀਂ ਹੈ। ਵਰਚੁਅਲ ਉਹ ਕਾਗਜ਼ ਹੈ ਜੋ ਤੁਸੀਂ ਕਹਿੰਦੇ ਹੋ ਕਿ ਅਸਲ ਵਿੱਚ ਪ੍ਰਿੰਟਰ ਵਿੱਚ ਹੈ, mm ਵਿੱਚ; ਖਾਲੀ ਲੰਬਾਈ ਦਾ ਮਤਲਬ ਰੋਲ ਹੈ। ਪ੍ਰਿੰਟਰ ਆਪਣੇ ਕਾਗਜ਼ ਉੱਤੇ ਛਾਪਦਾ ਹੈ; ਵਰਚੁਅਲ ਕਾਗਜ਼ ਐਪ ਨੂੰ ਦੱਸਦਾ ਹੈ ਕਿ ਉਸ ਵਿੱਚੋਂ ਕਿੰਨਾ ਅਸਲੀ ਕਾਗਜ਼ ਹੈ, ਝਲਕ, ਪੰਨੇ ਦੀ ਲੰਬਾਈ ਅਤੇ ਪਰਚੀ ਦੀ ਥਾਂ ਲਈ। ਪ੍ਰਿੰਟਰ ਲੱਭੋ ਖਾਲੀ ਵਰਚੁਅਲ ਕਾਗਜ਼ ਭਰਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡਾ ਤੈਅ ਕੀਤਾ ਕਾਗਜ਼ ਕਦੇ ਨਹੀਂ ਬਦਲਦਾ।
+preview_help	ਇਹ ਪਰਚੀ ਜਿਵੇਂ ਹੇਠਾਂ ਚੁਣੇ ਪ੍ਰਿੰਟਰ ਉੱਤੇ ਛਪਦੀ ਹੈ, ਉਸਦੇ ਵਰਚੁਅਲ ਕਾਗਜ਼ ਉੱਤੇ ਅਸਲ ਨਾਪ ਵਿੱਚ। ਚਿੱਟੀ ਥਾਂ ਉੱਤੇ ਛਪਦਾ ਹੈ, ਸਲੇਟੀ ਕਾਗਜ਼ ਤੱਕ ਪ੍ਰਿੰਟਰ ਨਹੀਂ ਪਹੁੰਚਦਾ, ਅਤੇ ਫਿੱਕੀ ਸਿਆਹੀ ਕੱਟੀ ਜਾਂਦੀ ਹੈ। ਨੌਂ ਖਾਨੇ ਕਾਗਜ਼ ਹਨ: ਜਿੱਥੇ ਪਰਚੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ ਉੱਥੇ ਟੈਪ ਕਰੋ। ਲੰਮੀ ਪਰਚੀ ਹੋਰ ਪੰਨਿਆਂ ਉੱਤੇ ਜਾਂਦੀ ਹੈ। ਪ੍ਰਿੰਟਰ ਚੁਣਨ ਨਾਲ ਸਿਰਫ਼ ਝਲਕ ਬਦਲਦੀ ਹੈ।
+slip_col_start	ਸ਼ੁਰੂਆਤੀ ਥਾਂ (px)
+slip_col_end	ਅੰਤਲੀ ਥਾਂ (px)
+slip_columns	ਕਾਲਮ
+slip_col_header	ਸਿਰਲੇਖ
+slip_columns_help	ਹਰ ਕਾਲਮ ਦੀ ਚੌੜਾਈ ਵਿੱਚ ਉਸਦੀ ਸ਼ੁਰੂਆਤੀ ਅਤੇ ਅੰਤਲੀ ਥਾਂ ਸ਼ਾਮਲ ਹੈ। ਲਿਖਤ ਆਪਣੇ ਕਾਲਮ ਦੇ ਅੰਦਰ ਹੀ ਲਪੇਟੀ ਜਾਂਦੀ ਹੈ; ਸਮੱਗਰੀ ਦੀ ਚੌੜਾਈ ਤੋਂ ਬਾਹਰ ਵਾਲਾ ਹਿੱਸਾ ਕਾਗਜ਼ ਅਤੇ ਝਲਕ ਦੋਵਾਂ ਵਿੱਚ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ।
+bill_total_qty_label	ਕੁੱਲ ਗਿਣਤੀ ਲੇਬਲ
+bill_total_subtotal_label	ਉਪ-ਜੋੜ ਲੇਬਲ
+bill_total_grand_label	ਕੁੱਲ ਲੇਬਲ
+bill_total_paid_label	ਭੁਗਤਾਨ ਲੇਬਲ
+bill_meta_pair	ਇੱਕ ਕਤਾਰ ਵਿੱਚ ਨਾਲ
+bill_pair_alone	ਇਕੱਲਾ
+bill_item_piece_on	ਚਾਲੂ
+bill_item_piece_off	ਬੰਦ
+bill_total_qty	ਕੁੱਲ ਮਾਤਰਾ
+bill_total_subtotal	ਉਪ ਕੁੱਲ
+bill_total_grand	ਕੁੱਲ
+bill_total_number_under	ਗਿਣਤੀ ਇਸ ਦੇ ਹੇਠਾਂ
+bill_total_caption_under	ਲੇਬਲ ਇਸ ਦੇ ਹੇਠਾਂ
+bill_total_own_line	ਆਪਣੀ ਕਤਾਰ
+bill_total_caption_with	ਗਿਣਤੀ ਦੇ ਨਾਲ
+bill_total_caption_none	ਲੇਬਲ ਨਹੀਂ
+bill_total_place_help	“ਆਪਣੀ ਕਤਾਰ” ਇਸ ਕੁੱਲ ਨੂੰ ਇਕੱਲਾ ਛਾਪਦਾ ਹੈ। ਕਾਲਮ ਦੇ ਹੇਠਾਂ ਹੋਣ 'ਤੇ ਇਸ ਦੀ ਗਿਣਤੀ ਉਸੇ ਆਈਟਮ ਕਾਲਮ ਵਿੱਚ, ਇਸ ਕਤਾਰ ਦੇ ਨਾਪ ਅਤੇ ਮੋਟਾਈ ਵਿੱਚ ਛਪਦੀ ਹੈ; ਜਦੋਂ ਤੱਕ ਕੋਈ ਕਾਲਮ ਭਰ ਨਾ ਜਾਵੇ ਕੁੱਲ ਇੱਕੋ ਲੜੀ ਵੰਡਦੇ ਹਨ, ਫਿਰ ਨਵੀਂ ਲੜੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਲੇਬਲ ਗਿਣਤੀ ਦੇ ਨਾਲ, ਦੂਜੇ ਕਾਲਮ ਦੇ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ, ਜਾਂ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਟੈਕਸ, ਸੇਵਾ, ਰਾਊਂਡਿੰਗ ਅਤੇ ਭੁਗਤਾਨ ਦੀਆਂ ਕਤਾਰਾਂ “ਉਪ ਕੁੱਲ” ਦੇ ਪਿੱਛੇ ਚੱਲਦੀਆਂ ਹਨ।
+kot_unassigned	ਬਿਨਾਂ ਸੌਂਪੇ
+settings_hub_help	ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਹਿੱਸਾ ਖੋਲ੍ਹੋ — ਘੱਟ ਸਕ੍ਰੋਲ, ਸਾਫ਼ ਚੋਣਾਂ।
+settings_sec_language	ਭਾਸ਼ਾ ਅਤੇ ਮੁਦਰਾ
+settings_sec_country	ਦੇਸ਼ ਤੇ ਟੈਕਸ
+settings_sec_tills	ਵਾਧੂ ਟਿੱਲ ਅਤੇ ਸ਼ਾਖਾਵਾਂ
+settings_sec_brand	ਤੁਹਾਡਾ ਬ੍ਰਾਂਡ
+settings_sec_units	ਇਕਾਈਆਂ ਤੇ ਬਦਲਾਅ
+settings_sec_pickers	ਟੈਕਸ ਦਰਾਂ
+settings_sec_printers	ਪ੍ਰਿੰਟਰ
+settings_sec_bill	ਬਿੱਲ ਅਤੇ ਸਲਿੱਪ ਫਾਰਮੈਟ
+settings_sec_selling	ਸਕੀਮਾਂ ਤੇ ਵਿਕਰੀ
+settings_sec_alerts	ਸੂਚਨਾਵਾਂ
+alerts_help	ਸਥਿਤੀ ਸੁਨੇਹੇ ਤੁਹਾਡੇ ਲਈ ਸਕ੍ਰੀਨ 'ਤੇ ਕਿੰਨੀ ਦੇਰ ਰਹਿਣ (ਇਸ ਲੌਗਇਨ ਲਈ)।
+snack_secs_ph	ਸਕਿੰਟ (3–60, ਮੂਲ 10)
+snack_secs_save	ਸੂਚਨਾ ਸਮਾਂ ਸੰਭਾਲੋ
+snack_secs_saved	ਸੂਚਨਾ ਸਮਾਂ ਸੰਭਾਲਿਆ — {n} ਸਕਿੰਟ
+settings_sec_backup	ਬੈਕਅੱਪ ਤੇ ਬਹਾਲੀ
+settings_sec_diag	ਡਾਇਗਨੌਸਟਿਕਸ
+diag_privacy_help	ਲੌਗ ਇਸੇ ਡਿਵਾਈਸ 'ਤੇ ਰਹਿੰਦੇ ਹਨ। ਭੇਤ (PIN, ਪਾਸਵਰਡ) ਕਦੇ ਸਾਂਭੇ ਨਹੀਂ ਜਾਂਦੇ। ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਪੈਕੇਜ ਭੇਜਣ ਲਈ ਹਰ ਵਾਰ ਤੁਹਾਡੀ ਸਾਫ਼ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ — ਕਦੇ ਵੇਚਿਆ ਜਾਂ ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਨੂੰ ਨਹੀਂ ਦਿੱਤਾ ਜਾਂਦਾ।
+diag_level	ਵੇਰਵੇ ਦਾ ਪੱਧਰ
+diag_level_error	ਗਲਤੀਆਂ
+diag_level_warn	ਚੇਤਾਵਨੀਆਂ
+diag_level_info	ਜਾਣਕਾਰੀ
+diag_level_debug	ਡੀਬੱਗ
+diag_support_start	30 ਮਿੰਟ ਦਾ ਸਹਾਇਤਾ ਸੈਸ਼ਨ ਸ਼ੁਰੂ ਕਰੋ
+diag_support_stop	ਸਹਾਇਤਾ ਸੈਸ਼ਨ ਖ਼ਤਮ ਕਰੋ
+diag_support_started	ਸਹਾਇਤਾ ਸੈਸ਼ਨ ਚਾਲੂ — 30 ਮਿੰਟ ਡੀਬੱਗ ਵੇਰਵਾ
+diag_support_ended	ਸਹਾਇਤਾ ਸੈਸ਼ਨ ਖ਼ਤਮ ਹੋਇਆ
+diag_export_local	ਸਥਾਨਕ ਕਾਪੀ ਨਿਰਯਾਤ ਕਰੋ
+diag_export_local_done	ਸਥਾਨਕ ਡਾਇਗਨੌਸਟਿਕਸ {path} 'ਤੇ ਤਿਆਰ — ਕਾਪੀ ਕਿੱਥੇ ਸਾਂਭਣੀ ਹੈ ਚੁਣੋ
+diag_approve_send	ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਭੇਜਣ ਦੀ ਮਨਜ਼ੂਰੀ ਦਿਓ
+diag_send_help	ਮਨਜ਼ੂਰੀ ਇੱਕ ਪੈਕੇਜ ਲਈ ਹੈ, ਫਿਰ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ ਹੈ। ਆਰਜ਼ੀ — ਸਿਰਫ਼ ਉਤਪਾਦ ਠੀਕ ਕਰਨ ਜਾਂ ਸੁਧਾਰਨ ਲਈ। ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਨਾਲ ਸਾਂਝਾ ਨਹੀਂ ਹੁੰਦਾ। Linux, Windows, macOS ਤੇ Android 'ਤੇ ਚੱਲਦਾ ਹੈ।
+diag_send_approved	ਇੱਕ ਪੈਕੇਜ ਭੇਜਣ ਦੀ ਮਨਜ਼ੂਰੀ ਮਿਲੀ (ਜਲਦੀ ਖ਼ਤਮ ਹੋਵੇਗੀ)
+diag_export_send	ਭੇਜਣ ਵਾਲਾ ਪੈਕੇਜ ਬਣਾਓ (ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ)
+diag_export_send_done	ਭੇਜਣ ਵਾਲਾ ਪੈਕੇਜ {path} 'ਤੇ ਤਿਆਰ — ਕਿੱਥੇ ਸਾਂਭਣਾ ਹੈ ਚੁਣੋ, ਫਿਰ ਸਿਰਫ਼ Kumkaj ਸਹਾਇਤਾ ਨੂੰ ਭੇਜੋ
+diag_save_bundle	ਡਾਇਗਨੌਸਟਿਕਸ ਕਾਪੀ ਸਾਂਭੋ
+diag_bundle_saved	ਡਾਇਗਨੌਸਟਿਕਸ ਕਾਪੀ {path} ਵਿੱਚ ਸਾਂਭੀ
+diag_bundle_failed	ਡਾਇਗਨੌਸਟਿਕਸ ਕਾਪੀ ਸਾਂਭੀ ਨਹੀਂ ਜਾ ਸਕੀ — ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ
+diag_clear	ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਸਾਫ਼ ਕਰੋ
+diag_cleared	ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਸਾਫ਼ ਹੋਏ
+sidebar_settings	ਸਾਈਡਬਾਰ
+sidebar_settings_help	ਪਾਸੇ ਦੀ ਪੱਟੀ ਵਾਲੇ ਹੀ ਆਈਕਨ। ਕ੍ਰਮ ਬਦਲਣ ਲਈ ਕਤਾਰ ਖਿੱਚੋ। ਦਿਖਾਉਣ ਜਾਂ ਲੁਕਾਉਣ ਲਈ ਸਵਿੱਚ ਬਦਲੋ। ਸੈਟਿੰਗਾਂ ਤੇ ਲੌਕ ਹਮੇਸ਼ਾ ਪੱਟੀ 'ਤੇ ਰਹਿੰਦੇ ਹਨ।
+sidebar_always_on_short	ਹਮੇਸ਼ਾ ਚਾਲੂ
+sidebar_menu_items	ਆਈਟਮ
+sidebar_enable_all	ਸਭ ਚਾਲੂ ਕਰੋ
+sidebar_disable_all	ਸਭ ਬੰਦ ਕਰੋ
+sidebar_order_saved	ਸਾਈਡਬਾਰ ਦਾ ਕ੍ਰਮ ਸਾਂਭਿਆ
+sidebar_visibility_saved	ਸਾਈਡਬਾਰ ਦੀ ਦਿੱਖ ਸਾਂਭੀ
+sales	ਵਿਕਰੀ
+day_close	ਦਿਨ ਬੰਦ
+reports_expenses	ਰਿਪੋਰਟ ਅਤੇ ਖਰਚ
+nav_reports	ਰਿਪੋਰਟਾਂ
+nav_settings	ਸੈਟਿੰਗਾਂ
+nav_lock	ਲਾਕ
+all_items	ਸਾਰੀਆਂ ਚੀਜ਼ਾਂ
+frequent	ਅਕਸਰ
+added_items	ਜੋੜੇ
+added_items_empty	ਇਸ ਬਿੱਲ 'ਤੇ ਅਜੇ ਕੁਝ ਨਹੀਂ — ਸਾਰੀਆਂ ਆਈਟਮਾਂ ਜਾਂ ਕਿਸੇ ਸ਼੍ਰੇਣੀ ਤੋਂ ਆਈਟਮ ਜੋੜੋ।
+frequent_config_help	ਪੂਰੇ ਬਿੱਲਾਂ ਤੋਂ ਸਭ ਤੋਂ ਵੱਧ ਵਿਕੀਆਂ ਆਈਟਮਾਂ। ਕਿੰਨੇ ਦਿਨ ਦੇਖਣੇ ਤੇ ਕਿੰਨੀਆਂ ਆਈਟਮਾਂ ਦਿਖਾਉਣੀਆਂ, ਤੈਅ ਕਰੋ।
+frequent_days_ph	ਦਿਨ (1)
+frequent_limit_ph	ਆਈਟਮ (24)
+frequent_apply	ਲਾਗੂ
+frequent_saved	ਅਕਸਰ: ਪਿਛਲੇ {d} ਦਿਨ, ਸਿਖਰਲੀਆਂ {n} — {c} ਆਈਟਮਾਂ
+frequent_empty	ਇਸ ਅਰਸੇ ਵਿੱਚ ਪੂਰੀ ਵਿਕਰੀ ਨਹੀਂ — ਬਿਲ ਨਿਪਟਾਓ (ਸੈਟਿੰਗ ਵਿੱਚ ₹0 ਮਨਜ਼ੂਰ ਹੋਵੇ ਤਾਂ) ਅਤੇ ਇੱਥੇ ਦਿਖਣਗੀਆਂ।
+zero_sales	ਜ਼ੀਰੋ ਮੁੱਲ ਵਿਕਰੀ
+zero_sales_help	₹0 ਕੀਮਤ ਵਾਲੀਆਂ ਆਈਟਮਾਂ ਤੇ ₹0 'ਤੇ ਨਿਪਟਾਏ ਬਿੱਲਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ (ਮੁਫ਼ਤ / ਮਾਲਕ ਦੀ ਮਰਜ਼ੀ)। ਮੂਲ ਚਾਲੂ, ਤਾਂ ਜੋ ਮੁਫ਼ਤ ਵਿਕਰੀ ਵੀ ਅਕਸਰ ਤੇ ਰੋਜ਼ ਬਹੀ ਵਿੱਚ ਦਿਖੇ।
+zero_sales_on	ਜ਼ੀਰੋ ਵਿਕਰੀ: ਚਾਲੂ
+zero_sales_off	ਜ਼ੀਰੋ ਵਿਕਰੀ: ਬੰਦ
+zero_sales_saved_on	ਜ਼ੀਰੋ ਵਿਕਰੀ ਇਜਾਜ਼ਤ ਸੰਭਾਲੀ (ਚਾਲੂ)
+zero_sales_saved_off	ਜ਼ੀਰੋ ਵਿਕਰੀ ਇਜਾਜ਼ਤ ਸੰਭਾਲੀ (ਬੰਦ)
+added	ਸ਼ਾਮਲ ਕੀਤਾ
+owes_word	ਉਧਾਰ
+selected_word	ਚੁਣਿਆ ਗਿਆ
+chip_clear_credit	ਸਾਫ਼ — ਉਧਾਰ ਦਿਓ ਜਾਂ ਐਡਵਾਂਸ ਲਓ
+chip_missing_customer	ਚੁਣਿਆ ਗਾਹਕ ਨਹੀਂ ਮਿਲਿਆ — ਫਿਰ ਚੁਣੋ
+chip_no_customer	ਅਜੇ ਕੋਈ ਗਾਹਕ ਨਹੀਂ — ਨਾਮ ਲਿਖੋ, ਫਿਰ Credit ਦਬਾਓ
+credit_summary_fmt	{} ਗਾਹਕ · ਖੁੱਲ੍ਹਾ ਉਧਾਰ {} · ਐਡਵਾਂਸ ਰੱਖਿਆ {}
+recent_label	ਹਾਲੀਆ:
+inventory	ਸਟਾਕ
+branches	ਸ਼ਾਖਾਵਾਂ
+credit_customers	ਪਾਰਟੀਆਂ (ਖਾਤਾ ਅਤੇ ਸਪਲਾਇਰ)
+customer_name_ph	ਪਾਰਟੀ ਦਾ ਨਾਂ
+new_customer_ph	ਨਵੀਂ ਪਾਰਟੀ ਦਾ ਨਾਂ
+item_price_ph	ਕੀਮਤ
+start_template	ਉਤਪਾਦ
+team	ਟੀਮ
+team_pins	ਟੀਮ ਅਤੇ ਪਿੰਨ
+my_pin_settings	ਮੇਰਾ PIN
+settings_hub_help_my_pin	ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਸਾਈਨ-ਇਨ ਵਿਅਕਤੀ ਦਾ ਅਨਲਾਕ PIN ਬਦਲੋ।
+team_self_help	ਸਿਰਫ਼ ਤੁਸੀਂ ਆਪਣਾ ਅਨਲਾਕ PIN (ਅਤੇ ਵਿਕਲਪਿਕ ਲਾਗਇਨ ਪਾਸਵਰਡ) ਬਦਲ ਸਕਦੇ ਹੋ। ਵੱਖਰੀਆਂ ਸਕਰੀਨਾਂ ਜਾਂ ਹੱਕ ਚਾਹੀਦੇ ਹੋਣ ਤਾਂ ਮਾਲਕ ਨੂੰ ਕਹੋ।
+pick	ਚੁਣੋ
+advance	ਐਡਵਾਂਸ
+owner	ਮਾਲਕ
+staff	ਸਟਾਫ਼
+photo	ਫੋਟੋ
+ok	ਠੀਕ
+this_shop	ਸਰਵਰ ਮੋਡ
+extra_till	ਕਲਾਇੰਟ ਮੋਡ
+off	ਬੰਦ
+server	ਸਰਵਰ
+client	ਕਲਾਇੰਟ
+language_currency	ਭਾਸ਼ਾ ਅਤੇ ਮੁਦਰਾ
+language	ਭਾਸ਼ਾ
+language_setup_hint	ਇਸ ਡਿਵਾਈਸ ਦੀ ਭਾਸ਼ਾ ਅਨੁਸਾਰ ਚੱਲੋ, ਜਾਂ ਆਪ ਇੱਕ ਚੁਣੋ।
+lang_follow_platform	ਡਿਵਾਈਸ ਦੀ ਭਾਸ਼ਾ ਵਰਤੋ
+lang_pick_user	ਚੁਣੀ ਹੋਈ ਭਾਸ਼ਾ ਵਰਤੋ
+lang_platform_now	ਹੁਣ ਡਿਵਾਈਸ ਦੀ ਭਾਸ਼ਾ
+selected_language	ਚੁਣੀ ਹੋਈ
+this_device	ਇਹ ਡਿਵਾਈਸ
+device_use_q	ਇਹ ਡਿਵਾਈਸ ਕਿਵੇਂ ਵਰਤੀ ਜਾਵੇਗੀ?
+choose_server	ਸਰਵਰ ਚੁਣੋ
+choose_server_hint	ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਪਹਿਲਾਂ ਹੀ ਸਰਵਰ ਹਨ। ਇੱਕ ਖੋਲ੍ਹੋ, ਜਾਂ ਦੂਜੇ ਕਾਰੋਬਾਰ ਲਈ ਨਵਾਂ ਸਰਵਰ ਬਣਾਓ।
+create_new_server	ਨਵਾਂ ਸਰਵਰ ਬਣਾਓ
+open_server	ਖੋਲ੍ਹੋ
+new_server_name_ph	ਨਵੇਂ ਸਰਵਰ ਦਾ ਨਾਂ (ਵਿਕਲਪਿਕ)
+server_remove_pin_ph	ਸਰਵਰ ਹਟਾਉਣ ਲਈ Owner PIN
+only_owner_remove_server	ਸਿਰਫ਼ Owner ਸਰਵਰ ਹਟਾ ਸਕਦਾ ਹੈ
+owner_pin_remove_server	ਸਰਵਰ ਹਟਾਉਣ ਲਈ Owner PIN ਚਾਹੀਦਾ ਹੈ
+device_setup_help	ਇਹ ਡਿਵਾਈਸ ਦੁਕਾਨ (ਸਰਵਰ) ਜਾਂ ਵਾਧੂ ਟਿੱਲ (ਕਲਾਈਂਟ) ਹੋ ਸਕਦੀ ਹੈ। ਇੱਕ ਖੋਲ੍ਹਣ ਨਾਲ ਦੂਜੀ ਮਿਟਦੀ ਨਹੀਂ। ਜੋੜਿਆ ਕਲਾਈਂਟ ਦੁਕਾਨ ਯਾਦ ਰੱਖਦਾ ਹੈ — ਹਰ ਰੀਸਟਾਰਟ ਤੇ ਜੋੜਨ ਦਾ ਕੋਡ ਨਹੀਂ। ਹਾਲੇ ਸਰਵਰ ਨਾ ਹੋਵੇ ਤਾਂ «ਬੈਕਅਪ ਵਾਪਸ ਲਿਆਓ» ਤੁਹਾਡੀ ਚੁਣੀ ਫਾਈਲ ਤੋਂ ਬਹੀ ਖੋਲ੍ਹਦਾ ਹੈ (ਜਾਂਚ ਸੈਟਿੰਗਾਂ ਰੀਸਟੋਰ ਵਰਗੀ)।
+currency	ਮੁਦਰਾ
+backup	ਬੈਕਅਪ
+use	ਵਰਤੋ
+dont_use	ਵਰਤੋ ਨਾ
+add_branch	ਸ਼ਾਖਾ ਜੋੜੋ
+add_conversion	ਤਬਦੀਲੀ ਜੋੜੋ
+add_dishes_items	ਆਈਟਮਾਂ ਜੋੜੋ
+add_item_plain	ਆਈਟਮ ਜੋੜੋ
+add_note	ਨੋਟ ਜੋੜੋ
+add_opening_balance	ਸ਼ੁਰੂਆਤੀ ਬਕਾਇਆ ਜੋੜੋ
+add_staff	ਸਟਾਫ਼ ਜੋੜੋ
+add_unit	ਇਕਾਈ ਜੋੜੋ
+add_use_name	ਇਹ ਨਾਂ ਜੋੜੋ / ਵਰਤੋ
+allow_extra_tills	ਵਾਧੂ ਟਿੱਲਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ
+amend	ਸੋਧ
+apply_country_pack	ਦੇਸ਼ ਪੈਕ ਲਾਗੂ ਕਰੋ
+datetime_appearance	ਤਾਰੀਖ਼ ਤੇ ਸਮੇਂ ਦੀ ਦਿੱਖ
+datetime_appearance_help	ਬਹੀ ਅੰਦਰ ਸਾਲ-ਪਹਿਲਾਂ RFC3339 ਰੱਖਦੀ ਹੈ। ਇਹ ਸਿਰਫ਼ ਬਿੱਲਾਂ, ਰਿਪੋਰਟਾਂ ਤੇ ਸਕ੍ਰੀਨ 'ਤੇ ਤਾਰੀਖ਼ ਤੇ ਘੜੀ ਦੀ ਦਿੱਖ ਬਦਲਦੇ ਹਨ।
+datetime_example	ਹੁਣ ਦੀ ਮਿਸਾਲ: {ex}
+date_order	ਤਾਰੀਖ਼ ਦਾ ਕ੍ਰਮ
+date_order_dmy	ਦਿ/ਮ/ਸ
+date_order_mdy	ਮ/ਦਿ/ਸ
+date_order_ymd	ਸ-ਮ-ਦਿ
+time_format	ਘੜੀ
+time_format_24h	24 ਘੰਟੇ
+time_format_12h	12 ਘੰਟੇ
+attach_bill_photo	ਬਿੱਲ ਫੋਟੋ ਲਗਾਓ
+attach_pdf	PDF ਲਗਾਓ
+attach_photo	ਫੋਟੋ ਲਗਾਓ
+attachments_last_expense	ਅਟੈਚਮੈਂਟ (ਆਖਰੀ ਖਰਚ)
+bank	ਬੈਂਕ
+bank_in	ਬੈਂਕ ਵਿੱਚ ਪਾਓ
+bank_out	ਬੈਂਕ ਤੋਂ ਕੱਢੋ
+bank_reconciliation	ਬੈਂਕ ਮਿਲਾਨ
+bank_to_till	ਬੈਂਕ → ਟਿੱਲ
+book_add_dish	ਬਹੀ — ਆਈਟਮ ਜੋੜੋ
+book_opening_credit	ਬੁੱਕ — ਸ਼ੁਰੂਆਤੀ ਉਧਾਰ
+branch_name_sell_ph	ਜਿਸ ਸ਼ਾਖਾ ਤੋਂ ਵੇਚਣਾ ਹੈ ਉਸਦਾ ਨਾਂ
+bring_my_book	ਮੇਰੀ ਬਹੀ ਲਿਆਓ
+business_tax_id_ph	ਕਾਰੋਬਾਰ ਟੈਕਸ ਆਈਡੀ
+caption_bank	ਬੈਂਕ
+caption_bills	ਬਿੱਲ
+caption_outstanding	ਬਕਾਇਆ
+caption_payments_today	ਅੱਜ ਦੇ ਭੁਗਤਾਨ
+caption_today	ਅੱਜ
+card_amount_ph	ਕਾਰਡ ਰਕਮ
+cash_amount_ph	ਨਕਦ ਰਕਮ
+cash_memo	ਕੈਸ਼ ਮੀਮੋ
+choose_icon	ਆਈਕਨ ਚੁਣੋ
+choose_logo	ਲੋਗੋ ਚੁਣੋ
+clear_icon	ਆਈਕਨ ਹਟਾਓ
+clear_photo	ਫੋਟੋ ਹਟਾਓ
+copy_day_book_csv	ਰੋਜ਼ ਬਹੀ CSV ਕਾਪੀ
+copy_day_close	ਦਿਨ ਬੰਦ ਕਾਪੀ ਕਰੋ
+copy_items_csv	ਆਈਟਮ CSV ਕਾਪੀ
+copy_outstanding_csv	ਬਕਾਇਆ CSV ਕਾਪੀ
+copy_parties_csv	ਪਾਰਟੀ CSV ਕਾਪੀ
+copy_party_ledger_csv	ਪਾਰਟੀ ਖਾਤਾ CSV ਕਾਪੀ
+copy_receipt	ਰਸੀਦ ਕਾਪੀ ਕਰੋ
+share_whatsapp	ਵਟਸਐਪ ਸਾਂਝਾ
+lan_pages_heading	Wi‑Fi 'ਤੇ ਗਾਹਕ ਸਫ਼ੇ
+lan_pages_help	ਇਸ ਦੁਕਾਨ ਦੇ Wi‑Fi 'ਤੇ ਗਾਹਕ ਸਫ਼ੇ ਡਿਸਪਲੇ ਬੋਰਡ ਤੇ ਰਾਇ ਲਈ ਚੱਲਦੇ ਹਨ। ਮੋਬਾਈਲ ਡਾਟਾ ਵਾਲਿਆਂ ਨੂੰ ਬਾਅਦ ਵਿੱਚ Cloud ਚਾਹੀਦਾ। ਕਾਰਡ ਮਸ਼ੀਨ ਜਾਂ ਭੁਗਤਾਨ ਲਿੰਕ ਵਿਕਲਪਿਕ ਹੈ ਤੇ ਕਾਊਂਟਰ ਨੂੰ ਕਦੇ ਨਹੀਂ ਰੋਕਦਾ।
+diag_send_heading	ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਸਾਂਝਾ ਕਰੋ
+crm_heading	ਗਾਹਕ ਤੇ ਸੁਨੇਹੇ
+crm_help	ਜਨਮਦਿਨ, ਲਾਇਲਟੀ — SMS/WhatsApp ਕਤਾਰ. {name}, {points}. ਮਾਲਕ ਭੇਜਦਾ ਹੈ.
+crm_queue_sms	SMS ਕਤਾਰ
+crm_queue_wa	WhatsApp ਕਤਾਰ
+crm_seg_bday_week	ਜਨਮਦਿਨ ਹਫ਼ਤਾ
+crm_seg_bday_month	ਜਨਮਦਿਨ ਮਹੀਨਾ
+crm_seg_phone	ਫ਼ੋਨ ਵਾਲੇ
+crm_seg_loyalty	ਲਾਇਲਟੀ
+crm_seg_inactive	ਨਿਸ਼ਕਿਰਿਆ
+crm_seg_top	ਟਾਪ ਖਰਚ
+birthday_ph	ਜਨਮਦਿਨ (MM-DD ਜਾਂ YYYY-MM-DD)
+crm_message_ph	ਜਨਮਦਿਨ ਮੁਬਾਰਕ {name}! ਤੁਹਾਡੇ ਕੋਲ {points} ਅੰਕ ਹਨ।
+till_apply_redeem	ਬਿਲ 'ਤੇ ਲਾਗੂ
+till_clear_redeem	ਰਿਡੀਮ ਹਟਾਓ
+till_wallet_topup	ਵਾਲਿਟ ਟਾਪ-ਅੱਪ
+till_issue_voucher	ਵਾਊਚਰ ਜਾਰੀ
+till_points_ph	ਰਿਡੀਮ ਅੰਕ
+till_wallet_ph	ਵਾਲਿਟ ਖਰਚ
+till_voucher_code_ph	ਵਾਊਚਰ ਕੋਡ
+till_voucher_amt_ph	ਵਾਊਚਰ ਰਕਮ (ਖਾਲੀ = ਸਭ)
+till_wallet_topup_ph	ਵਾਲਿਟ ਟਾਪ-ਅੱਪ ਰਕਮ
+till_voucher_issue_amt_ph	ਨਵੀਂ ਵਾਊਚਰ ਰਕਮ
+till_voucher_issue_code_ph	ਨਵਾਂ ਵਾਊਚਰ ਕੋਡ
+bulk_price_apply	ਬਲਕ ਕੀਮਤ ਲਾਗੂ
+copy_report	ਰਿਪੋਰਟ ਕਾਪੀ ਕਰੋ
+counted_cash_ph	ਦਰਾਜ਼ ਵਿੱਚ ਗਿਣੀ ਨਕਦੀ
+country_tax	ਦੇਸ਼ ਤੇ ਟੈਕਸ
+create_backup	ਬੈਕਅਪ ਬਣਾਓ
+credit_limit_heading	ਉਧਾਰ ਸੀਮਾ (ਚੁਣੀ / ਨਾਮ ਵਾਲੀ ਪਾਰਟੀ)
+delete_party	ਚੁਣੀ ਪਾਰਟੀ ਮਿਟਾਓ
+done_open_books	ਹੋ ਗਿਆ — ਬਹੀਆਂ ਖੋਲ੍ਹੋ
+drawer_count	ਦਰਾਜ਼ ਗਿਣਤੀ (ਵਿਕਲਪਿਕ)
+expense_heading	ਖਰਚ
+export_day	ਦਿਨ ਐਕਸਪੋਰਟ ਕਰੋ
+extra_note_bill_ph	ਇਸ ਬਿੱਲ / ਵਿਕਰੀ 'ਤੇ ਵਾਧੂ ਨੋਟ
+extra_tills_heading	ਵਾਧੂ ਟਿੱਲ
+other_devices_help_heading	ਹੋਰ ਡਿਵਾਈਸਾਂ ਸੈੱਟ ਕਰੋ
+other_devices_help	ਇਸ ਡਿਵਾਈਸ (ਸਰਵਰ) 'ਤੇ: ਹੋਰ ਡਿਵਾਈਸ → ਵਾਧੂ ਟਿੱਲਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਪੇਅਰਿੰਗ ਕੋਡ ਤੇ Wi‑Fi ਪਤਾ ਨੋਟ ਕਰੋ। ਜੇ ਦਿਖੇ ਤਾਂ ਹੋਰ ਡਿਵਾਈਸਾਂ ਨੂੰ ਜੁੜਨ ਦਿਓ ਦਬਾਓ। ਕੰਪਿਊਟਰ 'ਤੇ, ਇਸ ਕੰਪਿਊਟਰ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ ਦਬਾਓ। ਹਰ ਦੂਜੇ ਡਿਵਾਈਸ 'ਤੇ: ਐਪ ਇੰਸਟਾਲ ਕਰੋ, ਕਲਾਇੰਟ ਮੋਡ ਚੁਣੋ, ਦੁਕਾਨ ਦਾ ਸਰਵਰ ਲੱਭੋ (ਜਾਂ ਪਤਾ ਲਿਖੋ), ਪੇਅਰਿੰਗ ਕੋਡ ਦਿਓ, ਹੁਣੇ ਜੋੜੋ। Wi‑Fi ਕੱਟੇ ਤਾਂ ਆਰਡਰ ਡਿਵਾਈਸ 'ਤੇ ਉਡੀਕਦੇ ਹਨ ਤੇ ਸਰਵਰ ਮੁੜ ਜਵਾਬ ਦੇਵੇ ਤਾਂ ਚਲੇ ਜਾਂਦੇ ਹਨ। ਵਾਧੂ ਪ੍ਰਿੰਟਰ ਸਰਵਰ 'ਤੇ ਲਾਏ ਜਾਂਦੇ ਹਨ (ਸੈਟਿੰਗਾਂ → ਪ੍ਰਿੰਟਰ) — ਵਾਧੂ ਟਿੱਲ ਬਿੱਲ ਉੱਥੇ ਭੇਜਦੇ ਹਨ।
+forget_shop	ਇਹ ਦੁਕਾਨ ਭੁੱਲੋ
+goods_received	ਸਾਮਾਨ ਪ੍ਰਾਪਤ
+import_day	ਦਿਨ ਇੰਪੋਰਟ ਕਰੋ
+import_items_csv_plain	ਆਈਟਮ CSV ਇੰਪੋਰਟ…
+import_parties_csv	ਪਾਰਟੀ CSV ਇੰਪੋਰਟ…
+item_name	ਆਈਟਮ ਦਾ ਨਾਂ
+login_id_ph	ਲਾਗਇਨ ਆਈਡੀ
+mark_cleared	ਕਲੀਅਰ ਨਿਸ਼ਾਨ ਲਗਾਓ
+new_party_clear	ਨਵੀਂ ਪਾਰਟੀ (ਫਾਰਮ ਸਾਫ਼ ਕਰੋ)
+new_party_kind_supplier_ph	ਨਵੀਂ ਪਾਰਟੀ ਦੀ ਕਿਸਮ (ਸਪਲਾਇਰ)
+next_order	ਅਗਲਾ ਆਰਡਰ (ਡੈਸਕ ਸਾਫ਼)
+note_gstin_ph	ਨੋਟ / GSTIN / ਸਮਝੌਤਾ ਰਿਮਾਈਂਡਰ
+notes_attach_party	ਨੋਟ ਤੇ ਅਟੈਚਮੈਂਟ (ਚੁਣੀ ਪਾਰਟੀ)
+notes_attach_sale	ਨੋਟ ਤੇ ਅਟੈਚਮੈਂਟ (ਚੁਣੀ ਵਿਕਰੀ)
+on_account_ap	ਖਾਤੇ 'ਤੇ (AP)
+org_optional_ph	ਸੰਸਥਾ (ਵਿਕਲਪਿਕ)
+paid_by	ਭੁਗਤਾਨ ਕਿਸ ਤੋਂ
+paid_now	ਹੁਣ ਭੁਗਤਾਨ
+pair_now	ਹੁਣ ਜੋੜੋ
+pairing_code_ph	ਜੋੜੀ ਕੋਡ
+party_name_selected_ph	ਪਾਰਟੀ ਦਾ ਨਾਂ (ਜਾਂ ਚੁਣਿਆ ਵਰਤੋ)
+password_ph	ਪਾਸਵਰਡ
+pay_ap_card	AP ਕਾਰਡ ਨਾਲ ਦਿਓ
+pay_ap_cash	AP ਨਕਦ ਦਿਓ
+pay_ap_heading	ਸਾਨੂੰ ਉਨ੍ਹਾਂ ਨੂੰ ਦੇਣਾ (AP)
+pay_ap_upi	AP UPI ਦਿਓ
+pay_selected_heading	ਚੁਣਿਆ ਚੁਕਾਓ (ਕਰਜ਼ਾ ਨਿਪਟਾਓ / ਐਡਵਾਂਸ)
+print_open	ਛਾਪੋ / ਖੋਲ੍ਹੋ
+reason_amend_ph	ਸੋਧ / ਰੱਦ / ਵਾਪਸੀ ਦਾ ਕਾਰਨ
+reason_note_ph	ਕਾਰਨ / ਨੋਟ (ਖਰਾਬੀ, ਗਿਣਤੀ, …)
+record_day_close	ਦਿਨ ਬੰਦ ਦਰਜ ਕਰੋ
+business_day	«ਅੱਜ» ਕਦੋਂ ਨਵੇਂ ਸਿਰਿਓਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?
+business_day_help	«ਦਿਨ ਬੰਦ ਤੱਕ» ਚੁਣਨ 'ਤੇ «ਰੋਜ਼ ਬਹੀ» ਅੱਧੀ ਰਾਤ ਤੋਂ ਬਾਅਦ ਵੀ ਚੱਲਦੀ ਰਹਿੰਦੀ ਹੈ, ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਦਿਨ ਬੰਦ ਦਰਜ ਨਹੀਂ ਕਰਦੇ। «ਕੈਲੰਡਰ ਦੀ ਅੱਧੀ ਰਾਤ» ਚੁਣਨ 'ਤੇ ਦਿਨ ਸਥਾਨਕ ਸਮੇਂ ਅਨੁਸਾਰ ਰਾਤ 00:00 ਵਜੇ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ।
+biz_day_until_close	ਦਿਨ ਬੰਦ ਤੱਕ
+biz_day_midnight	ਕੈਲੰਡਰ ਦੀ ਅੱਧੀ ਰਾਤ
+business_day_saved	ਕਾਰੋਬਾਰੀ ਦਿਨ ਸੇਵ ਹੋਇਆ
+report_day_lens	«ਅੱਜ» ਨੂੰ ਇਸ ਤਰ੍ਹਾਂ ਵੇਖੋ
+report_day_lens_help	ਸਿਰਫ਼ ਵੇਖਣ ਲਈ — ਇਸ ਨਾਲ ਇਹ ਨਹੀਂ ਬਦਲਦਾ ਕਿ «ਦਿਨ ਬੰਦ» ਕਦੋਂ «ਅੱਜ» ਨੂੰ ਨਵੇਂ ਸਿਰਿਓਂ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ। «ਦਿਨ ਬੰਦ ਅਨੁਸਾਰ» ਪਿਛਲੇ ਦਿਨ ਬੰਦ ਤੋਂ ਗਿਣਦਾ ਹੈ; «ਅੱਧੀ ਰਾਤ ਅਨੁਸਾਰ» ਸਥਾਨਕ ਸਮੇਂ ਅਨੁਸਾਰ ਰਾਤ 00:00 ਵਜੇ ਕੱਟਦਾ ਹੈ।
+report_lens_day_close	ਦਿਨ ਬੰਦ ਅਨੁਸਾਰ
+report_lens_midnight	ਅੱਧੀ ਰਾਤ ਅਨੁਸਾਰ
+refresh_from_shop	ਦੁਕਾਨ ਤੋਂ ਤਾਜ਼ਾ ਕਰੋ
+refund	ਵਾਪਸੀ
+remove_selected	ਚੁਣਿਆ ਹਟਾਓ
+request_bill	ਬਿੱਲ ਮੰਗੋ
+restaurant_name_ph	ਦੁਕਾਨ ਦਾ ਨਾਮ (ਵਿਕਲਪਿਕ)
+restore_backup	ਬੈਕਅਪ ਵਾਪਸ ਲਿਆਓ
+role_both	ਦੋਵੇਂ
+role_admin	ਐਡਮਿਨ
+role_cashier	ਕੈਸ਼ੀਅਰ
+role_customer	ਗਾਹਕ
+role_manager	ਮੈਨੇਜਰ
+history_retention	ਕਾਰੋਬਾਰ ਦਾ ਇਤਿਹਾਸ
+history_retention_help	ਪੁਰਾਣੀ ਵਿਕਰੀ ਤੇ ਪੁਰਾਣੀਆਂ ਟਿਕਟਾਂ ਆਪਣੇ-ਆਪ ਸਾਫ਼ ਕਰੋ। ਦਵਾਈਆਂ, ਸਟਾਫ਼ ਤੇ ਸੈਟਿੰਗਾਂ ਰਹਿੰਦੀਆਂ ਹਨ। ਹੁਣੇ ਸਾਫ਼ ਕਰੋ ਸਾਰੀਆਂ ਕਾਰੋਬਾਰੀ ਕਤਾਰਾਂ ਮਿਟਾਉਂਦਾ ਹੈ ਤੇ ਸੈਟਅੱਪ ਰੱਖਦਾ ਹੈ।
+history_off	ਰੱਖੋ
+history_day_close	ਦਿਨ ਬੰਦ ਹੋਣ 'ਤੇ
+history_after_hours	ਘੰਟਿਆਂ ਬਾਅਦ
+history_hours_ph	ਘੰਟੇ (1–168, ਮੂਲ 4)
+history_hours_save	ਘੰਟੇ ਸਾਂਭੋ
+history_clear_now	ਇਤਿਹਾਸ ਹੁਣੇ ਸਾਫ਼ ਕਰੋ
+history_hours_saved	ਇਤਿਹਾਸ ਦੇ ਘੰਟੇ ਸਾਂਭੇ
+rollup	ਰੋਲ-ਅੱਪ
+save_brand	ਬ੍ਰਾਂਡ ਸੇਵ ਕਰੋ
+save_business_id	ਕਾਰੋਬਾਰ ਆਈਡੀ ਤੇ ਸੇਵਾ % ਸੇਵ ਕਰੋ
+save_features	ਚੁਣੇ ਸਟਾਫ਼ ਦੀਆਂ ਸਹੂਲਤਾਂ ਸੇਵ ਕਰੋ
+save_features_named	{name} ਸਾਂਭੋ
+save_features_ok	{name} ਦਾ ਸੈਟਅੱਪ ਸਾਂਭਿਆ
+save_names	ਨਾਂ ਸੇਵ ਕਰੋ
+second_way	ਦੂਜਾ ਤਰੀਕਾ
+server_ip_ph	ਸਰਵਰ IP (ਜਿਵੇਂ 192.168.1.10)
+set_credit_limit	ਉਧਾਰ ਸੀਮਾ ਤੈਅ ਕਰੋ
+set_login_selected	ਚੁਣੇ 'ਤੇ ਲਾਗਇਨ ਲਗਾਓ
+set_login_named	{name} 'ਤੇ ਲਾਗਇਨ ਲਗਾਓ
+shop	ਦੁਕਾਨ
+show	ਦਿਖਾਓ
+spreadsheet_csv	ਸਪ੍ਰੈਡਸ਼ੀਟ (CSV)
+start_fresh	ਨਵੇਂ ਸਿਰੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ
+stop_extra_tills	ਵਾਧੂ ਟਿੱਲ ਬੰਦ ਕਰੋ
+backup_auto	ਹਰ ਰੋਜ਼ ਆਪਣੇ-ਆਪ ਬੈਕਅੱਪ · ਆਖ਼ਰੀ {when} · ਆਖ਼ਰੀ 14 ਦਿਨ {dir} ਵਿੱਚ ਰੱਖੇ ਜਾਂਦੇ ਹਨ।
+backup_auto_none	ਹਰ ਰੋਜ਼ ਆਪਣੇ-ਆਪ ਬੈਕਅੱਪ — ਪਹਿਲਾ ਥੋੜ੍ਹੀ ਦੇਰ ਵਿੱਚ ਚੱਲੇਗਾ।
+backup_copy_to	ਕਾਪੀਆਂ {dir} ਵਿੱਚ ਵੀ ਜਾਂਦੀਆਂ ਹਨ।
+backup_copy_btn	ਬੈਕਅੱਪ ਇੱਕ ਫੋਲਡਰ ਵਿੱਚ ਵੀ ਕਾਪੀ ਕਰੋ…
+autostart_off	ਇਸ ਕੰਪਿਊਟਰ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ
+autostart_on	ਇਸ ਕੰਪਿਊਟਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ✓ — ਬੰਦ ਕਰਨ ਲਈ ਦਬਾਓ
+autostart_done_on	ਹੁਣ ਕੰਪਿਊਟਰ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹੀ ਐਪ ਖੁੱਲ੍ਹੇਗੀ — ਬਿਜਲੀ ਜਾਣ ਤੋਂ ਬਾਅਦ ਵੀ ਦੁਕਾਨ ਦਾ ਸਰਵਰ ਮੁੜ ਚੱਲੇਗਾ।
+autostart_done_off	ਹੁਣ ਕੰਪਿਊਟਰ ਸ਼ੁਰੂ ਹੋਣ 'ਤੇ ਐਪ ਨਹੀਂ ਖੁੱਲ੍ਹੇਗੀ।
+device_forgotten	ਦੁਕਾਨ ਨੇ ਇਹ ਡਿਵਾਈਸ ਹਟਾ ਦਿੱਤੀ — ਦੁਕਾਨ ਦੇ ਮੌਜੂਦਾ ਕੋਡ ਨਾਲ ਮੁੜ ਜੋੜੋ। ਉਡੀਕਦੇ ਆਰਡਰ ਸਾਂਭੇ ਹੋਏ ਹਨ।
+lan_offline	ਆਫ਼ਲਾਈਨ
+forget_device	ਭੁੱਲ ਜਾਓ
+last_seen	ਆਖ਼ਰੀ ਵਾਰ
+copy_pair_code	ਜੋੜਨ ਕੋਡ ਕਾਪੀ ਕਰੋ
+new_pair_code	ਨਵਾਂ ਜੋੜਨ ਕੋਡ
+pair_finishing	ਜੋੜਨਾ ਪੂਰਾ ਹੋ ਰਿਹਾ ਹੈ… ਦੁਕਾਨ ਦੀਆਂ ਵਹੀਆਂ ਲਾਗੂ ਹੋ ਰਹੀਆਂ ਹਨ
+pair_opening	ਟਿੱਲ ਖੁੱਲ੍ਹ ਰਿਹਾ ਹੈ…
+lan_offline_waiting	ਆਫ਼ਲਾਈਨ · {n} ਉਡੀਕ ਵਿੱਚ
+lan_connecting	ਦੁਕਾਨ ਨਾਲ ਜੁੜ ਰਿਹਾ ਹੈ…
+lan_live	ਲਾਈਵ
+lan_sending	{n} ਭੇਜੇ ਜਾ ਰਹੇ ਹਨ
+lan_sign_in_to_send	{n} ਭੇਜਣ ਲਈ ਮੁੜ ਸਾਈਨ ਇਨ ਕਰੋ
+lan_pair_again	ਇਸ ਡਿਵਾਈਸ ਨੂੰ ਮੁੜ ਜੋੜੋ
+lan_update_app	ਐਪ ਅੱਪਡੇਟ ਕਰੋ — ਇਸ ਡਿਵਾਈਸ ਅਤੇ ਦੁਕਾਨ ਦੇ ਸਰਵਰ ਦੇ ਵਰਜਨ ਵੱਖਰੇ ਹਨ
+allow_firewall	ਹੋਰ ਡਿਵਾਈਸਾਂ ਨੂੰ ਜੁੜਨ ਦਿਓ
+firewall_blocked	ਇਸ ਕੰਪਿਊਟਰ ਦਾ ਫ਼ਾਇਰਵਾਲ ਹੋਰ ਡਿਵਾਈਸਾਂ ਨੂੰ ਰੋਕ ਰਿਹਾ ਹੈ — “ਹੋਰ ਡਿਵਾਈਸਾਂ ਨੂੰ ਜੁੜਨ ਦਿਓ” ਦਬਾਓ।
+firewall_waiting	ਐਡਮਿਨ ਇਜਾਜ਼ਤ ਦੀ ਉਡੀਕ…
+lan_join_help	ਹੋਰ ਡਿਵਾਈਸਾਂ ਇਸ ਨਾਲ ਜੁੜ ਸਕਦੀਆਂ ਹਨ — ਜੋੜਨ ਦਾ ਕੋਡ {code}। ਦੂਜੀ ਡਿਵਾਈਸ 'ਤੇ ਕਲਾਇੰਟ ਮੋਡ ਚੁਣੋ, ਫਿਰ ਦੁਕਾਨ ਦਾ ਸਰਵਰ ਲੱਭੋ, ਜਾਂ ਇਹ ਪਤਾ ਲਿਖੋ: {addr}
+lan_pair_status	ਵਾਈ‑ਫਾਈ {addr}
+lan_join_help_no_addr	ਪਤਾ ਲੈਣ ਲਈ ਇਸ ਡਿਵਾਈਸ ਨੂੰ Wi‑Fi ਨਾਲ ਜੋੜੋ।
+lan_not_listening	ਹੁਣ ਡਿਵਾਈਸਾਂ ਨਹੀਂ ਜੁੜ ਰਹੀਆਂ — ਸ਼ਾਇਦ ਕੋਈ ਹੋਰ ਪ੍ਰੋਗਰਾਮ ਪੋਰਟ {port} ਵਰਤ ਰਿਹਾ ਹੈ। ਐਪ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।
+lan_tills_off	ਵਾਧੂ ਟਿੱਲ ਬੰਦ ਹਨ। ਇਸ ਦੁਕਾਨ ਦੇ ਖਾਤੇ ਇਸੇ ਡਿਵਾਈਸ 'ਤੇ ਰਹਿੰਦੇ ਹਨ। ਜੇ ਕੋਈ ਹੋਰ ਡਿਵਾਈਸ ਵੀ ਆਰਡਰ ਲਵੇ ਜਾਂ ਬਿੱਲ ਬਣਾਏ, ਤਾਂ ਵਾਧੂ ਟਿੱਲਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।
+paired_with	{url} 'ਤੇ ਦੁਕਾਨ ਨਾਲ ਜੁੜਿਆ
+not_paired	ਜੁੜਿਆ ਨਹੀਂ — ਦੁਕਾਨ ਦੇ ਸਰਵਰ ਨਾਲ ਜੋੜੋ।
+choose_device_use	ਚੁਣੋ ਕਿ ਇਹ ਡਿਵਾਈਸ ਕਿਵੇਂ ਵਰਤੀ ਜਾਵੇਗੀ।
+paired_note	ਜੁੜ ਗਿਆ। ਵੇਚਣ ਲਈ ਖੋਲ੍ਹੋ, ਜਾਂ ਦੁਕਾਨ ਤੋਂ ਤਾਜ਼ਾ ਜਾਣਕਾਰੀ ਲਈ ਤਾਜ਼ਾ ਕਰੋ।
+last_update_at	ਦੁਕਾਨ ਤੋਂ ਆਖ਼ਰੀ ਅੱਪਡੇਟ: {time}।
+pair_intro	ਸਰਵਰ ਲੱਭੋ, ਜਾਂ ਉਸ ਦਾ ਪਤਾ ਅਤੇ ਜੋੜੀ ਕੋਡ ਲਿਖੋ।
+queue_waiting	ਦੁਕਾਨ ਤੱਕ ਪਹੁੰਚਣ ਦੀ ਉਡੀਕ ਵਿੱਚ ({n}):
+queue_tries	{n} ਵਾਰ ਕੋਸ਼ਿਸ਼ · ਆਖਰੀ ਜਵਾਬ: {e}
+save_backup_copy	ਬੈਕਅੱਪ ਦੀ ਕਾਪੀ ਸੰਭਾਲੋ…
+backup_copy_saved	ਬੈਕਅੱਪ ਕਾਪੀ ਸੰਭਾਲੀ ਗਈ — ਇਸਨੂੰ ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਰੱਖੋ (USB ਸਟਿੱਕ ਜਾਂ ਹੋਰ ਡਿਵਾਈਸ)
+backup_copy_overdue	{n} ਦਿਨਾਂ ਤੋਂ ਕੋਈ ਬੈਕਅੱਪ ਕਾਪੀ ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਗਈ — ਸੈਟਿੰਗਾਂ → ਬੈਕਅੱਪ
+backup_copy_failed	ਬੈਕਅੱਪ ਕਾਪੀ ਉੱਥੇ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ — ਹੋਰ ਥਾਂ ਚੁਣੋ
+clock_off	ਇਸ ਡਿਵਾਈਸ ਦੀ ਘੜੀ ਦੁਕਾਨ ਦੇ ਸਰਵਰ ਤੋਂ {min} ਮਿੰਟ ਵੱਖਰੀ ਹੈ — ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਸਹੀ ਸਮਾਂ ਲਗਾਓ
+printers_heading	ਇਸ ਡਿਵਾਈਸ ਦੇ ਪ੍ਰਿੰਟਰ
+printers_help	ਪ੍ਰਿੰਟਰ ਲੱਭੋ, ਚੁਣਨ ਲਈ ਇੱਕ ਦਬਾਓ, ਫਿਰ ਸਿਰਫ਼ ਉਸੇ ਡਿਵਾਈਸ 'ਤੇ ਟੈਸਟ ਸਫ਼ਾ ਛਾਪੋ। ਬਿੱਲ ਪ੍ਰਿੰਟਰ: ਬਿੱਲ ਤੇ ਪਰਚੀ ਫ਼ਾਰਮੈਟ → ਬਿੱਲ।
+printers_host_only	ਪ੍ਰਿੰਟਰ ਦੁਕਾਨ ਦੇ ਡਿਵਾਈਸ (ਸਰਵਰ) 'ਤੇ ਲਾਏ ਜਾਂਦੇ ਹਨ। ਇਹ ਟਿੱਲ ਬਿੱਲ ਤੇ ਪੁਰਾਣੀਆਂ ਟਿਕਟਾਂ ਉੱਥੇ ਭੇਜਦਾ ਹੈ — ਲੱਭੋ / ਜੋੜੋ / ਸੌਂਪੋ ਸਰਵਰ 'ਤੇ ਹੀ ਰਹਿੰਦੇ ਹਨ। ਟੈਸਟ ਸਫ਼ਾ ਤੇ ਬਿੱਲ ਛਪਾਈ ਦਾ ਆਕਾਰ ਸਰਵਰ ਨੂੰ ਜਾਂਦੇ ਹਨ।
+printers_find_heading	ਪ੍ਰਿੰਟਰ
+printers_find_tip	ਖੋਜ ਇਸ ਡਿਵਾਈਸ ਨੂੰ ਸਕੈਨ ਕਰਕੇ ਸੂਚੀ ਅੱਪਡੇਟ ਰੱਖਦੀ ਹੈ। ਸਿਸਟਮ ਪ੍ਰਿੰਟਰ ਪਹਿਲਾਂ; ਨੈੱਟਵਰਕ ਸਕੈਨ ਪਿਛੋਕੜ ਵਿੱਚ ਚੱਲ ਸਕਦੀ ਹੈ।
+printers_pool_empty	(ਹਾਲੇ ਕੋਈ ਨਹੀਂ — ਹੇਠਾਂ ਜੋੜੋ)
+printer_assign_dd	{place} ਲਈ ਪ੍ਰਿੰਟਰ ਚੁਣੋ
+printer_assign_pick	ਅਸਲ ਪ੍ਰਿੰਟਰ ਚੁਣੋ
+printer_profile_heading	ਲੇਆਉਟ
+vp_delivery_heading	ਡਿਲੀਵਰੀ
+vp_delivery_help	ਇਹ ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਕੰਮ ਕਿਵੇਂ ਭੇਜਦਾ ਹੈ — OS ਦਸਤਾਵੇਜ਼, ਕੱਚੇ ਬਾਈਟ ਜਾਂ ESC/POS। ਪਰਚੀ ਦੀ ਸਮੱਗਰੀ (ਅੱਖਰ ਆਕਾਰ, ਲਪੇਟ, ਹਾਸ਼ੀਏ) ਬਿੱਲ / ਪਰਚੀ ਫ਼ਾਰਮੈਟ ਤੈਅ ਕਰਦਾ ਹੈ, ਇਹ ਨਹੀਂ।
+vp_delivery_spooler	OS ਦਸਤਾਵੇਜ਼ (ਸਿਸਟਮ ਸਪੂਲਰ)
+vp_delivery_escpos	ESC/POS ਥਰਮਲ ਕਮਾਂਡ
+virtual_printer_new	ਨਵਾਂ ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ
+virtual_printer_selected	“{name}” ਸੋਧ — ਸੂਚੀ ਵਿੱਚ ਦੂਜੇ ’ਤੇ ਟੈਪ ਕਰਕੇ ਬਦਲੋ
+config_layout_portrait	ਪੋਰਟਰੇਟ
+config_layout_landscape	ਲੈਂਡਸਕੇਪ
+config_send_os	ਸਿਸਟਮ ਸਪੂਲਰ
+config_send_escpos	ESC/POS
+virtual_printers_heading	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ
+virtual_printers_empty	ਹਾਲੇ ਕੋਈ ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਨਹੀਂ — ਹੇਠਾਂ ਮੁੱਲ ਸੈੱਟ ਕਰਕੇ ਸੰਭਾਲੋ। ਕੁਝ ਹੋਣ ਤੋਂ ਬਾਅਦ ਸੂਚੀ ਵਿੱਚ ਟੈਪ ਕਰਕੇ ਸੋਧੋ।
+virtual_printer_name_ph	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਨਾਂ (ਵਿਕਲਪਿਕ)
+virtual_printer_create	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਬਣਾਓ
+virtual_printer_save	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਸੰਭਾਲੋ
+virtual_printer_delete	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਹਟਾਓ
+virtual_printer_created	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ “{name}” ਬਣਾਇਆ
+virtual_printer_deleted	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ “{name}” ਹਟਾਇਆ
+virtual_printer_updated	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਅੱਪਡੇਟ ਹੋਇਆ
+virtual_printer_updated_named	ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ “{name}” ਅੱਪਡੇਟ ਹੋਇਆ
+virtual_draft_layout	ਅਗਲੇ ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਲਈ ਮੁੱਲ ਸੈੱਟ
+virtual_need_real	ਪਹਿਲਾਂ ਅਸਲ ਪ੍ਰਿੰਟਰ ਚੁਣੋ
+virtual_need_select	ਹਟਾਉਣ ਲਈ ਵਰਚੁਅਲ ਪ੍ਰਿੰਟਰ ਚੁਣੋ
+real_printer_selected	ਅਸਲ ਪ੍ਰਿੰਟਰ: {name}
+route_editing	ਸੋਧ ਰਹੇ ਹਾਂ: {name}
+route_cleared	{name} ਸਾਫ਼ ਕੀਤਾ
+route_tap_selected	ਚੁਣਿਆ
+printer_target_ph	ਪਤਾ ਜਾਂ ਸਿਸਟਮ ਨਾਂ
+printer_target_default	ਡਿਫੌਲਟ ਪ੍ਰਿੰਟਰ
+route_bill	ਬਿੱਲ
+station_print_pick_first	ਪਹਿਲਾਂ ਦਵਾਖ਼ਾਨੇ ਦਾ ਹਿੱਸਾ ਚੁਣੋ
+bill_printers_dd	ਬਿੱਲ ਦੇ ਪ੍ਰਿੰਟਰ
+bill_printers_dd_n	ਬਿੱਲ ਲਈ {n} ਪ੍ਰਿੰਟਰ · ਬਦਲਣ ਲਈ ਦਬਾਓ
+printer_mode_first	ਜੋ ਪਹਿਲਾਂ ਚੱਲੇ
+printer_mode_all	ਸਭ 'ਤੇ ਛਾਪੋ
+station_vp_attached	ਪ੍ਰਿੰਟਰ ਜੋੜਿਆ
+station_vp_detached	ਸਟੇਸ਼ਨ ਤੋਂ ਪ੍ਰਿੰਟਰ ਹਟਾਇਆ
+print_test_page	ਟੈਸਟ ਪੰਨਾ ਛਾਪੋ
+no_printer_assigned	ਕੋਈ ਪ੍ਰਿੰਟਰ ਨਹੀਂ
+test_page_pick_first	ਪਹਿਲਾਂ ਟੈਸਟ ਪ੍ਰਿੰਟਰ ਚੁਣੋ — ਫਿਰ ਟੈਸਟ ਪੰਨਾ ਛਾਪੋ
+test_printers_dd	ਟੈਸਟ ਪੰਨੇ ਦੇ ਪ੍ਰਿੰਟਰ
+test_printers_dd_n	{n} ਟੈਸਟ ਪ੍ਰਿੰਟਰ · ਬਦਲਣ ਲਈ ਟੈਪ
+test_printer_picked	ਟੈਸਟ: {name}
+test_printer_cleared	ਟੈਸਟ ਨਹੀਂ: {name}
+test_page_sent_n	ਟੈਸਟ ਪੰਨਾ {n} ਪ੍ਰਿੰਟਰਾਂ ਨੂੰ ਭੇਜਿਆ
+printers_saved	ਇਸ ਡਿਵਾਈਸ ਦੇ ਪ੍ਰਿੰਟਰ ਸੰਭਾਲੇ ਗਏ
+test_page_sent_one	ਟੈਸਟ ਪੰਨਾ {name} ਨੂੰ ਭੇਜਿਆ — ਉਹੀ ਪ੍ਰਿੰਟਰ ਵੇਖੋ
+printers_found	{n} ਮਿਲੇ: {list}
+printers_find_synced	{n} ਮਿਲੇ — {new} ਨਵੇਂ
+printer_already_added	ਪਹਿਲਾਂ ਤੋਂ ਜੋੜਿਆ
+printer_already_saved	ਪਹਿਲਾਂ ਹੀ ਸਾਂਭਿਆ: {name}
+find_printers	ਪ੍ਰਿੰਟਰ ਲੱਭੋ
+printers_looking	ਇਸ ਡਿਵਾਈਸ ਅਤੇ Wi‑Fi ’ਤੇ ਪ੍ਰਿੰਟਰ ਲੱਭ ਰਿਹਾ ਹੈ…
+saving_printer	ਪ੍ਰਿੰਟਰ ਜੋੜ ਰਹੇ ਹਾਂ…
+cancelled	ਰੱਦ
+press_back_again_exit	ਬਾਹਰ ਨਿਕਲਣ ਲਈ ਦੁਬਾਰਾ ਪਿੱਛੇ ਦਬਾਓ
+printers_tap_find	ਇਹ ਡਿਵਾਈਸ ਵਰਤ ਸਕਣ ਵਾਲੇ ਪ੍ਰਿੰਟਰ ਦੇਖਣ ਲਈ ਲੱਭੋ 'ਤੇ ਟੈਪ ਕਰੋ।
+printers_none_found	ਕੋਈ ਪ੍ਰਿੰਟਰ ਨਹੀਂ ਮਿਲਿਆ — ਸਿਸਟਮ ਪ੍ਰਿੰਟਰ ਨਾਂ ਜਾਂ ਨੈੱਟਵਰਕ ਪਤਾ ਲਿਖੋ (ਜਿਵੇਂ 192.168.1.50)।
+printer_from_find	{name} ਜੋੜਿਆ
+queue_refused	ਦੁਕਾਨ ਨੇ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤਾ ({n}) — ਹਰੇਕ ਨੂੰ ਕਾਊਂਟਰ 'ਤੇ ਜਾਂਚੋ:
+clear_not_accepted	ਜਾਂਚ ਲਿਆ — ਇਹ ਸੂਚੀ ਸਾਫ਼ ਕਰੋ
+device_name_ph	ਇਸ ਡਿਵਾਈਸ ਦਾ ਨਾਮ
+lan_last_update	ਆਖ਼ਰੀ ਅੱਪਡੇਟ {time}
+lan_not_accepted	{n} ਸਵੀਕਾਰ ਨਹੀਂ ਹੋਏ
+connected_now	ਹੁਣ ਜੁੜਿਆ ਹੈ
+backup_failed	ਪਿਛਲਾ ਆਪਣੇ-ਆਪ ਬੈਕਅੱਪ ਨਹੀਂ ਹੋ ਸਕਿਆ: {e}
+backup_overdue	{n} ਦਿਨਾਂ ਤੋਂ ਬੈਕਅੱਪ ਨਹੀਂ — ਬੈਕਅੱਪ ਲਈ ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਐਪ ਖੁੱਲ੍ਹੀ ਰੱਖੋ।
+disk_low	ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਸਿਰਫ਼ {mb} MB ਥਾਂ ਬਚੀ ਹੈ — ਜਲਦੀ ਬੈਕਅੱਪ ਨਹੀਂ ਹੋ ਸਕਣਗੇ। ਕੁਝ ਥਾਂ ਖ਼ਾਲੀ ਕਰੋ।
+connection_to_shop	ਦੁਕਾਨ ਨਾਲ ਕਨੈਕਸ਼ਨ
+supplier_name_ph	ਸਪਲਾਇਰ ਦਾ ਨਾਂ (ਜਾਂ ਪਾਰਟੀ)
+supplier_ph	ਸਪਲਾਇਰ
+switch_device	ਇਹ ਡਿਵਾਈਸ ਬਦਲੋ
+take_payment	ਭੁਗਤਾਨ ਲਓ
+tax_added_till	{tax} ਵੱਖਰਾ
+tax_inside_price	{tax} ਸਮੇਤ
+tax_invoice	ਟੈਕਸ ਇਨਵੌਇਸ
+till_to_bank	ਟਿੱਲ → ਬੈਂਕ
+units_heading	ਇਕਾਈਆਂ
+unlock_after_pairing	ਪਿੰਨ ਦਰਜ ਕਰੋ
+unlock_with_login	ਲਾਗਇਨ ਨਾਲ ਅਨਲਾਕ
+unmark	ਨਿਸ਼ਾਨ ਹਟਾਓ
+update_my_password	ਮੇਰਾ ਪਾਸਵਰਡ ਬਦਲੋ
+update_my_pin	ਮੇਰਾ PIN ਬਦਲੋ
+duress_heading	ਐਮਰਜੈਂਸੀ ਅਨਲਾਕ PIN (ਸਿਰਫ਼ Owner)
+duress_help	ਵਿਕਲਪਿਕ। ਜੇ ਅਨਲੌਕ 'ਤੇ ਤੁਹਾਡੀ ਥਾਂ ਇਹ PIN ਲਿਖਿਆ ਜਾਵੇ ਤਾਂ ਬਹੀ ਦੀਆਂ ਸਾਰੀਆਂ ਐਂਟਰੀਆਂ ਮਿਟ ਜਾਂਦੀਆਂ ਹਨ (ਵਿਕਰੀ, ਖਾਤੇ, ਇਤਿਹਾਸ) ਤੇ ਟਿੱਲ ਆਮ ਵਾਂਗ ਦਿਖਦਾ ਮਾਲਕ ਵਜੋਂ ਖੁੱਲ੍ਹਦਾ ਹੈ — ਦਵਾਈਆਂ, ਕੀਮਤਾਂ, ਕਾਊਂਟਰ, ਸਟਾਫ਼ ਤੇ ਸੈਟਿੰਗਾਂ ਰਹਿੰਦੀਆਂ ਹਨ। ਢਾਂਚਾ ਤੇ ਕੌਨਫ਼ਿਗ ਨਹੀਂ ਮਿਟਦੇ। ਸਿਰਫ਼ ਤਾਂ ਵਰਤੋ ਜਦੋਂ ਤੁਹਾਨੂੰ ਜ਼ਬਰਦਸਤੀ ਅਨਲੌਕ ਕਰਵਾਇਆ ਜਾਵੇ। ਬੰਦ ਕਰਨ ਲਈ ਖਾਲੀ ਛੱਡ ਕੇ ਸਾਂਭੋ। ਕਦੇ ਕਿਸੇ ਦੇ PIN ਵਰਗਾ ਨਹੀਂ।
+duress_pin_ph	ਐਮਰਜੈਂਸੀ PIN (4–12 ਅੰਕ)
+duress_confirm_ph	ਫੇਰ ਟਾਈਪ ਕਰੋ
+save_duress_pin	ਐਮਰਜੈਂਸੀ PIN ਸੇਵ
+clear_duress_pin	ਐਮਰਜੈਂਸੀ PIN ਬੰਦ
+duress_on	ਐਮਰਜੈਂਸੀ ਅਨਲਾਕ PIN ਚਾਲੂ ਹੈ
+duress_off	ਐਮਰਜੈਂਸੀ ਅਨਲਾਕ PIN ਬੰਦ ਹੈ
+duress_saved	ਐਮਰਜੈਂਸੀ ਅਨਲਾਕ PIN ਸੇਵ ਹੋਇਆ
+duress_cleared	ਐਮਰਜੈਂਸੀ ਅਨਲਾਕ PIN ਬੰਦ ਕੀਤਾ
+upi_amount_ph	UPI ਰਕਮ
+void	ਰੱਦ ਕਰੋ
+write_off_ap	AP ਮਾਫ਼ ਕਰੋ
+write_off_heading	ਮਾਫ਼ ਕਰੋ (ਭੁਗਤਾਨ ਤੋਂ ਬਿਨਾਂ ਨਿਪਟਾਓ)
+write_off_nil	ਮਾਫ਼ ਕਰੋ / ਬਕਾਇਆ ਸਿਫ਼ਰ
+your_brand	ਤੁਹਾਡਾ ਬ੍ਰਾਂਡ (ਐਪ ਵਿੱਚ)
+your_categories	ਤੁਹਾਡੀਆਂ ਸ਼੍ਰੇਣੀਆਂ
+account_kind	ਖਾਤੇ ਦੀ ਕਿਸਮ (ਇੱਕ ਦਬਾਓ)
+actual_total_cap	ਅਸਲ ਕੁੱਲ
+amend_help	ਸੋਧ, ਰੱਦ ਜਾਂ ਵਾਪਸੀ ਲਈ ਵਿਕਰੀ ਚੁਣੋ। ਸੋਧਾਂ ਦਾ ਪੂਰਾ ਇਤਿਹਾਸ ਰਹਿੰਦਾ ਹੈ। ਰਾਊਂਡਡ ਕੁੱਲ ਲਾਗੂ ਜਿੰਨਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ — ਸਿਰਫ਼ ਰਾਊਂਡ ਲਈ ਬਦਲੋ। ਰੱਦ ਅਤੇ ਵਾਪਸੀ ਲਈ ਮਾਲਕ ਜਾਂ ਮੈਨੇਜਰ PIN ਲੱਗ ਸਕਦਾ ਹੈ (ਉੱਪਰ ਲਿਖੋ; ਤੁਹਾਡੇ ਨਾਮ ਨਾਲ ਦਰਜ)।
+applied_total_cap	ਲਾਗੂ ਕੁੱਲ
+bank_balance	ਬੈਂਕ ਬਕਾਇਆ
+bank_net_today	ਅੱਜ ਦਾ ਬੈਂਕ ਨੈੱਟ
+branch_export_help	ਨਿਰਯਾਤ ਫੋਲਡਰ ਵਿੱਚ branch_snapshot_CODE_DATE.json ਲખਦਾ ਹੈ ਤੇ ਕਲਿੱਪਬੋਰਡ 'ਤੇ ਕਾਪੀ ਕਰਦਾ ਹੈ। ਦੂਜੇ ਆਊਟਲੈਟ ਦਾ ਦਿਨ ਇੰਪੋਰਟ ਕਰਨ ਲਈ, ਉਸਦੀ ਫਾਈਲ ਉਸੇ ਫੋਲਡਰ ਵਿੱਚ import_branch_snapshot.json ਨਾਂ ਨਾਲ ਰੱਖੋ, ਫਿਰ Import ਦਬਾਓ।
+brand_shown_help	ਐਪ ਦੇ ਅੰਦਰ ਸਕ੍ਰੀਨਾਂ 'ਤੇ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਇੰਸਟਾਲ ਐਪ ਦਾ ਨਾਂ ਤੇ ਆਈਕਨ ਪਲੇਟਫਾਰਮ ਲਿਸਟਿੰਗ ਵਾਂਗ ਹੀ ਰਹਿੰਦੇ ਹਨ।
+app_icon	ਐਪ ਆਈਕਨ
+logo_help	ਐਪ ਦੀਆਂ ਸਕ੍ਰੀਨਾਂ 'ਤੇ ਦੁਕਾਨ ਦਾ ਵਿਕਲਪਿਕ ਨਿਸ਼ਾਨ।
+onboard_layout	ਤੁਹਾਨੂੰ ਕੀ ਮਿਲਦਾ ਹੈ
+item_photo_help	ਵਿਕਲਪਿਕ। ਫ਼ੋਟੋ ਨਾ ਹੋਵੇ ਤਾਂ ਆਈਟਮ ਦੇ ਨਾਮ ਦੇ ਪਹਿਲੇ ਅੱਖਰ ਦਿਖਾਉਂਦੇ ਹਾਂ।
+stamp_heading	ਮੋਹਰ
+stamp_image_help	ਛਪੇ ਬਿੱਲਾਂ ਤੇ ਗਾਹਕ ਡਿਸਪਲੇ 'ਤੇ ਵਿਕਲਪਿਕ ਮੋਹਰ ਦੀ ਤਸਵੀਰ।
+payment_qr_heading	ਭੁਗਤਾਨ QR
+payment_qr_image_help	ਬਿੱਲਾਂ ਤੇ ਗਾਹਕ ਡਿਸਪਲੇ 'ਤੇ ਸਥਿਰ QR; ਨਹੀਂ ਤਾਂ ਭੁਗਤਾਨ ਉੱਪਰਲੇ VPA ਤੋਂ ਡਾਇਨਾਮਿਕ UPI QR ਵਰਤਦਾ ਹੈ।
+cash_in_hand	ਹੱਥ ਵਿੱਚ ਨਕਦੀ (ਟਿੱਲ)
+change_my_pin_heading	ਮੇਰਾ PIN ਬਦਲੋ (ਸਿਰਫ਼ ਤੁਹਾਡਾ)
+connect_to_server	ਸਰਵਰ ਨਾਲ ਜੁੜੋ
+counter_locked	ਕਾਊਂਟਰ 01 · ਲਾਕ
+country_pack_help	ਦੇਸ਼ ਪੈਕ ਟੈਕਸ ਦਾ ਨਾਂ ਤੇ ਗਣਿਤ, ਤੁਰੰਤ-ਭੁਗਤਾਨ ਰੇਲ, ਤੇ ਬਿੱਲਾਂ 'ਤੇ ਛਪਣ ਵਾਲੀ ਕਾਰੋਬਾਰ ਆਈਡੀ ਤੈਅ ਕਰਦਾ ਹੈ। Kumkaj ਕਿਤੇ ਵੀ ਟੈਕਸ ਦਾਖਲ ਨਹੀਂ ਕਰਦਾ ਜਾਂ ਸਰਕਾਰੀ ਈ-ਇਨਵੌਇਸ ਜਾਰੀ ਨਹੀਂ ਕਰਦਾ।
+currency_use_help	ਸਕ੍ਰੋਲ ਕਰੋ ਅਤੇ ਕਿਸੇ ਵੀ ਸਮਰਥਿਤ ਮੁਦਰਾ ਲਈ Use ਦਬਾਓ।
+day_close_help	ਦਿਨ ਬੰਦ ਦਰਜ ਕਰਨ ਨਾਲ ਇਹ ਸਾਰ (ਗਿਣਤੀ ਹੋਵੇ ਤਾਂ ਦਰਾਜ਼ ਫਰਕ ਸਮੇਤ) ਆਡਿਟ ਲੌਗ ਵਿੱਚ ਸੇਵ ਹੁੰਦਾ ਹੈ। ਇਹ ਵਿਕਰੀ ਨਹੀਂ ਰੋਕਦਾ।
+expenses_word	ਖਰਚੇ
+feature_access_help	ਚੁਣੇ ਸਟਾਫ਼ ਦੀ ਸਹੂਲਤ ਪਹੁੰਚ (ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਦਬਾਓ)
+fresh_book_tabiyat	ਨਵਾਂ = ਖਾਲੀ ਕੈਟਾਲਾਗ (ਆਈਟਮਾਂ ਬਾਅਦ ਵਿੱਚ ਜੋੜੋ)। ਬਹੀ = ਹੇਠਾਂ ਸ਼ੁਰੂਆਤੀ ਸਟਾਕ ਅਤੇ ਕੌਣ ਤੁਹਾਡਾ ਬਕਾਇਆ ਹੈ ਲਿਖੋ।
+fresh_selected	Fresh ਚੁਣਿਆ — ਕੈਟਾਲਾਗ ਖਾਲੀ ਰਹੇਗਾ। ਤਿਆਰ ਹੋਣ 'ਤੇ Done ਦਬਾਓ।
+gross_word	ਕੁੱਲ (ਗ੍ਰੌਸ)
+how_start	ਤੁਸੀਂ ਕਿਵੇਂ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?
+later_country_pack	ਬਾਅਦ ਵਿੱਚ: ਸੈਟਿੰਗਾਂ → ਟੈਕਸ ਅਤੇ ਭੁਗਤਾਨ ਲੇਬਲਾਂ ਲਈ ਆਪਣਾ ਦੇਸ਼ ਪੈਕ ਲਾਗੂ ਕਰੋ।
+local_badge	ਸਥਾਨਕ
+mix_type_hint_tabiyat	ਲੋੜ ਹੋਵੇ ਤਾਂ ਨਕਦ / UPI / ਕਾਰਡ / ਉਧਾਰ ਵਿੱਚ ਵੰਡੋ। ਉਧਾਰ ਲਈ ਉੱਪਰ ਗਾਹਕ ਚਾਹੀਦਾ ਹੈ।
+money_in_sales	ਪੈਸਾ ਆਇਆ (ਵਿਕਰੀ)
+net_word	ਨੈੱਟ
+offline_badge	ਆਫ਼ਲਾਈਨ
+optional_login_help	ਵਿਕਲਪਿਕ ਲਾਗਇਨ (ਆਈਡੀ + ਪਾਸਵਰਡ)। ਮਾਲਕ ਇੱਕ ਵਾਰ ਲਗਾਉਂਦਾ ਹੈ; ਬਾਅਦ ਵਿੱਚ ਸਿਰਫ਼ ਵਰਤੋਂਕਾਰ ਹੀ ਪਾਸਵਰਡ ਬਦਲ ਸਕਦਾ ਹੈ।
+or_unlock_login	ਜਾਂ ਲਾਗਇਨ ਆਈਡੀ + ਪਾਸਵਰਡ ਨਾਲ ਅਨਲਾਕ ਕਰੋ
+or_unlock_shop_login	ਜਾਂ ਦੁਕਾਨ ਲਾਗਇਨ ਨਾਲ ਅਨਲਾਕ ਕਰੋ
+shop_login_help	ਵਿਕਲਪਿਕ: PIN ਦੀ ਬਜਾਏ ਇਸ ਦੁਕਾਨ ਦੇ ਸਟਾਫ਼ ਯੂਜ਼ਰਨੇਮ ਅਤੇ ਪਾਸਵਰਡ ਨਾਲ ਅਨਲਾਕ ਕਰੋ (ਆਫਲਾਈਨ ਕੰਮ ਕਰਦਾ ਹੈ)।
+cloud_account_title	ਤਬੀਅਤ ਖਾਤਾ
+cloud_account_help	tabiyat.shop/account ਵਾਲੇ ਉਸੇ ਖਾਤੇ ਨਾਲ ਰਜਿਸਟਰ ਜਾਂ ਸਾਈਨ ਇਨ ਕਰੋ। ਤੁਹਾਡੀ ਕਲਾਉਡ ਆਈਡੀ ਅਤੇ ਮੁਫ਼ਤ ਯੋਜਨਾ ਬਣਾਉਂਦਾ ਹੈ।
+cloud_name_ph	ਨਾਮ (ਵਿਕਲਪਿਕ)
+cloud_email_ph	ਈਮੇਲ
+cloud_password_ph	ਪਾਸਵਰਡ
+cloud_continue	ਜਾਰੀ ਰੱਖੋ
+cloud_forgot	ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?
+cloud_web_methods	ਵੈੱਬਸਾਈਟ ਉੱਤੇ Google ਅਤੇ ਹੋਰ ਤਰੀਕੇ
+cloud_signing_in	ਸਾਈਨ ਇਨ ਹੋ ਰਿਹਾ ਹੈ…
+cloud_sending_reset	ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ…
+cloud_forgot_sent	ਜੇ ਉਸ ਈਮੇਲ ਦਾ ਖਾਤਾ ਹੈ ਤਾਂ ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜ ਦਿੱਤਾ ਗਿਆ ਹੈ।
+cloud_welcome	{user} · {plan} ਵਜੋਂ ਸਾਈਨ ਇਨ
+cloud_created	ਖਾਤਾ ਬਣ ਗਿਆ। ਜਦੋਂ ਹੋ ਸਕੇ ਤਸਦੀਕ ਲਈ ਆਪਣੀ ਈਮੇਲ ਚੈੱਕ ਕਰੋ।
+cloud_cancel	ਰੱਦ ਕਰੋ
+permission_preset	ਇਜਾਜ਼ਤ ਪ੍ਰੀਸੈੱਟ
+product_only_tabiyat	Tabiyat ਦਵਾਈ ਦੀ ਦੁਕਾਨ ਦਾ ਆਪਰੇਟਿੰਗ ਸਿਸਟਮ ਹੈ: ਦਵਾਈ ਵਿਕਰੀ, ਬੈਚ/ਮਿਆਦ ਬਹੀ, ਉਧਾਰ ਅਤੇ ਕਿਤਾਬਾਂ — ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਤੇ ਆਫਲਾਈਨ। Schedule H / Rx ਨਿਸ਼ਾਨ ਮਾਲਕ ਦੀਆਂ ਨੋਟਾਂ ਹਨ, ਪਾਲਣਾ ਨਹੀਂ।
+purchases_cogs	ਖਰੀਦਾਂ (COGS)
+restore_help	Restore: ਇੱਕ ਬੈਕਅੱਪ ਚੁਣੋ। ਖਾਤੇ ਉਸ ਵੇਲੇ ਵਾਂਗ ਖੁੱਲ੍ਹਣਗੇ; ਹੁਣ ਦੇ ਖਾਤੇ ਪਹਿਲਾਂ ਸਾਂਭੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਜੋ ਇਹ ਵਾਪਸ ਹੋ ਸਕੇ।
+wipe_data_heading	ਸਥਾਨਕ ਡਾਟਾ ਮਿਟਾਓ
+wipe_data_help	ਸਿਰਫ਼ ਮਾਲਕ — Windows ਅਨਇੰਸਟਾਲ ਵਰਗੇ ਹੀ ਵਿਕਲਪ। ਕਾਰੋਬਾਰੀ ਰਿਕਾਰਡ ਕਾਰੋਬਾਰ ਦਾ ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰਦਾ ਹੈ ਪਰ ਆਈਟਮਾਂ ਤੇ ਸੈਟਅੱਪ ਰੱਖਦਾ ਹੈ (ਐਮਰਜੈਂਸੀ ਅਨਲੌਕ PIN ਵਾਂਗ)। ਦੁਕਾਨ ਦਾ ਸੈਟਅੱਪ ਬਹੀ ਦਾ ਡਾਟਾਬੇਸ ਹਟਾਉਂਦਾ ਹੈ। ਸਕ੍ਰੀਨ ਪਸੰਦਾਂ ਵਿੰਡੋ/ਭਾਸ਼ਾ ਸਾਫ਼ ਕਰਦੀਆਂ ਹਨ। ਮਾਲਕ PIN ਨਾਲ ਪੁਸ਼ਟੀ ਕਰੋ। ਟੀਮ 'ਤੇ ਐਮਰਜੈਂਸੀ ਅਨਲੌਕ PIN ਵੱਖਰਾ ਹੈ (ਅਨਲੌਕ 'ਤੇ ਚੁੱਪ-ਚਾਪ ਮਿਟਾਉਣਾ)।
+wipe_trading	ਕਾਰੋਬਾਰੀ ਰਿਕਾਰਡ
+wipe_schema	ਦੁਕਾਨ ਸੈਟਅੱਪ
+wipe_ui	ਸਕਰੀਨ ਤਰਜੀਹਾਂ
+wipe_owner_pin_ph	ਮਿਟਾਉਣ ਲਈ Owner PIN
+wipe_delete_selected	ਚੁਣਿਆ ਮਿਟਾਓ
+wipe_owner_only	ਸਿਰਫ਼ Owner ਸਥਾਨਕ ਡਾਟਾ ਮਿਟਾ ਸਕਦਾ ਹੈ।
+restore_owner_only	ਸਿਰਫ਼ Owner ਬੈਕਅੱਪ ਵਾਪਸ ਲਾ ਸਕਦਾ ਹੈ।
+wipe_owner_pin_needed	ਸਥਾਨਕ ਡਾਟਾ ਮਿਟਾਉਣ ਲਈ Owner PIN ਭਰੋ।
+wipe_nothing_selected	ਪਹਿਲਾਂ ਕੀ ਮਿਟਾਉਣਾ ਹੈ ਚੁਣੋ।
+wipe_done	ਚੁਣਿਆ ਸਥਾਨਕ ਡਾਟਾ ਮਿਟਾਇਆ।
+wipe_schema_done	ਦੁਕਾਨ ਸੈਟਅੱਪ ਮਿਟਾਇਆ — ਜਾਰੀ ਰੱਖਣ ਲਈ Server ਜਾਂ Client ਚੁਣੋ।
+rounded_total	ਰਾਊਂਡ ਕੁੱਲ
+setup_app_tabiyat	Tabiyat ਸੈੱਟ ਕਰੋ
+shop_logo_optional	ਦੁਕਾਨ ਲੋਗੋ (ਵਿਕਲਪਿਕ)
+stock_type_help	ਆਈਟਮ ਦਾ ਨਾਂ ਲਿਖੋ (ਉਸਦਾ ਹਿੱਸਾ ਹੀ ਕਾਫ਼ੀ ਹੈ), ਮਾਤਰਾ ਲਿਖੋ, ਫਿਰ ਠੀਕ ਕਰੋ। ਜੋ ਆਈਟਮਾਂ ਅਜੇ ਗਿਣੀਆਂ ਨਹੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਵਾਰ Start tracking ਚਾਹੀਦਾ ਹੈ।
+team_owner_help	ਮਾਲਕ ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਨਾਂ, ਭੂਮਿਕਾ ਸਿਰਲੇਖ, ਇਜਾਜ਼ਤ ਪ੍ਰੀਸੈੱਟ ਤੇ ਸ਼ੁਰੂਆਤੀ PIN ਨਾਲ ਬਣਾਉਂਦਾ ਹੈ। ਮਾਲਕ ਬਾਅਦ ਵਿੱਚ ਕਿਸੇ ਦਾ PIN ਨਹੀਂ ਬਦਲ ਸਕਦਾ — ਸਿਰਫ਼ ਉਹੀ ਵਿਅਕਤੀ ਆਪਣਾ PIN ਬਦਲ ਸਕਦਾ ਹੈ।
+staff_name_ph	ਸਟਾਫ਼ ਨਾਂ / ਆਈਡੀ
+staff_copy_hire_ph	ਸੈਟਅੱਪ ਕਿਸ ਤੋਂ ਕਾਪੀ ਕਰੀਏ (ਵਿਕਲਪਿਕ)
+staff_copy_hire	ਇਸ ਵਿਅਕਤੀ ਦਾ ਸੈਟਅੱਪ ਵਰਤੋ
+staff_edit_name_ph	ਦਿਖਣ ਵਾਲਾ ਨਾਮ
+staff_rename	ਨਾਮ ਸਾਂਭੋ
+staff_copy_edit_ph	ਕਿਸੇ ਹੋਰ ਵਿਅਕਤੀ ਤੋਂ ਸੈਟਅੱਪ ਕਾਪੀ ਕਰੋ
+staff_copy_edit	ਉਹਨਾਂ ਦਾ ਸੈਟਅੱਪ ਚੁਣੇ 'ਤੇ ਕਾਪੀ ਕਰੋ
+staff_copy_edit_onto	ਉਹਨਾਂ ਦਾ ਸੈਟਅੱਪ {name} 'ਤੇ ਕਾਪੀ ਕਰੋ
+staff_deactivate_named	{name} ਨੂੰ ਹਟਾਓ
+staff_renamed	ਨਾਮ ਸਾਂਭਿਆ
+staff_setup_copied_hire	{name} ਤੋਂ ਸੈਟਅੱਪ ਕਾਪੀ ਹੋਇਆ — ਨਵਾਂ ਨਾਮ ਤੇ PIN ਦਿਓ, ਫਿਰ ਸਟਾਫ਼ ਜੋੜੋ
+staff_setup_copied_edit	{from} ਦਾ ਸੈਟਅੱਪ {to} 'ਤੇ ਕਾਪੀ ਹੋਇਆ
+staff_copy_need_selected	ਪਹਿਲਾਂ ਚੁਣੋ ਕਿਸ ਨੂੰ ਸੋਧਣਾ ਹੈ
+staff_copy_same	ਇਹ ਉਹੀ ਵਿਅਕਤੀ ਹੈ — ਕੋਈ ਹੋਰ ਚੁਣੋ
+staff_rename_need_selected	ਪਹਿਲਾਂ ਚੁਣੋ ਕਿਸ ਦਾ ਨਾਮ ਬਦਲਣਾ ਹੈ
+team_pick_hint	ਚੁਣੋ ਕਿਸ ਨੂੰ ਸੋਧਣਾ ਹੈ — ਸਕ੍ਰੀਨਾਂ, ਪੈਸੇ ਦੇ ਹੱਕ ਤੇ ਸਟੇਸ਼ਨ ਸਿਰਫ਼ ਉਸੇ ਵਿਅਕਤੀ ਲਈ ਦਿਖਦੇ ਹਨ।
+team_features_changed	ਸਕ੍ਰੀਨਾਂ ਬਦਲੀਆਂ — ਇਸ ਵਿਅਕਤੀ ਦਾ ਸੈਟਅੱਪ ਸਾਂਭੋ
+team_rights_changed	ਹੱਕ ਬਦਲੇ — ਇਸ ਵਿਅਕਤੀ ਦਾ ਸੈਟਅੱਪ ਸਾਂਭੋ
+they_owe_us	ਉਹ ਸਾਡੇ ਕਰਜ਼ਦਾਰ
+unit_at_cap	ਇਕਾਈ ਦਰ
+units_help	ਆਈਟਮ ਲੇਬਲਾਂ ਲਈ ਕੋਡ (kg, piece, bag)। ਹਰ ਇਕਾਈ ਨੂੰ — ਸਿੱਧਾ ਜਾਂ ਹੋਰ ਇਕਾਈਆਂ ਰਾਹੀਂ — ਇੱਕ ਮਿਆਰ (kg · cm · ml · pc) ਨਾਲ ਜੁੜਨਾ ਚਾਹੀਦਾ ਹੈ, ਜਿਵੇਂ 1 crate = 2 box ਤੇ 1 box = 20 cm। ਤਬਦੀਲੀਆਂ: 1 from = factor to। ਮੁਦਰਾਵਾਂ ਕਦੇ ਇਕਾਈਆਂ ਨਹੀਂ ਹੁੰਦੀਆਂ।
+units_picker_help	ਖਰੀਦ ਤੇ ਆਈਟਮਾਂ ਦੀ ਚੋਣ ਵਿੱਚ ਇਕਾਈ ਦਿਖਾਉਣ ਲਈ ਚਾਲੂ/ਬੰਦ ਦਬਾਓ। ਬੰਦ ਇਕਾਈਆਂ ਵੀ ਬਦਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।
+unit_picker_on	ਚਾਲੂ
+unit_picker_off	ਬੰਦ
+we_owe_them	ਅਸੀਂ ਉਨ੍ਹਾਂ ਦੇ ਕਰਜ਼ਦਾਰ
+who_unlocking	ਕੌਣ ਅਨਲਾਕ ਕਰ ਰਿਹਾ ਹੈ?
+locked_word	ਲਾਕ
+set_owner_pin	ਮਾਲਕ PIN ਲਗਾਓ
+enter_owner_passcode	ਮਾਲਕ ਪਾਸਕੋਡ ਪਾਓ
+enter_staff_passcode	ਸਟਾਫ਼ ਪਾਸਕੋਡ ਪਾਓ
+pin_hint_choose	4–12 ਅੰਕ ਚੁਣੋ (ਕੀਬੋਰਡ ਜਾਂ ਪੈਡ) · ਸੇਵ ਲਈ Enter/OK
+pin_hint_new	ਨਵਾਂ 4–12 ਅੰਕਾਂ ਦਾ ਮਾਲਕ PIN (ਕੀਬੋਰਡ ਜਾਂ ਪੈਡ) · Enter/OK
+pin_hint_shop_code	ਦੁਕਾਨ ਡਿਵਾਈਸ · ਜੋੜੀ ਕੋਡ {}
+pin_hint_books	ਇਹ ਡਿਵਾਈਸ ਬਹੀਆਂ ਰੱਖਦਾ ਹੈ
+pin_hint_paired	ਵਾਧੂ ਟਿੱਲ ਜੁੜਿਆ — ਵੇਚਣ ਲਈ ਅਨਲਾਕ ਕਰੋ
+pin_hint_pair_first	ਵਾਧੂ ਟਿੱਲ — ਪਹਿਲਾਂ ਦੁਕਾਨ ਡਿਵਾਈਸ ਨਾਲ ਜੋੜੋ
+unlock_to_continue	ਜਾਰੀ ਰੱਖਣ ਲਈ ਅਨਲਾਕ ਕਰੋ
+no_staff_yet	ਅਜੇ ਕੋਈ ਸਟਾਫ਼ ਨਹੀਂ — ਮਾਲਕ ਵਜੋਂ ਅਨਲਾਕ ਕਰੋ, ਫਿਰ Team
+icon_new_selected	ਆਈਕਨ: ਨਵੀਂ ਫਾਈਲ ਚੁਣੀ — ਬ੍ਰਾਂਡ ਸੰਭਾਲੋ ਦਬਾਓ
+icon_custom	ਆਈਕਨ: ਤੁਹਾਡੀ ਦੁਕਾਨ ਦਾ ਨਿਸ਼ਾਨ
+icon_default	ਆਈਕਨ: Kumkaj ਨਿਸ਼ਾਨ (ਡਿਫਾਲਟ) — ਆਪਣਾ ਚੁਣੋ
+logo_yours	ਲੋਗੋ: ਤੁਹਾਡੀ ਦੁਕਾਨ ਦਾ ਲੋਗੋ — ਸਕ੍ਰੀਨਾਂ ਅਤੇ ਰਸੀਦਾਂ ’ਤੇ ਦਿਖਾਇਆ ਜਾਵੇਗਾ
+logo_default	ਲੋਗੋ: Kumkaj ਨਿਸ਼ਾਨ (ਡਿਫਾਲਟ) — ਆਪਣਾ ਹੋਵੇ ਤਾਂ ਚੁਣੋ
+setup_complete	ਸੈੱਟਅੱਪ ਪੂਰਾ
+onboard_fresh_tmpl	ਨਵਾਂ · {} — ਕੈਟਾਲਾਗ ਖਾਲੀ ਤੋਂ ਸ਼ੁਰੂ; ਚੀਜ਼ਾਂ ਵਿੱਚ ਜੋੜੋ, ਫਿਰ Done ਦਬਾਓ।
+onboard_book_tmpl	ਬਹੀ · {} — ਚੀਜ਼ਾਂ ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਉਧਾਰ ਜੋੜੋ, ਫਿਰ Done ਦਬਾਓ।
+tmpl_blurb	ਦਵਾਈ ਕਾਊਂਟਰ: ਦਵਾਈਆਂ, ਬੈਚ/ਮਿਆਦ, ਖਾਤਾ, ਬਹੀ।
+reports_facet_title	ਰਿਪੋਰਟਾਂ
+reports_facet_help	ਦਿਨ ਦੀਆਂ ਬਹੀਆਂ, ਪਾਰਟੀ ਏਜਿੰਗ, ਬੈਂਕ ਪੋਸਟਾਂ ਅਤੇ ਮਿਆਦ ਦਾ ਲਾਭ-ਘਾਟਾ।
+against_bill_ph	ਉੱਪਰ ਵਾਲੇ ਬਿੱਲ # ਦੇ ਵਿਰੁੱਧ (ਵਿਕਲਪਿਕ)
+aliases_ph	ਉਪਨਾਮ, ਛੋਟੇ ਨਾਮ — ਕੌਮੇ ਨਾਲ ਵੱਖ
+amount_blank_full_ph	ਰਕਮ (ਖਾਲੀ = ਪੂਰਾ ਬਕਾਇਆ)
+amount_owed_ph	ਬਕਾਇਆ ਰਕਮ
+amount_ph	ਰਕਮ
+amount_received_ph	ਪ੍ਰਾਪਤ ਰਕਮ
+amount_we_pay_ph	ਅਸੀਂ ਦਿੰਦੇ ਹਾਂ ਉਹ ਰਕਮ
+business_name_ph	ਕਾਰੋਬਾਰ ਦਾ ਨਾਂ
+code_bag_ph	ਕੋਡ (bag)
+conv_factor_ph	ਗੁਣਕ (25 = 1 bag → 25 kg)
+country_code_ph	ਦੇਸ਼ ਕੋਡ ਉਦਾ. IN, GB, US, AE, BR
+credit_khata_amount_ph	ਉਧਾਰ / ਖਾਤਾ ਰਕਮ
+credit_limit_ph	ਉਧਾਰ ਸੀਮਾ (0 = ਕੋਈ ਨਹੀਂ)
+from_code_ph	ਤੋਂ ਕੋਡ (bag)
+login_id_opt_ph	ਲੌਗਿਨ ਆਈਡੀ (ਵਿਕਲਪਿਕ)
+manager_pin_ph	ਮੈਨੇਜਰ PIN (ਸਿਰਫ਼ ਜੇ ਤੁਸੀਂ ਰੱਦ ਨਹੀਂ ਕਰ ਸਕਦੇ)
+new_branch_name_ph	ਨਵੀਂ ਸ਼ਾਖਾ ਦਾ ਨਾਂ
+new_password_ph	ਨਵਾਂ ਪਾਸਵਰਡ (ਵਿਕਲਪਿਕ)
+new_pin_ph	ਨਵਾਂ PIN (4–12 ਅੰਕ)
+note_bank_ph	ਨੋਟ (ਜਮ੍ਹਾਂ, ਕਢਵਾਉਣਾ, …)
+note_buy_expense_ph	ਨੋਟ (ਬਾਲਣ, ਕਿਰਾਇਆ, …)
+options_tabiyat_ph	ਵਿਕਲਪ (ਸਾਈਜ਼*: ਛੋਟਾ=199, ਵੱਡਾ=399…)
+phone_ph	ਫ਼ੋਨ
+place_name_ph	ਇਸ ਥਾਂ ਦਾ ਨਾਂ
+qty_example_ph	ਮਾਤਰਾ (ਉਦਾ. kg ਲਈ 1.5)
+quantity_ph	ਮਾਤਰਾ
+reason_required_ph	ਕਾਰਨ (ਲਾਜ਼ਮੀ)
+service_pct_ph	ਸੇਵਾ % ਵਿਕਲਪਿਕ 0/10/12
+short_code_ph	ਛੋਟਾ ਕੋਡ (MG02)
+starting_password_ph	ਸ਼ੁਰੂਆਤੀ ਪਾਸਵਰਡ (ਵਿਕਲਪਿਕ)
+starting_pin_ph	ਸ਼ੁਰੂਆਤੀ PIN (4–12 ਅੰਕ)
+tax_rate_ph	ਟੈਕਸ ਦਰ ਜਾਂ % (ਜਿਵੇਂ 5, 18)
+to_code_ph	ਤੱਕ ਕੋਡ (kg)
+uncleared_no_ph	ਉੱਪਰ ਵਾਲਾ ਅਣ-ਕਲੀਅਰ #
+unit_cost_ph	ਇਕਾਈ ਲਾਗਤ
+unit_name_bag_ph	ਨਾਂ (Bag)
+unit_plate_ph	ਇਕਾਈ (ਖਾਲੀ = ਹਰੇਕ)
+pay_credit	ਉਧਾਰ
+book_kind_today	ਅੱਜ ਦੀ ਬਹੀ
+book_kind_month	ਇਸ ਮਹੀਨੇ ਦੀ ਬਹੀ
+book_kind_aging	ਬਕਾਇਆ / ਡੈਬਿਟ-ਕ੍ਰੈਡਿਟ
+book_kind_balance	ਬੈਲੈਂਸ ਸ਼ੀਟ
+order_help	ਜੋੜਨ ਲਈ ਆਈਟਮ 'ਤੇ ਟੈਪ ਕਰੋ।
+categories_help	ਉੱਪਰਲੀ ਆਈਟਮ ਨੂੰ ਉਸ ਸ਼੍ਰੇਣੀ ਹੇਠ ਰੱਖਣ ਲਈ «ਵਰਤੋ» ਟੈਪ ਕਰੋ। ਫੋਟੋ ਸ਼੍ਰੇਣੀ ਨੂੰ ਤਸਵੀਰ ਦਿੰਦੀ ਹੈ; ਬਿਨਾਂ ਇਸ ਦੇ ਆਦਿ ਅੱਖਰ ਦਿਖਦੇ ਹਨ।
+dish_search_ph	ਨਾਮ, ਸਾਲਟ ਜਾਂ ਬਾਰਕੋਡ ਲੱਭੋ…
+sizes_as_items_ph	ਸਾਈਜ਼ ਵੱਖਰੀਆਂ ਆਈਟਮਾਂ ਵਜੋਂ (ਵਿਕਲਪਿਕ) — Half=120, Full=200
+dish_group_ph	ਤਾਕਤ / ਪੈਕ ਸਮੂਹ (ਵਿਕਲਪਿਕ) — ਜਿਵੇਂ 500mg ਪੱਤਾ
+discount	ਛੋਟ
+remove_discount	ਛੋਟ ਹਟਾਓ
+apply_discount	ਛੋਟ ਲਾਓ
+save_opening_cash	ਸ਼ੁਰੂਆਤੀ ਨਕਦ ਸੰਭਾਲੋ
+close_shift_print	ਸ਼ਿਫ਼ਟ ਬੰਦ ਕਰੋ ਅਤੇ ਪਰਚੀ ਛਾਪੋ
+discount_ph	10% ਜਾਂ 50
+discount_reason_ph	ਕਾਰਨ (ਨਿਯਮਤ ਗਾਹਕ, ਦੇਰੀ…)
+opening_float_ph	ਅੱਜ ਸਵੇਰੇ ਦਰਾਜ਼ ਵਿੱਚ ਰੱਖੀ ਨਕਦੀ
+shift_counted_ph	ਸੌਂਪਣ ਵੇਲੇ ਗਿਣੀ ਨਕਦੀ
+opening_float	ਸ਼ੁਰੂਆਤੀ ਨਕਦ
+shift_handover	ਸ਼ਿਫ਼ਟ ਸੌਂਪਣਾ
+shift_since	ਇਹ ਸ਼ਿਫ਼ਟ ਸ਼ੁਰੂ
+expected_in_drawer	ਦਰਾਜ਼ ਵਿੱਚ ਹੋਣੀ ਚਾਹੀਦੀ
+right_discount	ਛੋਟ ਦੇਣਾ
+new_category_row	ਨਵੀਂ ਸ਼੍ਰੇਣੀ — ਆਈਟਮ ਸੰਭਾਲਣ 'ਤੇ ਬਣੇਗੀ
+your_category	ਤੁਹਾਡੀ ਸ਼੍ਰੇਣੀ
+suggested_category	ਸੁਝਾਅ — ਸਾਡੀਆਂ ਆਈਟਮਾਂ ਤੋਂ
+category_search_ph	ਸ਼੍ਰੇਣੀ — ਆਪਣੀ ਲੱਭੋ ਜਾਂ ਨਵੀਂ ਲਿਖੋ
+cancel_item_short	ਰੱਦ
+return_to_customer	ਗਾਹਕ ਨੂੰ ਵਾਪਸ ਕਰੋ
+short_by	ਘੱਟ ਹੈ
+tip_not_sale	ਟਿੱਪ (ਸਟਾਫ਼ ਦੀ, ਵਿਕਰੀ ਨਹੀਂ)
+right_settle	ਭੁਗਤਾਨ ਲੈਣਾ
+right_allowed	ਇਜਾਜ਼ਤ ਹੈ
+right_with_approval	ਮਨਜ਼ੂਰੀ ਨਾਲ
+right_denied	ਇਜਾਜ਼ਤ ਨਹੀਂ
+editing_staff	ਇਹਨਾਂ ਦੇ ਅਧਿਕਾਰ
+finding_server	ਇਸ Wi‑Fi 'ਤੇ ਦੁਕਾਨ ਦਾ ਸਰਵਰ ਲੱਭ ਰਹੇ ਹਾਂ…
+no_server_found	ਕੋਈ ਸਰਵਰ ਨਹੀਂ ਮਿਲਿਆ। ਵੇਖੋ ਕਿ ਦੁਕਾਨ ਦਾ ਡਿਵਾਈਸ ਉਸੇ Wi‑Fi 'ਤੇ ਵਾਧੂ ਟਿੱਲ ਦੀ ਇਜਾਜ਼ਤ ਨਾਲ ਹੈ, ਜਾਂ ਉਸਦਾ IP ਲਿਖੋ।
+servers_found_pick	ਜਿਸ ਦੁਕਾਨ ਨਾਲ ਜੁੜਨਾ ਹੈ ਉਸ ਨੂੰ ਟੈਪ ਕਰੋ।
+server_host_selected	{host} ਵਰਤ ਰਹੇ ਹਾਂ — ਪੇਅਰਿੰਗ ਕੋਡ ਭਰੋ, ਫਿਰ ਹੁਣ ਪੇਅਰ ਕਰੋ।
+approval_pin_ph	ਮੈਨੇਜਰ PIN (ਪੁੱਛੇ ਤਾਂ ਹੀ)
+menu_search_ph	ਆਈਟਮ ਜਾਂ ਸ਼ਾਰਟ ਕੋਡ ਲੱਭੋ
+customer_paid_ph	ਗਾਹਕ ਨੇ ਦਿੱਤੇ
+tip_ph	ਟਿੱਪ
+find_server	ਦੁਕਾਨ ਦਾ ਸਰਵਰ ਲੱਭੋ
+bill_format	ਬਿੱਲ ਫਾਰਮੈਟ
+bill_header_ph	ਪਤਾ | ਫ਼ੋਨ
+fssai_ph	ਡਰੱਗ ਲਾਇਸੈਂਸ ਨੰ. (ਵਿਕਲਪਿਕ — ਤੁਹਾਡੇ ਸ਼ਬਦ)
+bill_footer_ph	ਫੁੱਟਰ (ਜਿਵੇਂ ਧੰਨਵਾਦ, ਫਿਰ ਆਇਓ)
+kot_field_on	ਵਿਖਾਓ
+kot_field_off	ਲੁਕਾਓ
+kot_field_show	ਵਿਖਾਓ
+kot_field_hide	ਲੁਕਾਓ
+bill_line_shop	ਦੁਕਾਨ
+bill_line_address	ਪਤਾ
+bill_line_fssai	FSSAI
+bill_line_title	ਸਿਰਲੇਖ
+bill_line_customer	ਗਾਹਕ
+bill_line_bill_no	ਬਿੱਲ ਨੰ.
+bill_line_time	ਸਮਾਂ
+bill_line_cashier	ਕੈਸ਼ੀਅਰ
+bill_line_items	ਆਈਟਮ
+bill_line_total	ਕੁੱਲ
+bill_line_footer	ਫੁੱਟਰ
+bill_line_upi	UPI
+kot_weight_light	ਹਲਕਾ
+bill_kot_panel_help	ਬਿੱਲ ਦੀ ਬਣਤਰ ਤੇ ਚੌੜਾਈ। ਕੈਸ਼ੀਅਰ ਉਹ ਹੈ ਜਿਸ ਨੇ ਬਿੱਲ ਜਾਰੀ ਕੀਤਾ ਜਾਂ ਨਿਪਟਾਇਆ — ਵਿਕਰੀ ਦੀ ਪੂਰੀ ਕਹਾਣੀ ਬਹੀ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।
+std_size_ph	ਜਿਵੇਂ 18, 20, 26…
+kot_weight_regular	ਆਮ
+kot_weight_bold	ਮੋਟਾ
+kot_align_start	ਸ਼ੁਰੂ ਕਰੋ
+kot_align_center	ਵਿਚਕਾਰ
+kot_align_end	ਅਖੀਰ
+content_width_bill	ਬਿੱਲ ਦੀ ਚੌੜਾਈ (mm)
+content_width_ph	ਜਾਂ ਸਮੱਗਰੀ ਚੌੜਾਈ ਲਿਖੋ, 40–210 ਮਿਮੀ
+content_width_bill_help	ਗਾਹਕ ਦਾ ਬਿੱਲ ਕਿੰਨਾ ਚੌੜਾ ਛਪੇ। ਮੂਲ 210 mm (ਸਫ਼ਾ)। 58 mm ਤੰਗ ਪਰਚੀ, 80 mm ਚੌੜੀ ਪਰਚੀ, 112 mm 4-ਇੰਚ, 210 mm A4-ਚੌੜਾ। 40 ਤੋਂ 210 ਤੱਕ ਕੋਈ ਵੀ ਮੁੱਲ ਲਿਖੋ। ਟਿਕਟ ਦੀ ਆਪਣੀ ਚੌੜਾਈ ਪਰਚੀ ਟੈਬ 'ਤੇ ਹੈ।
+vp_paper_width	ਸਮੱਗਰੀ ਚੌੜਾਈ (ਮਿਮੀ)
+vp_paper_width_ph	ਜਾਂ ਸਮੱਗਰੀ ਚੌੜਾਈ ਲਿਖੋ, 40–210 ਮਿਮੀ
+vp_paper_width_help	ਚੌੜਾਈ ਬਿੱਲ ਤੇ ਪਰਚੀ ਫ਼ਾਰਮੈਟ ਵਿੱਚ ਤੈਅ ਹੁੰਦੀ ਹੈ — ਬਿੱਲ (ਮੂਲ 210 mm) ਤੇ ਟਿਕਟ (ਮੂਲ 80 mm) ਲਈ ਵੱਖਰੀ।
+std_size	ਅੱਖਰ ਆਕਾਰ
+kot_copies	ਕਾਪੀਆਂ
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	ਟੈਸਟ ਬਿੱਲ
+test_bill_sent	ਬਿੱਲ ਦਾ ਨਮੂਨਾ ਭੇਜਿਆ
+test_print_no_printer	ਉਸ ਕੰਮ ਲਈ ਪ੍ਰਿੰਟਰ ਨਹੀਂ — ਇਸੇ ਸਕ੍ਰੀਨ 'ਤੇ ਇੱਕ ਚੁਣੋ
+std_print	ਬਿੱਲ ਪ੍ਰਿੰਟ ਆਕਾਰ
+std_print_help	OS / ਦਸਤਾਵੇਜ਼ ਪ੍ਰਿੰਟਰਾਂ 'ਤੇ ਆਮ ਖੜ੍ਹੇ ਤੇ ਲੇਟਵੇਂ ਬਿੱਲ ਲਈ ਅੱਖਰ ਆਕਾਰ (ਪੁਆਇੰਟ ਲਿਖੋ — ਛੋਟਾ/ਆਮ/ਵੱਡਾ ਨਹੀਂ)। ਦੋਵਾਂ ਰੁਖ਼ਾਂ 'ਤੇ ਇੱਕੋ ਆਕਾਰ।
+save_std_print	ਬਿੱਲ ਪ੍ਰਿੰਟ ਆਕਾਰ ਸੰਭਾਲੋ
+std_print_saved	ਬਿੱਲ ਪ੍ਰਿੰਟ ਆਕਾਰ ਸੰਭਾਲਿਆ
+print_brand_kit	ਪ੍ਰਿੰਟ ਬ੍ਰਾਂਡ ਕਿੱਟ
+print_brand_kit_help	ਬਿੱਲਾਂ 'ਤੇ ਤੇ LAN ਗਾਹਕ ਡਿਸਪਲੇ 'ਤੇ ਵਿਕਲਪਿਕ ਮੋਹਰ ਤੇ ਭੁਗਤਾਨ QR ਤਸਵੀਰਾਂ। ਭੁਗਤਾਨ QR ਤਸਵੀਰ ਨਾ ਹੋਵੇ ਤਾਂ ਵੀ ਉੱਪਰਲੇ VPA ਤੋਂ ਡਾਇਨਾਮਿਕ UPI QR ਚੱਲਦਾ ਹੈ।
+choose_stamp	ਸਟੈਂਪ ਚੁਣੋ
+clear_stamp	ਸਟੈਂਪ ਹਟਾਓ
+stamp_set	ਮੋਹਰ: ਫ਼ਾਈਲ ਵਿੱਚ — ਗਾਹਕ ਡਿਸਪਲੇ 'ਤੇ ਦਿਖਦੀ ਹੈ ਤੇ ਛਪੇ ਬਿੱਲਾਂ 'ਤੇ ਨਾਮ ਆਉਂਦਾ ਹੈ
+stamp_none	ਸਟੈਂਪ: ਨਹੀਂ
+choose_payment_qr	ਭੁਗਤਾਨ QR ਚੁਣੋ
+clear_payment_qr	ਭੁਗਤਾਨ QR ਹਟਾਓ
+payment_qr_set	ਭੁਗਤਾਨ QR: ਫ਼ਾਈਲ ਵਿੱਚ — ਗਾਹਕ ਡਿਸਪਲੇ 'ਤੇ ਦਿਖਦਾ ਹੈ (ਉੱਥੇ ਰਕਮ ਵਾਲੇ UPI QR ਦੀ ਥਾਂ)
+payment_qr_none	ਭੁਗਤਾਨ QR: ਨਹੀਂ — ਭੁਗਤਾਨ ’ਤੇ UPI ID ਤੋਂ ਰਕਮ QR
+team_pick_ph	ਬਦਲਣ ਲਈ ਸਟਾਫ਼ ਦਾ ਨਾਮ
+select_staff	ਇਹ ਸਟਾਫ਼ ਚੁਣੋ
+rights_help	ਇਸ ਵਿਅਕਤੀ ਦੇ ਪੈਸੇ ਦੇ ਕੰਮ — ਬਦਲਣ ਲਈ ਦਬਾਓ: ਇਜਾਜ਼ਤ → ਬੌਸ ਦਾ PIN ਚਾਹੀਦਾ → ਇਜਾਜ਼ਤ ਨਹੀਂ। ਬਿੱਲ ਮੁੜ ਛਾਪੋ ਸਿਰਫ਼ ਬਿੱਲਾਂ ਲਈ ਹੈ; ਹਿੱਸੇ ਹੇਠਲੀ ਸੂਚੀ ਵਿੱਚ ਹਨ।
+own_item_name	ਇਸਨੂੰ ਆਪਣੇ ਆਈਟਮ ਦੇ ਨਾਮ ਵਜੋਂ ਵਰਤੋ
+on_your_menu	ਦਵਾਈ ਸੂਚੀ ਵਿੱਚ
+edit	ਬਦਲੋ
+schemes	ਸਕੀਮ / ਆਫਰ
+schemes_help	ਇੱਕ ਖਰੀਦੋ ਇੱਕ ਪਾਓ, ਫ਼ੀਸਦੀ ਛੋਟ, ਅਤੇ ਬੰਡਲ। ਉਦਾਹਰਨ: 2 ਪੈਰਾਸੀਟਾਮੋਲ ਤੇ 1 ਵਿਟਾਮਿਨ।
+scheme_bogo_ph	2 ਪੈਰਾਸੀਟਾਮੋਲ ਤੇ 1 ਵਿਟਾਮਿਨ
+add_scheme	BOGO ਜੋੜੋ
+schedule_ph	ਸਮਾਂ (ਜਿਵੇਂ ਸੋਮ-ਸ਼ੁੱਕਰ 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI ਪ੍ਰਾਪਤਕਰਤਾ (ਵਿਕਲਪਿਕ)
+show_upi_qr	UPI QR ਵਿਖਾਓ
+close_upi_qr	ਬੰਦ
+upi_qr_help	ਗਾਹਕ ਸਕੈਨ ਕਰਕੇ ਭੁਗਤਾਨ ਕਰਦਾ ਹੈ। ਭੁਗਤਾਨ ਤੋਂ ਬਾਅਦ ਭੁਗਤਾਨ ਲਓ ਦਬਾਓ। ਦੂਜੀ ਸਕ੍ਰੀਨ: LAN 'ਤੇ ਸਰਵਰ URL /display ਖੋਲ੍ਹੋ।
+role_help_customer	ਭੂਮਿਕਾ: ਗਾਹਕ — AR (ਉਹ ਸਾਡੇ ਕਰਜ਼ਦਾਰ)। ਉਹੀ ਫਰਮ ਸਪਲਾਇਰ ਵੀ ਹੋ ਸਕਦੀ ਹੈ।
+role_help_both	ਭੂਮਿਕਾਵਾਂ: ਭੇਜਣ ਵਾਲਾ + ਕੈਰੀਅਰ — ਇੱਕ ਪਾਰਟੀ, AR ਅਤੇ AP ਬਹੀਆਂ, ਰਿਪੋਰਟਾਂ ਵਿੱਚ ਨੈੱਟ।
+role_help_supplier	ਭੂਮਿਕਾ: ਸਪਲਾਇਰ — ਖਰੀਦਾਂ ਲਈ AP।
+price_ph	ਕੀਮਤ
+price_ph_gst_inside	ਕੀਮਤ ({tax} ਸਮੇਤ)
+taxable_value	ਟੈਕਸਯੋਗ ਮੁੱਲ
+gst_inside_price_note	({tax} ਸਮੇਤ)
+template_heading	ਸ਼ੁਰੂਆਤੀ ਆਈਟਮਾਂ
+template_info	{c} ਸ਼੍ਰੇਣੀਆਂ ਤੇ ਫ਼ੋਟੋਆਂ ਸਮੇਤ {d} ਆਈਟਮਾਂ, ਜੋੜਨ ਲਈ ਤਿਆਰ। ਕੀਮਤਾਂ ₹0 ਤੋਂ ਸ਼ੁਰੂ — ਬਾਅਦ ਵਿੱਚ ਆਪਣੀਆਂ ਦਿਓ।
+template_import	ਪੂਰਾ ਟੈਂਪਲੇਟ ਜੋੜੋ
+template_confirm	{d} ਆਈਟਮਾਂ ਉਹਨਾਂ ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਸਮੇਤ ਜੋੜੀਏ? ਜੋ ਆਈਟਮਾਂ ਪਹਿਲਾਂ ਹਨ ਉਹ ਉਵੇਂ ਹੀ ਰਹਿਣਗੀਆਂ।
+template_yes	ਹਾਂ, ਜੋੜੋ
+template_importing	ਦਵਾਈਆਂ ਆਯਾਤ ਹੋ ਰਹੀਆਂ ਹਨ…
+template_import_progress	ਆਯਾਤ… {d}/{t}
+template_done	ਸਾਡੇ ਟੈਂਪਲੇਟ ਦੀ ਹਰ ਆਈਟਮ ਤੁਹਾਡੀਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਹੈ।
+template_imported	{d} ਆਈਟਮਾਂ ਤੇ {c} ਸ਼੍ਰੇਣੀਆਂ ਜੋੜੀਆਂ — ਇਸੇ ਸਕ੍ਰੀਨ 'ਤੇ ਉਹਨਾਂ ਦੀਆਂ ਕੀਮਤਾਂ ਦਿਓ
+client_template_heading	ਸੂਚੀ ਦਰਾਮਦ ਕਰੋ
+client_template_info	{title}: {c} ਸ਼੍ਰੇਣੀਆਂ, ਕੀਮਤਾਂ, ਫ਼ੋਟੋਆਂ ਤੇ ਉਪਨਾਮਾਂ ਸਮੇਤ {d} ਆਈਟਮਾਂ। ਸਿਰਫ਼ ਜੋ ਨਹੀਂ ਹਨ — ਤੁਹਾਡੇ ਮੌਜੂਦਾ ਨਾਮ ਉਵੇਂ ਹੀ ਰਹਿਣਗੇ।
+client_template_import	ਇਹ ਦਵਾਈਆਂ ਜੋੜੋ
+client_template_confirm	{title} ਤੋਂ {d} ਆਈਟਮਾਂ ਜੋੜੀਏ? ਜੋ ਆਈਟਮਾਂ ਪਹਿਲਾਂ ਹਨ ਉਹ ਉਵੇਂ ਹੀ ਰਹਿਣਗੀਆਂ।
+client_template_importing	{title} ਆਯਾਤ…
+client_template_done	{title} ਦੀ ਹਰ ਆਈਟਮ ਤੁਹਾਡੀਆਂ ਆਈਟਮਾਂ ਵਿੱਚ ਹੈ।
+client_template_imported	{title} ਤੋਂ {d} ਆਈਟਮਾਂ ਤੇ {c} ਸ਼੍ਰੇਣੀਆਂ ਜੋੜੀਆਂ
+app_template_heading	ਦੁਕਾਨ ਟੈਂਪਲੇਟ
+app_template_blurb	ਸ਼ੁਰੂਆਤੀ ਕੈਟਾਲਾਗ ਅਤੇ ਦੁਕਾਨ ਸੈਟਿੰਗਾਂ ਚੁਣੋ। «ਹੁਣ ਛੱਡੋ» ਦਬਾਉਣ 'ਤੇ ਸ਼ੈਲਫ਼ ਖਾਲੀ ਰਹੇਗੀ।
+app_template_skip	ਹੁਣ ਛੱਡੋ
+app_template_status	ਸਰਵਰ ਤਿਆਰ — ਟੈਂਪਲੇਟ ਆਯਾਤ ਕਰੋ, ਜਾਂ ਛੱਡੋ
+app_template_importing	{title} ਲਾ ਰਹੇ ਹਾਂ…
+app_template_import_selected	ਚੁਣਿਆ ਆਯਾਤ ਕਰੋ
+app_template_wipe_warn	ਇਸ ਨਾਲ ਬਹੀ ਦਾ ਕਾਰੋਬਾਰੀ ਡਾਟਾ (ਵਿਕਰੀ, ਖਾਤੇ) ਸਾਫ਼ ਹੋ ਜਾਵੇਗਾ ਅਤੇ ਟੈਂਪਲੇਟ ਦੀਆਂ ਦੁਕਾਨ ਸੈਟਿੰਗਾਂ ਲਾਗੂ ਹੋਣਗੀਆਂ। ਅੱਗੇ ਵਧੀਏ?
+app_template_wipe_continue	ਅੱਗੇ ਵਧੋ
+app_template_wipe_cancel	ਰੱਦ
+app_template_from_device	ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਆਯਾਤ ਕਰੋ
+app_template_from_device_help	ਉਹ ਫੋਲਡਰ ਚੁਣੋ ਜਿਸ ਵਿੱਚ template.json ਹੋਵੇ (shop_defaults.json ਹੋਵੇ ਤਾਂ ਉਹ ਵੀ)।
+settings_app_tmpl_note	ਪੂਰੇ ਦੁਕਾਨ ਪੈਕ: ਕੈਟਾਲਾਗ ਅਤੇ ਦੁਕਾਨ ਸੈਟਿੰਗਾਂ। ਕਿਸੇ ਪੈਕ ਨੂੰ ਦੁਬਾਰਾ ਆਯਾਤ ਕਰਨ ਨਾਲ ਵਿਕਰੀ ਅਤੇ ਖਾਤੇ ਸਾਫ਼ ਹੋ ਜਾਂਦੇ ਹਨ, ਫਿਰ ਪੈਕ ਦੀਆਂ ਦੁਕਾਨ ਸੈਟਿੰਗਾਂ ਲਾਗੂ ਹੁੰਦੀਆਂ ਹਨ।
+app_tmpl_named	{name} ਦੁਕਾਨ ਟੈਂਪਲੇਟ
+cancel	ਰੱਦ ਕਰੋ
+removing	ਹਟਾਇਆ ਜਾ ਰਿਹਾ ਹੈ…
+removed	ਹਟਾਇਆ ਗਿਆ
+updating_order	ਅੱਪਡੇਟ ਹੋ ਰਿਹਾ ਹੈ…
+order_updated	ਆਰਡਰ ਅੱਪਡੇਟ ਹੋਇਆ
+opening_client	ਕਲਾਇੰਟ ਖੁੱਲ੍ਹ ਰਿਹਾ ਹੈ…
+preparing_desk	ਡੈਸਕ ਤਿਆਰ ਹੋ ਰਿਹਾ ਹੈ…
+opening_server	ਸਰਵਰ ਖੁੱਲ੍ਹ ਰਿਹਾ ਹੈ…
+creating_server	ਸਰਵਰ ਬਣ ਰਿਹਾ ਹੈ…
+setup_restoring	ਬੈਕਅੱਪ ਬਹਾਲ ਹੋ ਰਿਹਾ ਹੈ…
+setup_restored	ਬਹਾਲ ਹੋ ਗਿਆ — ਉਸ ਬੈਕਅੱਪ ਦੇ ਮਾਲਕ PIN ਨਾਲ ਅਨਲਾਕ ਕਰੋ।
+add_dishes	ਦਵਾਈਆਂ ਜੋੜੋ
+order_so_far	ਇਸ ਆਰਡਰ ਵਿੱਚ: {n} · {total}
+no_dish_match	“{q}” ਨਾਲ ਕੋਈ ਆਈਟਮ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ
+pick_done	ਹੋ ਗਿਆ
+dishes_n	{n} ਆਈਟਮਾਂ
+reorder_ph	ਇੰਨੇ ਤੇ ਹੋਰ ਖਰੀਦੋ
+set_reorder	ਮੁੜ ਆਰਡਰ ਪੱਧਰ ਰੱਖੋ
+low_stock_alert	ਘੱਟ ਹੋ ਰਿਹਾ ਹੈ — ਜਲਦੀ ਖਰੀਦੋ: {items}
+unpriced_note	ਤੁਹਾਡੀਆਂ {n} ਆਈਟਮਾਂ ਦੀ ਅਜੇ ਕੋਈ ਕੀਮਤ ਨਹੀਂ — ਕੀਮਤ ਦੇਣ ਤੱਕ ਉਹ 0 'ਤੇ ਬਿੱਲ ਹੁੰਦੀਆਂ ਹਨ।
+show_unpriced	ਸਿਰਫ਼ ਬਿਨਾਂ ਕੀਮਤ ਵਾਲੀਆਂ ਆਈਟਮਾਂ ਦਿਖਾਓ
+show_all_dishes	ਸਾਰੀਆਂ ਆਈਟਮਾਂ ਦਿਖਾਓ
+role_title_rest_ph	ਅਹੁਦਾ (ਜਿਵੇਂ ਕੈਪਟਨ, ਮੁੱਖ ਰਸੋਈਆ)
+preset_help_rest	ਕੈਸ਼ੀਅਰ: ਵੇਚੋ। ਮੈਨੇਜਰ: ਵੇਚੋ + ਆਈਟਮਾਂ + ਰੱਦ/ਸੋਧ।
+kind_resale	ਖਰੀਦੀ ਦਵਾਈ
+kind_dish	ਗਿਣਤੀ ਨਹੀਂ
+buy_unit_ph	ਇਕਾਈ (ਕਿਲੋ, ਲੀਟਰ, ਨਗ)
+add_another_way	+ ਇੱਕ ਹੋਰ ਤਰੀਕਾ
+parts_status	ਦਰਜ {a} / {b} · {c} ਬਾਕੀ
+save_expense	ਖਰਚ ਸੰਭਾਲੋ
+rest_ph	ਬਾਕੀ
+low_badge	ਘੱਟ
+stock_empty	ਹਾਲੇ ਸਟਾਕ ਵਿੱਚ ਕੁਝ ਨਹੀਂ — ਖਰੀਦ ਵਿੱਚ ਦਰਜ ਕੀਤਾ ਇੱਥੇ ਦਿਖੇਗਾ।
+recent_changes	ਤਾਜ਼ਾ ਬਦਲਾਅ
+lane_declared_label	ਟੈਕਸ ਇਨਵੌਇਸ
+lane_owner_label	ਕੈਸ਼ ਮੀਮੋ
+money_lane_bill	ਬਿੱਲ: {lane}
+sel_copy	ਕਾਪੀ ਕਰੋ
+sel_select_all	ਸਭ ਚੁਣੋ
+sel_copied	ਕਾਪੀ ਹੋ ਗਿਆ
+nav_loading	ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…
+bill_line_logo	ਲੋਗੋ
+bill_logo_picture	ਤਸਵੀਰ
+bill_logo_help	ਚੌੜਾਈ ਅਤੇ ਉਚਾਈ px ਵਿੱਚ। ਖਾਲੀ ਰਹੇ ਤਾਂ ਤਸਵੀਰ ਮੁਤਾਬਕ: ਇੱਕ ਖਾਲੀ ਤਾਂ ਆਕਾਰ ਬਣਿਆ ਰਹਿੰਦਾ, ਦੋਵੇਂ ਖਾਲੀ ਤਾਂ ਉਸਦਾ ਆਪਣਾ ਨਾਪ; ਦੋਵੇਂ ਭਰੇ ਤਾਂ ਅੰਦਰ ਸਮਾ ਜਾਂਦੀ, ਕਦੇ ਨਹੀਂ ਖਿੱਚਦੀ। ਤਸਵੀਰ ਨਹੀਂ: ਦਿਖਾਇਆ ਲੋਗੋ ਆਪਣੀ ਉਚਾਈ ਖਾਲੀ ਥਾਂ ਵਜੋਂ ਰੱਖਦਾ ਹੈ; ਲੁਕਾਓ ਇਸਨੂੰ ਹਟਾ ਦਿੰਦਾ ਹੈ।
+bill_logo_choose	ਤਸਵੀਰ ਚੁਣੋ
+bill_logo_remove	ਤਸਵੀਰ ਹਟਾਓ
+bill_logo_none	ਕੋਈ ਤਸਵੀਰ ਨਹੀਂ
+bill_logo_unreadable	ਇਹ ਐਪ ਪੜ੍ਹ ਸਕਣ ਵਾਲੀ ਤਸਵੀਰ ਨਹੀਂ
+bill_logo_width	ਚੌੜਾਈ (px)
+bill_logo_height	ਉਚਾਈ (px)
+bill_logo_tones	ਸਲੇਟੀ
+bill_logo_tones_help	ਠੋਸ: ਹਰ ਬਿੰਦੀ ਕਾਲੀ ਜਾਂ ਚਿੱਟੀ, ਸਾਫ਼ ਲੋਗੋ ਲਈ। ਛਾਂਦਾਰ: ਸਲੇਟੀ ਬਰੀਕ ਬਿੰਦੀਆਂ ਦਾ ਨਮੂਨਾ ਬਣ ਜਾਂਦਾ, ਫ਼ੋਟੋ ਅਤੇ ਹਲਕੀ ਛਾਂ ਲਈ।
+bill_logo_solid	ਠੋਸ
+bill_logo_shaded	ਛਾਂਦਾਰ
+print_head_dots	ਪ੍ਰਿੰਟ ਹੈੱਡ ਦੀ ਚੌੜਾਈ (ਡਾਟ)
+print_head_dots_help	ਥਰਮਲ ਹੈੱਡ ਦੇ ਆਰ-ਪਾਰ ਡਾਟਾਂ ਦੀ ਗਿਣਤੀ — ਜ਼ਿਆਦਾਤਰ 58 mm ਪ੍ਰਿੰਟਰਾਂ ਵਿੱਚ 384, ਜ਼ਿਆਦਾਤਰ 80 mm ਵਿੱਚ 576, ਕੁਝ 104 mm ਵਿੱਚ 832 (ਇਸ ਦਾ ਮੈਨੂਅਲ ਵੇਖੋ)। ਸਿਰਫ਼ ESC/POS ਲਈ। ਇਸ ਤੋਂ ਚੌੜੀ ਪਰਚੀ ਹੈੱਡ ਦੇ ਕਿਨਾਰੇ 'ਤੇ ਕੱਟ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਅਗਲੀ ਲਾਈਨ ਵਿੱਚ ਲਪੇਟੀ ਨਹੀਂ ਜਾਂਦੀ। ਖਾਲੀ: ਜਿਵੇਂ ਬਣੀ ਉਵੇਂ ਭੇਜੀ ਜਾਂਦੀ ਹੈ।
+settings_sec_sms	ਸਥਾਨਕ SMS
+sms_local_help	ਫ਼ੋਨ ਉੱਤੇ: SMS Gateway ਖੋਲ੍ਹੋ, ਨਵੀਂ ਐਪ ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ, 6 ਅੰਕਾਂ ਦਾ ਕੋਡ ਲਿਖੋ। ਉਹੀ Wi-Fi। ਫ਼ੋਨ ਨਾ ਜੁੜਿਆ ਹੋਵੇ ਤਾਂ SMS ਕਤਾਰ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ, ਕਾਊਂਟਰ ਚਲਦਾ ਰਹਿੰਦਾ ਹੈ।
+sms_local_code_ph	6 ਅੰਕਾਂ ਦਾ ਇਜਾਜ਼ਤ ਕੋਡ
+sms_local_pair	ਫ਼ੋਨ ਜੋੜੋ
+sms_local_forget	ਫ਼ੋਨ ਭੁੱਲੋ
+sms_local_unpaired	ਕੋਈ ਫ਼ੋਨ ਨਹੀਂ ਜੁੜਿਆ — SMS ਕਤਾਰ ਵਿੱਚ ਹੈ
+sms_local_paired	ਜੁੜਿਆ: {url}
+sms_local_server_only	ਦੁਕਾਨ ਦੇ ਡਿਵਾਈਸ ਉੱਤੇ SMS ਫ਼ੋਨ ਜੋੜੋ
+sms_local_pairing	Wi-Fi ਉੱਤੇ ਫ਼ੋਨ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ...
+sms_local_paired_ok	ਫ਼ੋਨ ਜੁੜ ਗਿਆ। ਕਤਾਰ ਦਾ SMS ਜਾਵੇਗਾ।
+sms_local_forgotten	SMS ਫ਼ੋਨ ਭੁੱਲ ਗਿਆ। ਸੁਨੇਹੇ ਕਤਾਰ ਵਿੱਚ ਰਹਿਣਗੇ।
+sms_local_bad_code	SMS Gateway ਦਾ 6 ਅੰਕਾਂ ਦਾ ਕੋਡ ਲਿਖੋ
+sms_local_busy	ਫ਼ੋਨ ਪਹਿਲਾਂ ਤੋਂ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ
+sms_local_not_allowed	SMS ਜੋੜ ਬਦਲਣ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ

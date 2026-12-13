@@ -1,0 +1,951 @@
+# Nepali — नेपाली (ne). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	बारकोड / EAN
+composition_ph	साल्ट / संरचना (खोज्न सकिने)
+schedule_h_off	अनुसूची H — बन्द (मालिकको चिन्ह)
+schedule_h_on	अनुसूची H — चालु (मालिकको चिन्ह)
+rx_expected_off	Rx अपेक्षित — बन्द (मालिकको चिन्ह)
+rx_expected_on	Rx अपेक्षित — चालु (मालिकको चिन्ह)
+rx_note_ph	प्रेस्क्रिप्सन टिप्पणी (ऐच्छिक — तपाईंको शब्दमा)
+batch_ph	ब्याच नं.
+expiry_ph	म्याद (YYYY-MM-DD)
+expiry_alerts	म्याद सूचना (अर्को 7 दिन)
+expiry_none	अर्को 7 दिनमा कुनै ब्याचको म्याद सकिँदैन।
+rx_nudge	मालिकले Rx / अनुसूची H चिन्ह लगाए — चाहिए टिप्पणी थप्नुहोस्।
+unlock	खोल्नुहोस्
+sell	बेच्नुहोस्
+buy	खरिद
+books	दैनिक खाता
+books_help	आजको स्थिति। बिक्री = आएको पैसा। खरिद = खरिद र खर्च। पार्टी = उधारो ग्राहक र आपूर्तिकर्ता।
+buy_help	खर्च भौचर र आपूर्तिकर्ताका बिल (बाहिर गएको पैसा)। खातामा राखिएको पार्टी खातामै रहन्छ।
+sell_money_in	औषधि बेच्नुहोस्
+buy_money_out	खर्च / आपूर्तिकर्ताको बिल
+record_purchase	खरिद दर्ता गर्नुहोस्
+add_expense	खर्च भौचर
+bank_book	बैंक खाता
+credit_help	पार्टी id अद्वितीय हुन्छ (नाम दोहोरिन सक्छ)। ग्राहकको खाता चल्छ (हामीलाई तिर्नुपर्ने); आपूर्तिकर्ताले हामीलाई सामान बेच्छ (हामीले तिर्नुपर्ने); दुवै पनि हुन सक्छ। खाताहरू अलग रहन्छन्; रिपोर्टले खुद देखाउँछ।
+party_kind_ph	भूमिका: ग्राहक, आपूर्तिकर्ता, दुवै…
+reports_help	दैनिक खाता, ऋणी र साहू, बैंक खाता, खर्च भौचर, नाफा-नोक्सान।
+reports_today	दैनिक खाता (आज)
+reports_month	नाफा-नोक्सान (महिना)
+reports_aging	बाँकी / डेबिट-क्रेडिट
+reports_balance_sheet	वासलात
+reports	बैंक खाता र नाफा-नोक्सान
+undo	पूर्ववत्
+stock_minus	− स्टक
+stock_plus	+ स्टक
+settle_cash	नगद मिलाउनुहोस्
+settle_card	कार्ड मिलाउनुहोस्
+items	औषधि
+nav_items	औषधि
+items_help	सम्पादन गर्न सामानमा थिच्नुहोस्। नयाँ सामानले फारम खाली गर्छ। नाम वा छोटो कोडले खोज्नुहोस्, मूल्य राख्नुहोस् (0 पनि हुन्छ), अनि थप्नुहोस्। पहिले दर्ता भएका बिक्री बिल बनेकै नाममा रहन्छन्।
+add_item	सामान थप्नुहोस्
+new_item	नयाँ सामान
+adding_item	नयाँ सामान थप्दै
+editing_item	सम्पादन गर्दै
+save	सेभ
+remove	हटाउनुहोस्
+removed_items	हटाइएका सामान
+removed_help	फिर्ता ल्याउँदा सामान सामानमा ठ्याक्कै पहिलेजस्तै आउँछ — मूल्य, फोटो र वर्ग।
+restore_item	फिर्ता ल्याउनुहोस्
+empty_catalog	अहिले कुनै औषधि छैन।
+total	जम्मा
+cash	नगद
+upi	UPI
+card	कार्ड
+credit	पार्टी
+clear	खाली गर्नुहोस्
+today_prefix	आज
+owed	बाँकी
+back	फिर्ता
+sold_out	उपलब्ध छैन
+restock	स्टक भर्नुहोस्
+not_tracked	ट्र्याक छैन
+in_stock	स्टकमा
+marked_sold_out	उपलब्ध छैन भनी चिन्ह लगाइयो
+qty	तौल/परिमाण
+actual	वास्तविक
+applied	लागू
+note_ph	टिप्पणी (ऐच्छिक)
+rounded	राउन्ड गरिएको
+split	बाँड्नुहोस्
+bill_item_layout	सामानको लेआउट
+bill_item_layout_columns	स्तम्भ
+bill_item_layout_stacked	थाक
+bill_item_header	स्तम्भ शीर्षक
+bill_item_name	औषधिको नाम
+bill_item_qty	परिमाण
+bill_item_price	मूल्य
+bill_item_amount	रकम
+bill_item_note	Rx / बिक्री टिप्पणी
+bill_item_col_sep	स्तम्भ रेखा
+slip_col_width	चौडाइ (mm)
+paper_heading	भर्चुअल कागज
+paper_size	{w} × {h} mm
+paper_roll	{w} mm रोल
+paper_not_set	कागज अझै थाहा छैन
+na	लागू हुँदैन
+virtual_width_mm	भर्चुअल चौडाइ (mm)
+virtual_length_mm	भर्चुअल लम्बाइ (mm)
+reported_width_mm	रिपोर्ट गरिएको चौडाइ (mm)
+reported_length_mm	रिपोर्ट गरिएको लम्बाइ (mm)
+reported_paper	रिपोर्ट गरिएको: {paper}
+virtual_paper	भर्चुअल: {paper}
+printer_paper_help	रिपोर्ट गरिएको भनेको यो प्रिन्टरको ड्राइभर सेट गरिएको कागज हो; एपले त्यसलाई पढ्ने मात्र गर्छ, र “लागू हुँदैन” को अर्थ सोध्नलाई कुनै ड्राइभर छैन भन्ने हो। भर्चुअल भनेको प्रिन्टरमा साँच्चै छ भनेर तपाईंले भन्नुभएको कागज हो, mm मा; खाली लम्बाइ भनेको रोल हो। प्रिन्टरले आफ्नै कागजमा छाप्छ; भर्चुअल कागजले एपलाई त्यसमध्ये कति साँचो कागज हो भनेर बताउँछ, पूर्वावलोकन, पानाको लम्बाइ र पर्चीको स्थानका लागि। प्रिन्टर खोज्नुहोस् ले खाली भर्चुअल कागज भर्छ र तपाईंले सेट गरेको कहिल्यै बदल्दैन।
+preview_help	यो पर्ची तल छानिएको प्रिन्टरमा जसरी छापिन्छ, त्यसको भर्चुअल कागजमा वास्तविक नापमा। सेतो ठाउँमा छापिन्छ, खैरो कागजसम्म प्रिन्टर पुग्दैन, र फिक्का मसी काटिन्छ। नौ वटा कोठा कागज हुन्: पर्ची बस्नुपर्ने ठाउँमा ट्याप गर्नुहोस्। लामो पर्ची थप पानाहरूमा जान्छ। प्रिन्टर छान्दा पूर्वावलोकन मात्र बदलिन्छ।
+slip_col_start	सुरुको ठाउँ (px)
+slip_col_end	अन्त्यको ठाउँ (px)
+slip_columns	स्तम्भहरू
+slip_col_header	शीर्षक
+slip_columns_help	प्रत्येक स्तम्भको चौडाइमा यसको सुरु र अन्त्यको ठाउँ समावेश हुन्छ। पाठ आफ्नै स्तम्भभित्र बेरिन्छ; सामग्रीको चौडाइभन्दा बाहिर भएको भाग कागजमा र पूर्वावलोकनमा काटिन्छ।
+bill_total_qty_label	कुल परिमाण लेबल
+bill_total_subtotal_label	उप-जम्मा लेबल
+bill_total_grand_label	कुल जम्मा लेबल
+bill_total_paid_label	तिरेको जम्मा लेबल
+bill_meta_pair	यससँग पङ्क्ति बाँड्नुहोस्
+bill_pair_alone	एक्लै
+bill_item_piece_on	खुला
+bill_item_piece_off	बन्द
+bill_total_qty	कुल परिमाण
+bill_total_subtotal	उप-जम्मा
+bill_total_grand	कुल जम्मा
+bill_total_number_under	सङ्ख्या यसको तल
+bill_total_caption_under	लेबल यसको तल
+bill_total_own_line	आफ्नै पङ्क्ति
+bill_total_caption_with	सङ्ख्यासँगै
+bill_total_caption_none	लेबल छैन
+bill_total_place_help	“आफ्नै पङ्क्ति” ले यो जम्मालाई एक्लै छाप्छ। स्तम्भको तल हुँदा यसको सङ्ख्या त्यही वस्तुको स्तम्भमा, यो पङ्क्तिको नाप र मोटाइमा छापिन्छ; कुनै स्तम्भ नभरिएसम्म जम्माहरूले एउटै लहर बाँड्छन्, त्यसपछि नयाँ लहर सुरु हुन्छ। लेबल सङ्ख्यासँगै, अर्को स्तम्भको तल जान्छ, वा छोडिन्छ। कर, सेवा, राउन्डिङ र भुक्तानीका पङ्क्तिहरूले “उप-जम्मा” लाई पछ्याउँछन्।
+kot_unassigned	नतोकिएको
+settings_hub_help	एकपटकमा एउटा भाग खोल्नुहोस् — कम स्क्रोल, स्पष्ट छनोट।
+settings_sec_language	भाषा र मुद्रा
+settings_sec_country	देश र कर
+settings_sec_tills	अन्य उपकरण
+settings_sec_brand	तपाईंको ब्रान्ड
+settings_sec_units	एकाइ र रूपान्तरण
+settings_sec_pickers	कर दर
+settings_sec_printers	प्रिन्टर
+settings_sec_bill	बिल र पर्ची ढाँचा
+settings_sec_selling	योजना र बिक्री
+settings_sec_alerts	सूचना
+alerts_help	स्थिति सन्देश तपाईंका लागि स्क्रिनमा कति बेर रहन्छ (यो लगइन)।
+snack_secs_ph	सेकेन्ड (3–60, पूर्वनिर्धारित 10)
+snack_secs_save	सूचना समय सुरक्षित गर्नुहोस्
+snack_secs_saved	सूचना समय सुरक्षित — {n} सेकेन्ड
+settings_sec_backup	ब्याकअप र पुनर्स्थापना
+settings_sec_diag	निदान
+diag_privacy_help	लगहरू यही उपकरणमा रहन्छन्। गोप्य कुरा (PIN, पासवर्ड) कहिल्यै राखिँदैन। उपकरणबाहिर प्याकेज पठाउन हरेकपटक तपाईंको स्पष्ट स्वीकृति चाहिन्छ — कहिल्यै बेचिँदैन वा तेस्रो पक्षलाई दिइँदैन।
+diag_level	विवरण स्तर
+diag_level_error	त्रुटिहरू
+diag_level_warn	चेतावनीहरू
+diag_level_info	जानकारी
+diag_level_debug	डिबग
+diag_support_start	30 मिनेटको सहायता सत्र सुरु गर्नुहोस्
+diag_support_stop	सहायता सत्र अन्त्य गर्नुहोस्
+diag_support_started	सहायता सत्र चालु — 30 मिनेट डिबग विवरण
+diag_support_ended	सहायता सत्र सकियो
+diag_export_local	स्थानीय प्रति निर्यात गर्नुहोस्
+diag_export_local_done	स्थानीय निदान {path} मा तयार — प्रति कहाँ राख्ने छान्नुहोस्
+diag_approve_send	उपकरणबाहिर पठाउन स्वीकृति दिनुहोस्
+diag_send_help	स्वीकृति एउटा प्याकेजका लागि हो, त्यसपछि सकिन्छ। अस्थायी — उत्पादन सुधार्न वा राम्रो बनाउन मात्र। तेस्रो पक्षसँग बाँडिँदैन। Linux, Windows, macOS र Android मा चल्छ।
+diag_send_approved	एउटा प्याकेज पठाउन स्वीकृति भयो (छिट्टै सकिन्छ)
+diag_export_send	पठाउने प्याकेज बनाउनुहोस् (स्वीकृति चाहिन्छ)
+diag_export_send_done	पठाउने प्याकेज {path} मा तयार — कहाँ राख्ने छान्नुहोस्, अनि Kumkaj सहायतामा मात्र पठाउनुहोस्
+diag_save_bundle	निदान प्रति सुरक्षित गर्नुहोस्
+diag_bundle_saved	निदान प्रति {path} मा सुरक्षित भयो
+diag_bundle_failed	निदान प्रति सुरक्षित गर्न सकिएन — फेरि प्रयास गर्नुहोस्
+diag_clear	निदान लग खाली गर्नुहोस्
+diag_cleared	निदान लग खाली भयो
+sidebar_settings	साइडबार
+sidebar_settings_help	छेउको पट्टीकै आइकन। क्रम बदल्न पङ्क्ति तान्नुहोस्। देखाउन वा लुकाउन स्विच बदल्नुहोस्। सेटिङ र लक सधैं पट्टीमा रहन्छन्।
+sidebar_always_on_short	सधैं चालु
+sidebar_menu_items	सामान
+sidebar_enable_all	सबै चालु गर्नुहोस्
+sidebar_disable_all	सबै बन्द गर्नुहोस्
+sidebar_order_saved	साइडबारको क्रम सुरक्षित भयो
+sidebar_visibility_saved	साइडबारको देखाइ सुरक्षित भयो
+sales	बिक्री
+day_close	दिन बन्द
+reports_expenses	बैंक खाता र नाफा-नोक्सान
+nav_reports	रिपोर्ट
+nav_settings	सेटिङ
+nav_lock	लक
+all_items	सबै सामान
+frequent	बारम्बार
+added_items	थपिएका सामान
+added_items_empty	यो बिलमा अहिले केही छैन — सबै सामान वा कुनै वर्गबाट सामान थप्नुहोस्।
+frequent_config_help	पूरा भएका बिलबाट सबैभन्दा बढी बिकेका सामान। कति दिन हेर्ने र कति सामान देखाउने तय गर्नुहोस्।
+frequent_days_ph	दिन (1)
+frequent_limit_ph	सामान (24)
+frequent_apply	लागू गर्नुहोस्
+frequent_saved	बारम्बार: पछिल्ला {d} दिन, शीर्ष {n} — {c} सामान
+frequent_empty	यस अवधिमा अहिलेसम्म पूरा बिक्री छैन — बिल मिलाउनुहोस् (सेटिङले दिए ₹0 पनि) र यहाँ देखिन्छन्।
+zero_sales	शून्य मूल्यको बिक्री
+zero_sales_help	₹0 मूल्यका सामान र ₹0 मा मिलाइएका बिलको अनुमति दिनुहोस् (निःशुल्क / मालिकको इच्छा)। पूर्वनिर्धारित चालु, ताकि निःशुल्क पनि बारम्बार र दैनिक खातामा देखियोस्।
+zero_sales_on	₹0 अनुमति
+zero_sales_off	मूल्य चाहिन्छ
+zero_sales_saved_on	शून्य मूल्यको बिक्री अनुमति दिइयो
+zero_sales_saved_off	बिक्रीको मूल्य ₹0 भन्दा माथि हुनुपर्छ
+added	थपियो
+owes_word	बाँकी
+selected_word	छानिएको
+chip_clear_credit	खाली — उधारो वा अग्रिम लिनुहोस्
+chip_missing_customer	छानिएको ग्राहक छैन — फेरि छान्नुहोस्
+chip_no_customer	अहिले ग्राहक छैन — नाम लेख्नुहोस्, अनि उधारो थिच्नुहोस्
+credit_summary_fmt	{} ग्राहक · खुला उधारो {} · राखिएको अग्रिम {}
+recent_label	हालैका:
+inventory	मौज्दात
+branches	शाखाहरू
+credit_customers	पार्टी (खाता र आपूर्तिकर्ता)
+customer_name_ph	पार्टीको नाम
+new_customer_ph	नयाँ पार्टीको नाम
+item_price_ph	मूल्य
+start_template	उत्पादन
+team	टोली
+team_pins	टोली र PIN
+my_pin_settings	मेरो PIN
+settings_hub_help_my_pin	यो उपकरणमा साइन इन गरेको व्यक्तिको अनलक PIN बदल्नुहोस्।
+team_self_help	एउटै साइन-इन: नयाँ PIN, नयाँ पासवर्ड, वा दुवै। जे छ त्यही राख्न बाकस खाली छोड्नुहोस्। फरक स्क्रिन वा अधिकार चाहिए मालिकलाई सोध्नुहोस्।
+pick	छान्नुहोस्
+advance	अग्रिम
+owner	मालिक
+staff	कर्मचारी
+photo	फोटो
+ok	ठीक छ
+this_shop	सर्भर
+extra_till	क्लाइन्ट
+off	बन्द
+server	सर्भर
+client	क्लाइन्ट
+language_currency	भाषा र मुद्रा
+language	भाषा
+language_setup_hint	यो उपकरणको भाषा अपनाउनुहोस्, वा आफैं छान्नुहोस्।
+lang_follow_platform	उपकरणको भाषा
+lang_pick_user	भाषा छान्नुहोस्
+lang_platform_now	अहिले उपकरणको भाषा
+selected_language	छानिएको
+this_device	यो उपकरण
+device_use_q	यो उपकरण कसरी प्रयोग हुन्छ?
+choose_server	सर्भर छान्नुहोस्
+choose_server_hint	भइरहेको सर्भर खोल्नुहोस्, वा अर्को व्यवसायका लागि नयाँ बनाउनुहोस्।
+create_new_server	नयाँ सर्भर बनाउनुहोस्
+open_server	खोल्नुहोस्
+new_server_name_ph	नयाँ सर्भरको नाम (ऐच्छिक)
+server_remove_pin_ph	सर्भर हटाउन मालिकको PIN
+only_owner_remove_server	मालिकले मात्र सर्भर हटाउन सक्छन्
+owner_pin_remove_server	यो सर्भर हटाउन मालिकको PIN चाहिन्छ
+device_setup_help	यो यन्त्र पसल (सर्भर) वा अतिरिक्त टिल (क्लाइन्ट) हुन सक्छ। एउटा खोल्दा अर्को मेटिँदैन। जोडिएको क्लाइन्टले पसल सम्झन्छ — हरेक रिस्टार्टमा जोड्ने कोड चाहिँदैन। अहिले सर्भर छैन भने «ब्याकअप पुनर्स्थापना गर्नुहोस्» तपाईंले छानेको फाइलबाट खाता खोल्छ (जाँच सेटिङ्स पुनर्स्थापना जस्तै)।
+currency	मुद्रा
+backup	ब्याकअप
+use	प्रयोग गर्नुहोस्
+dont_use	प्रयोग नगर्नुहोस्
+add_branch	शाखा थप्नुहोस्
+add_conversion	रूपान्तरण थप्नुहोस्
+add_dishes_items	सामान थप्नुहोस्
+add_item_plain	सामान थप्नुहोस्
+add_note	टिप्पणी थप्नुहोस्
+add_opening_balance	सुरुको मौज्दात थप्नुहोस्
+add_staff	कर्मचारी थप्नुहोस्
+add_unit	एकाइ थप्नुहोस्
+add_use_name	यो नाम थप्नुहोस् / प्रयोग गर्नुहोस्
+allow_extra_tills	थप टिलको अनुमति दिनुहोस्
+amend	संशोधन
+apply_country_pack	देशको प्याक लगाउनुहोस्
+datetime_appearance	मिति र समयको रूप
+datetime_appearance_help	खाताले भित्र वर्ष-पहिले RFC3339 राख्छ। यिनले बिल, रिपोर्ट र स्क्रिनमा मिति र घडी कस्तो देखिन्छ मात्र बदल्छन्।
+datetime_example	अहिलेको उदाहरण: {ex}
+date_order	मितिको क्रम
+date_order_dmy	दि/म/व
+date_order_mdy	म/दि/व
+date_order_ymd	व-म-दि
+time_format	घडी
+time_format_24h	24 घण्टा
+time_format_12h	12 घण्टा
+attach_bill_photo	बिलको फोटो जोड्नुहोस्
+attach_pdf	PDF जोड्नुहोस्
+attach_photo	फोटो जोड्नुहोस्
+attachments_last_expense	संलग्न (पछिल्लो खर्च)
+bank	बैंक
+bank_in	बैंकमा आयो
+bank_out	बैंकबाट गयो
+bank_reconciliation	बैंक मिलान
+bank_to_till	बैंक → टिल
+book_add_dish	खाता — सामान थप्नुहोस्
+book_opening_credit	खाता — सुरुको उधारो
+branch_name_sell_ph	बेच्ने शाखाको नाम
+bring_my_book	मेरो खाता ल्याउनुहोस्
+business_tax_id_ph	व्यवसायको कर id
+caption_bank	बैंक
+caption_bills	बिलहरू
+caption_outstanding	बाँकी
+caption_payments_today	आजका भुक्तानी
+caption_today	आज
+card_amount_ph	कार्ड रकम
+cash_amount_ph	नगद रकम
+cash_memo	नगद मेमो
+choose_icon	आइकन छान्नुहोस्
+choose_logo	लोगो छान्नुहोस्
+clear_icon	आइकन हटाउनुहोस्
+clear_photo	फोटो हटाउनुहोस्
+copy_day_book_csv	दैनिक खाता CSV कपी गर्नुहोस्
+copy_day_close	दिन बन्द कपी गर्नुहोस्
+copy_items_csv	सामान CSV कपी गर्नुहोस्
+copy_outstanding_csv	बाँकी CSV कपी गर्नुहोस्
+copy_parties_csv	पार्टी CSV कपी गर्नुहोस्
+copy_party_ledger_csv	पार्टी खाता CSV कपी गर्नुहोस्
+copy_receipt	रसिद कपी गर्नुहोस्
+share_whatsapp	WhatsApp मा बाँड्नुहोस्
+lan_pages_heading	Wi‑Fi मा ग्राहक पृष्ठ
+lan_pages_help	यस पसलको Wi‑Fi मा ग्राहक पृष्ठ डिस्प्ले बोर्ड र प्रतिक्रियाका लागि चल्छन्। मोबाइल डाटाका मान्छेलाई पछि Cloud चाहिन्छ। कार्ड टर्मिनल वा भुक्तानी लिङ्क ऐच्छिक हो र काउन्टर कहिल्यै रोक्दैन।
+diag_send_heading	यो उपकरणबाहिर बाँड्नुहोस्
+crm_heading	ग्राहक र सन्देश
+crm_help	जन्मदिन, वफादारी, निष्क्रिय र शीर्ष पाहुना — SMS वा WhatsApp लाइनमा राख्नुहोस्। सन्देशमा {name} र {points} प्रयोग गर्नुहोस्। मालिकले पठाउनुहोस् थिच्छन्; आफैं केही पठाइँदैन।
+crm_queue_sms	SMS लाइनमा राख्नुहोस्
+crm_queue_wa	WhatsApp लाइनमा राख्नुहोस्
+crm_seg_bday_week	जन्मदिन हप्ता
+crm_seg_bday_month	जन्मदिन महिना
+crm_seg_phone	फोनसहित
+crm_seg_loyalty	वफादारी
+crm_seg_inactive	निष्क्रिय
+crm_seg_top	सबैभन्दा बढी खर्च गर्ने
+birthday_ph	जन्मदिन (MM-DD वा YYYY-MM-DD)
+crm_message_ph	जन्मदिनको शुभकामना {name}! तपाईंसँग {points} अंक छन्।
+till_apply_redeem	बिलमा लगाउनुहोस्
+till_clear_redeem	साटफेर हटाउनुहोस्
+till_wallet_topup	वालेट भर्नुहोस्
+till_issue_voucher	भौचर जारी गर्नुहोस्
+till_points_ph	साट्ने अंक
+till_wallet_ph	खर्च गर्ने वालेट रकम
+till_voucher_code_ph	भौचर कोड
+till_voucher_amt_ph	भौचर रकम (खाली = सबै)
+till_wallet_topup_ph	वालेट भर्ने रकम
+till_voucher_issue_amt_ph	जारी गर्ने भौचर रकम
+till_voucher_issue_code_ph	नयाँ भौचर कोड
+bulk_price_apply	थोक मूल्य लगाउनुहोस्
+copy_report	रिपोर्ट कपी गर्नुहोस्
+counted_cash_ph	दराजमा गनेको नगद
+country_tax	देश र कर
+create_backup	ब्याकअप बनाउनुहोस्
+credit_limit_heading	उधारो सीमा (छानिएको / नाम दिइएको पार्टी)
+delete_party	छानिएको पार्टी मेटाउनुहोस्
+done_open_books	सकियो — खाता खोल्नुहोस्
+drawer_count	दराज गणना (ऐच्छिक)
+expense_heading	खर्च
+export_day	दिन निर्यात गर्नुहोस्
+extra_note_bill_ph	यो बिल / बिक्रीमा थप टिप्पणी
+extra_tills_heading	थप टिल
+other_devices_help_heading	अन्य उपकरण सेट गर्नुहोस्
+other_devices_help	यो उपकरणमा (सर्भर): अन्य उपकरण → थप टिलको अनुमति दिनुहोस्। जोडा कोड र Wi‑Fi ठेगाना टिप्नुहोस्। देखिए अन्य उपकरणलाई जोडिन दिनुहोस् थिच्नुहोस्। कम्प्युटरमा, यो कम्प्युटरसँगै सुरु गर्नुहोस् थिच्नुहोस्। हरेक अर्को उपकरणमा: एप इन्स्टल गर्नुहोस्, क्लाइन्ट मोड छान्नुहोस्, पसलको सर्भर खोज्नुहोस् (वा ठेगाना लेख्नुहोस्), जोडा कोड हाल्नुहोस्, अहिले जोड्नुहोस्। Wi‑Fi गए अर्डर उपकरणमै पर्खन्छन् र सर्भरले फेरि जवाफ दिँदा जान्छन्। थप प्रिन्टर सर्भरमा सेट हुन्छन् (सेटिङ → प्रिन्टर) — थप टिलले बिल त्यहीँ पठाउँछन्।
+forget_shop	यो पसल बिर्सनुहोस्
+goods_received	सामान प्राप्त भयो
+import_day	दिन आयात गर्नुहोस्
+import_items_csv_plain	सामान CSV आयात…
+import_parties_csv	पार्टी CSV आयात…
+item_name	सामानको नाम
+login_id_ph	प्रयोगकर्ता नाम
+mark_cleared	मिलान भनी चिन्ह लगाउनुहोस्
+new_party_clear	नयाँ पार्टी (फारम खाली)
+new_party_kind_supplier_ph	नयाँ पार्टीको प्रकार (आपूर्तिकर्ता)
+next_order	अर्को अर्डर (डेस्क खाली)
+note_gstin_ph	टिप्पणी / GSTIN / सम्झौता सम्झना
+notes_attach_party	टिप्पणी र संलग्न (छानिएको पार्टी)
+notes_attach_sale	टिप्पणी र संलग्न (छानिएको बिक्री)
+on_account_ap	खातामा (AP)
+org_optional_ph	संस्था (ऐच्छिक)
+paid_by	तिर्ने
+paid_now	अहिले तिरेको
+pair_now	अहिले जोड्नुहोस्
+pairing_code_ph	जोडा कोड
+party_name_selected_ph	पार्टीको नाम (वा छानिएको प्रयोग गर्नुहोस्)
+password_ph	पासवर्ड
+pay_ap_card	AP कार्डले तिर्नुहोस्
+pay_ap_cash	AP नगदले तिर्नुहोस्
+pay_ap_heading	हामीले तिर्नुपर्ने तिर्नुहोस् (AP)
+pay_ap_upi	AP UPI ले तिर्नुहोस्
+pay_selected_heading	छानिएको तिर्नुहोस् (ऋण मिलाउने / अग्रिम लिने)
+print_open	छाप्नुहोस् / खोल्नुहोस्
+reason_amend_ph	संशोधन / रद्द / फिर्ताको कारण
+reason_note_ph	कारण / टिप्पणी (खेर, गणना, …)
+record_day_close	दिन बन्द दर्ता गर्नुहोस्
+business_day	«आज» कहिले नयाँ सुरु हुन्छ?
+business_day_help	«दिन बन्द सम्म» छान्दा, तपाईंले दिन बन्द दर्ता नगरेसम्म «दैनिक खाता» मध्यरातपछि पनि चलिरहन्छ। «पात्रोको मध्यरात» छान्दा, दिन स्थानीय समयअनुसार राति 00:00 बजे काटिन्छ।
+biz_day_until_close	दिन बन्द सम्म
+biz_day_midnight	पात्रोको मध्यरात
+business_day_saved	कारोबार दिन सुरक्षित भयो
+report_day_lens	«आज» यसरी हेर्नुहोस्
+report_day_lens_help	हेर्नका लागि मात्र — «दिन बन्द» ले «आज» कहिले नयाँ सुरु गर्छ भन्ने यसले बदल्दैन। «दिन बन्द अनुसार» ले अन्तिम दिन बन्दबाट गन्छ; «मध्यरात अनुसार» ले स्थानीय समयअनुसार राति 00:00 बजे काट्छ।
+report_lens_day_close	दिन बन्द अनुसार
+report_lens_midnight	मध्यरात अनुसार
+refresh_from_shop	पसलबाट ताजा गर्नुहोस्
+refund	फिर्ता
+remove_selected	छानिएको हटाउनुहोस्
+request_bill	बिल माग्नुहोस्
+restaurant_name_ph	पसलको नाम (ऐच्छिक)
+restore_backup	ब्याकअप पुनर्स्थापना गर्नुहोस्
+role_both	दुवै
+role_admin	एडमिन
+role_cashier	क्यासियर
+role_customer	ग्राहक
+role_manager	प्रबन्धक
+history_retention	कारोबारको इतिहास
+history_retention_help	पुराना बिक्री र पुराना टिकट आफैं खाली गर्नुहोस्। औषधि, कर्मचारी र सेटिङ रहन्छन्। अहिले खाली गर्नुहोस् ले सबै कारोबार पङ्क्ति मेटाउँछ र सेटअप राख्छ।
+history_off	राख्नुहोस्
+history_day_close	दिन बन्दमा
+history_after_hours	घण्टापछि
+history_hours_ph	घण्टा (1–168, पूर्वनिर्धारित 4)
+history_hours_save	घण्टा सुरक्षित गर्नुहोस्
+history_clear_now	इतिहास अहिले खाली गर्नुहोस्
+history_hours_saved	इतिहासका घण्टा सुरक्षित
+rollup	सारांश
+save_brand	ब्रान्ड सुरक्षित गर्नुहोस्
+save_business_id	व्यवसाय id सुरक्षित गर्नुहोस्
+save_features	सुरक्षित गर्नुहोस्
+save_features_named	{name} सुरक्षित गर्नुहोस्
+save_features_ok	{name} को सेटअप सुरक्षित भयो
+save_names	नाम सुरक्षित गर्नुहोस्
+second_way	दोस्रो तरिका
+server_ip_ph	सर्भर IP (जस्तै 192.168.1.10)
+set_credit_limit	पार्टीमा सीमा लगाउनुहोस्
+set_login_selected	छानिएकोमा लगइन लगाउनुहोस्
+set_login_named	{name} मा लगइन लगाउनुहोस्
+shop	पसल
+show	देखाउनुहोस्
+spreadsheet_csv	स्प्रेडसिट (CSV)
+start_fresh	नयाँ सुरु गर्नुहोस्
+stop_extra_tills	थप टिल रोक्नुहोस्
+backup_auto	हरेक दिन आफैं ब्याकअप हुन्छ · पछिल्लो {when} · पछिल्ला 14 दिन {dir} मा राखिन्छन्।
+backup_auto_none	हरेक दिन आफैं ब्याकअप हुन्छ — पहिलो एकछिनमै चल्छ।
+backup_copy_to	प्रतिहरू {dir} मा पनि जान्छन्।
+backup_copy_btn	ब्याकअप फोल्डरमा पनि कपी गर्नुहोस्…
+autostart_off	यो कम्प्युटरसँगै सुरु गर्नुहोस्
+autostart_on	यो कम्प्युटरसँगै सुरु हुन्छ ✓ — रोक्न थिच्नुहोस्
+autostart_done_on	अब यो कम्प्युटर सुरु हुँदा एप खुल्छ — बत्ती गएपछि पसलको सर्भर फर्किन्छ।
+autostart_done_off	अब यो कम्प्युटर सुरु हुँदा एप खुल्दैन।
+device_forgotten	पसलले यो उपकरण बिर्स्यो — पसलको हालको कोडले फेरि जोड्नुहोस्। यसमा पर्खिरहेका अर्डर राखिन्छन्।
+lan_offline	पसलको सर्भरमा पुग्न सकिएन
+forget_device	बिर्सनुहोस्
+last_seen	देखियो
+copy_pair_code	जोडा कोड कपी गर्नुहोस्
+new_pair_code	नयाँ जोडा कोड
+pair_finishing	जोडा पूरा हुँदै… पसलको खाता लगाउँदै
+pair_opening	टिल खुल्दै…
+lan_offline_waiting	पसलको सर्भरमा पुग्न सकिएन · {n} पर्खिरहेका
+lan_connecting	पसलसँग जोडिँदै…
+lan_live	प्रत्यक्ष
+lan_sending	{n} पठाउँदै
+lan_sign_in_to_send	{n} पठाउन फेरि साइन इन गर्नुहोस्
+lan_pair_again	यो उपकरण फेरि जोड्नुहोस्
+lan_update_app	एप अपडेट गर्नुहोस् — यो उपकरण र पसलको सर्भरका संस्करण फरक छन्
+allow_firewall	अन्य उपकरणलाई जोडिन दिनुहोस्
+firewall_blocked	यो कम्प्युटरको फायरवालले अन्य उपकरण रोकिरहेको छ — अन्य उपकरणलाई जोडिन दिनुहोस् थिच्नुहोस्।
+firewall_waiting	एडमिन सोधाइको पर्खाइ…
+lan_join_help	अर्को उपकरणमा: क्लाइन्ट मोड → पसलको सर्भर खोज्नुहोस् (वा {addr} लेख्नुहोस्) → जोडा कोड {code}।
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	ठेगानाका लागि यो उपकरणलाई Wi‑Fi मा जोड्नुहोस्।
+lan_not_listening	उपकरण लिइरहेको छैन (पोर्ट {port} व्यस्त)। एप फेरि सुरु गर्नुहोस्।
+lan_tills_off	थप टिल बन्द छन्। अर्को उपकरण जोडिन दिन अनुमति दिनुहोस्।
+paired_with	जोडिएको · {url}
+not_paired	जोडिएको छैन
+choose_device_use	सर्भर वा क्लाइन्ट छान्नुहोस्।
+paired_note	जोडियो। बेच्न अनलक गर्नुहोस्, वा नयाँका लागि ताजा गर्नुहोस्।
+last_update_at	पछिल्लो अपडेट: {time}।
+pair_intro	सर्भर खोज्नुहोस्, वा यसको ठेगाना र जोडा कोड लेख्नुहोस्।
+queue_waiting	पसलमा पुग्न पर्खँदै ({n}):
+queue_tries	{n} पटक प्रयास · पछिल्लो जवाफ: {e}
+save_backup_copy	ब्याकअप प्रति सुरक्षित गर्नुहोस्…
+backup_copy_saved	ब्याकअप प्रति सुरक्षित — यसलाई यो उपकरणबाहिर राख्नुहोस् (USB वा अर्को उपकरण)
+backup_copy_overdue	{n} दिनदेखि कुनै ब्याकअप प्रति यो उपकरणबाहिर गएको छैन — सेटिङ → ब्याकअप
+backup_copy_failed	ब्याकअप प्रति त्यहाँ सुरक्षित गर्न सकिएन — अर्को ठाउँ छान्नुहोस्
+clock_off	यो उपकरणको घडी पसलको सर्भरभन्दा {min} मिनेट फरक छ — यो उपकरणमा सही समय मिलाउनुहोस्
+printers_heading	प्रिन्टर
+printers_help	प्रिन्टर खोज्नुहोस्, छान्न एउटा थिच्नुहोस्, अनि त्यही उपकरणमा मात्र परीक्षण पृष्ठ छाप्नुहोस्। बिल प्रिन्टर: बिल र पर्ची ढाँचा → बिल।
+printers_host_only	प्रिन्टर पसलको उपकरणमा (सर्भर) सेट हुन्छन्। यो टिलले बिल र पुराना टिकट त्यहीँ पठाउँछ — खोज्ने / थप्ने / तोक्ने सर्भरमै रहन्छ। परीक्षण पृष्ठ र बिल छाप्ने आकार सर्भरमा जान्छन्।
+printers_find_heading	प्रिन्टर खोज्नुहोस्
+printers_find_tip	खोज्नुहोस् ले यो उपकरण स्क्यान गर्छ र सूची अद्यावधिक राख्छ।
+printers_pool_empty	(अहिले कुनै छैन — खोज्नुहोस् थिच्नुहोस्)
+printer_assign_dd	वास्तविक प्रिन्टर: {place}
+printer_assign_pick	वास्तविक प्रिन्टर छान्नुहोस्
+printer_profile_heading	लेआउट
+vp_delivery_heading	डेलिभरी
+vp_delivery_help	यो भर्चुअल प्रिन्टरले काम कसरी पठाउँछ — OS कागजात, कच्चा बाइट, वा ESC/POS। पर्चीको सामग्री (अक्षर आकार, बेर्ने, मार्जिन) बिल / पर्ची ढाँचाले तय गर्छ, यहाँ होइन।
+vp_delivery_spooler	OS कागजात (सिस्टम स्पूलर)
+vp_delivery_escpos	ESC/POS थर्मल आदेश
+virtual_printer_new	नयाँ भर्चुअल प्रिन्टर
+virtual_printer_selected	“{name}” सम्पादन गर्दै — बदल्न सूचीमा अर्को थिच्नुहोस्
+config_layout_portrait	ठाडो
+config_layout_landscape	तेर्सो
+config_send_os	सिस्टम स्पूलर
+config_send_escpos	ESC/POS
+virtual_printers_heading	भर्चुअल प्रिन्टर
+virtual_printers_empty	अहिलेसम्म भर्चुअल प्रिन्टर छैन — तल मान राख्नुहोस्, अनि सुरक्षित गर्नुहोस्। केही भएपछि सम्पादन गर्न सूचीमा एउटा थिच्नुहोस्।
+virtual_printer_name_ph	भर्चुअल प्रिन्टरको नाम (ऐच्छिक)
+virtual_printer_create	भर्चुअल प्रिन्टर बनाउनुहोस्
+virtual_printer_save	भर्चुअल प्रिन्टर सुरक्षित गर्नुहोस्
+virtual_printer_delete	भर्चुअल प्रिन्टर मेटाउनुहोस्
+virtual_printer_created	भर्चुअल प्रिन्टर “{name}” बन्यो
+virtual_printer_deleted	भर्चुअल प्रिन्टर “{name}” मेटाइयो
+virtual_printer_updated	भर्चुअल प्रिन्टर अद्यावधिक भयो
+virtual_printer_updated_named	भर्चुअल प्रिन्टर “{name}” अद्यावधिक भयो
+virtual_draft_layout	अर्को भर्चुअल प्रिन्टरका लागि मान राखियो
+virtual_need_real	पहिले वास्तविक प्रिन्टर छान्नुहोस्
+virtual_need_select	मेटाउन भर्चुअल प्रिन्टर छान्नुहोस्
+real_printer_selected	छानियो: {name}
+route_editing	सम्पादन गर्दै: {name}
+route_cleared	{name} खाली गरियो
+route_tap_selected	छानिएको
+printer_target_ph	सिस्टम प्रिन्टरको नाम वा host:9100
+printer_target_default	यो कम्प्युटरको सधैंको प्रिन्टर (खाली ठेगाना)
+route_bill	बिल
+station_print_pick_first	पहिले औषधालयको भाग छान्नुहोस्
+bill_printers_dd	बिलका प्रिन्टर
+bill_printers_dd_n	बिलका लागि {n} प्रिन्टर · बदल्न थिच्नुहोस्
+printer_mode_first	पहिले चल्ने
+printer_mode_all	सबैमा छाप्नुहोस्
+station_vp_attached	प्रिन्टर जोडियो
+station_vp_detached	स्टेसनबाट प्रिन्टर हटाइयो
+print_test_page	परीक्षण पृष्ठ छाप्नुहोस्
+no_printer_assigned	प्रिन्टर छैन
+test_page_pick_first	पहिले परीक्षण पृष्ठका प्रिन्टर छान्नुहोस् — अनि परीक्षण पृष्ठ छाप्नुहोस्
+test_printers_dd	परीक्षण पृष्ठका प्रिन्टर
+test_printers_dd_n	परीक्षण पृष्ठका लागि {n} प्रिन्टर · बदल्न थिच्नुहोस्
+test_printer_picked	परीक्षण यसमा: {name}
+test_printer_cleared	यसमा परीक्षण छैन: {name}
+test_page_sent_n	परीक्षण पृष्ठ {n} प्रिन्टरमा पठाइयो
+printers_saved	सुरक्षित भयो
+test_page_sent_one	परीक्षण पृष्ठ {name} मा पठाइयो — त्यो प्रिन्टर जाँच्नुहोस्
+printers_found	{n} भेटियो: {list}
+printers_find_synced	{n} भेटियो — {new} नयाँ
+printer_already_added	पहिल्यै थपिएको
+printer_already_saved	पहिल्यै सुरक्षित: {name}
+find_printers	प्रिन्टर खोज्नुहोस्
+printers_looking	खोज्दै…
+saving_printer	प्रिन्टर थप्दै…
+cancelled	रद्द भयो
+press_back_again_exit	बाहिर निस्कन फेरि फिर्ता थिच्नुहोस्
+printers_tap_find	यो उपकरणले चलाउन सक्ने प्रिन्टरको सूची हेर्न खोज्नुहोस् थिच्नुहोस्।
+printers_none_found	केही भेटिएन — सिस्टम प्रिन्टरको नाम वा IP लेख्नुहोस् (जस्तै 192.168.1.50)।
+printer_from_find	{name} थपियो
+queue_refused	पसलले स्वीकार गरेन ({n}) — हरेक काउन्टरमा जाँच्नुहोस्:
+clear_not_accepted	जाँचियो — यो सूची खाली गर्नुहोस्
+device_name_ph	यो उपकरणको नाम
+lan_last_update	पछिल्लो अपडेट {time}
+lan_not_accepted	{n} स्वीकार भएन
+connected_now	अहिले जोडिएको
+backup_failed	पछिल्लो स्वतः ब्याकअप असफल भयो: {e}
+backup_overdue	{n} दिनदेखि ब्याकअप छैन — ब्याकअप हुन यो उपकरणमा एप खुला राख्नुहोस्।
+disk_low	यो उपकरणमा {mb} MB मात्र खाली — ब्याकअप छिट्टै असफल हुन्छ। केही ठाउँ खाली गर्नुहोस्।
+connection_to_shop	पसलसँगको जडान
+supplier_name_ph	आपूर्तिकर्ताको नाम (वा पार्टी)
+supplier_ph	आपूर्तिकर्ता
+switch_device	यो उपकरण बदल्नुहोस्
+take_payment	भुक्तानी लिनुहोस्
+tax_added_till	{tax} बाहेक
+tax_inside_price	{tax} सहित
+tax_invoice	कर बिजक
+till_to_bank	टिल → बैंक
+units_heading	एकाइ
+unlock_after_pairing	PIN हाल्नुहोस्
+unlock_with_login	लगइनले अनलक गर्नुहोस्
+unmark	चिन्ह हटाउनुहोस्
+update_my_password	मेरो पासवर्ड अपडेट गर्नुहोस्
+update_my_pin	मेरो साइन-इन अपडेट गर्नुहोस्
+duress_heading	आपतकालीन अनलक PIN (मालिक मात्र)
+duress_help	ऐच्छिक। अनलकमा तपाईंको सट्टा यो PIN हालिए खाताका सबै प्रविष्टि मेटिन्छन् (बिक्री, खाता, इतिहास) र टिल सामान्य देखिँदै मालिकका रूपमा खुल्छ — औषधि, मूल्य, काउन्टर, कर्मचारी र सेटिङ रहन्छन्। संरचना र कन्फिग मेटिँदैनन्। जबरजस्ती अनलक गराइँदा मात्र प्रयोग गर्नुहोस्। बन्द गर्न खाली छोडेर सुरक्षित गर्नुहोस्। कसैको PIN जस्तो कहिल्यै होइन।
+duress_pin_ph	आपतकालीन PIN (4–12 अंक)
+duress_confirm_ph	पुष्टि गर्न फेरि लेख्नुहोस्
+save_duress_pin	आपतकालीन PIN सुरक्षित गर्नुहोस्
+clear_duress_pin	आपतकालीन PIN बन्द गर्नुहोस्
+duress_on	आपतकालीन अनलक PIN चालु छ
+duress_off	आपतकालीन अनलक PIN बन्द छ
+duress_saved	आपतकालीन अनलक PIN सुरक्षित भयो
+duress_cleared	आपतकालीन अनलक PIN बन्द गरियो
+upi_amount_ph	UPI रकम
+void	रद्द
+write_off_ap	AP मिनाहा गर्नुहोस्
+write_off_heading	मिनाहा (भुक्तानीबिना खाली)
+write_off_nil	मिनाहा / शून्य मौज्दात
+your_brand	तपाईंको ब्रान्ड (एपभित्र)
+your_categories	तपाईंका वर्ग
+account_kind	खाताको प्रकार (एउटा थिच्नुहोस्)
+actual_total_cap	वास्तविक जम्मा
+amend_help	संशोधन, रद्द वा फिर्ता गर्न बिक्री छान्नुहोस्। संशोधनले पूरा इतिहास राख्छ। राउन्ड जम्मा लागूसँग बराबर सुरु हुन्छ — राउन्ड गर्न मात्र सम्पादन गर्नुहोस्। रद्द र फिर्तामा मालिक वा प्रबन्धकको PIN चाहिन सक्छ (माथि लेखिएको; तपाईंको नामसँग दर्ता हुन्छ)।
+applied_total_cap	लागू जम्मा
+bank_balance	बैंक मौज्दात
+bank_net_today	आज बैंक खुद
+branch_export_help	निर्यातले branch_snapshot_CODE_DATE.json ब्याकअप फोल्डरमा लेख्छ र क्लिपबोर्डमा कपी गर्छ। अर्को शाखाको दिन आयात गर्न त्यसको फाइल उही फोल्डरमा import_branch_snapshot.json नामले सुरक्षित गर्नुहोस्, अनि आयात थिच्नुहोस्।
+brand_shown_help	एपभित्रका स्क्रिनमा देखिन्छ। यो उपकरणमा इन्स्टल भएको एपको नाम र आइकन प्लेटफर्मको सूचीअनुसार रहन्छ।
+app_icon	एप आइकन
+logo_help	एपका स्क्रिनमा पसलको ऐच्छिक चिन्ह।
+onboard_layout	तपाईंले के पाउनुहुन्छ
+item_photo_help	ऐच्छिक। फोटो नभए सामानको नामका पहिला अक्षर देखाउँछौं।
+stamp_heading	छाप
+stamp_image_help	छापिएका बिल र ग्राहक डिस्प्लेमा ऐच्छिक छापको तस्बिर।
+payment_qr_heading	भुक्तानी QR
+payment_qr_image_help	बिल र ग्राहक डिस्प्लेमा स्थिर QR; नत्र भुक्तानीले माथिको VPA बाट डाइनामिक UPI QR प्रयोग गर्छ।
+cash_in_hand	हातमा नगद (टिल)
+change_my_pin_heading	मेरो साइन-इन
+connect_to_server	सर्भरसँग जोड्नुहोस्
+counter_locked	काउन्टर 01 · लक
+country_pack_help	देशको प्याकले करको नाम र हिसाब, तत्काल भुक्तानी प्रणाली, र बिलमा छापिने व्यवसाय id राख्छ। Kumkaj ले कतै कर भर्दैन वा सरकारी ई-बिजक जारी गर्दैन।
+currency_use_help	स्क्रोल गर्नुहोस् र कुनै पनि समर्थित मुद्राका लागि प्रयोग गर्नुहोस् थिच्नुहोस्।
+day_close_help	दिन बन्द दर्ता गर्दा यो सारांश (र गनिएको भए दराजको फरक) अडिट लगमा सुरक्षित हुन्छ। यसले बिक्री रोक्दैन।
+expenses_word	खर्च
+feature_access_help	उनीहरूले के खोल्न सक्छन् — ऐच्छिक; माथिको कामले पहिल्यै पूर्वनिर्धारित राख्छ
+fresh_book_tabiyat	ताजा = खाली सूची (पछि वस्तुहरू थप्नुहोस्)। पुस्तक = प्रारम्भिक स्टक टाइप गर्नुहोस् र तल को–को तपाईंमाथि ऋणी छ भनेर लेख्नुहोस्।
+fresh_selected	नयाँ छानियो — सूची खाली रहन्छ। तयार भएपछि सकियो थिच्नुहोस्।
+gross_word	कुल
+how_start	कसरी सुरु गर्न चाहनुहुन्छ?
+later_country_pack	पछि: सेटिङ → कर र भुक्तानी लेबलका लागि आफ्नो देशको प्याक लगाउनुहोस्।
+local_badge	स्थानीय
+mix_type_hint_tabiyat	चाहिए नगद / UPI / कार्ड / उधारोमा बाँड्नुहोस्। उधारोका लागि माथि ग्राहक चाहिन्छ।
+money_in_sales	आएको पैसा (बिक्री)
+net_word	खुद
+offline_badge	अफलाइन
+optional_login_help	ऐच्छिक लगइन (id + पासवर्ड)। मालिकले एकपटक राख्छन्; पछि पासवर्ड प्रयोगकर्ताले मात्र बदल्न सक्छन्।
+or_unlock_login	वा लगइन id + पासवर्डले अनलक गर्नुहोस्
+or_unlock_shop_login	वा पसल लगइनबाट अनलक गर्नुहोस्
+shop_login_help	वैकल्पिक: PIN को सट्टा यस पसलको स्टाफ युजरनेम र पासवर्डले अनलक गर्नुहोस् (अफलाइन काम गर्छ)।
+cloud_account_title	तबीयत खाता
+cloud_account_help	tabiyat.shop/account कै खाताबाट दर्ता वा साइन इन गर्नुहोस्। तपाईंको क्लाउड आइडी र निःशुल्क योजना बनाउँछ।
+cloud_name_ph	नाम (वैकल्पिक)
+cloud_email_ph	इमेल
+cloud_password_ph	पासवर्ड
+cloud_continue	जारी राख्नुहोस्
+cloud_forgot	पासवर्ड बिर्सनुभयो?
+cloud_web_methods	वेबसाइटमा Google र अन्य तरिका
+cloud_signing_in	साइन इन हुँदैछ…
+cloud_sending_reset	रिसेट लिङ्क पठाउँदै…
+cloud_forgot_sent	त्यो इमेलको खाता भए रिसेट लिङ्क पठाइएको छ।
+cloud_welcome	{user} · {plan} का रूपमा साइन इन
+cloud_created	खाता बन्यो। सक्दा प्रमाणित गर्न इमेल जाँच्नुहोस्।
+cloud_cancel	रद्द
+permission_preset	काम
+product_only_tabiyat	Tabiyat औषधि पसलको सञ्चालन प्रणाली हो: औषधि बिक्री, ब्याच/म्यादको हिसाब, उधारो र खाता — तपाईंका उपकरणमा अफलाइन। अनुसूची H / Rx चिन्ह मालिकका टिप्पणी हुन्, नियम पालना होइन।
+purchases_cogs	खरिद (COGS)
+restore_help	पुनर्स्थापना: ब्याकअप छान्नुहोस्। खाता त्यतिबेलाजस्तै खुल्छ; अहिलेको खाता पहिले सुरक्षित हुन्छ, त्यसैले यो पूर्ववत् गर्न सकिन्छ।
+wipe_data_heading	स्थानीय डाटा मेटाउनुहोस्
+wipe_data_help	मालिक मात्र — Windows अनइन्स्टलकै छनोट। व्यवसायका रेकर्डले कारोबारको इतिहास खाली गर्छ तर सामान र सेटअप राख्छ (आपतकालीन अनलक PIN जस्तै)। पसलको सेटअपले खाताको डाटाबेस हटाउँछ। स्क्रिनका रोजाइले विन्डो/भाषा खाली गर्छ। मालिकको PIN ले पुष्टि गर्नुहोस्। टोलीमा रहेको आपतकालीन अनलक PIN छुट्टै हो (अनलकमा लुकेर मेटाउने)।
+wipe_trading	व्यवसायका रेकर्ड
+wipe_schema	पसलको सेटअप
+wipe_ui	स्क्रिनका रोजाइ
+wipe_owner_pin_ph	मेटाउन मालिकको PIN
+wipe_delete_selected	छानिएको मेटाउनुहोस्
+wipe_owner_only	मालिकले मात्र स्थानीय डाटा मेटाउन सक्छन्।
+restore_owner_only	मालिकले मात्र ब्याकअप पुनर्स्थापना गर्न सक्छन्।
+wipe_owner_pin_needed	स्थानीय डाटा मेटाउन मालिकको PIN हाल्नुहोस्।
+wipe_nothing_selected	पहिले के मेटाउने छान्नुहोस्।
+wipe_done	छानिएको स्थानीय डाटा मेटाइयो।
+wipe_schema_done	पसलको सेटअप मेटाइयो — जारी राख्न सर्भर वा क्लाइन्ट छान्नुहोस्।
+rounded_total	राउन्ड जम्मा
+setup_app_tabiyat	Tabiyat सेट गर्नुहोस्
+shop_logo_optional	पसलको लोगो (ऐच्छिक)
+stock_type_help	सामानको नाम (केही भाग पुग्छ), परिमाण लेख्नुहोस्, अनि मिलाउनुहोस्। अहिलेसम्म नगनिएका सामानलाई एकपटक ट्र्याक गर्न सुरु गर्नुहोस् चाहिन्छ।
+team_owner_help	कसैलाई थप्न व्यक्ति खाली छोड्नुहोस्: नाम, काम, प्रयोगकर्ता नाम, PIN, र ऐच्छिक पासवर्ड, अनि थप्नुहोस्। सम्पादन गर्न व्यक्ति छान्नुहोस् — नाम, प्रयोगकर्ता नाम, पासवर्ड, स्क्रिन र अधिकार — अनि सुरक्षित गर्नुहोस्। तपाईंको आफ्नै PIN र पासवर्ड तलको एउटै साइन-इन हो। मालिकले अरू कसैको PIN बदल्दैनन्।
+staff_name_ph	कर्मचारीको नाम
+staff_copy_hire_ph	सेटअप कसबाट कपी गर्ने (ऐच्छिक)
+staff_copy_hire	यो व्यक्तिको सेटअप प्रयोग गर्नुहोस्
+staff_edit_name_ph	देखिने नाम
+staff_rename	नाम सुरक्षित गर्नुहोस्
+staff_copy_edit_ph	अर्को व्यक्तिबाट सेटअप कपी गर्नुहोस्
+staff_copy_edit	उनको सेटअप छानिएकोमा कपी गर्नुहोस्
+staff_copy_edit_onto	उनको सेटअप {name} मा कपी गर्नुहोस्
+staff_deactivate_named	{name} लाई हटाउनुहोस्
+staff_renamed	नाम सुरक्षित भयो
+staff_setup_copied_hire	{name} बाट सेटअप कपी भयो — नयाँ नाम र PIN राख्नुहोस्, अनि कर्मचारी थप्नुहोस्
+staff_setup_copied_edit	{from} को सेटअप {to} मा कपी भयो
+staff_copy_need_selected	पहिले कसलाई सम्पादन गर्ने छान्नुहोस्
+staff_copy_same	उही व्यक्ति हो — अर्को कोही छान्नुहोस्
+staff_rename_need_selected	पहिले कसको नाम बदल्ने छान्नुहोस्
+team_pick_hint	कसलाई सम्पादन गर्ने छान्नुहोस् — स्क्रिन, पैसाका अधिकार र स्टेसन त्यो व्यक्तिका लागि मात्र देखिन्छन्।
+team_features_changed	स्क्रिन बदलिए — यो व्यक्तिको सेटअप सुरक्षित गर्नुहोस्
+team_rights_changed	अधिकार बदलिए — यो व्यक्तिको सेटअप सुरक्षित गर्नुहोस्
+they_owe_us	उनीहरूले हामीलाई तिर्नुपर्ने
+unit_at_cap	एकाइ @
+units_help	सामान लेबलका कोड (kg, गोटा, बोरा)। हरेक एकाइ सिधै वा अरू एकाइमार्फत मानकसँग (kg · cm · ml · pc) जोडिनुपर्छ, जस्तै 1 क्रेट = 2 बक्सा र 1 बक्सा = 20 cm। रूपान्तरण: 1 बाट = गुणक मा। मुद्रा कहिल्यै एकाइ होइन।
+units_picker_help	खरिद र सामान छनोटमा एकाइ देखाउन खुला/बन्द थिच्नुहोस्। बन्द एकाइ पनि रूपान्तरण हुन्छन्।
+unit_picker_on	खुला
+unit_picker_off	बन्द
+we_owe_them	हामीले उनीहरूलाई तिर्नुपर्ने
+who_unlocking	को अनलक गर्दैछ?
+locked_word	लक भयो
+set_owner_pin	मालिकको PIN राख्नुहोस्
+enter_owner_passcode	मालिकको पासकोड हाल्नुहोस्
+enter_staff_passcode	कर्मचारीको पासकोड हाल्नुहोस्
+pin_hint_choose	4–12 अंक छान्नुहोस् · सुरक्षित गर्न इन्टर वा अनलक
+pin_hint_new	नयाँ 4–12 अंकको मालिक PIN · इन्टर वा अनलक
+pin_hint_shop_code	पसलको उपकरण · जोडा कोड {}
+pin_hint_books	यो उपकरणले खाता राख्छ
+pin_hint_paired	थप टिल जोडियो — बेच्न अनलक गर्नुहोस्
+pin_hint_pair_first	थप टिल — पहिले पसलको उपकरणसँग जोड्नुहोस्
+unlock_to_continue	जारी राख्न अनलक गर्नुहोस्
+no_staff_yet	अहिलेसम्म कर्मचारी छैन — मालिकका रूपमा अनलक गर्नुहोस्, अनि टोली
+icon_new_selected	आइकन: नयाँ फाइल छानियो — ब्रान्ड सुरक्षित गर्नुहोस् थिच्नुहोस्
+icon_custom	आइकन: आफ्नै पसलको चिन्ह
+icon_default	आइकन: Kumkaj चिन्ह (पूर्वनिर्धारित) — आफ्नै छान्नुहोस्
+logo_yours	लोगो: तपाईंको पसलको लोगो — स्क्रिन र रसिदमा देखिन्छ
+logo_default	लोगो: Kumkaj चिन्ह (पूर्वनिर्धारित) — आफ्नो छ भने त्यही छान्नुहोस्
+setup_complete	सेटअप पूरा भयो
+onboard_fresh_tmpl	नयाँ · {} — सूची खाली सुरु हुन्छ; सामानमा सामान थप्नुहोस्, अनि सकियो।
+onboard_book_tmpl	खाता · {} — सामान र सुरुको उधारो थप्नुहोस्, अनि सकियो।
+tmpl_blurb	औषधि काउन्टर: औषधि, ब्याच/म्याद, खाता, हिसाब।
+reports_facet_title	रिपोर्ट
+reports_facet_help	दैनिक खाता, पार्टीको बाँकी अवधि, बैंक प्रविष्टि र अवधिको नाफा-नोक्सान।
+against_bill_ph	माथिको बिल # विरुद्ध (ऐच्छिक)
+aliases_ph	उपनाम, छोटा नाम — अल्पविरामले छुट्याएर
+amount_blank_full_ph	रकम (खाली = पूरा बाँकी)
+amount_owed_ph	तिर्नुपर्ने रकम
+amount_ph	रकम
+amount_received_ph	प्राप्त रकम
+amount_we_pay_ph	हामीले तिर्ने रकम
+business_name_ph	व्यवसायको नाम
+code_bag_ph	कोड (बोरा)
+conv_factor_ph	गुणक (25 = 1 बोरा → 25 kg)
+country_code_ph	देशको कोड जस्तै IN, GB, US, AE, BR
+credit_khata_amount_ph	उधारो / खाता रकम
+credit_limit_ph	उधारो सीमा (0 = छैन)
+from_code_ph	बाट कोड (bag)
+login_id_opt_ph	प्रयोगकर्ता नाम (आवश्यक, अद्वितीय)
+manager_pin_ph	स्वीकृतिका लागि प्रबन्धकको PIN (रद्द गर्न नसके मात्र)
+new_branch_name_ph	नयाँ शाखाको नाम
+new_password_ph	नयाँ पासवर्ड (ऐच्छिक)
+new_pin_ph	नयाँ PIN (4–12 अंक)
+note_bank_ph	टिप्पणी (जम्मा, झिकेको, …)
+note_buy_expense_ph	टिप्पणी (इन्धन, भाडा, …)
+options_tabiyat_ph	विकल्प (साइज*: सानो=199, ठूलो=399…)
+phone_ph	फोन
+place_name_ph	यो ठाउँको नाम
+qty_example_ph	परिमाण (जस्तै kg का लागि 1.5)
+quantity_ph	परिमाण
+reason_required_ph	कारण (आवश्यक)
+service_pct_ph	सेवा % ऐच्छिक 0/10/12
+short_code_ph	छोटो कोड (MG02)
+starting_password_ph	सुरुको पासवर्ड (ऐच्छिक)
+starting_pin_ph	सुरुको PIN (4–12 अंक)
+tax_rate_ph	कर दर वा % (जस्तै 5, 18)
+to_code_ph	सम्म कोड (kg)
+uncleared_no_ph	माथि नमिलेको #
+unit_cost_ph	एकाइ लागत
+unit_name_bag_ph	नाम (बोरा)
+unit_plate_ph	एकाइ (खाली = प्रत्येक)
+pay_credit	उधारो
+book_kind_today	आजको खाता
+book_kind_month	यो महिनाको खाता
+book_kind_aging	बाँकी / डेबिट-क्रेडिट
+book_kind_balance	वासलात
+order_help	थप्न सामानमा थिच्नुहोस्।
+categories_help	माथिको वस्तु त्यो वर्गमा राख्न «प्रयोग» ट्याप गर्नुहोस्। फोटोले वर्गलाई तस्बिर दिन्छ; नभए आद्याक्षर देखिन्छ।
+dish_search_ph	नाम, साल्ट वा बारकोड खोज्नुहोस्…
+sizes_as_items_ph	आकारलाई छुट्टै सामान (ऐच्छिक) — Half=120, Full=200
+dish_group_ph	शक्ति / प्याक समूह (ऐच्छिक) — जस्तै 500mg पत्ता
+discount	छुट
+remove_discount	छुट हटाउनुहोस्
+apply_discount	छुट लगाउनुहोस्
+save_opening_cash	सुरुको नगद सुरक्षित गर्नुहोस्
+close_shift_print	सिफ्ट बन्द गरी पर्ची छाप्नुहोस्
+discount_ph	10% वा 50
+discount_reason_ph	कारण (नियमित ग्राहक, ढिलाइ…)
+opening_float_ph	आज बिहान दराजमा राखेको नगद
+shift_counted_ph	हस्तान्तरणमा गनेको नगद
+opening_float	सुरुको नगद (फ्लोट)
+shift_handover	सिफ्ट हस्तान्तरण
+shift_since	यो सिफ्ट यहाँदेखि
+expected_in_drawer	दराजमा हुनुपर्ने
+right_discount	छुट दिनुहोस्
+new_category_row	नयाँ वर्ग — सामान सुरक्षित गर्दा बनिन्छ
+your_category	तपाईंको वर्ग
+suggested_category	सुझाव — हाम्रा सामानबाट
+category_search_ph	वर्ग — आफ्नो खोज्नुहोस् वा नयाँ लेख्नुहोस्
+cancel_item_short	रद्द
+return_to_customer	ग्राहकलाई फिर्ता
+short_by	कम
+tip_not_sale	टिप (कर्मचारीको, बिक्री होइन)
+right_settle	भुक्तानी लिनुहोस्
+right_allowed	अनुमति
+right_with_approval	स्वीकृतिसहित
+right_denied	अनुमति छैन
+editing_staff	सम्पादन गर्दै
+finding_server	यो Wi‑Fi मा पसलको सर्भर खोज्दै…
+no_server_found	केही भेटिएन। सर्भरमा: सेटिङ → अन्य उपकरण → थप टिलको अनुमति दिनुहोस् (उही Wi‑Fi)। वा त्यहाँ देखिएको IP लेख्नुहोस्।
+servers_found_pick	जोडिन चाहेको पसलमा थिच्नुहोस्।
+server_host_selected	{host} प्रयोग गर्दै — जोडा कोड हाल्नुहोस्, अनि अहिले जोड्नुहोस्।
+approval_pin_ph	प्रबन्धकको PIN (सोधिए मात्र)
+menu_search_ph	सामान वा छोटो कोड खोज्नुहोस्
+customer_paid_ph	ग्राहकले तिरेको
+tip_ph	टिप
+find_server	पसलको सर्भर खोज्नुहोस्
+bill_format	बिल ढाँचा
+bill_header_ph	ठेगाना | फोन
+fssai_ph	औषधि इजाजत नं. (ऐच्छिक — तपाईंको शब्दमा)
+bill_footer_ph	फुटर (जस्तै धन्यवाद, फेरि आउनुहोला)
+kot_field_on	देखाउने
+kot_field_off	लुकाउने
+kot_field_show	देखाउनुहोस्
+kot_field_hide	लुकाउनुहोस्
+bill_line_shop	पसल
+bill_line_address	ठेगाना
+bill_line_fssai	FSSAI
+bill_line_title	शीर्षक
+bill_line_customer	ग्राहक
+bill_line_bill_no	बिल नं.
+bill_line_time	समय
+bill_line_cashier	क्यासियर
+bill_line_items	सामान
+bill_line_total	जम्मा
+bill_line_footer	फुटर
+bill_line_upi	UPI
+kot_weight_light	पातलो
+bill_kot_panel_help	बिलको लेआउट र चौडाइ। क्यासियर बिल जारी वा मिलाउने व्यक्ति हो — पूरा बिक्रीको कथा खातामा रहन्छ।
+std_size_ph	जस्तै 18, 20, 26…
+kot_weight_regular	सामान्य
+kot_weight_bold	मोटो
+kot_align_start	सुरु
+kot_align_center	बीचमा
+kot_align_end	अन्त्यमा
+content_width_bill	बिलको चौडाइ (mm)
+content_width_ph	वा चौडाइ लेख्नुहोस्, 40–210 mm
+content_width_bill_help	ग्राहकको बिल कति चौडा छापिन्छ। पूर्वनिर्धारित 210 mm (पृष्ठ)। 58 mm साँघुरो पर्ची, 80 mm चौडा पर्ची, 112 mm 4-इन्च, 210 mm A4-चौडा। 40 देखि 210 सम्म जुनसुकै मान लेख्नुहोस्। टिकटको आफ्नै चौडाइ पर्ची ट्याबमा छ।
+vp_paper_width	सामग्रीको चौडाइ (mm)
+vp_paper_width_ph	वा चौडाइ लेख्नुहोस्, 40–210 mm
+vp_paper_width_help	चौडाइ बिल र पर्ची ढाँचामा राखिन्छ — बिल (पूर्वनिर्धारित 210 mm) र टिकट (पूर्वनिर्धारित 80 mm) का लागि छुट्टाछुट्टै।
+std_size	अक्षर आकार
+kot_copies	प्रति
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	परीक्षण बिल
+test_bill_sent	बिलको नमुना पठाइयो
+test_print_no_printer	त्यो कामका लागि प्रिन्टर छैन — यही स्क्रिनमा एउटा छान्नुहोस्
+std_print	बिल छापको आकार
+std_print_help	OS / कागजात प्रिन्टरमा सामान्य ठाडो र तेर्सो बिलका लागि अक्षर आकार (पोइन्ट लेख्नुहोस् — सानो/सामान्य/ठूलो होइन)। दुवै दिशामा उही आकार।
+save_std_print	बिल छापको आकार सुरक्षित गर्नुहोस्
+std_print_saved	बिल छापको आकार सुरक्षित भयो
+print_brand_kit	छाप ब्रान्ड किट
+print_brand_kit_help	बिल र LAN ग्राहक डिस्प्लेमा ऐच्छिक छाप र भुक्तानी QR तस्बिर। भुक्तानी QR तस्बिर नभए पनि माथिको VPA बाट डाइनामिक UPI QR चल्छ।
+choose_stamp	छाप छान्नुहोस्
+clear_stamp	छाप हटाउनुहोस्
+stamp_set	छाप: फाइलमा छ — ग्राहक डिस्प्लेमा देखिन्छ र छापिएका बिलमा नाम आउँछ
+stamp_none	छाप: छैन
+choose_payment_qr	भुक्तानी QR छान्नुहोस्
+clear_payment_qr	भुक्तानी QR हटाउनुहोस्
+payment_qr_set	भुक्तानी QR: फाइलमा छ — ग्राहक डिस्प्लेमा देखिन्छ (त्यहाँ रकमको UPI QR को सट्टा)
+payment_qr_none	भुक्तानी QR: छैन — तिर्दा UPI ID बाट रकमको QR
+team_pick_ph	सम्पादन गर्ने कर्मचारी — नाम, प्रयोगकर्ता नाम, वा छान्नुहोस्
+select_staff	यो कर्मचारी छान्नुहोस्
+rights_help	यो व्यक्तिका पैसाका काम — बदल्न थिच्नुहोस्: अनुमति → हाकिमको PIN चाहिन्छ → अनुमति छैन। बिल फेरि छाप्नुहोस् बिलका लागि मात्र; भाग तलको सूचीमा छन्।
+own_item_name	यसलाई आफ्नो सामानको नाम बनाउनुहोस्
+on_your_menu	औषधि सूचीमा
+edit	सम्पादन
+schemes	योजना / अफर
+schemes_help	एउटा किन्दा एउटा फ्री, प्रतिशत छुट र निश्चित बन्डल। उदाहरण: 2 पारासिटामोल किन्दा 1 भिटामिन।
+scheme_bogo_ph	2 पारासिटामोल किन्दा 1 भिटामिन
+add_scheme	BOGO थप्नुहोस्
+schedule_ph	समय (जस्तै सोम-शुक्र 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI प्राप्तकर्ताको नाम (ऐच्छिक)
+show_upi_qr	UPI QR देखाउनुहोस्
+close_upi_qr	बन्द गर्नुहोस्
+upi_qr_help	ग्राहकले स्क्यान गरेर तिर्छन्। तिरेपछि भुक्तानी लिनुहोस् थिच्नुहोस्। दोस्रो स्क्रिन: LAN मा सर्भर URL /display खोल्नुहोस्।
+role_help_customer	भूमिका: ग्राहक — खाता (उनीहरूले हामीलाई तिर्नुपर्ने)। उही पार्टीले स्टक पनि दिन सक्छ।
+role_help_both	भूमिका: ग्राहक + आपूर्तिकर्ता — एउटै पार्टी, खाता र तिर्नुपर्ने खाता, रिपोर्टमा खुद।
+role_help_supplier	भूमिका: आपूर्तिकर्ता — खरिदबापत हामीले तिर्नुपर्ने।
+price_ph	मूल्य
+price_ph_gst_inside	मूल्य ({tax} सहित)
+taxable_value	करयोग्य मूल्य
+gst_inside_price_note	({tax} सहित)
+template_heading	सुरुका सामान
+template_info	{c} वर्ग र फोटोसहित {d} सामान, थप्न तयार। मूल्य ₹0 बाट सुरु — पछि आफ्नो राख्नुहोस्।
+template_import	पूरा टेम्प्लेट आयात गर्नुहोस्
+template_confirm	{d} सामान तिनका वर्गसहित थप्ने? तपाईंसँग भएका सामान जस्ताको तस्तै रहन्छन्।
+template_yes	हो, आयात गर्नुहोस्
+template_importing	औषधि आयात गर्दै…
+template_import_progress	आयात गर्दै… {d}/{t}
+template_done	हाम्रो टेम्प्लेटका सबै सामान तपाईंका सामानमा छन्।
+template_imported	{d} सामान र {c} वर्ग थपिए — यही स्क्रिनमा तिनका मूल्य राख्नुहोस्
+client_template_heading	सूची आयात गर्नुहोस्
+client_template_info	{title}: {c} वर्ग, मूल्य, फोटो र उपनामसहित {d} सामान। नभएका मात्र — तपाईंसँग भएका नाम रहन्छन्।
+client_template_import	यी औषधि आयात गर्नुहोस्
+client_template_confirm	{title} बाट {d} सामान थप्ने? तपाईंसँग भएका सामान जस्ताको तस्तै रहन्छन्।
+client_template_importing	{title} आयात गर्दै…
+client_template_done	{title} का सबै सामान तपाईंका सामानमा छन्।
+client_template_imported	{title} बाट {d} सामान र {c} वर्ग थपिए
+app_template_heading	पसल टेम्प्लेट
+app_template_blurb	सुरुको क्याटलग र पसल सेटिङ छान्नुहोस्। «अहिलेलाई छोड्नुहोस्» थिच्दा शेल्फ खाली रहन्छ।
+app_template_skip	अहिलेलाई छोड्नुहोस्
+app_template_status	सर्भर तयार — टेम्प्लेट आयात गर्नुहोस्, वा छोड्नुहोस्
+app_template_importing	{title} लगाउँदै…
+app_template_import_selected	छानिएको आयात गर्नुहोस्
+app_template_wipe_warn	यसले बहीको कारोबार डाटा (बिक्री, खाताहरू) खाली गर्छ र टेम्प्लेटको पसल सेटिङ लागू गर्छ। जारी राख्ने?
+app_template_wipe_continue	जारी राख्नुहोस्
+app_template_wipe_cancel	रद्द
+app_template_from_device	यो डिभाइसबाट आयात गर्नुहोस्
+app_template_from_device_help	template.json भएको फोल्डर छान्नुहोस् (shop_defaults.json भए त्यो पनि)।
+settings_app_tmpl_note	पूरा पसल प्याकहरू: क्याटलग र पसल सेटिङ। कुनै प्याक फेरि आयात गर्दा बिक्री र खाताहरू खाली हुन्छन्, त्यसपछि प्याकको पसल सेटिङ लागू हुन्छ।
+app_tmpl_named	{name} पसल टेम्प्लेट
+cancel	रद्द
+removing	हटाउँदै…
+removed	हटाइयो
+updating_order	अपडेट हुँदैछ…
+order_updated	अर्डर अपडेट भयो
+opening_client	क्लाइन्ट खुल्दै…
+preparing_desk	डेस्क तयार हुँदै…
+opening_server	सर्भर खुल्दै…
+creating_server	सर्भर बन्दै…
+setup_restoring	ब्याकअप पुनर्स्थापना हुँदैछ…
+setup_restored	पुनर्स्थापित — त्यो ब्याकअपको मालिक PIN ले अनलक गर्नुहोस्।
+add_dishes	औषधि थप्नुहोस्
+order_so_far	यो अर्डरमा: {n} · {total}
+no_dish_match	“{q}” सँग कुनै सामान मिल्दैन
+pick_done	सकियो
+dishes_n	{n} सामान
+reorder_ph	यति पुगेपछि थप किन्नुहोस्
+set_reorder	पुनः अर्डर स्तर राख्नुहोस्
+low_stock_alert	कम हुँदैछ — छिट्टै किन्नुहोस्: {items}
+unpriced_note	तपाईंका {n} सामानको अहिलेसम्म मूल्य छैन — मूल्य नराखेसम्म 0 मा बिल हुन्छन्।
+show_unpriced	मूल्य नभएका सामान मात्र देखाउनुहोस्
+show_all_dishes	सबै सामान देखाउनुहोस्
+role_title_rest_ph	भूमिकाको नाम (जस्तै क्याप्टेन, मुख्य भान्से)
+preset_help_rest	क्यासियर: बेच्ने। प्रबन्धक: बेच्ने + सामान + रद्द/संशोधन।
+kind_resale	किनेको औषधि
+kind_dish	स्टक नगन्नुहोस्
+buy_unit_ph	एकाइ (kg, लिटर, pcs)
+add_another_way	+ अर्को तरिका थप्नुहोस्
+parts_status	{b} मध्ये {a} हालियो · {c} बाँकी
+save_expense	खर्च सुरक्षित गर्नुहोस्
+rest_ph	बाँकी
+low_badge	कम
+stock_empty	अहिलेसम्म स्टकमा केही छैन — खरिदमा दर्ता गरेको यहाँ देखिन्छ।
+recent_changes	हालका परिवर्तन
+lane_declared_label	कर बिजक
+lane_owner_label	नगद मेमो
+money_lane_bill	बिल: {lane}
+sel_copy	कपी गर्नुहोस्
+sel_select_all	सबै छान्नुहोस्
+sel_copied	कपी भयो
+nav_loading	लोड हुँदैछ…
+bill_line_logo	लोगो
+bill_logo_picture	चित्र
+bill_logo_help	चौडाइ र उचाइ px मा। खाली छाडे चित्रअनुसार: एउटा खाली भए आकार रहन्छ, दुवै खाली भए आफ्नै नाप; दुवै दिए भित्र अटाइन्छ, कहिल्यै तानिँदैन। चित्र नभए: देखाइएको लोगोले आफ्नो उचाइ खाली ठाउँका रूपमा राख्छ; लुकाउनुहोस्ले हटाउँछ।
+bill_logo_choose	चित्र छान्नुहोस्
+bill_logo_remove	चित्र हटाउनुहोस्
+bill_logo_none	चित्र छैन
+bill_logo_unreadable	यो एपले पढ्न सक्ने चित्र होइन
+bill_logo_width	चौडाइ (px)
+bill_logo_height	उचाइ (px)
+bill_logo_tones	खैरो
+bill_logo_tones_help	ठोस: हरेक थोप्लो कालो वा सेतो, स्पष्ट लोगोका लागि। छायादार: खैरो रङ मसिना थोप्लाको बुट्टा बन्छ, फोटो र हल्का छायाका लागि।
+bill_logo_solid	ठोस
+bill_logo_shaded	छायादार
+print_head_dots	प्रिन्ट हेडको चौडाइ (डट)
+print_head_dots_help	थर्मल हेडमा तेर्सो डटको संख्या — धेरैजसो 58 mm प्रिन्टरमा 384, धेरैजसो 80 mm मा 576, केही 104 mm मा 832 (यसको म्यानुअल हेर्नुहोस्)। ESC/POS का लागि मात्र। यसभन्दा चौडा रसिद हेडको किनारमा काटिन्छ, अर्को लाइनमा बेरिँदैन। खाली: कोरिएझैँ पठाइन्छ।
+settings_sec_sms	स्थानीय SMS
+sms_local_help	फोनमा: SMS Gateway खोल्नुहोस्, नयाँ एपलाई अनुमति दिनुहोस्, ६ अङ्कको कोड लेख्नुहोस्। उही Wi-Fi। फोन नजोडिए SMS लाममा बस्छ, काउन्टर चल्छ।
+sms_local_code_ph	६ अङ्कको अनुमति कोड
+sms_local_pair	फोन जोड्नुहोस्
+sms_local_forget	फोन बिर्सनुहोस्
+sms_local_unpaired	कुनै फोन जोडिएको छैन — SMS लाममा छ
+sms_local_paired	जोडियो: {url}
+sms_local_server_only	पसलको यन्त्रमा SMS फोन जोड्नुहोस्
+sms_local_pairing	Wi-Fi मा फोन खोजिँदै छ...
+sms_local_paired_ok	फोन जोडियो। लामको SMS जानेछ।
+sms_local_forgotten	SMS फोन बिर्सियो। सन्देश लाममा रहनेछन्।
+sms_local_bad_code	SMS Gateway को ६ अङ्कको कोड लेख्नुहोस्
+sms_local_busy	फोन पहिले नै खोजिँदै छ
+sms_local_not_allowed	SMS जोडाई बदल्न अनुमति छैन

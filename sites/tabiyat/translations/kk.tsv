@@ -1,0 +1,237 @@
+# Kazakh — Қазақша (kk). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Мысал
+download_free	Тегін жүктеу
+whatsapp_for_a_demo	Демо үшін WhatsApp-қа жазыңыз
+free_on_android_windows_and	Android, Windows және Linux-та тегін.
+the_pharmacy_counter	дәріхана кассасы
+pharmacy_counter	Дәріхана кассасы
+tabiyat_the_pharmacy_counter	TABIYAT · ДӘРІХАНА КАССАСЫ
+pharmacy_counter_offline_your_books	Дәріхана кассасы. Офлайн. Сіздің кітаптарыңыз.
+medicines_barcode_and_salt_search	Дәрілер, штрихкод және әсер етуші зат бойынша іздеу, өз кітаптарыңызға партия мен жарамдылық мерзімі — құрылғыларыңызда. Тек иесінің белгілері; дәрі-дәрмек туралы заңға жалған сәйкестік ешқашан жоқ.
+tap_the_bill_to_walk	Касса сатылымын қадағалау үшін чекті түртіңіз
+cash_memo	Қолма-қол чек
+ready	Дайын
+total	Барлығы
+tap_to_add_the_first	Бірінші дәріні қосу үшін түртіңіз
+example_pharmacy_lines_not_a	Дәріхана жолдарының үлгісі, нақты касса емес. Tabiyat сол жолмен жүреді: сату → есеп айырысу → күнделік кітап.
+n_2_counter_sell	2 · КАССАДА САТУ
+medicine_quantity_pay_three_taps	Дәрі, мөлшер, төлем — үш түрту.
+upi_qr_ready	UPI QR дайын
+example_bill	Үлгі чек
+fast_counter_billing	Кассада жылдам шот
+add_the_line_set_the	Жол қосыңыз, мөлшерін қойыңыз, есеп айырысыңыз — қолма-қол, UPI немесе бөлінген.
+gst_tax_invoice_or_cash	GST салықтық шот-фактура немесе қолма-қол чек
+the_bill_lane_you_need	Сатылымға қажет шот түрі.
+day_book_follows	Күнделік кітап соңынан
+every_tender_lands_in_books	Сатылымды жапқанда әр төлем Кітаптарға түседі.
+n_3_barcode_salt	3 · ШТРИХКОД ЖӘНЕ ӘСЕР ЕТУШІ ЗАТ
+scan_the_barcode_or_find	Штрихкодты сканерлеңіз — немесе әсер етуші зат бойынша табыңыз.
+search	Іздеу
+composition_paracetamol_strip_of_10	Құрамы: Парацетамол · 10 таблеткалық пластина
+salt_amoxicillin	Әсер етуші зат: амоксициллин
+ranks_barcode_name_and_composition	Штрихкодты, атауды және құрамды бірге саралайды.
+wedge_scanner_or_type_enter	Сканер немесе теріп Enter — жол чекке түседі.
+barcode_first	Алдымен штрихкод
+scan_or_paste_the_code	Кодты сканерлеңіз немесе қойыңыз; каталогтағы сәйкестік шығады.
+salt_composition	Әсер етуші зат / құрамы
+type_the_salt_when_the	Клиент атаған атау бренд атауы болмаса, әсер етуші затты теріңіз.
+owner_rx_schedule_h_flags	Иесінің рецепт / Schedule H белгілері
+reminders_you_set_not_a	Өзіңіз қойған еске салғыштар — заңды тізілім емес, медициналық кеңес емес.
+n_4_batch_expiry	4 · ПАРТИЯ ЖӘНЕ ЖАРАМДЫЛЫҚ МЕРЗІМІ
+batch_and_expiry_on_your	Кітаптарыңыздағы партия мен жарамдылық мерзімі — иесіне ескертулер.
+buy_batch_a12	Сатып алу · партия A12
+expires_2027_03_alert_in	Мерзімі 2027-03 · 7 күннен кейін ескерту
+ors_sachets_batch_b04	ORS пакеттері · партия B04
+expires_2026_11_near_expiry	Мерзімі 2026-11 · Кітаптарда мерзімі жақындаған жолақ
+shop_bookkeeping_only_not_drugs	Тек дүкеннің есебі — дәрі-дәрмек туралы заңға сәйкестік емес.
+batch_on_buy	Сатып алғанда партия
+record_batch_and_expiry_when	Қор келгенде партия мен жарамдылық мерзімін жазыңыз.
+near_expiry_alerts	Мерзімі жақындау ескертулері
+books_and_sell_can_hint	Кітаптар мен Сату мерзімі өтпей тұрып ескерте алады.
+owner_practice	Иесінің тәжірибесі
+fefo_hints_and_rx_notes	FEFO кеңестері мен рецепт жазбаларын орындау өзіңізге байланысты — Tabiyat енгізгеніңізді жазады.
+n_5_khata	5 · ҚАРЫЗ ДӘПТЕРІ
+customer_credit_and_supplier_dues	Клиент несиесі мен жеткізуші берешегі бір контрагент кітабында.
+mehta_clinic_customer	Mehta клиникасы · Клиент
+due_from_earlier	Бұрынғы қарыз
+today_s_sale_due	+ бүгінгі сатылым (қарыз)
+balance	Қалдық
+settle_later_part_cash_part	Кейін өтеңіз — біразын қолма-қол, біразын UPI арқылы. Жеткізуші берешегі де сол Контрагенттер экранында.
+due_on_the_bill	Чектегі қарыз
+leave_a_balance_on_khata	Бөлек бухгалтерлік қолданбасыз қарыз дәптерінде қалдық қалдырыңыз.
+supplier_buys_too	Жеткізушіден сатып алу да
+who_you_owe_updates_when	Қор келгенде кімге қарыз екеніңіз жаңарады.
+auditable	Тексерілетін
+who_when_and_how_much	Кім, қашан және қанша — күнделік кітапта қалады.
+n_6_internet_down	6 · ИНТЕРНЕТ ӨШТІ МЕ?
+the_internet_drops_the_counter	Интернет үзіледі. Касса сатуын жалғастырады.
+router_no_internet	Роутер: интернет жоқ
+main_counter_selling_and_settling	Негізгі касса: сатып, есеп айырысып жатыр
+second_till_joined_on_your	Екінші касса: өз Wi-Fi желіңізге қосылған
+books_live_on_the_shop	Кітаптар дүкен құрылғыларында
+when_the_internet_drops_nothing	Интернет үзілгенде дәріхана кассасында ештеңе оны күтпейді.
+one_server_lan_clients	Бір сервер, LAN клиенттері
+extra_tills_share_the_same	Қосымша кассалар дүкен желісі арқылы бір кітаптарды бөліседі.
+n_7_free_forever_locally	7 · ЖЕРГІЛІКТІ ТҮРДЕ МӘҢГІ ТЕГІН
+free_forever_on_your_devices	Құрылғыларыңызда мәңгі тегін.
+no_per_bill_charge	Чек үшін ақы жоқ
+no_fee_per_sale_medicine	Жергілікті орнатуда сатылым, дәрі, касса немесе қызметкер PIN-і үшін ақы жоқ.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Телефонда да, үстел кассасында да сол Tabiyat.
+optional_kumkaj_cloud	Міндетті емес Kumkaj Cloud
+yearly_steady_6k_swift_12k	Жылдық Steady ₹6k · Swift ₹14k · Priority ₹28k, салықсыз (немесе жеке ұсыныс). /shop-тан сатып алыңыз.
+n_8_start	8 · БАСТАҢЫЗ
+put_tabiyat_on_the_counter	Tabiyat-ты кассаға қойыңыз.
+download_free_or_whatsapp_for	Тегін жүктеңіз немесе дәріханаңыз бен қалаңызды жазып, таныстыру үшін WhatsApp-қа хабарласыңыз.
+privacy	Құпиялылық
+terms	Шарттар
+cancellation	Бас тарту
+cloud_shop	Бұлт дүкені
+account	Аккаунт
+chapter_counter_sell	Кассада сату
+chapter_barcode_salt	Штрихкод және әсер етуші зат
+chapter_batch_expiry	Партия және жарамдылық мерзімі
+chapter_khata	Қарыз дәптері
+chapter_extra_till	Қосымша касса
+chapter_offline	Офлайн
+chapter_start	Бастау
+bill_selling	Сатылуда
+bill_settle	Есеп айырысу
+bill_paid	Төленген
+bill_next_line	Келесі жолды қосу үшін түртіңіз
+bill_settle_hint	Есеп айырысу үшін түртіңіз — қолма-қол немесе UPI
+bill_upi_paid	UPI ₹ 162 · төленді
+bill_paid_line	Төленді · күнделік кітап жаңартылды
+lan_eyebrow	6 · ҚОСЫМША КАССА
+lan_title	Дүкен Wi-Fi желісіндегі тағы бір касса.
+cta_installers_note	Орнатқыштар әрқайсысы таза компьютерде орнату тексерісінен өткенде осында жарияланады. Оған дейін WhatsApp-та демо сұраңыз.
+cta_whatsapp_soon	WhatsApp демо желісі жақында ашылады. Хабарламаңыз былай болады: «{message}».
+acct_page_title	Аккаунт — Tabiyat
+acct_lede	Сайт пен қолданбаларға бір аккаунт — жаңа болсаңыз да, қайта келсеңіз де бір пішін.
+acct_email	Электрондық пошта
+acct_name_optional	Аты (міндетті емес)
+acct_password	Құпиясөз
+acct_continue	Жалғастыру
+acct_forgot	Құпиясөзді ұмыттыңыз ба?
+acct_reset_hint	Қалпына келтіру сілтемесін электрондық поштамен жібереміз. Тіркелген мекенжайыңызды қолданыңыз.
+acct_send_reset	Қалпына келтіру сілтемесін жіберу
+acct_cancel	Бас тарту
+acct_or_continue	немесе мынамен жалғастырыңыз
+acct_phone	Телефон
+acct_mobile	Ұялы телефон нөмірі
+acct_send_sms	SMS кодын жіберу
+acct_sms_code	SMS коды
+acct_sms_expired	SMS сеансының мерзімі аяқталды — жаңа код сұраңыз.
+acct_auth_timeout	Кіру қызметтеріне қосылу мүмкін болмады. Интернет байланысын тексеріп, бетті жаңартыңыз.
+acct_confirm_code	Кодты растау
+acct_signed_in	Кірді
+acct_signed_in_as	Кірген аккаунт
+acct_status	Күйі
+acct_sign_in_methods	Кіру тәсілдері
+acct_cloud_username	Бұлттағы пайдаланушы аты
+acct_plan	Тариф
+acct_resend_verify	Растау хатын қайта жіберу
+acct_sign_out	Шығу
+acct_current_password	Ағымдағы құпиясөз
+acct_email_for_password	Құпиясөзбен кіруге арналған пошта
+acct_new_password	Жаңа құпиясөз
+acct_confirm_new_password	Жаңа құпиясөзді растаңыз
+acct_add_way	Кірудің басқа тәсілін қосу
+acct_link_hint	Біреуі істемей қалса, қолжетімділікті қалпына келтіру үшін тәсілдерді бір аккаунтқа байланыстырыңыз.
+acct_link_google	Google байланыстыру
+acct_link_microsoft	Microsoft байланыстыру
+acct_link_github	GitHub байланыстыру
+acct_link_phone	Телефонды байланыстыру
+acct_send_sms_link	Байланыстыру үшін SMS жіберу
+acct_confirm_link_phone	Растап, телефонды байланыстыру
+shop_page_title	Дүкен — Tabiyat
+shop_lede	Жылдық бұлт тарифтері — салық төлем кезінде қосылады. Өз құрылғыларыңыздағы толық Tabiyat қолданбасы мәңгі тегін әрі жарнамасыз.
+shop_cart	Себет
+shop_cart_empty_hint	Себетіңіз бос. Steady, Swift немесе Priority қосыңыз.
+shop_checkout	Төлеу
+shop_clear	Тазалау
+shop_checkout_hint	Төлеу алдымен сізді Аккаунтқа кіргізеді, содан кейін төлемді бастайды.
+acct_billing_hint	Жылдық тарифтер — салықты төлем кезінде төлем шлюзі қосады. Жергілікті пайдалану мәңгі тегін. Жеке тариф — баға ұсынысы (Steady-ден төмен немесе Priority-ден жоғары болуы мүмкін).
+shop_cloud_plans	Бұлт тарифтері
+acct_federated	Біріктірілген кіру
+acct_err_invalid_email	Дұрыс электрондық пошта мекенжайын енгізіңіз.
+acct_err_weak_password	Кемінде 6 таңбалы құпиясөз қолданыңыз.
+acct_err_wrong_password	Құпиясөз қате.
+acct_err_invalid_credential	Электрондық пошта немесе құпиясөз қате.
+acct_err_popup_closed	Кіру терезесі жабылды.
+acct_err_popup_cancelled	Кіруден бас тартылды.
+acct_err_unauthorized_domain	Бұл доменге Firebase Auth рұқсат бермеген.
+acct_err_method_disabled	Бұл кіру тәсілі әлі қосылмаған.
+acct_err_too_many	Әрекет тым көп. Кейінірек қайталаңыз.
+acct_err_phone_format	Ел кодымен толық телефон нөмірін қолданыңыз (мыс. +91…).
+acct_err_sms_code	Бұл SMS коды қате немесе мерзімі өткен.
+acct_err_no_account	Бұл поштамен аккаунт жоқ. Жасау үшін жалғастырыңыз немесе басқа тәсілді қолданыңыз.
+acct_err_recent_login	Қауіпсіздік үшін қайта кіріп, осы өзгерісті қайталаңыз.
+acct_err_credential_in_use	Бұл кіру тәсілін басқа аккаунт қолданып жүр.
+acct_err_email_in_use	Бұл электрондық поштаны басқа аккаунт қолданып жүр.
+acct_err_already_linked	Бұл тәсіл осы аккаунтқа бұрыннан байланған.
+acct_err_exists_other_method	Осы поштамен басқа кіру тәсілін қолданатын аккаунт бар. Алдымен сол тәсілмен кіріп, содан кейін бұл тәсілді аккаунт бетінен байланыстырыңыз.
+acct_err_generic	Бірдеңе дұрыс болмады.
+acct_method_password	Электрондық пошта және құпиясөз
+acct_pw_hint_change	Құпиясөзді өзгертіңіз. Ағымдағы құпиясөзбен растайсыз.
+acct_pw_hint_add	Электрондық поштамен де кіре алу үшін құпиясөз қосыңыз (провайдер қолжетімсіз болғанда пайдалы).
+acct_pw_change	Құпиясөзді өзгерту
+acct_pw_add	Құпиясөз қосу
+acct_billing_off	Бұлт API-да төлем жүйесі әлі қосылмаған.
+price_quote	Баға ұсынысы
+price_per_year	₹{amount}/жыл, салықсыз
+acct_pay_received	Төлем алынды — тарифіңіз жаңартылуда…
+acct_pay_declined	Төлем қабылданбады немесе сәтсіз болды
+acct_pay_failed_detail	{detail}. Тарифіңіз өзгерген жоқ.
+acct_checkout_closed	Төлем терезесі жабылды — төлем аяқталған жоқ. Тарифіңіз өзгеріссіз.
+acct_checkout_failed	Төлем сәтсіз
+acct_pay_with	{provider} арқылы төлеу
+acct_plan_until	{plan} · {date} дейін
+acct_unavailable	Қолжетімсіз
+acct_continue_hint	Электрондық пошта, провайдер немесе телефонмен жалғастырыңыз.
+acct_signed_in_fallback	(кірді)
+acct_email_verified	Пошта расталды
+acct_email_unverified	Пошта әлі расталмаған — кіріс жәшігін тексеріңіз
+acct_signed_in_phone	Телефонмен кірді
+acct_none_listed	Әзірге ештеңе жоқ
+acct_signed_in_status	Сіз кірдіңіз.
+acct_created	Аккаунт жасалды. Мүмкіндігіңіз болғанда растау үшін поштаңызды тексеріңіз.
+acct_reset_sent	Бұл поштаға аккаунт болса, қалпына келтіру сілтемесі жолда. Кіріс жәшігін тексеріңіз.
+acct_another_method	басқа тәсіл
+acct_exists_via	{email} үшін аккаунт {method} арқылы бұрыннан бар. Алдымен сол жолмен кіріп, содан кейін бұл провайдерді аккаунт бетінен байланыстырыңыз.
+acct_enter_current_pw	Ағымдағы құпиясөзді енгізіңіз.
+acct_relogin_retry	Шығып, қайта кіріңіз, содан кейін қайталаңыз.
+acct_pw_mismatch	Жаңа құпиясөз бен растау сәйкес емес.
+acct_pw_updated	Құпиясөз жаңартылды.
+acct_enter_email_pw	Құпиясөзбен кіруге қолданатын поштаны енгізіңіз.
+acct_pw_added	Құпиясөз қосылды. Енді поштамен де кіре аласыз.
+acct_method_linked	Кіру тәсілі байланыстырылды.
+acct_phone_linked	Телефон осы аккаунтқа байланыстырылды.
+acct_verify_sent	Растау хаты жіберілді — кіріс жәшігін тексеріңіз.
+shop_pricing_soon	Бағалар жақында
+shop_request_quote	Баға ұсынысын сұрау
+shop_add_to_cart	Себетке қосу
+shop_notify_later	Кейін хабарлаңыз
+shop_included	Кіреді
+shop_in_cart	{plan} себетіңізде.
+shop_remove	Жою
+shop_cart_is_empty	Себет бос.
+shop_prices_unpublished	Бұл өнімнің өзіне-өзі қызмет көрсету бағалары әлі жарияланбаған. Жеке баға ұсынысын сұраңыз немесе кейінірек қараңыз.
+shop_cart_cleared	Себет тазартылды.
+plan_free_title	Мәңгі тегін
+plan_free_blurb	Құрылғыларыңыздағы толық жергілікті өнім. Бұлт ақысы жоқ.
+plan_steady_blurb	Тікелей бұлт · 10 GB · төмен өткізу жолағы
+plan_swift_blurb	Тікелей бұлт · 25 GB · орташа өткізу жолағы
+plan_priority_blurb	Тікелей бұлт · 50 GB · ең жоғары стандартты өткізу жолағы
+plan_custom_title	Жеке
+plan_custom_blurb	Келісілген квота мен өткізу жолағы. Ұсыныс Steady-ден төмен немесе Priority-ден жоғары болуы мүмкін.
+boot_loading	Жүктелуде…
+boot_starting	Іске қосылуда…
+boot_reload	Қайта жүктеу
+boot_slow	Байланыс баяу болса, сәл ұзағырақ уақыт кетуі мүмкін.
+boot_load_failed	Бұл бетті жүктеу мүмкін болмады. Байланысты тексеріңіз.
+boot_start_failed	Бұл бетті іске қосу мүмкін болмады.
+boot_no_webgl	Бұл бетке WebGL қажет, бірақ ол осы браузерде өшірілген.
+lang_search_placeholder	{n} тілден іздеу…
+lang_search_label	Тілдерді іздеу
+lang_no_match	Сәйкес нәтиже жоқ

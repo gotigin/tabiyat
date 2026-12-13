@@ -1,0 +1,237 @@
+# Japanese — 日本語 (ja). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	例
+download_free	無料ダウンロード
+whatsapp_for_a_demo	WhatsApp でデモを依頼
+free_on_android_windows_and	Android、Windows、Linux で無料。
+the_pharmacy_counter	薬局のカウンター
+pharmacy_counter	薬局カウンター
+tabiyat_the_pharmacy_counter	TABIYAT · 薬局のカウンター
+pharmacy_counter_offline_your_books	薬局カウンター。オフライン。あなたの帳簿。
+medicines_barcode_and_salt_search	医薬品、バーコード検索と成分検索、自店の帳簿のためのロットと有効期限——お手元の端末で。店主のための目印にすぎません。薬事法令への適合を装うことは決してありません。
+tap_the_bill_to_walk	レシートをタップしてカウンター販売をたどる
+cash_memo	現金レシート
+ready	完成
+total	合計
+tap_to_add_the_first	タップして最初の医薬品を追加
+example_pharmacy_lines_not_a	薬局の明細例です。実際のレジではありません。Tabiyat も同じ流れです：販売 → 精算 → 日次帳簿。
+n_2_counter_sell	2 · カウンター販売
+medicine_quantity_pay_three_taps	医薬品、数量、支払い——3 タップ。
+upi_qr_ready	UPI の QR 準備完了
+example_bill	レシートの例
+fast_counter_billing	すばやいカウンター会計
+add_the_line_set_the	行を追加し、数量を決めて精算——現金、UPI、または分割。
+gst_tax_invoice_or_cash	GST 税務インボイスまたは現金レシート
+the_bill_lane_you_need	販売に必要な伝票の種類を選べます。
+day_book_follows	日次帳簿にも反映
+every_tender_lands_in_books	販売を確定すると、すべての支払いが帳簿に入ります。
+n_3_barcode_salt	3 · バーコードと成分
+scan_the_barcode_or_find	バーコードをスキャン——または成分で検索。
+search	検索
+composition_paracetamol_strip_of_10	成分：アセトアミノフェン · 10 錠シート
+salt_amoxicillin	成分：アモキシシリン
+ranks_barcode_name_and_composition	バーコード、名前、成分をまとめて順位付け。
+wedge_scanner_or_type_enter	スキャナーまたは入力して Enter——その行がレシートに入ります。
+barcode_first	バーコード優先
+scan_or_paste_the_code	コードをスキャンまたは貼り付けると、カタログの該当品が表示されます。
+salt_composition	有効成分 / 組成
+type_the_salt_when_the	お客様が言ったのが商品名でないときは、成分を入力します。
+owner_rx_schedule_h_flags	店主の処方箋 / Schedule H の目印
+reminders_you_set_not_a	ご自身で設定するリマインダー——法定の台帳でも、医療上の助言でもありません。
+n_4_batch_expiry	4 · ロットと有効期限
+batch_and_expiry_on_your	帳簿にロットと有効期限——店主へのアラート付き。
+buy_batch_a12	仕入 · ロット A12
+expires_2027_03_alert_in	有効期限 2027-03 · 7 日後に通知
+ors_sachets_batch_b04	ORS 経口補水パック · ロット B04
+expires_2026_11_near_expiry	有効期限 2026-11 · 帳簿に期限間近の表示帯
+shop_bookkeeping_only_not_drugs	店舗の帳簿付けのみ——薬事法令への適合ではありません。
+batch_on_buy	仕入時にロット
+record_batch_and_expiry_when	入荷時にロットと有効期限を記録します。
+near_expiry_alerts	期限間近のアラート
+books_and_sell_can_hint	期限が過ぎる前に、帳簿と販売画面がお知らせします。
+owner_practice	店主の運用
+fefo_hints_and_rx_notes	期限順出庫（FEFO）のヒントや処方箋メモに従うかどうかは店主しだい——Tabiyat は入力した内容を記録するだけです。
+n_5_khata	5 · 掛け帳
+customer_credit_and_supplier_dues	顧客のツケと仕入先への未払いを、ひとつの取引先台帳で。
+mehta_clinic_customer	メータ・クリニック · 顧客
+due_from_earlier	前回までの未払い
+today_s_sale_due	+ 本日の販売（未払い）
+balance	残高
+settle_later_part_cash_part	後で精算——一部を現金、一部を UPI で。仕入先の買掛金も同じ取引先画面にあります。
+due_on_the_bill	レシートの未払い額
+leave_a_balance_on_khata	別の帳簿アプリなしで、掛け帳に残高を残せます。
+supplier_buys_too	仕入先からの仕入れも
+who_you_owe_updates_when	入荷すると、支払先が更新されます。
+auditable	監査可能
+who_when_and_how_much	誰が、いつ、いくらが日次帳簿に残ります。
+n_6_internet_down	6 · ネットが落ちた？
+the_internet_drops_the_counter	ネットが切れても、カウンターは売り続けます。
+router_no_internet	ルーター：インターネットなし
+main_counter_selling_and_settling	メインカウンター：販売と精算を継続中
+second_till_joined_on_your	2 台目のレジ：お店の Wi-Fi で接続
+books_live_on_the_shop	帳簿は店内の端末に
+when_the_internet_drops_nothing	ネットが切れても、薬局のカウンターで待たされるものはありません。
+one_server_lan_clients	サーバー 1 台、LAN クライアント
+extra_tills_share_the_same	追加のレジは、店内ネットワークで同じ帳簿を共有します。
+n_7_free_forever_locally	7 · ローカルならずっと無料
+free_forever_on_your_devices	お手元の端末でずっと無料。
+no_per_bill_charge	伝票ごとの料金なし
+no_fee_per_sale_medicine	ローカル版では、販売、医薬品、レジ、スタッフ PIN ごとの料金はかかりません。
+android_windows_linux	Android、Windows、Linux
+the_same_tabiyat_on_the	スマホでもデスクトップのレジでも、同じ Tabiyat。
+optional_kumkaj_cloud	オプションの Kumkaj Cloud
+yearly_steady_6k_swift_12k	年間 Steady ₹6k · Swift ₹14k · Priority ₹28k（税別、またはカスタム見積もり）。購入は /shop で。
+n_8_start	8 · 開始
+put_tabiyat_on_the_counter	Tabiyat をカウンターに。
+download_free_or_whatsapp_for	無料でダウンロードするか、薬局と都市を添えて WhatsApp で説明をご依頼ください。
+privacy	プライバシー
+terms	利用規約
+cancellation	キャンセル
+cloud_shop	クラウドショップ
+account	アカウント
+chapter_counter_sell	カウンター販売
+chapter_barcode_salt	バーコードと成分
+chapter_batch_expiry	ロットと有効期限
+chapter_khata	掛け帳
+chapter_extra_till	追加のレジ
+chapter_offline	オフライン
+chapter_start	開始
+bill_selling	販売中
+bill_settle	精算
+bill_paid	支払済
+bill_next_line	タップして次の行を追加
+bill_settle_hint	タップして精算——現金または UPI
+bill_upi_paid	UPI ₹ 162 · 支払済
+bill_paid_line	支払済 · 日次帳簿を更新
+lan_eyebrow	6 · 追加のレジ
+lan_title	お店の Wi-Fi にもう 1 台のレジを。
+cta_installers_note	各インストーラーはクリーンな環境でのインストール検証に合格し次第、ここに掲載します。それまでは WhatsApp でデモをご依頼ください。
+cta_whatsapp_soon	WhatsApp のデモ窓口は近日開設します。メッセージの内容：「{message}」。
+acct_page_title	アカウント — Tabiyat
+acct_lede	サイトとアプリで共通のアカウント——新規の方もおなじみの方も同じフォームです。
+acct_email	メール
+acct_name_optional	名前（任意）
+acct_password	パスワード
+acct_continue	続ける
+acct_forgot	パスワードをお忘れですか？
+acct_reset_hint	再設定用のリンクをメールでお送りします。登録時と同じアドレスを使ってください。
+acct_send_reset	再設定リンクを送信
+acct_cancel	キャンセル
+acct_or_continue	または次の方法で続行
+acct_phone	電話
+acct_mobile	携帯電話番号
+acct_send_sms	SMS コードを送信
+acct_sms_code	SMS コード
+acct_sms_expired	SMS セッションの有効期限が切れました。新しいコードを請求してください。
+acct_auth_timeout	ログインサービスに接続できませんでした。インターネット接続を確認して、ページを再読み込みしてください。
+acct_confirm_code	コードを確認
+acct_signed_in	ログイン済み
+acct_signed_in_as	ログイン中のアカウント
+acct_status	状態
+acct_sign_in_methods	ログイン方法
+acct_cloud_username	クラウドのユーザー名
+acct_plan	プラン
+acct_resend_verify	確認メールを再送信
+acct_sign_out	ログアウト
+acct_current_password	現在のパスワード
+acct_email_for_password	パスワードログイン用のメール
+acct_new_password	新しいパスワード
+acct_confirm_new_password	新しいパスワード（確認）
+acct_add_way	別のログイン方法を追加
+acct_link_hint	複数の方法を同じアカウントに連携しておけば、ひとつが使えなくなってもアクセスを取り戻せます。
+acct_link_google	Google を連携
+acct_link_microsoft	Microsoft を連携
+acct_link_github	GitHub を連携
+acct_link_phone	電話番号を連携
+acct_send_sms_link	連携用の SMS を送信
+acct_confirm_link_phone	確認して電話番号を連携
+shop_page_title	ショップ — Tabiyat
+shop_lede	年間クラウドプラン——税金はお支払い時に加算。お手元の端末の Tabiyat アプリはすべての機能がずっと無料、広告もありません。
+shop_cart	カート
+shop_cart_empty_hint	カートは空です。Steady、Swift、Priority のいずれかを追加してください。
+shop_checkout	お支払い
+shop_clear	クリア
+shop_checkout_hint	お支払いでは、まずアカウントにログインしてから決済を開始します。
+acct_billing_hint	年間プラン——税金はお支払い時に決済代行が加算します。ローカルでの利用はずっと無料。カスタムはお見積もりです（Steady より安い場合も、Priority より高い場合もあります）。
+shop_cloud_plans	クラウドプラン
+acct_federated	フェデレーションログイン
+acct_err_invalid_email	有効なメールアドレスを入力してください。
+acct_err_weak_password	6 文字以上のパスワードを使ってください。
+acct_err_wrong_password	パスワードが違います。
+acct_err_invalid_credential	メールまたはパスワードが違います。
+acct_err_popup_closed	ログイン画面が閉じられました。
+acct_err_popup_cancelled	ログインはキャンセルされました。
+acct_err_unauthorized_domain	このドメインは Firebase Auth で許可されていません。
+acct_err_method_disabled	そのログイン方法はまだ有効になっていません。
+acct_err_too_many	試行回数が多すぎます。しばらくしてからもう一度お試しください。
+acct_err_phone_format	国番号付きの電話番号を入力してください（例：+91…）。
+acct_err_sms_code	その SMS コードは間違っているか、有効期限が切れています。
+acct_err_no_account	そのメールのアカウントはありません。続行して作成するか、別の方法を使ってください。
+acct_err_recent_login	セキュリティのため、もう一度ログインしてからこの変更をやり直してください。
+acct_err_credential_in_use	そのログイン方法は、すでに別のアカウントで使われています。
+acct_err_email_in_use	そのメールは、すでに別のアカウントで使われています。
+acct_err_already_linked	その方法はすでにこのアカウントに連携されています。
+acct_err_exists_other_method	このメールには、別のログイン方法のアカウントがすでにあります。まずその方法でログインし、アカウントページからこの方法を連携してください。
+acct_err_generic	問題が発生しました。
+acct_method_password	メールとパスワード
+acct_pw_hint_change	パスワードを変更します。現在のパスワードで確認します。
+acct_pw_hint_add	パスワードを追加すると、メールでもログインできます（外部サービスが使えないときに便利です）。
+acct_pw_change	パスワードを変更
+acct_pw_add	パスワードを追加
+acct_billing_off	クラウド API の課金はまだ有効になっていません。
+price_quote	お見積もり
+price_per_year	₹{amount}/年（税別）
+acct_pay_received	お支払いを受け付けました——プランを更新しています…
+acct_pay_declined	決済が拒否されたか、失敗しました
+acct_pay_failed_detail	{detail}。プランは変更されていません。
+acct_checkout_closed	お支払い画面が閉じられました——決済は完了していません。プランは変わりません。
+acct_checkout_failed	お支払いに失敗しました
+acct_pay_with	{provider} で支払う
+acct_plan_until	{plan} · {date} まで
+acct_unavailable	利用できません
+acct_continue_hint	メール、外部サービス、または電話番号で続行します。
+acct_signed_in_fallback	（ログイン中）
+acct_email_verified	メール確認済み
+acct_email_unverified	メールが未確認です——受信トレイをご確認ください
+acct_signed_in_phone	電話番号でログイン中
+acct_none_listed	まだありません
+acct_signed_in_status	ログインしました。
+acct_created	アカウントを作成しました。お手すきの際にメールを確認して認証してください。
+acct_reset_sent	そのメールのアカウントがあれば、再設定リンクをお送りしています。受信トレイをご確認ください。
+acct_another_method	別の方法
+acct_exists_via	{email} のアカウントは {method} ですでに作成されています。まずその方法でログインし、アカウントページからこのサービスを連携してください。
+acct_enter_current_pw	現在のパスワードを入力してください。
+acct_relogin_retry	ログアウトして再度ログインしてから、もう一度お試しください。
+acct_pw_mismatch	新しいパスワードと確認用が一致しません。
+acct_pw_updated	パスワードを更新しました。
+acct_enter_email_pw	パスワードログインに使うメールを入力してください。
+acct_pw_added	パスワードを追加しました。メールでもログインできるようになりました。
+acct_method_linked	ログイン方法を連携しました。
+acct_phone_linked	電話番号をこのアカウントに連携しました。
+acct_verify_sent	確認メールを送信しました——受信トレイをご確認ください。
+shop_pricing_soon	料金は近日公開
+shop_request_quote	見積もりを依頼
+shop_add_to_cart	カートに追加
+shop_notify_later	後で知らせる
+shop_included	含まれています
+shop_in_cart	{plan} がカートに入っています。
+shop_remove	削除
+shop_cart_is_empty	カートは空です。
+shop_prices_unpublished	この製品のセルフサービス価格はまだ公開していません。カスタム見積もりを依頼するか、後ほどご確認ください。
+shop_cart_cleared	カートを空にしました。
+plan_free_title	ずっと無料
+plan_free_blurb	お手元の端末で使える完全なローカル製品。クラウド料金はかかりません。
+plan_steady_blurb	ライブクラウド · 10 GB · 帯域幅：低
+plan_swift_blurb	ライブクラウド · 25 GB · 帯域幅：中
+plan_priority_blurb	ライブクラウド · 50 GB · 標準で最大の帯域幅
+plan_custom_title	カスタム
+plan_custom_blurb	取り決めた容量と帯域幅。見積もりは Steady より安くなることも、Priority より高くなることもあります。
+boot_loading	読み込み中…
+boot_starting	起動中…
+boot_reload	再読み込み
+boot_slow	接続が遅いと、少し時間がかかる場合があります。
+boot_load_failed	このページを読み込めませんでした。接続を確認してください。
+boot_start_failed	このページを起動できませんでした。
+boot_no_webgl	このページには WebGL が必要ですが、このブラウザでは無効になっています。
+lang_search_placeholder	{n} 言語を検索…
+lang_search_label	言語を検索
+lang_no_match	該当なし

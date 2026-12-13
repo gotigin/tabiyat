@@ -1,0 +1,237 @@
+# Odia — ଓଡ଼ିଆ (or). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ଉଦାହରଣ
+download_free	ମାଗଣାରେ ଡାଉନଲୋଡ କରନ୍ତୁ
+whatsapp_for_a_demo	ଡେମୋ ପାଇଁ WhatsApp କରନ୍ତୁ
+free_on_android_windows_and	Android, Windows ଓ Linux ରେ ମାଗଣା।
+the_pharmacy_counter	ଫାର୍ମାସି କାଉଣ୍ଟର
+pharmacy_counter	ଫାର୍ମାସି କାଉଣ୍ଟର
+tabiyat_the_pharmacy_counter	TABIYAT · ଫାର୍ମାସି କାଉଣ୍ଟର
+pharmacy_counter_offline_your_books	ଫାର୍ମାସି କାଉଣ୍ଟର। ଅଫଲାଇନ। ଆପଣଙ୍କ ନିଜ ହିସାବ।
+medicines_barcode_and_salt_search	ଔଷଧ, ବାରକୋଡ ଓ ସଲ୍ଟ ଖୋଜା, ବ୍ୟାଚ ଓ ମିଆଦ — ଆପଣଙ୍କ ନିଜ ହିସାବ ପାଇଁ, ଆପଣଙ୍କ ଡିଭାଇସରେ। କେବଳ ମାଲିକଙ୍କ ପାଇଁ ଚିହ୍ନ; ଡ୍ରଗସ ଆକ୍ଟ ପାଳନର ଭାଣ କେବେ ନୁହେଁ।
+tap_the_bill_to_walk	କାଉଣ୍ଟରର ଗୋଟିଏ ବିକ୍ରୟ ଦେଖିବାକୁ ବିଲ୍‌ରେ ଟାପ୍ କରନ୍ତୁ
+cash_memo	କ୍ୟାସ ମେମୋ
+ready	ପ୍ରସ୍ତୁତ
+total	ମୋଟ
+tap_to_add_the_first	ପ୍ରଥମ ଔଷଧ ଯୋଡ଼ିବାକୁ ଟାପ୍ କରନ୍ତୁ
+example_pharmacy_lines_not_a	ଉଦାହରଣ ଫାର୍ମାସି ଧାଡ଼ି, ପ୍ରକୃତ ବିଲିଂ କାଉଣ୍ଟର ନୁହେଁ। Tabiyat ବି ଏହି ବାଟରେ ଚାଲେ: ବିକ୍ରୟ → ହିସାବ → ଦିନ ବୁକ୍।
+n_2_counter_sell	2 · କାଉଣ୍ଟର ବିକ୍ରୟ
+medicine_quantity_pay_three_taps	ଔଷଧ, ପରିମାଣ, ଦେୟ — ତିନି ଟାପ୍।
+upi_qr_ready	UPI QR ପ୍ରସ୍ତୁତ
+example_bill	ଉଦାହରଣ ବିଲ୍
+fast_counter_billing	ଦ୍ରୁତ କାଉଣ୍ଟର ବିଲିଂ
+add_the_line_set_the	ଧାଡ଼ି ଯୋଡ଼ନ୍ତୁ, ପରିମାଣ ଦିଅନ୍ତୁ, ହିସାବ ଚୁକାନ୍ତୁ — ନଗଦ, UPI ବା ବାଣ୍ଟି।
+gst_tax_invoice_or_cash	GST ଟ୍ୟାକ୍ସ ଇନଭଏସ ବା କ୍ୟାସ ମେମୋ
+the_bill_lane_you_need	ବିକ୍ରୟ ପାଇଁ ଦରକାରୀ ବିଲ୍।
+day_book_follows	ଦିନ ବୁକ୍ ସାଙ୍ଗରେ ଚାଲେ
+every_tender_lands_in_books	ବିକ୍ରୟ ଶେଷ କରିବା ମାତ୍ରେ ପ୍ରତ୍ୟେକ ଦେୟ ଦିନ ବୁକ୍‌ରେ ଲେଖାହୁଏ।
+n_3_barcode_salt	3 · ବାରକୋଡ ଓ ସଲ୍ଟ
+scan_the_barcode_or_find	ବାରକୋଡ ସ୍କାନ କରନ୍ତୁ — କିମ୍ବା ସଲ୍ଟରେ ଖୋଜନ୍ତୁ।
+search	ଖୋଜନ୍ତୁ
+composition_paracetamol_strip_of_10	ଉପାଦାନ: Paracetamol · 10ଟି ଟାବଲେଟର ଷ୍ଟ୍ରିପ
+salt_amoxicillin	ସଲ୍ଟ: amoxicillin
+ranks_barcode_name_and_composition	ବାରକୋଡ, ନାମ ଓ ଉପାଦାନକୁ ଏକାଠି କ୍ରମ ଦିଏ।
+wedge_scanner_or_type_enter	ୱେଜ ସ୍କାନର ବା Enter ଦବାନ୍ତୁ — ଧାଡ଼ି ବିଲ୍‌ରେ ଆସିଯାଏ।
+barcode_first	ପ୍ରଥମେ ବାରକୋଡ
+scan_or_paste_the_code	କୋଡ ସ୍କାନ ବା ପେଷ୍ଟ କରନ୍ତୁ; କାଟାଲଗରେ ମେଳ ଖାଉଥିବା ଔଷଧ ଆଗକୁ ଆସେ।
+salt_composition	ସଲ୍ଟ / ଉପାଦାନ
+type_the_salt_when_the	ଗ୍ରାହକ ବ୍ରାଣ୍ଡ ନାମ କହିନଥିଲେ ସଲ୍ଟ ଟାଇପ କରନ୍ତୁ।
+owner_rx_schedule_h_flags	ମାଲିକଙ୍କ Rx / Schedule H ଚିହ୍ନ
+reminders_you_set_not_a	ଆପଣ ରଖୁଥିବା ସ୍ମାରକ — ଆଇନଗତ ରେଜିଷ୍ଟର ନୁହେଁ, ଚିକିତ୍ସା ପରାମର୍ଶ ନୁହେଁ।
+n_4_batch_expiry	4 · ବ୍ୟାଚ ଓ ମିଆଦ
+batch_and_expiry_on_your	ଆପଣଙ୍କ ହିସାବରେ ବ୍ୟାଚ ଓ ମିଆଦ — ମାଲିକଙ୍କ ପାଇଁ ସତର୍କତା।
+buy_batch_a12	କିଣା · ବ୍ୟାଚ A12
+expires_2027_03_alert_in	ମିଆଦ 2027-03 · 7 ଦିନରେ ସତର୍କତା
+ors_sachets_batch_b04	ORS ପାଉଚ · ବ୍ୟାଚ B04
+expires_2026_11_near_expiry	ମିଆଦ 2026-11 · ଦିନ ବୁକ୍‌ରେ ମିଆଦ ପାଖେଇବା ପଟି
+shop_bookkeeping_only_not_drugs	କେବଳ ଦୋକାନର ହିସାବ — ଡ୍ରଗସ ଆକ୍ଟ ପାଳନ ନୁହେଁ।
+batch_on_buy	କିଣା ବେଳେ ବ୍ୟାଚ
+record_batch_and_expiry_when	ଷ୍ଟକ ଆସିଲେ ବ୍ୟାଚ ଓ ମିଆଦ ଲେଖନ୍ତୁ।
+near_expiry_alerts	ମିଆଦ ପାଖେଇବା ସତର୍କତା
+books_and_sell_can_hint	ତାରିଖ ଯିବା ପୂର୍ବରୁ ଦିନ ବୁକ୍ ଓ ବିକ୍ରୟ ସ୍କ୍ରିନ ସୂଚନା ଦେଇପାରେ।
+owner_practice	ମାଲିକଙ୍କ ପଦ୍ଧତି
+fefo_hints_and_rx_notes	FEFO ସୂଚନା ଓ Rx ଟିପ୍ପଣୀ ମାନିବା ଆପଣଙ୍କ ହାତରେ — ଆପଣ ଯାହା ଲେଖନ୍ତି Tabiyat ତାହା ହିଁ ରଖେ।
+n_5_khata	5 · ଖାତା
+customer_credit_and_supplier_dues	ଗ୍ରାହକଙ୍କ ବାକି ଓ ଯୋଗାଣକାରୀଙ୍କ ପାଉଣା ଗୋଟିଏ ପାର୍ଟି ଖାତାରେ।
+mehta_clinic_customer	ମେହେଟା କ୍ଲିନିକ · ଗ୍ରାହକ
+due_from_earlier	ପୂର୍ବ ବାକି
+today_s_sale_due	+ ଆଜିର ବିକ୍ରୟ (ବାକି)
+balance	ବାକି ରାଶି
+settle_later_part_cash_part	ପରେ ହିସାବ ଚୁକାନ୍ତୁ — କିଛି ନଗଦ, କିଛି UPI। ଯୋଗାଣକାରୀଙ୍କ ପାଉଣା (AP) ବି ସେହି ପାର୍ଟି ସ୍କ୍ରିନରେ।
+due_on_the_bill	ବିଲ୍‌ରେ ବାକି
+leave_a_balance_on_khata	ଅଲଗା ଲେଜର ଆପ୍ ବିନା ଖାତାରେ ବାକି ରଖନ୍ତୁ।
+supplier_buys_too	ଯୋଗାଣକାରୀଙ୍କଠାରୁ କିଣା ବି
+who_you_owe_updates_when	ଷ୍ଟକ ଆସିବା ମାତ୍ରେ ଆପଣଙ୍କୁ କାହାକୁ ଦେବାକୁ ଅଛି ଅଦ୍ୟତନ ହୁଏ।
+auditable	ଯାଞ୍ଚଯୋଗ୍ୟ
+who_when_and_how_much	କିଏ, କେବେ ଓ କେତେ — ସବୁ ଦିନ ବୁକ୍‌ରେ ରହେ।
+n_6_internet_down	6 · ଇଣ୍ଟରନେଟ ନାହିଁ?
+the_internet_drops_the_counter	ଇଣ୍ଟରନେଟ ଯାଏ। କାଉଣ୍ଟର ବିକ୍ରି କରିଚାଲେ।
+router_no_internet	ରାଉଟର: ଇଣ୍ଟରନେଟ ନାହିଁ
+main_counter_selling_and_settling	ମୁଖ୍ୟ କାଉଣ୍ଟର: ବିକ୍ରୟ ଓ ହିସାବ ଜାରି
+second_till_joined_on_your	ଦ୍ୱିତୀୟ ବିଲିଂ କାଉଣ୍ଟର: ଆପଣଙ୍କ ନିଜ Wi-Fi ରେ ଯୋଡ଼ା
+books_live_on_the_shop	ହିସାବ ଖାତା ଦୋକାନର ଡିଭାଇସରେ ରହେ
+when_the_internet_drops_nothing	ଇଣ୍ଟରନେଟ ଗଲେ ବି ଫାର୍ମାସି କାଉଣ୍ଟରରେ କିଛି ତା’ ପାଇଁ ଅପେକ୍ଷା କରେ ନାହିଁ।
+one_server_lan_clients	ଗୋଟିଏ ସର୍ଭର, LAN କ୍ଲାଏଣ୍ଟ
+extra_tills_share_the_same	ଅତିରିକ୍ତ ବିଲିଂ କାଉଣ୍ଟର ଦୋକାନ ନେଟୱର୍କରେ ସେହି ହିସାବ ଖାତା ବାଣ୍ଟନ୍ତି।
+n_7_free_forever_locally	7 · ଲୋକାଲରେ ସବୁଦିନ ପାଇଁ ମାଗଣା
+free_forever_on_your_devices	ଆପଣଙ୍କ ଡିଭାଇସରେ ସବୁଦିନ ପାଇଁ ମାଗଣା।
+no_per_bill_charge	ବିଲ୍ ପିଛା ଶୁଳ୍କ ନାହିଁ
+no_fee_per_sale_medicine	ଲୋକାଲ ଇନଷ୍ଟଲରେ ବିକ୍ରୟ, ଔଷଧ, ବିଲିଂ କାଉଣ୍ଟର ବା କର୍ମଚାରୀ PIN ପିଛା ଶୁଳ୍କ ନାହିଁ।
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	ଫୋନରେ ଓ ଡେସ୍କଟପ ବିଲିଂ କାଉଣ୍ଟରରେ ସେହି Tabiyat।
+optional_kumkaj_cloud	ଇଚ୍ଛାଧୀନ Kumkaj Cloud
+yearly_steady_6k_swift_12k	ବାର୍ଷିକ Steady ₹6k · Swift ₹14k · Priority ₹28k, ଟିକସ ବ୍ୟତୀତ (କିମ୍ବା କଷ୍ଟମ କୋଟେସନ)। /shop ରେ କିଣନ୍ତୁ।
+n_8_start	8 · ଆରମ୍ଭ କରନ୍ତୁ
+put_tabiyat_on_the_counter	Tabiyat କୁ ଆପଣଙ୍କ କାଉଣ୍ଟରକୁ ଆଣନ୍ତୁ।
+download_free_or_whatsapp_for	ମାଗଣାରେ ଡାଉନଲୋଡ କରନ୍ତୁ, କିମ୍ବା ଆପଣଙ୍କ ଫାର୍ମାସି ଓ ସହର ଜଣାଇ ପୂରା ଡେମୋ ପାଇଁ WhatsApp କରନ୍ତୁ।
+privacy	ଗୋପନୀୟତା
+terms	ସର୍ତ୍ତାବଳୀ
+cancellation	ବାତିଲ ନୀତି
+cloud_shop	କ୍ଲାଉଡ ଦୋକାନ
+account	ଆକାଉଣ୍ଟ
+chapter_counter_sell	କାଉଣ୍ଟର ବିକ୍ରୟ
+chapter_barcode_salt	ବାରକୋଡ ଓ ସଲ୍ଟ
+chapter_batch_expiry	ବ୍ୟାଚ ଓ ମିଆଦ
+chapter_khata	ଖାତା
+chapter_extra_till	ଅତିରିକ୍ତ ବିଲିଂ କାଉଣ୍ଟର
+chapter_offline	ଅଫଲାଇନ
+chapter_start	ଆରମ୍ଭ କରନ୍ତୁ
+bill_selling	ବିକ୍ରୟ ଚାଲିଛି
+bill_settle	ଦେୟ
+bill_paid	ଦେୟ ହେଲା
+bill_next_line	ପରବର୍ତ୍ତୀ ଧାଡ଼ି ଯୋଡ଼ିବାକୁ ଟାପ୍ କରନ୍ତୁ
+bill_settle_hint	ଦେୟ ପାଇଁ ଟାପ୍ କରନ୍ତୁ — ନଗଦ ବା UPI
+bill_upi_paid	UPI ₹ 162 · ଦେୟ ହେଲା
+bill_paid_line	ଦେୟ ହେଲା · ଦିନ ବୁକ୍ ଅଦ୍ୟତନ
+lan_eyebrow	6 · ଅତିରିକ୍ତ ବିଲିଂ କାଉଣ୍ଟର
+lan_title	ଦୋକାନ Wi-Fi ରେ ଆଉ ଏକ ବିଲିଂ କାଉଣ୍ଟର।
+cta_installers_note	ପ୍ରତ୍ୟେକ ଇନଷ୍ଟଲର ସଫା ମେସିନରେ ଇନଷ୍ଟଲ ପରୀକ୍ଷା ପାସ୍ କରିବା ମାତ୍ରେ ଏଠାକୁ ଆସିବ। ସେପର୍ଯ୍ୟନ୍ତ WhatsApp ରେ ଡେମୋ ମାଗନ୍ତୁ।
+cta_whatsapp_soon	WhatsApp ଡେମୋ ଲାଇନ ଶୀଘ୍ର ଖୋଲିବ। ଆପଣଙ୍କ ମେସେଜ ଏପରି ହେବ: “{message}”।
+acct_page_title	ଆକାଉଣ୍ଟ — Tabiyat
+acct_lede	ସାଇଟ ଓ ଆପ୍ ପାଇଁ ଗୋଟିଏ ଆକାଉଣ୍ଟ — ନୂଆ ହୁଅନ୍ତୁ ବା ଫେରିଆସିଥିବା, ସେହି ଫର୍ମ।
+acct_email	ଇମେଲ୍
+acct_name_optional	ନାମ (ଇଚ୍ଛାଧୀନ)
+acct_password	ପାସୱାର୍ଡ
+acct_continue	ଆଗକୁ ବଢ଼ନ୍ତୁ
+acct_forgot	ପାସୱାର୍ଡ ଭୁଲିଗଲେ?
+acct_reset_hint	ଆମେ ରିସେଟ ଲିଙ୍କ ଇମେଲ କରିବୁ। ଯେଉଁ ଠିକଣାରେ ସାଇନ ଅପ୍ କରିଥିଲେ ସେହିଟି ବ୍ୟବହାର କରନ୍ତୁ।
+acct_send_reset	ରିସେଟ ଲିଙ୍କ ପଠାନ୍ତୁ
+acct_cancel	ବାତିଲ
+acct_or_continue	କିମ୍ବା ଏହା ସହ ଆଗକୁ ବଢ଼ନ୍ତୁ
+acct_phone	ଫୋନ୍
+acct_mobile	ମୋବାଇଲ ନମ୍ବର
+acct_send_sms	SMS କୋଡ ପଠାନ୍ତୁ
+acct_sms_code	SMS କୋଡ
+acct_sms_expired	SMS ସେସନ୍ ସମାପ୍ତ ହେଲା — ନୂଆ କୋଡ୍ ମାଗନ୍ତୁ।
+acct_auth_timeout	ସାଇନ-ଇନ ସେବା ସହିତ ଯୋଗାଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ଇଣ୍ଟରନେଟ ସଂଯୋଗ ଯାଞ୍ଚ କରି ପୃଷ୍ଠାଟି ରିଫ୍ରେସ କରନ୍ତୁ।
+acct_confirm_code	କୋଡ ନିଶ୍ଚିତ କରନ୍ତୁ
+acct_signed_in	ସାଇନ ଇନ ହୋଇଛି
+acct_signed_in_as	ସାଇନ ଇନ ଥିବା ଆକାଉଣ୍ଟ
+acct_status	ସ୍ଥିତି
+acct_sign_in_methods	ସାଇନ-ଇନ ପଦ୍ଧତି
+acct_cloud_username	କ୍ଲାଉଡ ୟୁଜରନେମ
+acct_plan	ପ୍ଲାନ
+acct_resend_verify	ଯାଞ୍ଚ ଇମେଲ ପୁଣି ପଠାନ୍ତୁ
+acct_sign_out	ସାଇନ ଆଉଟ
+acct_current_password	ବର୍ତ୍ତମାନର ପାସୱାର୍ଡ
+acct_email_for_password	ପାସୱାର୍ଡ ସାଇନ-ଇନ ପାଇଁ ଇମେଲ
+acct_new_password	ନୂଆ ପାସୱାର୍ଡ
+acct_confirm_new_password	ନୂଆ ପାସୱାର୍ଡ ନିଶ୍ଚିତ କରନ୍ତୁ
+acct_add_way	ସାଇନ ଇନର ଆଉ ଏକ ଉପାୟ ଯୋଡ଼ନ୍ତୁ
+acct_link_hint	ଉପାୟଗୁଡ଼ିକୁ ଗୋଟିଏ ଆକାଉଣ୍ଟରେ ଲିଙ୍କ କରନ୍ତୁ, ଯେପରି ଗୋଟିଏ ବିଫଳ ହେଲେ ବି ପ୍ରବେଶ ଫେରିପାଇବେ।
+acct_link_google	Google ଲିଙ୍କ କରନ୍ତୁ
+acct_link_microsoft	Microsoft ଲିଙ୍କ କରନ୍ତୁ
+acct_link_github	GitHub ଲିଙ୍କ କରନ୍ତୁ
+acct_link_phone	ଫୋନ ଲିଙ୍କ କରନ୍ତୁ
+acct_send_sms_link	ଲିଙ୍କ କରିବାକୁ SMS ପଠାନ୍ତୁ
+acct_confirm_link_phone	ନିଶ୍ଚିତ କରି ଫୋନ ଲିଙ୍କ କରନ୍ତୁ
+shop_page_title	ଦୋକାନ — Tabiyat
+shop_lede	ବାର୍ଷିକ କ୍ଲାଉଡ ପ୍ଲାନ — ଟିକସ ଚେକଆଉଟରେ ଯୋଡ଼ାହୁଏ। ଆପଣଙ୍କ ନିଜ ଡିଭାଇସରେ ପୂରା Tabiyat ଆପ୍ ସବୁଦିନ ପାଇଁ ମାଗଣା, ବିଜ୍ଞାପନ ବିନା।
+shop_cart	କାର୍ଟ
+shop_cart_empty_hint	ଆପଣଙ୍କ କାର୍ଟ ଖାଲି। Steady, Swift ବା Priority ଯୋଡ଼ନ୍ତୁ।
+shop_checkout	ଚେକଆଉଟ
+shop_clear	ସଫା କରନ୍ତୁ
+shop_checkout_hint	ଚେକଆଉଟ ଆପଣଙ୍କୁ ଆକାଉଣ୍ଟରେ ସାଇନ ଇନ କରାଏ, ତା’ପରେ ଦେୟ ଆରମ୍ଭ କରେ।
+acct_billing_hint	ବାର୍ଷିକ ପ୍ଲାନ — ଚେକଆଉଟରେ ଗେଟୱେ ଟିକସ ଯୋଡ଼େ। ଲୋକାଲ ବ୍ୟବହାର ସବୁଦିନ ପାଇଁ ମାଗଣା। କଷ୍ଟମ ପାଇଁ କୋଟେସନ (Steady ଠାରୁ କମ୍ ବା Priority ଠାରୁ ଅଧିକ ହୋଇପାରେ)।
+shop_cloud_plans	କ୍ଲାଉଡ ପ୍ଲାନ
+acct_federated	ଫେଡେରେଟେଡ ସାଇନ-ଇନ
+acct_err_invalid_email	ଠିକ୍ ଇମେଲ ଠିକଣା ଦିଅନ୍ତୁ।
+acct_err_weak_password	ଅତି କମରେ 6 ଅକ୍ଷରର ପାସୱାର୍ଡ ବ୍ୟବହାର କରନ୍ତୁ।
+acct_err_wrong_password	ଭୁଲ ପାସୱାର୍ଡ।
+acct_err_invalid_credential	ଇମେଲ ବା ପାସୱାର୍ଡ ଭୁଲ।
+acct_err_popup_closed	ସାଇନ-ଇନ ୱିଣ୍ଡୋ ବନ୍ଦ ହୋଇଗଲା।
+acct_err_popup_cancelled	ସାଇନ-ଇନ ବାତିଲ ହେଲା।
+acct_err_unauthorized_domain	ଏହି ଡୋମେନ Firebase Auth ପାଇଁ ଅନୁମୋଦିତ ନୁହେଁ।
+acct_err_method_disabled	ସେହି ସାଇନ-ଇନ ପଦ୍ଧତି ଏଯାଏଁ ଚାଲୁ ହୋଇନାହିଁ।
+acct_err_too_many	ବହୁତ ଥର ଚେଷ୍ଟା ହେଲା। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+acct_err_phone_format	ଦେଶ କୋଡ ସହ ପୂରା ଫୋନ ନମ୍ବର ଦିଅନ୍ତୁ (ଯେପରି +91…)।
+acct_err_sms_code	ସେହି SMS କୋଡ ଭୁଲ ବା ଅବଧି ସରିଯାଇଛି।
+acct_err_no_account	ସେହି ଇମେଲରେ କୌଣସି ଆକାଉଣ୍ଟ ନାହିଁ। ନୂଆ ତିଆରି କରିବାକୁ ଆଗକୁ ବଢ଼ନ୍ତୁ, କିମ୍ବା ଅନ୍ୟ ପଦ୍ଧତି ବ୍ୟବହାର କରନ୍ତୁ।
+acct_err_recent_login	ସୁରକ୍ଷା ପାଇଁ ପୁଣି ସାଇନ ଇନ କରନ୍ତୁ, ତା’ପରେ ଏହି ପରିବର୍ତ୍ତନ ପୁଣି କରନ୍ତୁ।
+acct_err_credential_in_use	ସେହି ସାଇନ-ଇନ ପଦ୍ଧତି ଆଗରୁ ଅନ୍ୟ ଏକ ଆକାଉଣ୍ଟରେ ବ୍ୟବହୃତ ହେଉଛି।
+acct_err_email_in_use	ସେହି ଇମେଲ ଆଗରୁ ଅନ୍ୟ ଏକ ଆକାଉଣ୍ଟରେ ବ୍ୟବହୃତ ହେଉଛି।
+acct_err_already_linked	ସେହି ପଦ୍ଧତି ଆଗରୁ ଏହି ଆକାଉଣ୍ଟ ସହ ଲିଙ୍କ ହୋଇଛି।
+acct_err_exists_other_method	ଏହି ଇମେଲରେ ଅନ୍ୟ ସାଇନ-ଇନ ପଦ୍ଧତିର ଆକାଉଣ୍ଟ ଆଗରୁ ଅଛି। ପ୍ରଥମେ ସେହି ପଦ୍ଧତିରେ ସାଇନ ଇନ କରନ୍ତୁ, ତା’ପରେ ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ପୃଷ୍ଠାରୁ ଏହାକୁ ଲିଙ୍କ କରନ୍ତୁ।
+acct_err_generic	କିଛି ଭୁଲ ହେଲା।
+acct_method_password	ଇମେଲ ଓ ପାସୱାର୍ଡ
+acct_pw_hint_change	ଆପଣଙ୍କ ପାସୱାର୍ଡ ବଦଳାନ୍ତୁ। ବର୍ତ୍ତମାନର ପାସୱାର୍ଡରେ ନିଶ୍ଚିତ କରିବେ।
+acct_pw_hint_add	ପାସୱାର୍ଡ ଯୋଡ଼ନ୍ତୁ, ଯେପରି ଇମେଲରେ ବି ସାଇନ ଇନ କରିପାରିବେ (କୌଣସି ପ୍ରଦାନକାରୀ ଉପଲବ୍ଧ ନଥିଲେ କାମରେ ଆସେ)।
+acct_pw_change	ପାସୱାର୍ଡ ବଦଳାନ୍ତୁ
+acct_pw_add	ପାସୱାର୍ଡ ଯୋଡ଼ନ୍ତୁ
+acct_billing_off	କ୍ଲାଉଡ API ରେ ବିଲିଂ ଏଯାଏଁ ଚାଲୁ ହୋଇନାହିଁ।
+price_quote	କୋଟେସନ
+price_per_year	₹{amount}/ବର୍ଷ, ଟିକସ ବ୍ୟତୀତ
+acct_pay_received	ଦେୟ ମିଳିଲା — ଆପଣଙ୍କ ପ୍ଲାନ ନବୀକରଣ ହେଉଛି…
+acct_pay_declined	ଦେୟ ପ୍ରତ୍ୟାଖ୍ୟାନ ବା ବିଫଳ ହେଲା
+acct_pay_failed_detail	{detail}। ଆପଣଙ୍କ ପ୍ଲାନ ବଦଳିନାହିଁ।
+acct_checkout_closed	ଚେକଆଉଟ ବନ୍ଦ ହେଲା — କୌଣସି ଦେୟ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନାହିଁ। ଆପଣଙ୍କ ପ୍ଲାନ ଅପରିବର୍ତ୍ତିତ।
+acct_checkout_failed	ଚେକଆଉଟ ବିଫଳ
+acct_pay_with	{provider} ରେ ଦେୟ କରନ୍ତୁ
+acct_plan_until	{plan} · {date} ପର୍ଯ୍ୟନ୍ତ
+acct_unavailable	ଉପଲବ୍ଧ ନାହିଁ
+acct_continue_hint	ଇମେଲ, କୌଣସି ପ୍ରଦାନକାରୀ ବା ଫୋନରେ ଆଗକୁ ବଢ଼ନ୍ତୁ।
+acct_signed_in_fallback	(ସାଇନ ଇନ ହୋଇଛି)
+acct_email_verified	ଇମେଲ ଯାଞ୍ଚ ହେଲା
+acct_email_unverified	ଇମେଲ ଏଯାଏଁ ଯାଞ୍ଚ ହୋଇନାହିଁ — ଆପଣଙ୍କ ଇନବକ୍ସ ଦେଖନ୍ତୁ
+acct_signed_in_phone	ଫୋନରେ ସାଇନ ଇନ ହୋଇଛି
+acct_none_listed	ଏଯାଏଁ କିଛି ନାହିଁ
+acct_signed_in_status	ଆପଣ ସାଇନ ଇନ ହୋଇଛନ୍ତି।
+acct_created	ଆକାଉଣ୍ଟ ତିଆରି ହେଲା। ସମୟ ପାଇଲେ ଯାଞ୍ଚ ପାଇଁ ଆପଣଙ୍କ ଇମେଲ ଦେଖନ୍ତୁ।
+acct_reset_sent	ସେହି ଇମେଲର ଆକାଉଣ୍ଟ ଥିଲେ, ରିସେଟ ଲିଙ୍କ ଆସୁଛି। ଆପଣଙ୍କ ଇନବକ୍ସ ଦେଖନ୍ତୁ।
+acct_another_method	ଅନ୍ୟ ଏକ ପଦ୍ଧତି
+acct_exists_via	{email} ର ଆକାଉଣ୍ଟ ଆଗରୁ {method} ମାଧ୍ୟମରେ ଅଛି। ପ୍ରଥମେ ସେହି ଉପାୟରେ ସାଇନ ଇନ କରନ୍ତୁ, ତା’ପରେ ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ପୃଷ୍ଠାରୁ ଏହି ପ୍ରଦାନକାରୀଙ୍କୁ ଲିଙ୍କ କରନ୍ତୁ।
+acct_enter_current_pw	ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ପାସୱାର୍ଡ ଦିଅନ୍ତୁ।
+acct_relogin_retry	ସାଇନ ଆଉଟ କରି ପୁଣି ସାଇନ ଇନ କରନ୍ତୁ, ତା’ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+acct_pw_mismatch	ନୂଆ ପାସୱାର୍ଡ ଓ ନିଶ୍ଚିତକରଣ ମେଳ ଖାଉନାହିଁ।
+acct_pw_updated	ପାସୱାର୍ଡ ବଦଳିଲା।
+acct_enter_email_pw	ପାସୱାର୍ଡ ସାଇନ-ଇନ ପାଇଁ ଏକ ଇମେଲ ଦିଅନ୍ତୁ।
+acct_pw_added	ପାସୱାର୍ଡ ଯୋଡ଼ାହେଲା। ଏବେ ଇମେଲରେ ବି ସାଇନ ଇନ କରିପାରିବେ।
+acct_method_linked	ସାଇନ-ଇନ ପଦ୍ଧତି ଲିଙ୍କ ହେଲା।
+acct_phone_linked	ଫୋନ ଏହି ଆକାଉଣ୍ଟ ସହ ଲିଙ୍କ ହେଲା।
+acct_verify_sent	ଯାଞ୍ଚ ଇମେଲ ପଠାଗଲା — ଆପଣଙ୍କ ଇନବକ୍ସ ଦେଖନ୍ତୁ।
+shop_pricing_soon	ଦର ଶୀଘ୍ର ଆସୁଛି
+shop_request_quote	କୋଟେସନ ମାଗନ୍ତୁ
+shop_add_to_cart	କାର୍ଟରେ ଯୋଡ଼ନ୍ତୁ
+shop_notify_later	ପରେ ଜଣାନ୍ତୁ
+shop_included	ଅନ୍ତର୍ଭୁକ୍ତ
+shop_in_cart	{plan} ଆପଣଙ୍କ କାର୍ଟରେ ଅଛି।
+shop_remove	କାଢ଼ନ୍ତୁ
+shop_cart_is_empty	କାର୍ଟ ଖାଲି।
+shop_prices_unpublished	ଏହି ଉତ୍ପାଦର ସ୍ୱୟଂ-ସେବା ଦର ଏଯାଏଁ ପ୍ରକାଶିତ ହୋଇନାହିଁ। କଷ୍ଟମ କୋଟେସନ ମାଗନ୍ତୁ ବା ପରେ ଦେଖନ୍ତୁ।
+shop_cart_cleared	କାର୍ଟ ସଫା ହେଲା।
+plan_free_title	ସବୁଦିନ ପାଇଁ ମାଗଣା
+plan_free_blurb	ଆପଣଙ୍କ ଡିଭାଇସରେ ପୂରା ଲୋକାଲ ଉତ୍ପାଦ। କ୍ଲାଉଡ ଶୁଳ୍କ ନାହିଁ।
+plan_steady_blurb	ଲାଇଭ କ୍ଲାଉଡ · 10 GB · କମ୍ ବ୍ୟାଣ୍ଡୱିଡ୍ଥ
+plan_swift_blurb	ଲାଇଭ କ୍ଲାଉଡ · 25 GB · ମଧ୍ୟମ ବ୍ୟାଣ୍ଡୱିଡ୍ଥ
+plan_priority_blurb	ଲାଇଭ କ୍ଲାଉଡ · 50 GB · ସର୍ବାଧିକ ମାନକ ବ୍ୟାଣ୍ଡୱିଡ୍ଥ
+plan_custom_title	କଷ୍ଟମ
+plan_custom_blurb	ସହମତ କୋଟା ଓ ବ୍ୟାଣ୍ଡୱିଡ୍ଥ। କୋଟେସନ Steady ଠାରୁ କମ୍ ବା Priority ଠାରୁ ଅଧିକ ହୋଇପାରେ।
+boot_loading	ଲୋଡ ହେଉଛି…
+boot_starting	ଆରମ୍ଭ ହେଉଛି…
+boot_reload	ପୁଣି ଲୋଡ କରନ୍ତୁ
+boot_slow	ସଂଯୋଗ ଧୀର ଥିଲେ ଟିକେ ଅଧିକ ସମୟ ଲାଗିପାରେ।
+boot_load_failed	ଏହି ପୃଷ୍ଠା ଲୋଡ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ।
+boot_start_failed	ଏହି ପୃଷ୍ଠା ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ।
+boot_no_webgl	ଏହି ପୃଷ୍ଠା ପାଇଁ WebGL ଆବଶ୍ୟକ, କିନ୍ତୁ ଏହି ବ୍ରାଉଜରରେ ଏହା ବନ୍ଦ ଅଛି।
+lang_search_placeholder	{n} ଭାଷାରେ ଖୋଜନ୍ତୁ…
+lang_search_label	ଭାଷା ଖୋଜନ୍ତୁ
+lang_no_match	କିଛି ମେଳ ଖାଉନାହିଁ

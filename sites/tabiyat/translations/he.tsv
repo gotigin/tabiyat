@@ -1,0 +1,237 @@
+# Hebrew — עברית (he). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	דוגמה
+download_free	הורדה חינם
+whatsapp_for_a_demo	WhatsApp להדגמה
+free_on_android_windows_and	חינם ב-Android, ב-Windows וב-Linux.
+the_pharmacy_counter	דלפק בית המרקחת
+pharmacy_counter	דלפק בית מרקחת
+tabiyat_the_pharmacy_counter	TABIYAT · דלפק בית המרקחת
+pharmacy_counter_offline_your_books	דלפק בית מרקחת. לא מקוון. הספרים שלכם.
+medicines_barcode_and_salt_search	תרופות, חיפוש לפי ברקוד וחומר פעיל, אצווה ותוקף לספרים שלכם — על המכשירים שלכם. סימונים של הבעלים בלבד; לעולם לא העמדת פנים של עמידה בפקודת הרוקחים.
+tap_the_bill_to_walk	הקישו על החשבון כדי לעבור על מכירה בדלפק
+cash_memo	קבלה במזומן
+ready	מוכן
+total	סה״כ
+tap_to_add_the_first	הקישו כדי להוסיף את התרופה הראשונה
+example_pharmacy_lines_not_a	שורות בית מרקחת לדוגמה, לא קופה אמיתית. Tabiyat הולך באותה דרך: מכירה ← סגירה ← ספר היום.
+n_2_counter_sell	2 · מכירה בדלפק
+medicine_quantity_pay_three_taps	תרופה, כמות, תשלום — שלוש הקשות.
+upi_qr_ready	קוד UPI QR מוכן
+example_bill	חשבון לדוגמה
+fast_counter_billing	חיוב מהיר בדלפק
+add_the_line_set_the	הוסיפו שורה, קבעו כמות, סגרו — מזומן, UPI או פיצול.
+gst_tax_invoice_or_cash	חשבונית מס GST או קבלה במזומן
+the_bill_lane_you_need	סוג החשבון שאתם צריכים למכירה.
+day_book_follows	ספר היום בעקבות
+every_tender_lands_in_books	כל תשלום נוחת בספרים כשסוגרים את המכירה.
+n_3_barcode_salt	3 · ברקוד וחומר פעיל
+scan_the_barcode_or_find	סרקו את הברקוד — או מצאו לפי החומר הפעיל.
+search	חיפוש
+composition_paracetamol_strip_of_10	הרכב: פרצטמול · פס של 10
+salt_amoxicillin	חומר פעיל: אמוקסיצילין
+ranks_barcode_name_and_composition	מדרג ברקוד, שם והרכב יחד.
+wedge_scanner_or_type_enter	סורק או הקלדה ו-Enter — השורה נוחתת על החשבון.
+barcode_first	ברקוד קודם
+scan_or_paste_the_code	סרקו או הדביקו את הקוד; ההתאמה מהקטלוג מופיעה.
+salt_composition	חומר פעיל / הרכב
+type_the_salt_when_the	הקלידו את החומר הפעיל כששם המותג אינו מה שהלקוח אמר.
+owner_rx_schedule_h_flags	סימוני Rx / Schedule H של הבעלים
+reminders_you_set_not_a	תזכורות שאתם מגדירים — לא פנקס סטטוטורי, לא ייעוץ רפואי.
+n_4_batch_expiry	4 · אצווה ותוקף
+batch_and_expiry_on_your	אצווה ותוקף בספרים שלכם — התראות לבעלים.
+buy_batch_a12	קנייה · אצווה A12
+expires_2027_03_alert_in	תוקף 2027-03 · התראה בעוד 7 ימים
+ors_sachets_batch_b04	שקיות ORS · אצווה B04
+expires_2026_11_near_expiry	תוקף 2026-11 · פס תוקף מתקרב בספרים
+shop_bookkeeping_only_not_drugs	הנהלת חשבונות של החנות בלבד — לא עמידה בפקודת הרוקחים.
+batch_on_buy	אצווה בקנייה
+record_batch_and_expiry_when	רשמו אצווה ותוקף כשהמלאי מגיע.
+near_expiry_alerts	התראות תוקף מתקרב
+books_and_sell_can_hint	הספרים ומסך המכירה יכולים להתריע לפני שהתאריך עובר.
+owner_practice	הנוהג של הבעלים
+fefo_hints_and_rx_notes	רמזי FEFO והערות Rx הם שלכם ליישם — Tabiyat רושם את מה שאתם מזינים.
+n_5_khata	5 · פנקס הקפה
+customer_credit_and_supplier_dues	הקפת לקוחות וחובות לספקים בספר צדדים אחד.
+mehta_clinic_customer	מרפאת מהטה · לקוח
+due_from_earlier	חוב קודם
+today_s_sale_due	+ מכירה של היום (חוב)
+balance	יתרה
+settle_later_part_cash_part	סגרו מאוחר יותר — חלק במזומן, חלק ב-UPI. חובות לספקים חולקים את אותו מסך צדדים.
+due_on_the_bill	חוב על החשבון
+leave_a_balance_on_khata	השאירו יתרה בפנקס ההקפה בלי אפליקציית הנהלת חשבונות נפרדת.
+supplier_buys_too	גם קניות מספקים
+who_you_owe_updates_when	מה שאתם חייבים מתעדכן כשהמלאי מגיע.
+auditable	ניתן לביקורת
+who_when_and_how_much	מי, מתי וכמה — נשאר בספר היום.
+n_6_internet_down	6 · האינטרנט נפל?
+the_internet_drops_the_counter	האינטרנט נופל. הדלפק ממשיך למכור.
+router_no_internet	נתב: אין אינטרנט
+main_counter_selling_and_settling	הדלפק הראשי: מוכר וסוגר
+second_till_joined_on_your	קופה שנייה: מחוברת ל-Wi-Fi שלכם
+books_live_on_the_shop	הספרים נמצאים על מכשירי החנות
+when_the_internet_drops_nothing	כשהאינטרנט נופל, שום דבר בדלפק בית המרקחת לא מחכה לו.
+one_server_lan_clients	שרת אחד, לקוחות ברשת המקומית
+extra_tills_share_the_same	קופות נוספות חולקות את אותם ספרים ברשת החנות.
+n_7_free_forever_locally	7 · חינם לתמיד מקומית
+free_forever_on_your_devices	חינם לתמיד על המכשירים שלכם.
+no_per_bill_charge	אין תשלום לפי חשבון
+no_fee_per_sale_medicine	אין תשלום לפי מכירה, תרופה, קופה או קוד PIN של עובד בהתקנה המקומית.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	אותו Tabiyat בטלפון ובקופת המחשב השולחני.
+optional_kumkaj_cloud	Kumkaj Cloud אופציונלי
+yearly_steady_6k_swift_12k	שנתי Steady ₹6k · Swift ₹14k · Priority ₹28k לפני מס (או הצעת מחיר מותאמת). רכישה ב-/shop.
+n_8_start	8 · התחלה
+put_tabiyat_on_the_counter	שימו את Tabiyat על הדלפק.
+download_free_or_whatsapp_for	הורידו בחינם, או שלחו WhatsApp להדגמה לפי בית המרקחת והעיר שלכם.
+privacy	פרטיות
+terms	תנאים
+cancellation	ביטול
+cloud_shop	חנות הענן
+account	חשבון
+chapter_counter_sell	מכירה בדלפק
+chapter_barcode_salt	ברקוד וחומר פעיל
+chapter_batch_expiry	אצווה ותוקף
+chapter_khata	פנקס הקפה
+chapter_extra_till	קופה נוספת
+chapter_offline	לא מקוון
+chapter_start	התחלה
+bill_selling	מוכרים
+bill_settle	סגירה
+bill_paid	שולם
+bill_next_line	הקישו כדי להוסיף את השורה הבאה
+bill_settle_hint	הקישו לסגירה — מזומן או UPI
+bill_upi_paid	UPI ₹ 162 · שולם
+bill_paid_line	שולם · ספר היום עודכן
+lan_eyebrow	6 · קופה נוספת
+lan_title	עוד קופה על ה-Wi-Fi של החנות.
+cta_installers_note	קובצי ההתקנה יעלו לכאן ברגע שכל אחד מהם יעבור התקנה על מחשב נקי. עד אז, בקשו הדגמה ב-WhatsApp.
+cta_whatsapp_soon	קו ההדגמה ב-WhatsApp ייפתח בקרוב. ההודעה שלכם תהיה: “{message}”.
+acct_page_title	חשבון — Tabiyat
+acct_lede	חשבון אחד לאתר ולאפליקציות — אותו טופס, בין שאתם חדשים ובין שחוזרים.
+acct_email	אימייל
+acct_name_optional	שם (לא חובה)
+acct_password	סיסמה
+acct_continue	המשך
+acct_forgot	שכחתם סיסמה?
+acct_reset_hint	נשלח קישור לאיפוס באימייל. השתמשו באותה כתובת שאיתה נרשמתם.
+acct_send_reset	שליחת קישור לאיפוס
+acct_cancel	ביטול
+acct_or_continue	או המשיכו עם
+acct_phone	טלפון
+acct_mobile	מספר נייד
+acct_send_sms	שליחת קוד SMS
+acct_sms_code	קוד SMS
+acct_sms_expired	פג תוקף ההפעלה של ה-SMS — בקשו קוד חדש.
+acct_auth_timeout	לא ניתן להתחבר לשירותי הכניסה. בדקו את החיבור לאינטרנט ורעננו את הדף.
+acct_confirm_code	אישור הקוד
+acct_signed_in	מחובר
+acct_signed_in_as	מחובר בתור
+acct_status	מצב
+acct_sign_in_methods	שיטות כניסה
+acct_cloud_username	שם משתמש בענן
+acct_plan	מסלול
+acct_resend_verify	שליחה חוזרת של אימייל אימות
+acct_sign_out	יציאה
+acct_current_password	סיסמה נוכחית
+acct_email_for_password	אימייל לכניסה עם סיסמה
+acct_new_password	סיסמה חדשה
+acct_confirm_new_password	אישור הסיסמה החדשה
+acct_add_way	הוספת דרך נוספת להיכנס
+acct_link_hint	קשרו כמה שיטות לאותו חשבון כדי שתוכלו לשחזר גישה אם אחת נכשלת.
+acct_link_google	קישור Google
+acct_link_microsoft	קישור Microsoft
+acct_link_github	קישור GitHub
+acct_link_phone	קישור טלפון
+acct_send_sms_link	שליחת SMS לקישור
+acct_confirm_link_phone	אישור וקישור הטלפון
+shop_page_title	חנות — Tabiyat
+shop_lede	מסלולי ענן שנתיים — המס מתווסף בקופה. אפליקציית Tabiyat המלאה על המכשירים שלכם נשארת חינם לתמיד, בלי פרסומות.
+shop_cart	עגלה
+shop_cart_empty_hint	העגלה שלכם ריקה. הוסיפו Steady, Swift או Priority.
+shop_checkout	לקופה
+shop_clear	ניקוי
+shop_checkout_hint	המעבר לקופה מכניס אתכם לחשבון ואז מתחיל את התשלום.
+acct_billing_hint	מסלולים שנתיים — שער התשלום מוסיף את המס בקופה. שימוש מקומי נשאר חינם לתמיד. מותאם אישית הוא הצעת מחיר (ייתכן שמתחת ל-Steady או מעל Priority).
+shop_cloud_plans	מסלולי ענן
+acct_federated	כניסה מאוחדת
+acct_err_invalid_email	הזינו כתובת אימייל תקינה.
+acct_err_weak_password	השתמשו בסיסמה של 6 תווים לפחות.
+acct_err_wrong_password	סיסמה שגויה.
+acct_err_invalid_credential	האימייל או הסיסמה שגויים.
+acct_err_popup_closed	חלון הכניסה נסגר.
+acct_err_popup_cancelled	הכניסה בוטלה.
+acct_err_unauthorized_domain	הדומיין הזה אינו מורשה ל-Firebase Auth.
+acct_err_method_disabled	שיטת הכניסה הזו עדיין לא הופעלה.
+acct_err_too_many	יותר מדי ניסיונות. נסו שוב מאוחר יותר.
+acct_err_phone_format	השתמשו במספר טלפון מלא עם קידומת מדינה (למשל +91…).
+acct_err_sms_code	קוד ה-SMS שגוי או שפג תוקפו.
+acct_err_no_account	אין חשבון עם האימייל הזה. המשיכו כדי ליצור חשבון, או השתמשו בשיטה אחרת.
+acct_err_recent_login	מטעמי אבטחה, היכנסו שוב ואז נסו את השינוי הזה מחדש.
+acct_err_credential_in_use	שיטת הכניסה הזו כבר בשימוש בחשבון אחר.
+acct_err_email_in_use	האימייל הזה כבר בשימוש בחשבון אחר.
+acct_err_already_linked	השיטה הזו כבר מקושרת לחשבון הזה.
+acct_err_exists_other_method	כבר קיים חשבון עם האימייל הזה שמשתמש בשיטת כניסה אחרת. היכנסו קודם בשיטה ההיא, ואז קשרו את זו מדף החשבון שלכם.
+acct_err_generic	משהו השתבש.
+acct_method_password	אימייל וסיסמה
+acct_pw_hint_change	שנו את הסיסמה. תאשרו עם הסיסמה הנוכחית.
+acct_pw_hint_add	הוסיפו סיסמה כדי שתוכלו להיכנס גם עם אימייל (שימושי אם ספק כניסה אינו זמין).
+acct_pw_change	שינוי סיסמה
+acct_pw_add	הוספת סיסמה
+acct_billing_off	החיוב עדיין לא הופעל ב-API של הענן.
+price_quote	הצעת מחיר
+price_per_year	₹{amount}/שנה לפני מס
+acct_pay_received	התשלום התקבל — המסלול שלכם מתעדכן…
+acct_pay_declined	התשלום נדחה או נכשל
+acct_pay_failed_detail	{detail}. המסלול שלכם לא השתנה.
+acct_checkout_closed	הקופה נסגרה — לא הושלם תשלום. המסלול שלכם ללא שינוי.
+acct_checkout_failed	התשלום נכשל
+acct_pay_with	תשלום באמצעות {provider}
+acct_plan_until	{plan} · עד {date}
+acct_unavailable	לא זמין
+acct_continue_hint	המשיכו עם אימייל, ספק כניסה או טלפון.
+acct_signed_in_fallback	(מחובר)
+acct_email_verified	האימייל אומת
+acct_email_unverified	האימייל עדיין לא אומת — בדקו את תיבת הדואר
+acct_signed_in_phone	מחובר באמצעות טלפון
+acct_none_listed	עדיין אין
+acct_signed_in_status	אתם מחוברים.
+acct_created	החשבון נוצר. בדקו את האימייל כדי לאמת כשתוכלו.
+acct_reset_sent	אם קיים חשבון לאימייל הזה, קישור לאיפוס בדרך. בדקו את תיבת הדואר.
+acct_another_method	שיטה אחרת
+acct_exists_via	כבר קיים חשבון ל-{email} דרך {method}. היכנסו קודם בדרך ההיא, ואז קשרו את הספק הזה מדף החשבון שלכם.
+acct_enter_current_pw	הזינו את הסיסמה הנוכחית.
+acct_relogin_retry	צאו והיכנסו שוב, ואז נסו שוב.
+acct_pw_mismatch	הסיסמה החדשה והאישור אינם תואמים.
+acct_pw_updated	הסיסמה עודכנה.
+acct_enter_email_pw	הזינו אימייל לשימוש בכניסה עם סיסמה.
+acct_pw_added	הסיסמה נוספה. עכשיו אפשר להיכנס גם עם אימייל.
+acct_method_linked	שיטת הכניסה קושרה.
+acct_phone_linked	הטלפון קושר לחשבון הזה.
+acct_verify_sent	אימייל אימות נשלח — בדקו את תיבת הדואר.
+shop_pricing_soon	מחירים בקרוב
+shop_request_quote	בקשת הצעת מחיר
+shop_add_to_cart	הוספה לעגלה
+shop_notify_later	עדכנו אותי מאוחר יותר
+shop_included	כלול
+shop_in_cart	{plan} נמצא בעגלה שלכם.
+shop_remove	הסרה
+shop_cart_is_empty	העגלה ריקה.
+shop_prices_unpublished	מחירי השירות העצמי למוצר הזה עדיין לא פורסמו. בקשו הצעת מחיר מותאמת או חזרו מאוחר יותר.
+shop_cart_cleared	העגלה רוקנה.
+plan_free_title	חינם לתמיד
+plan_free_blurb	המוצר המקומי המלא על המכשירים שלכם. בלי דמי ענן.
+plan_steady_blurb	ענן חי · 10 GB · רוחב פס נמוך יותר
+plan_swift_blurb	ענן חי · 25 GB · רוחב פס בינוני
+plan_priority_blurb	ענן חי · 50 GB · רוחב הפס הסטנדרטי הגבוה ביותר
+plan_custom_title	מותאם אישית
+plan_custom_blurb	מכסה ורוחב פס מוסכמים. הצעת המחיר עשויה להיות מתחת ל-Steady או מעל Priority.
+boot_loading	טוען…
+boot_starting	מתחיל…
+boot_reload	טעינה מחדש
+boot_slow	בחיבור איטי זה עשוי לקחת קצת יותר זמן.
+boot_load_failed	לא ניתן לטעון את הדף הזה. בדקו את החיבור לאינטרנט.
+boot_start_failed	לא ניתן להפעיל את הדף הזה.
+boot_no_webgl	הדף הזה דורש WebGL, שמושבת בדפדפן הזה.
+lang_search_placeholder	חפשו בין {n} שפות…
+lang_search_label	חיפוש שפות
+lang_no_match	אין התאמה

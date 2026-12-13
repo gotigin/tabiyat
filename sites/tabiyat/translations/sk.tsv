@@ -1,0 +1,237 @@
+# Slovak — Slovenčina (sk). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Príklad
+download_free	Stiahnuť zadarmo
+whatsapp_for_a_demo	Demo cez WhatsApp
+free_on_android_windows_and	Zadarmo pre Android, Windows a Linux.
+the_pharmacy_counter	pokladňa lekárne
+pharmacy_counter	Pokladňa lekárne
+tabiyat_the_pharmacy_counter	TABIYAT · POKLADŇA LEKÁRNE
+pharmacy_counter_offline_your_books	Pokladňa lekárne. Bez internetu. Vaše knihy.
+medicines_barcode_and_salt_search	Lieky, hľadanie podľa čiarového kódu a účinnej látky, šarža a dátum spotreby pre vaše vlastné knihy — na vašich zariadeniach. Len označenia majiteľa; nikdy predstieraný súlad so zákonom o liekoch.
+tap_the_bill_to_walk	Ťuknite na bloček a prejdite predaj pri pokladni
+cash_memo	Pokladničný bloček
+ready	Hotové
+total	Celkom
+tap_to_add_the_first	Ťuknutím pridáte prvý liek
+example_pharmacy_lines_not_a	Ukážkové riadky z lekárne, nie skutočná pokladňa. Tabiyat ide rovnakou cestou: predaj → vyúčtovanie → denná kniha.
+n_2_counter_sell	2 · PREDAJ PRI POKLADNI
+medicine_quantity_pay_three_taps	Liek, množstvo, platba — tri ťuknutia.
+upi_qr_ready	QR pre UPI pripravený
+example_bill	Ukážkový bloček
+fast_counter_billing	Rýchle účtovanie pri pokladni
+add_the_line_set_the	Pridajte riadok, nastavte množstvo, vyúčtujte — v hotovosti, cez UPI alebo rozdelene.
+gst_tax_invoice_or_cash	Daňový doklad GST alebo pokladničný bloček
+the_bill_lane_you_need	Druh dokladu, ktorý k predaju potrebujete.
+day_book_follows	Denná kniha nasleduje
+every_tender_lands_in_books	Každá platba pristane v Knihách, keď predaj uzavriete.
+n_3_barcode_salt	3 · ČIAROVÝ KÓD A ÚČINNÁ LÁTKA
+scan_the_barcode_or_find	Naskenujte čiarový kód — alebo nájdite podľa účinnej látky.
+search	Hľadať
+composition_paracetamol_strip_of_10	Zloženie: Paracetamol · blister po 10
+salt_amoxicillin	Účinná látka: amoxicilín
+ranks_barcode_name_and_composition	Radí čiarový kód, názov a zloženie spoločne.
+wedge_scanner_or_type_enter	Klávesnicový skener alebo napíšte a Enter — riadok pristane na bločku.
+barcode_first	Najprv čiarový kód
+scan_or_paste_the_code	Naskenujte alebo vložte kód; objaví sa zhoda z katalógu.
+salt_composition	Účinná látka / zloženie
+type_the_salt_when_the	Napíšte účinnú látku, keď obchodný názov nie je to, čo zákazník povedal.
+owner_rx_schedule_h_flags	Označenia majiteľa: recept / Schedule H
+reminders_you_set_not_a	Pripomienky, ktoré si nastavíte sami — nie zákonná evidencia, nie lekárska rada.
+n_4_batch_expiry	4 · ŠARŽA A DÁTUM SPOTREBY
+batch_and_expiry_on_your	Šarža a dátum spotreby vo vašich knihách — upozornenia pre majiteľa.
+buy_batch_a12	Nákup · šarža A12
+expires_2027_03_alert_in	Expirácia 2027-03 · upozornenie o 7 dní
+ors_sachets_batch_b04	Vrecúška ORS · šarža B04
+expires_2026_11_near_expiry	Expirácia 2026-11 · pás „blízka expirácia“ v Knihách
+shop_bookkeeping_only_not_drugs	Len účtovníctvo obchodu — nie súlad so zákonom o liekoch.
+batch_on_buy	Šarža pri nákupe
+record_batch_and_expiry_when	Zaznamenajte šaržu a dátum spotreby, keď tovar dorazí.
+near_expiry_alerts	Upozornenia na blížiacu sa expiráciu
+books_and_sell_can_hint	Knihy a Predaj môžu upozorniť skôr, než dátum uplynie.
+owner_practice	Prax majiteľa
+fefo_hints_and_rx_notes	Tipy FEFO a poznámky k receptom dodržiavate sami — Tabiyat zaznamená, čo zadáte.
+n_5_khata	5 · KNIHA DLŽNÍKOV
+customer_credit_and_supplier_dues	Úver zákazníkov a dlhy voči dodávateľom v jednej knihe strán.
+mehta_clinic_customer	Klinika Mehta · Zákazník
+due_from_earlier	Skorší dlh
+today_s_sale_due	+ dnešný predaj (na dlh)
+balance	Zostatok
+settle_later_part_cash_part	Vyrovnajte neskôr — časť v hotovosti, časť cez UPI. Záväzky voči dodávateľom zdieľajú rovnakú obrazovku Strany.
+due_on_the_bill	Dlh na bločku
+leave_a_balance_on_khata	Nechajte zostatok v knihe dlžníkov bez samostatnej účtovnej aplikácie.
+supplier_buys_too	Aj nákupy od dodávateľov
+who_you_owe_updates_when	To, komu dlžíte, sa aktualizuje, keď tovar dorazí.
+auditable	Overiteľné
+who_when_and_how_much	Kto, kedy a koľko — zostáva v dennej knihe.
+n_6_internet_down	6 · VYPADOL INTERNET?
+the_internet_drops_the_counter	Internet vypadne. Pokladňa predáva ďalej.
+router_no_internet	Router: bez internetu
+main_counter_selling_and_settling	Hlavná pokladňa: predáva a vyúčtováva
+second_till_joined_on_your	Druhá pokladňa: pripojená k vašej vlastnej Wi-Fi
+books_live_on_the_shop	Knihy sú na zariadeniach obchodu
+when_the_internet_drops_nothing	Keď internet vypadne, nič pri pokladni lekárne naň nečaká.
+one_server_lan_clients	Jeden server, klienti v LAN
+extra_tills_share_the_same	Ďalšie pokladne zdieľajú rovnaké knihy cez sieť obchodu.
+n_7_free_forever_locally	7 · MIESTNE NAVŽDY ZADARMO
+free_forever_on_your_devices	Navždy zadarmo na vašich zariadeniach.
+no_per_bill_charge	Žiadny poplatok za bloček
+no_fee_per_sale_medicine	Žiadny poplatok za predaj, liek, pokladňu ani PIN zamestnanca pri miestnej inštalácii.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Rovnaký Tabiyat na telefóne aj na stolnej pokladni.
+optional_kumkaj_cloud	Voliteľný Kumkaj Cloud
+yearly_steady_6k_swift_12k	Ročne Steady ₹6k · Swift ₹14k · Priority ₹28k bez dane (alebo ponuka na mieru). Nákup na /shop.
+n_8_start	8 · ZAČNITE
+put_tabiyat_on_the_counter	Postavte Tabiyat k pokladni.
+download_free_or_whatsapp_for	Stiahnite zadarmo alebo napíšte na WhatsApp o ukážku pre vašu lekáreň a mesto.
+privacy	Súkromie
+terms	Podmienky
+cancellation	Zrušenie
+cloud_shop	Cloudový obchod
+account	Môj účet
+chapter_counter_sell	Predaj pri pokladni
+chapter_barcode_salt	Čiarový kód a účinná látka
+chapter_batch_expiry	Šarža a dátum spotreby
+chapter_khata	Kniha dlžníkov
+chapter_extra_till	Ďalšia pokladňa
+chapter_offline	Bez internetu
+chapter_start	Začiatok
+bill_selling	Predaj prebieha
+bill_settle	Vyúčtovať
+bill_paid	Zaplatené
+bill_next_line	Ťuknutím pridáte ďalší riadok
+bill_settle_hint	Ťuknutím vyúčtujete — v hotovosti alebo cez UPI
+bill_upi_paid	UPI ₹ 162 · zaplatené
+bill_paid_line	Zaplatené · denná kniha aktualizovaná
+lan_eyebrow	6 · ĎALŠIA POKLADŇA
+lan_title	Ďalšia pokladňa na Wi-Fi obchodu.
+cta_installers_note	Inštalačné balíky sem pridáme, keď každý prejde inštaláciou na čistom počítači. Dovtedy si vypýtajte demo na WhatsAppe.
+cta_whatsapp_soon	Linka pre demo na WhatsAppe sa čoskoro otvorí. Vaša správa bude znieť: „{message}“.
+acct_page_title	Účet — Tabiyat
+acct_lede	Jeden účet pre web aj aplikácie — rovnaký formulár pre nových aj vracajúcich sa.
+acct_email	E-mail
+acct_name_optional	Meno (nepovinné)
+acct_password	Heslo
+acct_continue	Pokračovať
+acct_forgot	Zabudli ste heslo?
+acct_reset_hint	Pošleme vám e-mailom odkaz na obnovenie. Použite rovnakú adresu, s ktorou ste sa registrovali.
+acct_send_reset	Poslať odkaz na obnovenie
+acct_cancel	Zrušiť
+acct_or_continue	alebo pokračovať cez
+acct_phone	Telefón
+acct_mobile	Číslo mobilu
+acct_send_sms	Poslať kód SMS
+acct_sms_code	Kód z SMS
+acct_sms_expired	Relácia SMS vypršala — vyžiadajte si nový kód.
+acct_auth_timeout	Nepodarilo sa spojiť so službami prihlásenia. Skontrolujte pripojenie a obnovte stránku.
+acct_confirm_code	Potvrdiť kód
+acct_signed_in	Prihlásené
+acct_signed_in_as	Prihlásený účet
+acct_status	Stav
+acct_sign_in_methods	Spôsoby prihlásenia
+acct_cloud_username	Používateľské meno v cloude
+acct_plan	Tarifa
+acct_resend_verify	Znova poslať overovací e-mail
+acct_sign_out	Odhlásiť sa
+acct_current_password	Súčasné heslo
+acct_email_for_password	E-mail na prihlásenie heslom
+acct_new_password	Nové heslo
+acct_confirm_new_password	Potvrďte nové heslo
+acct_add_way	Pridať ďalší spôsob prihlásenia
+acct_link_hint	Prepojte spôsoby s rovnakým účtom, aby ste mohli obnoviť prístup, keď jeden zlyhá.
+acct_link_google	Prepojiť Google
+acct_link_microsoft	Prepojiť Microsoft
+acct_link_github	Prepojiť GitHub
+acct_link_phone	Prepojiť telefón
+acct_send_sms_link	Poslať SMS na prepojenie
+acct_confirm_link_phone	Potvrdiť a prepojiť telefón
+shop_page_title	Obchod — Tabiyat
+shop_lede	Ročné cloudové tarify — daň sa pripočíta pri platbe. Plná aplikácia Tabiyat na vašich vlastných zariadeniach zostáva navždy zadarmo a bez reklám.
+shop_cart	Košík
+shop_cart_empty_hint	Košík je prázdny. Pridajte Steady, Swift alebo Priority.
+shop_checkout	K pokladni
+shop_clear	Vyprázdniť
+shop_checkout_hint	Pokladňa vás najprv prihlási do účtu a potom spustí platbu.
+acct_billing_hint	Ročné tarify — daň pripočíta platobná brána pri platbe. Miestne používanie zostáva navždy zadarmo. Na mieru je ponuka (môže byť pod Steady aj nad Priority).
+shop_cloud_plans	Cloudové tarify
+acct_federated	Federované prihlásenie
+acct_err_invalid_email	Zadajte platnú e-mailovú adresu.
+acct_err_weak_password	Použite heslo s aspoň 6 znakmi.
+acct_err_wrong_password	Nesprávne heslo.
+acct_err_invalid_credential	Nesprávny e-mail alebo heslo.
+acct_err_popup_closed	Okno prihlásenia bolo zatvorené.
+acct_err_popup_cancelled	Prihlásenie bolo zrušené.
+acct_err_unauthorized_domain	Táto doména nie je pre Firebase Auth autorizovaná.
+acct_err_method_disabled	Tento spôsob prihlásenia zatiaľ nie je zapnutý.
+acct_err_too_many	Príliš veľa pokusov. Skúste to neskôr.
+acct_err_phone_format	Použite celé telefónne číslo s predvoľbou krajiny (napr. +91…).
+acct_err_sms_code	Tento kód z SMS je nesprávny alebo vypršal.
+acct_err_no_account	S týmto e-mailom neexistuje žiadny účet. Pokračujte a vytvorte ho, alebo použite iný spôsob.
+acct_err_recent_login	Z bezpečnostných dôvodov sa znova prihláste a potom zmenu zopakujte.
+acct_err_credential_in_use	Tento spôsob prihlásenia už používa iný účet.
+acct_err_email_in_use	Tento e-mail už používa iný účet.
+acct_err_already_linked	Tento spôsob je už prepojený s týmto účtom.
+acct_err_exists_other_method	S týmto e-mailom už existuje účet s iným spôsobom prihlásenia. Najprv sa prihláste týmto spôsobom, potom tento prepojte na stránke účtu.
+acct_err_generic	Niečo sa pokazilo.
+acct_method_password	E-mail a heslo
+acct_pw_hint_change	Zmeňte heslo. Potvrdíte ho tým súčasným.
+acct_pw_hint_add	Pridajte heslo, aby ste sa mohli prihlasovať aj e-mailom (hodí sa, keď poskytovateľ nie je dostupný).
+acct_pw_change	Zmeniť heslo
+acct_pw_add	Pridať heslo
+acct_billing_off	Účtovanie v cloudovom API zatiaľ nie je zapnuté.
+price_quote	Ponuka
+price_per_year	₹{amount}/rok bez dane
+acct_pay_received	Platba prijatá — obnovujeme vašu tarifu…
+acct_pay_declined	Platba bola zamietnutá alebo zlyhala
+acct_pay_failed_detail	{detail}. Vaša tarifa sa nezmenila.
+acct_checkout_closed	Pokladňa zatvorená — žiadna platba nebola dokončená. Tarifa bez zmeny.
+acct_checkout_failed	Platba zlyhala
+acct_pay_with	Zaplatiť cez {provider}
+acct_plan_until	{plan} · do {date}
+acct_unavailable	Nedostupné
+acct_continue_hint	Pokračujte e-mailom, cez poskytovateľa alebo telefónom.
+acct_signed_in_fallback	(prihlásené)
+acct_email_verified	E-mail overený
+acct_email_unverified	E-mail zatiaľ nie je overený — skontrolujte doručenú poštu
+acct_signed_in_phone	Prihlásené telefónom
+acct_none_listed	Zatiaľ nič
+acct_signed_in_status	Ste prihlásení.
+acct_created	Účet vytvorený. Keď budete môcť, overte ho v e-maile.
+acct_reset_sent	Ak pre tento e-mail účet existuje, odkaz na obnovenie je na ceste. Skontrolujte doručenú poštu.
+acct_another_method	iný spôsob
+acct_exists_via	Účet pre {email} už existuje cez {method}. Najprv sa prihláste týmto spôsobom, potom tohto poskytovateľa prepojte na stránke účtu.
+acct_enter_current_pw	Zadajte súčasné heslo.
+acct_relogin_retry	Odhláste sa a znova prihláste, potom to skúste znova.
+acct_pw_mismatch	Nové heslo a potvrdenie sa nezhodujú.
+acct_pw_updated	Heslo aktualizované.
+acct_enter_email_pw	Zadajte e-mail na prihlasovanie heslom.
+acct_pw_added	Heslo pridané. Teraz sa môžete prihlásiť aj e-mailom.
+acct_method_linked	Spôsob prihlásenia prepojený.
+acct_phone_linked	Telefón prepojený s týmto účtom.
+acct_verify_sent	Overovací e-mail odoslaný — skontrolujte doručenú poštu.
+shop_pricing_soon	Ceny čoskoro
+shop_request_quote	Vyžiadať ponuku
+shop_add_to_cart	Pridať do košíka
+shop_notify_later	Upozorniť neskôr
+shop_included	V cene
+shop_in_cart	{plan} je v košíku.
+shop_remove	Odobrať
+shop_cart_is_empty	Košík je prázdny.
+shop_prices_unpublished	Samoobslužné ceny tohto produktu zatiaľ nie sú zverejnené. Vyžiadajte si ponuku na mieru alebo sa vráťte neskôr.
+shop_cart_cleared	Košík vyprázdnený.
+plan_free_title	Navždy zadarmo
+plan_free_blurb	Plný lokálny produkt na vašich zariadeniach. Žiadny poplatok za cloud.
+plan_steady_blurb	Živý cloud · 10 GB · nižšia priepustnosť
+plan_swift_blurb	Živý cloud · 25 GB · stredná priepustnosť
+plan_priority_blurb	Živý cloud · 50 GB · najvyššia štandardná priepustnosť
+plan_custom_title	Na mieru
+plan_custom_blurb	Dohodnutá kvóta a priepustnosť. Ponuka môže byť pod Steady aj nad Priority.
+boot_loading	Načítava sa…
+boot_starting	Spúšťa sa…
+boot_reload	Znova načítať
+boot_slow	Pri pomalom pripojení môže načítanie trvať o niečo dlhšie.
+boot_load_failed	Stránku sa nepodarilo načítať. Skontrolujte pripojenie.
+boot_start_failed	Stránku sa nepodarilo spustiť.
+boot_no_webgl	Táto stránka potrebuje WebGL, ktorý je v tomto prehliadači vypnutý.
+lang_search_placeholder	Hľadajte medzi {n} jazykmi…
+lang_search_label	Hľadanie jazykov
+lang_no_match	Nezodpovedá žiadny jazyk

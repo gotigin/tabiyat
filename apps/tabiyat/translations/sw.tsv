@@ -1,0 +1,951 @@
+# Swahili — Kiswahili (sw). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Msimbopau / EAN
+composition_ph	Chumvi ya kemikali / muundo (inayoweza kutafutwa)
+schedule_h_off	Ratiba H - imezimwa (bendera ya mmiliki)
+schedule_h_on	Ratiba H - imewashwa (bendera ya mmiliki)
+rx_expected_off	Rx inatarajiwa - imezimwa (bendera ya mmiliki)
+rx_expected_on	Rx inatarajiwa - imewashwa (bendera ya mmiliki)
+rx_note_ph	Dokezo la maagizo (hiari - maneno yako)
+batch_ph	Nambari ya kundi.
+expiry_ph	Muda wa Kuisha (YYYY-MM-DD)
+expiry_alerts	Arifa za kumalizika muda wake (siku 7 zijazo)
+expiry_none	Hakuna makundi yanayokwisha muda wake katika siku 7 zijazo.
+rx_nudge	Mmiliki amealamishwa Rx / Ratiba H — ongeza dokezo ikihitajika.
+unlock	Fungua
+sell	Uza
+buy	Nunua
+books	Kitabu cha siku
+books_help	Msimamo wa leo. Uza = pesa ndani. Nunua = ununuzi na gharama. Vyama = wateja wa mikopo & wauzaji.
+buy_help	Vocha za gharama na bili za wasambazaji (pesa inayotoka). Ya akaunti hubaki kwenye daftari la mhusika.
+sell_money_in	Uza dawa
+buy_money_out	Gharama / bili ya msambazaji
+record_purchase	Rekodi ununuzi
+add_expense	Vocha ya gharama
+bank_book	Kitabu cha benki
+credit_help	Kitambulisho cha mhusika ni cha kipekee (majina yanaweza kujirudia). Mteja ana akaunti ya mkopo (anatdaiwa); msambazaji hutuuza bidhaa (tunamdaiwa); wote wawili ni sawa. Daftari hukaa tofauti; ripoti huonyesha jumla halisi.
+party_kind_ph	Majukumu: mteja, msambazaji, wote…
+reports_help	Kitabu cha siku, wadaiwa na wadai, kitabu cha benki, vocha za gharama, faida na hasara.
+reports_today	Kitabu cha siku (leo)
+reports_month	Faida na hasara (mwezi)
+reports_aging	Madeni / Dr-Cr
+reports_balance_sheet	Karatasi ya mizania
+reports	Ripoti
+undo	Tendua
+stock_minus	− Hisa
+stock_plus	+ Hisa
+settle_cash	Lipa taslimu
+settle_card	Lipa kwa kadi
+items	Dawa
+nav_items	Dawa
+items_help	Gusa kipengee ili kukihariri. Kipengee kipya husafisha fomu. Tafuta kwa jina au msimbo mfupi, weka bei (0 ni sawa), kisha Ongeza. Mauzo ambayo tayari yamerekodiwa huhifadhi jina walilotozwa.
+add_item	Ongeza bidhaa
+new_item	Bidhaa mpya
+adding_item	Inaongeza bidhaa mpya
+editing_item	Inahariri
+save	Hifadhi
+remove	Ondoa
+removed_items	Bidhaa zilizoondolewa
+removed_help	Rejesha hurejesha kipengee katika Vipengee jinsi kilivyokuwa - bei, picha na aina.
+restore_item	Rejesha
+empty_catalog	Bado hakuna dawa.
+total	Jumla
+cash	Taslimu
+upi	UPI
+card	Kadi
+credit	Wahusika
+clear	Futa
+today_prefix	Leo
+owed	deni
+back	Rudi
+sold_out	Imeisha
+restock	Jaza stoki
+not_tracked	Haihesabiwi
+in_stock	dukani
+marked_sold_out	Imewekwa imeisha
+qty	Idadi
+actual	Halisi
+applied	Iliyotumika
+note_ph	Kumbuka (si lazima)
+rounded	Imezungushwa
+split	Gawanya
+bill_item_layout	Mpangilio wa bidhaa
+bill_item_layout_columns	Safu
+bill_item_layout_stacked	Imepangwa
+bill_item_header	Vichwa vya safu
+bill_item_name	Jina la dawa
+bill_item_qty	Idadi
+bill_item_price	Bei
+bill_item_amount	Kiasi
+bill_item_note	Rx / noti ya uuzaji
+bill_item_col_sep	Mistari ya safu
+slip_col_width	Upana (mm)
+paper_heading	Karatasi pepe
+paper_size	{w} × {h} mm
+paper_roll	gombo la {w} mm
+paper_not_set	karatasi bado haijulikani
+na	Hakuna
+virtual_width_mm	Upana pepe (mm)
+virtual_length_mm	Urefu pepe (mm)
+reported_width_mm	Upana ulioripotiwa (mm)
+reported_length_mm	Urefu ulioripotiwa (mm)
+reported_paper	Iliyoripotiwa: {paper}
+virtual_paper	Pepe: {paper}
+printer_paper_help	Iliyoripotiwa ni karatasi ambayo dereva wa printa hii amewekewa; programu huisoma tu, na “Hakuna” inamaanisha hakuna dereva wa kuuliza. Pepe ni karatasi unayosema iko kweli ndani ya printa, kwa mm; urefu mtupu ni gombo. Printa huchapisha kwenye karatasi yake yenyewe; karatasi pepe huiambia programu ni kiasi gani chake ni karatasi halisi, kwa ajili ya onyesho la awali, urefu wa ukurasa na mahali pa risiti. Tafuta printa hujaza karatasi pepe tupu na kamwe haibadilishi uliyoiweka wewe.
+preview_help	Risiti hii kama inavyochapishwa kwenye printa iliyochaguliwa hapa chini, kwa ukubwa halisi kwenye karatasi yake pepe. Nyeupe ni mahali inapochapisha, karatasi ya kijivu haifikiwi na printa, na wino uliofifia hukatwa. Miraba tisa ni karatasi: gusa mahali risiti inapaswa kukaa. Risiti ndefu huendelea kwenye kurasa zaidi. Kuchagua printa hubadilisha onyesho la awali tu.
+slip_col_start	Nafasi ya mwanzo (px)
+slip_col_end	Nafasi ya mwisho (px)
+slip_columns	Safu wima
+slip_col_header	Kichwa
+slip_columns_help	Upana wa kila safu wima unajumuisha nafasi yake ya mwanzo na ya mwisho. Maandishi hujikunja ndani ya safu yake; kinachozidi upana wa maudhui hukatwa, kwenye karatasi na kwenye onyesho la kukagua.
+bill_total_qty_label	Lebo ya idadi yote
+bill_total_subtotal_label	Lebo ya jumla ndogo
+bill_total_grand_label	Lebo ya jumla
+bill_total_paid_label	Lebo ya kulipwa
+bill_meta_pair	Safu moja na
+bill_pair_alone	Peke yake
+bill_item_piece_on	Washa
+bill_item_piece_off	Zima
+bill_total_qty	Jumla idadi
+bill_total_subtotal	Jumla ndogo
+bill_total_grand	Jumla kuu
+bill_total_number_under	Nambari chini ya
+bill_total_caption_under	Lebo chini ya
+bill_total_own_line	Mstari wake
+bill_total_caption_with	Pamoja na nambari
+bill_total_caption_none	Hakuna lebo
+bill_total_place_help	Mstari wake huchapisha jumla hii peke yake. Chini ya safu wima, nambari yake huchapishwa katika safu hiyo ya bidhaa, kwa ukubwa na unene wa mstari huu; jumla hushiriki safu mlalo moja hadi safu wima ichukuliwe, kisha safu mlalo mpya huanza. Lebo huenda pamoja na nambari, chini ya safu wima nyingine, au huachwa. Mistari ya kodi, huduma, ukadiriaji na malipo hufuata Jumla ndogo.
+kot_unassigned	Haijakabidhiwa
+settings_hub_help	Fungua sehemu moja kwa wakati — kusogeza kidogo, machaguo wazi zaidi.
+settings_sec_language	Lugha na sarafu
+settings_sec_country	Nchi na kodi
+settings_sec_tills	Kaunta za ziada na matawi
+settings_sec_brand	Brandi yako
+settings_sec_units	Vifaa na ubadilishaji
+settings_sec_pickers	Gharama za kodi
+settings_sec_printers	Printa
+settings_sec_bill	Muundo wa bili na slipu
+settings_sec_selling	Mipango na uuzaji
+settings_sec_alerts	Arifa
+alerts_help	Ujumbe wa hali ukae skrini kwa muda gani kwako (kuingia huku).
+snack_secs_ph	Sekunde (3–60, chaguo-msingi 10)
+snack_secs_save	Hifadhi muda wa arifa
+snack_secs_saved	Muda wa arifa umehifadhiwa — sekunde {n}
+settings_sec_backup	Backup na kurudisha tena
+settings_sec_diag	Uchunguzi
+diag_privacy_help	Rekodi zilizopo zinabaki kwenye kifaa hiki. Rahisishi (PIN, nywila) hazitajwa kabisa. Kushirika paketi nje ya kifaa kinahitaji idhini yako wazi kila wakati — hakuna uuzaji au kupeleka kwa wadau wa tatu.
+diag_level	Kiwango cha maelezo
+diag_level_error	Makosa
+diag_level_warn	Wito
+diag_level_info	Habari
+diag_level_debug	Utafiti
+diag_support_start	Anza mkutano wa usaidizi wa dakika 30
+diag_support_stop	Oka mkutano wa usaidizi
+diag_support_started	Mkutano wa usaidizi umefungwa — Maelezo ya uchunguzi kwa dakika 30
+diag_support_ended	Mkutano wa usaidizi umekamilika
+diag_export_local	Leta nakala ya ndani
+diag_export_local_done	Nakala za uchambuzi tayari kwenye {path} — chagua mahali pa kuhifadhi nakala
+diag_approve_send	Idhini shiriki nje ya kifaa hiki
+diag_send_help	Idhini ni paketi moja, kisha inapotea. Muda mfupi — inatumika tu kutatua au kubuni bidhaa. Haishiriki na wadau wa tatu. Inafanya kazi kwenye Linux, Windows, macOS, na Android.
+diag_send_approved	Shiriki limeidhinishwa kwa paketi moja (linapotea hivi karibuni)
+diag_export_send	Unde paketi ya shiriki (inahitaji idhini)
+diag_export_send_done	Paketi ya shiriki tayari kwenye {path} — chagua mahali pa kuhifadhi, kisha utumie tu kwa usaidizi wa Kumkaj
+diag_save_bundle	Hifadhi nakala ya uchambuzi
+diag_bundle_saved	Nakala ya uchambuzi imehifadhiwa kwenye {path}
+diag_bundle_failed	Haikuweza kuhifadhi nakala ya uchambuzi — jaribu tena
+diag_clear	Futa rekodi za uchambuzi
+diag_cleared	Rekodi za uchambuzi zimefutwa
+sidebar_settings	Upande wa kulia
+sidebar_settings_help	Iko na alama sawia na upande wa chini. Piga safu ili kubadilisha mpangilio. Badilisha swichi kuonyesha au kuficha. Majaribio na Kula zaidi zipo daima juu ya mabano.
+sidebar_always_on_short	Daima iko
+sidebar_menu_items	Bidhaa
+sidebar_enable_all	Wezesha Zote
+sidebar_disable_all	Ondoa Uwezo wa Zote
+sidebar_order_saved	Utaratibu wa upande ulipatikana
+sidebar_visibility_saved	Uonekano wa upande ulipatikana
+sales	Mauzo
+day_close	Funga siku
+reports_expenses	Ripoti na gharama
+nav_reports	Ripoti
+nav_settings	Mipangilio
+nav_lock	Kufunga
+all_items	Bidhaa zote
+frequent	Mara kwa mara
+added_items	Zilizoongezwa
+added_items_empty	Bado hakuna chochote kwenye bili hii — ongeza kipengee kutoka kwa Vipengee Vyote au kategoria.
+frequent_config_help	Bidhaa nyingi zinazouzwa kutoka kwa bili zilizokamilishwa. Weka siku ngapi za kutazama na ni vipengee vingapi vya kuonyesha.
+frequent_days_ph	Siku (1)
+frequent_limit_ph	Vipengele (24)
+frequent_apply	Tumia
+frequent_saved	Mara kwa mara: siku {d} zilizopita, {n} — vipengee {c} vya juu
+frequent_empty	Bado hakuna mauzo yaliyokamilika katika kipindi hiki — maliza bili (₹0 ikiwa Mipangilio inaruhusu) na zitaonekana hapa.
+zero_sales	Mauzo yenye thamani sifuri
+zero_sales_help	Ruhusu bidhaa zinazouzwa kwa bei ya ₹0 na bili zitalipwa kwa ₹0 (sifa/takwa la mmiliki). Imewashwa kwa chaguomsingi ili majalada ya bila malipo bado yaonekane katika Vitabu vya Mara kwa mara na vya siku.
+zero_sales_on	Mauzo sifuri: washa
+zero_sales_off	Mauzo sifuri: zima
+zero_sales_saved_on	Ruhusa ya mauzo sifuri imehifadhiwa (washa)
+zero_sales_saved_off	Ruhusa ya mauzo sifuri imehifadhiwa (zima)
+added	Imeongezwa
+owes_word	deni
+selected_word	Imechaguliwa
+chip_clear_credit	safi — toa mkopo au chukua avans
+chip_missing_customer	Mteja aliyechaguliwa hayupo — chagua tena
+chip_no_customer	Bado hakuna mteja — andika jina, kisha gusa Mkopo
+credit_summary_fmt	{} wateja · mkopo wazi {} · avans iliyowekwa {}
+recent_label	Hivi karibuni:
+inventory	Hisa
+branches	Matawi
+credit_customers	Wahusika (khata na wasambazaji)
+customer_name_ph	Jina la mhusika
+new_customer_ph	Jina la mhusika mpya
+item_price_ph	Bei
+start_template	Bidhaa
+team	Timu
+team_pins	Timu na PIN
+my_pin_settings	PIN yangu
+settings_hub_help_my_pin	Badilisha PIN ya kufungua ya mtu aliyeingia kwenye kifaa hiki.
+team_self_help	Wewe tu ndiye unayeweza kubadilisha PIN yako ya kufungua (na nenosiri la hiari la kuingia). Skrini au haki zingine: muulize mmiliki.
+pick	Chagua
+advance	Malipo ya mapema
+owner	Mmiliki
+staff	Wafanyakazi
+photo	Picha
+ok	Sawa
+this_shop	Hali ya seva
+extra_till	Hali ya mteja
+off	Zima
+server	Seva
+client	Mteja
+language_currency	Lugha na sarafu
+language	Lugha
+language_setup_hint	Fuata lugha ya kifaa hiki, au chagua moja mwenyewe.
+lang_follow_platform	Tumia lugha ya kifaa
+lang_pick_user	Tumia lugha iliyochaguliwa
+lang_platform_now	Lugha ya kifaa sasa
+selected_language	Iliyochaguliwa
+this_device	KIFAA HIKI
+device_use_q	Kifaa hiki kitatumikaje?
+choose_server	Chagua seva
+choose_server_hint	Kifaa hiki tayari kina seva. Fungua moja, au tengeneza seva mpya kwa biashara nyingine.
+create_new_server	Tengeneza seva mpya
+open_server	Fungua
+new_server_name_ph	Jina la seva mpya (si lazima)
+server_remove_pin_ph	Owner PIN kuondoa seva
+only_owner_remove_server	Owner pekee anaweza kuondoa seva
+owner_pin_remove_server	Owner PIN inahitajika kuondoa seva hii
+device_setup_help	Kifaa hiki kinaweza kuwa duka (Seva) au kaunta ya ziada (Mteja). Kufungua kimoja hakufuti kingine. Mteja aliyeoanishwa anakumbuka duka — hakuna msimbo wa kuoanisha kila kuwasha upya. Bila Seva bado, «Rejesha hifadhi» hufungua vitabu kutoka faili unayochagua (ukaguzi uleule wa Rejesha katika mipangilio).
+currency	Sarafu
+backup	Hifadhi nakala
+use	Tumia
+dont_use	Usitumie
+add_branch	Ongeza tawi
+add_conversion	Ongeza ubadilishaji
+add_dishes_items	Ongeza vitu
+add_item_plain	Ongeza bidhaa
+add_note	Ongeza kumbuka
+add_opening_balance	Ongeza salio la kuanzia
+add_staff	Ongeza mfanyakazi
+add_unit	Ongeza kitengo
+add_use_name	Ongeza / tumia jina hili
+allow_extra_tills	Ruhusu kaunta za ziada
+amend	Rekebisha
+apply_country_pack	Tumia pakiti ya nchi
+datetime_appearance	Uonekano wa tarehe na muda
+datetime_appearance_help	Vitabu huweka RFC3339 ya mwaka wa kwanza ndani. Haya hubadilisha tu jinsi tarehe na saa zinavyoonekana kwenye bili, ripoti na skrini.
+datetime_example	Mfano sasa: {ex}
+date_order	Mpangilio wa tarehe
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Saa
+time_format_24h	Saa 24
+time_format_12h	Saa 12
+attach_bill_photo	Ambatisha picha ya bili
+attach_pdf	Ambatisha PDF
+attach_photo	Ambatisha picha
+attachments_last_expense	Viambatisho (gharama ya mwisho)
+bank	Benki
+bank_in	Kuweka benki
+bank_out	Kutoa benki
+bank_reconciliation	Upatanisho wa benki
+bank_to_till	Benki → kaunta
+book_add_dish	Kitabu — ongeza kipengee
+book_opening_credit	Hifadhi — mkopo wa kuanzia
+branch_name_sell_ph	Jina la tawi la kuuza
+bring_my_book	Leta kitabu changu
+business_tax_id_ph	Kitambulisho cha kodi ya biashara
+caption_bank	BENKI
+caption_bills	BILI
+caption_outstanding	MADENI
+caption_payments_today	MALIPO YA LEO
+caption_today	LEO
+card_amount_ph	Kiasi cha kadi
+cash_amount_ph	Kiasi cha taslimu
+cash_memo	Memo ya taslimu
+choose_icon	Chagua ikoni
+choose_logo	Chagua nembo
+clear_icon	Ondoa ikoni
+clear_photo	Futa picha
+copy_day_book_csv	Nakili CSV ya kitabu cha siku
+copy_day_close	Nakili kufunga siku
+copy_items_csv	Nakili CSV ya bidhaa
+copy_outstanding_csv	Nakili CSV ya madeni
+copy_parties_csv	Nakili CSV ya wahusika
+copy_party_ledger_csv	Nakili CSV ya daftari la mhusika
+copy_receipt	Nakili risiti
+share_whatsapp	Shiriki WhatsApp
+lan_pages_heading	Kurasa za wateja kwenye Wi-Fi
+lan_pages_help	Kwenye Wi-Fi ya duka hili, kurasa za wateja hufanya kazi kwa ubao wa kuonyesha na maoni. Watu kwenye data ya mtandao wa simu wanahitaji Cloud baadaye. Kitu cha mwisho cha kadi au kiungo cha malipo ni cha hiari na hakizuii kaunta.
+diag_send_heading	Shiriki nje ya kifaa hiki
+crm_heading	Wateja na ujumbe
+crm_help	Siku ya kuzaliwa na uaminifu — foleni SMS/WhatsApp. {name}, {points}. Mmiliki hutuma.
+crm_queue_sms	Foleni SMS
+crm_queue_wa	Foleni WhatsApp
+crm_seg_bday_week	Siku kuzaliwa wiki
+crm_seg_bday_month	Siku kuzaliwa mwezi
+crm_seg_phone	Na simu
+crm_seg_loyalty	Uaminifu
+crm_seg_inactive	Wasiohai
+crm_seg_top	Watumiaji juu
+birthday_ph	Siku ya kuzaliwa (MM-DD au YYYY-MM-DD)
+crm_message_ph	Heri ya kuzaliwa {name}! Una pointi {points}.
+till_apply_redeem	Tumia kwenye bili
+till_clear_redeem	Futa ukombozi
+till_wallet_topup	Ongeza pochi
+till_issue_voucher	Toa vaucha
+till_points_ph	Pointi za kukomboa
+till_wallet_ph	Matumizi ya pochi
+till_voucher_code_ph	Nambari ya vaucha
+till_voucher_amt_ph	Kiasi cha vaucha (tupu = yote)
+till_wallet_topup_ph	Kiasi cha kuongeza pochi
+till_voucher_issue_amt_ph	Kiasi cha vaucha mpya
+till_voucher_issue_code_ph	Nambari ya vaucha mpya
+bulk_price_apply	Tumia bei ya wingi
+copy_report	Nakili ripoti
+counted_cash_ph	Taslimu iliyohesabiwa kwenye droo
+country_tax	Nchi na kodi
+create_backup	Tengeneza hifadhi
+credit_limit_heading	Kikomo cha mkopo (mhusika aliyechaguliwa / aliyetajwa)
+delete_party	Futa mhusika aliyechaguliwa
+done_open_books	Imekamilika — fungua vitabu
+drawer_count	Kuhesabu droo (si lazima)
+expense_heading	Gharama
+export_day	Hamisha siku
+extra_note_bill_ph	Kumbuka ya ziada kwenye bili / mauzo haya
+extra_tills_heading	Kaunta za ziada
+other_devices_help_heading	Sanidi vifaa vingine
+other_devices_help	Kwenye kifaa hiki (Seva): Vifaa vingine → Ruhusu madawati ya malipo ya ziada. Kumbuka msimbo wa kuoanisha na anwani ya Wi-Fi. Gusa Ruhusu vifaa vingine kuunganishwa ikiwa inaonekana. Kwenye kompyuta, gusa Anza na kompyuta hii. Kwenye kifaa kingine: sakinisha programu, chagua Hali ya Mteja, Tafuta seva ya duka (au charaza anwani), weka msimbo wa kuoanisha, Oanisha sasa. Oda husubiri kwenye kifaa ikiwa Wi-Fi itashuka na kwenda Seva itakapojibu tena. Printa za ziada zimewekwa kwenye Seva (Mipangilio → Vichapishaji) - madawati ya ziada yatatuma bili huko.
+forget_shop	Sahau duka hili
+goods_received	Bidhaa zimepokelewa
+import_day	Ingiza siku
+import_items_csv_plain	Ingiza CSV ya bidhaa…
+import_parties_csv	Ingiza CSV ya wahusika…
+item_name	Jina la bidhaa
+login_id_ph	Kitambulisho cha kuingia
+mark_cleared	Weka alama imekwisha
+new_party_clear	Mhusika mpya (safisha fomu)
+new_party_kind_supplier_ph	Aina ya mhusika mpya (msambazaji)
+next_order	Agizo linalofuata (safisha dawati)
+note_gstin_ph	Kumbuka / GSTIN / ukumbusho wa makubaliano
+notes_attach_party	Kumbuka na viambatisho (mhusika aliyechaguliwa)
+notes_attach_sale	Kumbuka na viambatisho (mauzo yaliyochaguliwa)
+on_account_ap	Kwenye akaunti (AP)
+org_optional_ph	Shirika (si lazima)
+paid_by	Imelipwa kwa
+paid_now	Imelipwa sasa
+pair_now	Oanisha sasa
+pairing_code_ph	Msimbo wa kuoanisha
+party_name_selected_ph	Jina la mhusika (au tumia aliyechaguliwa)
+password_ph	Nenosiri
+pay_ap_card	Lipa AP kwa kadi
+pay_ap_cash	Lipa AP taslimu
+pay_ap_heading	Lipa tunachodaiwa nao (AP)
+pay_ap_upi	Lipa AP kwa UPI
+pay_selected_heading	Lipa aliyechaguliwa (maliza deni / chukua mapema)
+print_open	Chapisha / fungua
+reason_amend_ph	Sababu ya kurekebisha / kufuta / kurejesha
+reason_note_ph	Sababu / kumbuka (uharibifu, kuhesabu, …)
+record_day_close	Rekodi kufunga siku
+business_day	«Leo» huanza upya lini?
+business_day_help	Ukichagua «Hadi kufunga siku», «Kitabu cha siku» huendelea baada ya saa sita usiku hadi urekodi kufunga siku. Ukichagua «Saa sita usiku ya kalenda», siku hukatwa saa 00:00 kwa saa za mahali.
+biz_day_until_close	Hadi kufunga siku
+biz_day_midnight	Saa sita usiku ya kalenda
+business_day_saved	Siku ya kazi imehifadhiwa
+report_day_lens	Onyesha «Leo» kwa
+report_day_lens_help	Ni mwonekano tu — haibadilishi ni lini «Funga siku» huanzisha upya «Leo». «Kwa kufunga siku» hufuata kufunga siku kwa mwisho; «Kwa saa sita usiku» hukata saa 00:00 kwa saa za mahali.
+report_lens_day_close	Kwa kufunga siku
+report_lens_midnight	Kwa saa sita usiku
+refresh_from_shop	Onyesha upya kutoka dukani
+refund	Kurejesha
+remove_selected	Ondoa aliyechaguliwa
+request_bill	Omba bili
+restaurant_name_ph	Jina la duka (si lazima)
+restore_backup	Rejesha hifadhi
+role_both	Wote wawili
+role_admin	Admin
+role_cashier	Keshia
+role_customer	Mteja
+role_manager	Meneja
+history_retention	Historia ya biashara
+history_retention_help	Futa otomatiki mauzo ya zamani na tikiti za zamani. Dawa, wafanyikazi na mipangilio hukaa. Futa sasa hufuta safu mlalo zote za biashara na kuweka mipangilio.
+history_off	Hifadhi
+history_day_close	Siku ya kumalizika
+history_after_hours	Baada ya masaa
+history_hours_ph	Masaa (1–168, default 4)
+history_hours_save	Hifadhi masaa
+history_clear_now	Safisha historia sasa
+history_hours_saved	Masaa ya historia yaliyohifadhiwa
+rollup	Muhtasari
+save_brand	Hifadhi chapa
+save_business_id	Hifadhi kitambulisho cha kodi na % ya huduma
+save_features	Hifadhi vipengele vya mfanyakazi aliyechaguliwa
+save_features_named	Hifadhi {name}
+save_features_ok	Imetengenezwa mipangilio ya {name}
+save_names	Hifadhi majina
+second_way	Njia ya pili
+server_ip_ph	IP ya seva (mf. 192.168.1.10)
+set_credit_limit	Weka kikomo cha mkopo
+set_login_selected	Weka kuingia kwa aliyechaguliwa
+set_login_named	Tumia kuingia kwa {name}
+shop	Duka
+show	Onyesha
+spreadsheet_csv	Karatasi ya hesabu (CSV)
+start_fresh	Anza upya
+stop_extra_tills	Simamisha kaunta za ziada
+backup_auto	Hifadhi ya akiba kila siku kiotomatiki · ya mwisho {when} · siku 14 za mwisho zinawekwa {dir}.
+backup_auto_none	Hifadhi ya akiba kila siku kiotomatiki — ya kwanza itafanyika punde.
+backup_copy_to	Nakala pia zinaenda {dir}.
+backup_copy_btn	Nakili hifadhi pia kwenye folda…
+autostart_off	Anza pamoja na kompyuta hii
+autostart_on	Huanza pamoja na kompyuta hii ✓ — gusa kusimamisha
+autostart_done_on	Programu sasa hufunguka kompyuta ikiwashwa — seva inarudi baada ya umeme kukatika.
+autostart_done_off	Kompyuta haitafungua programu tena ikiwashwa.
+device_forgotten	Duka limesahau kifaa hiki — kiunganishe tena kwa msimbo wa sasa wa duka. Oda zinazosubiri zimehifadhiwa.
+lan_offline	Nje ya mtandao
+forget_device	Sahau
+last_seen	mara ya mwisho
+copy_pair_code	Nakili msimbo wa kuunganisha
+new_pair_code	Msimbo mpya wa kuunganisha
+pair_finishing	Inakamilisha kuunganisha… inatumia vitabu vya duka
+pair_opening	Inafungua kifaa cha pesa…
+lan_offline_waiting	Nje ya mtandao · {n} zinasubiri
+lan_connecting	Inaunganisha na duka…
+lan_live	Moja kwa moja
+lan_sending	{n} zinatumwa
+lan_sign_in_to_send	Ingia tena kutuma {n}
+lan_pair_again	Unganisha kifaa hiki tena
+lan_update_app	Sasisha programu — kifaa hiki na seva ya mgahawa vina matoleo tofauti
+allow_firewall	Ruhusu vifaa vingine kuunganisha
+firewall_blocked	Firewall ya kompyuta hii inazuia vifaa vingine — gusa “Ruhusu vifaa vingine kuunganisha”.
+firewall_waiting	Inasubiri ruhusa ya msimamizi…
+lan_join_help	Vifaa vingine vinaweza kujiunga na hiki — msimbo wa kuoanisha {code}. Kwenye kifaa kingine chagua Hali ya mteja, kisha Tafuta seva ya duka, au andika anwani hii: {addr}
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	unganisha kifaa hiki na Wi‑Fi ili kupata anwani.
+lan_not_listening	Haipokei vifaa sasa — huenda programu nyingine inatumia mlango {port}. Anzisha programu upya.
+lan_tills_off	Kaunta za ziada zimezimwa. Hesabu za duka hili zinabaki kwenye kifaa hiki. Ruhusu kaunta za ziada ikiwa kifaa kingine pia kitapokea oda au kutoza.
+paired_with	Imeoanishwa na duka kwenye {url}
+not_paired	Haijaoanishwa — unganisha na seva ya duka.
+choose_device_use	Chagua jinsi kifaa hiki kinavyotumika.
+paired_note	Imeoanishwa. Fungua ili kuuza, au Onyesha upya kupata taarifa mpya kutoka dukani.
+last_update_at	Sasisho la mwisho kutoka dukani: {time}.
+pair_intro	Tafuta seva, au andika anwani yake na msimbo wa kuoanisha.
+queue_waiting	Zinasubiri kufika dukani ({n}):
+queue_tries	Majaribio {n} · jibu la mwisho: {e}
+save_backup_copy	Hifadhi nakala ya akiba…
+backup_copy_saved	Nakala ya akiba imehifadhiwa — iweke nje ya kifaa hiki (USB au kifaa kingine)
+backup_copy_overdue	Kwa siku {n} hakuna nakala ya akiba iliyotoka kwenye kifaa hiki — Mipangilio → Akiba
+backup_copy_failed	Nakala ya akiba haikuweza kuhifadhiwa hapo — chagua mahali pengine
+clock_off	Saa ya kifaa hiki inatofautiana kwa dakika {min} na seva ya duka — weka saa sahihi kwenye kifaa hiki
+printers_heading	Printa za kifaa hiki
+printers_help	Tafuta vichapishi, gusa kimoja ili ukichague, kisha Chapisha ukurasa wa majaribio kwenye kifaa hicho pekee. Vichapishaji vya bili: Umbizo la Bili & Slip → Bili.
+printers_host_only	Printers zimewekwa kwenye kifaa cha duka (Seva). Kaunta hii hutuma bili na tiketi za zamani huko — Tafuta / ongeza / gawa hubaki kwenye Seva. Ukurasa wa jaribio na saizi ya uchapishaji wa bili nenda kwa Seva.
+printers_find_heading	Printa
+printers_find_tip	Tafuta huchanganua kifaa hiki na kuweka orodha ikisasishwa. Printa za mfumo kwanza; uchanganuzi wa mtandao unaweza kuendelea chinichini.
+printers_pool_empty	(bado hakuna — ongeza hapa chini)
+printer_assign_dd	Chagua printa kwa {place}
+printer_assign_pick	Chagua printa halisi
+printer_profile_heading	Mpangilio
+vp_delivery_heading	Uwasilishaji
+vp_delivery_help	Jinsi printa hii pepe hutuma kazi - hati ya Mfumo wa Uendeshaji, baiti ghafi, au ESC/POS. Yaliyomo kwenye mteremko (saizi ya aina, kanga, pambizo) huamuliwa na muundo wa muswada / Slip, sio hapa.
+vp_delivery_spooler	Hati ya OS (spooler ya mfumo)
+vp_delivery_escpos	Amri za joto ESC/POS
+virtual_printer_new	Printa pepe mpya
+virtual_printer_selected	Inahariri “{name}” — gusa nyingine kwenye orodha kubadili
+config_layout_portrait	Wima
+config_layout_landscape	Mlalo
+config_send_os	Spooler ya mfumo
+config_send_escpos	ESC/POS
+virtual_printers_heading	Printa pepe
+virtual_printers_empty	Bado hakuna printa pepe — weka thamani hapa chini kisha Hifadhi. Baada ya kuwa nazo, gusa orodha ili kuhariri.
+virtual_printer_name_ph	Jina la printa pepe (hiari)
+virtual_printer_create	Unda printa pepe
+virtual_printer_save	Hifadhi printa pepe
+virtual_printer_delete	Futa printa pepe
+virtual_printer_created	Printa pepe “{name}” imeundwa
+virtual_printer_deleted	Printa pepe “{name}” imefutwa
+virtual_printer_updated	Printa pepe imesasishwa
+virtual_printer_updated_named	Printa pepe “{name}” imesasishwa
+virtual_draft_layout	Thamani zimewekwa kwa printa pepe ifuatayo
+virtual_need_real	Chagua printa halisi kwanza
+virtual_need_select	Chagua printa pepe ya kufuta
+real_printer_selected	Printa halisi: {name}
+route_editing	Ikiwa katika mchakato: {name}
+route_cleared	Imepandikwa {name}
+route_tap_selected	imechaguliwa
+printer_target_ph	Anwani au jina la mfumo
+printer_target_default	printa chaguo-msingi
+route_bill	Bili
+station_print_pick_first	Chagua sehemu ya zahanati kwanza
+bill_printers_dd	Vifaa vya kuvunja kwa fursa
+bill_printers_dd_n	{n} vifaa vya kuvunja kwa fursa · bonyeza ili kubadilisha
+printer_mode_first	Yake ya kwanza inayofanya kazi
+printer_mode_all	Piga kwa wote
+station_vp_attached	Printa imeambatishwa
+station_vp_detached	Printa imeondolewa kutoka kituo
+print_test_page	Chapisha ukurasa wa majaribio
+no_printer_assigned	Hakuna printa
+test_page_pick_first	Chagua printa za majaribio kwanza — kisha Chapisha ukurasa wa majaribio
+test_printers_dd	Printa za ukurasa wa majaribio
+test_printers_dd_n	{n} printa za majaribio · gusa kubadilisha
+test_printer_picked	Jaribu kwenye: {name}
+test_printer_cleared	Si jaribu kwenye: {name}
+test_page_sent_n	Ukurasa wa majaribio umetumwa kwa printa {n}
+printers_saved	Printa za kifaa hiki zimehifadhiwa
+test_page_sent_one	Ukurasa wa majaribio umetumwa kwa {name} — angalia printa hiyo
+printers_found	Ilipatikana {n}: {list}
+printers_find_synced	Imepatikana {n} — {new} mpya
+printer_already_added	tayari imeongezwa
+printer_already_saved	Imeshahifadhiwa tayari: {name}
+find_printers	Tafuta printa
+printers_looking	Inatafuta printa kwenye kifaa hiki na Wi‑Fi…
+saving_printer	Inaongeza kifaa cha kuvunja…
+cancelled	Imefutwa
+press_back_again_exit	Bonyeza Rudi tena ili kutoka
+printers_tap_find	Gusa Tafuta ili kuorodhesha printa ambazo kifaa hiki kinaweza kutumia.
+printers_none_found	Hakuna printa zilizopatikana — andika jina la mfumo au anwani ya mtandao (k.m. 192.168.1.50).
+printer_from_find	Iliongezwa {name}
+queue_refused	Hazikukubaliwa na duka ({n}) — kagua kila moja kaunta:
+clear_not_accepted	Nimekagua — futa orodha hii
+device_name_ph	Jina la kifaa hiki
+lan_last_update	sasisho la mwisho {time}
+lan_not_accepted	{n} hazikukubaliwa
+connected_now	imeunganishwa sasa
+backup_failed	Hifadhi rudufu ya kiotomatiki ya mwisho imeshindwa: {e}
+backup_overdue	Hakuna hifadhi rudufu kwa siku {n} — acha programu wazi kwenye kifaa hiki ili iweze kuhifadhi.
+disk_low	Imebaki MB {mb} tu kwenye kifaa hiki — hifadhi rudufu zitashindwa hivi karibuni. Ondoa vitu ili kupata nafasi.
+connection_to_shop	Muunganisho na duka
+supplier_name_ph	Jina la msambazaji (au mhusika)
+supplier_ph	Msambazaji
+switch_device	Badilisha kifaa hiki
+take_payment	Chukua malipo
+tax_added_till	{tax} bila
+tax_inside_price	{tax} jumuishi
+tax_invoice	Ankara ya kodi
+till_to_bank	Kaunta → benki
+units_heading	Vitengo
+unlock_after_pairing	Ingiza PIN
+unlock_with_login	Fungua kwa kuingia
+unmark	Ondoa alama
+update_my_password	Badilisha nenosiri langu
+update_my_pin	Badilisha PIN yangu
+duress_heading	PIN ya dharura ya kufungua (mmiliki pekee)
+duress_help	Hiari. Ikiwa PIN hii itachapishwa wakati wa kufungua badala ya yako, maingizo yote ya vitabu yatafutwa (mauzo, leja, historia) na till hufunguliwa kama Mmiliki anayeonekana kawaida - dawa, bei, kaunta, wafanyakazi na mipangilio hubaki. Schema na usanidi haujafutwa. Tumia tu ikiwa unalazimishwa kufungua. Acha wazi na uhifadhi ili kuzima. Haifanani kamwe na PIN ya mtu yeyote.
+duress_pin_ph	PIN ya dharura (tarakimu 4–12)
+duress_confirm_ph	Andika tena kuthibitisha
+save_duress_pin	Hifadhi PIN ya dharura
+clear_duress_pin	Zima PIN ya dharura
+duress_on	PIN ya dharura ya kufungua imewashwa
+duress_off	PIN ya dharura ya kufungua imezimwa
+duress_saved	PIN ya dharura ya kufungua imehifadhiwa
+duress_cleared	PIN ya dharura ya kufungua imezimwa
+upi_amount_ph	Kiasi cha UPI
+void	Batilisha
+write_off_ap	Ondoa deni la AP
+write_off_heading	Ondoa deni (maliza bila malipo)
+write_off_nil	Ondoa deni / salio sifuri
+your_brand	Chapa yako (kwenye app)
+your_categories	Aina zako
+account_kind	Aina ya akaunti (gusa moja)
+actual_total_cap	JUMLA HALISI
+amend_help	Chagua mauzo ya kurekebisha, kufuta au kurejesha. Marekebisho huhifadhi historia kamili. Jumla iliyozungushwa huanza sawa na iliyotumika — badilisha tu ili kuzungusha. Kufuta na kurejesha kunaweza kuhitaji PIN ya Mmiliki au Meneja (andika hapo juu; inarekodiwa na jina lako).
+applied_total_cap	JUMLA ILIYOTUMIKA
+bank_balance	Salio la benki
+bank_net_today	Jumla ya benki leo
+branch_export_help	Hamisha huandika branch_snapshot_CODE_DATE.json kwenye folda ya hifadhi na kunakili kwenye ubao wa kunakili. Kuagiza siku ya duka lingine, hifadhi faili yake kama import_branch_snapshot.json kwenye folda hiyo hiyo, kisha gusa Ingiza.
+brand_shown_help	Huonyeshwa kwenye skrini ndani ya app. Jina na ikoni ya app iliyosanikishwa kwenye kifaa hiki hubaki kama kwenye orodha ya jukwaa.
+app_icon	Picha ya programu
+logo_help	Alama ya chombo iliyo na chaguo kwa skrini katika programu.
+onboard_layout	Unapata nini
+item_photo_help	Chaguo. Bila picha tunonyesha majina ya kwanza kutoka jina la vitu.
+stamp_heading	Stampi
+stamp_image_help	Picha ya muhuri ya hiari kwenye bili zilizochapishwa na onyesho la mteja.
+payment_qr_heading	QR ya malipo
+payment_qr_image_help	QR tuli kwenye bili na onyesho la mteja; vinginevyo kulipa hutumia UPI QR inayobadilika kutoka VPA hapo juu.
+cash_in_hand	Taslimu mkononi (kaunta)
+change_my_pin_heading	Badilisha PIN yangu (yako tu)
+connect_to_server	Unganisha na seva
+counter_locked	Kaunta 01 · Imefungwa
+country_pack_help	Pakiti ya nchi huweka jina la kodi na hesabu zake, njia ya malipo ya papo hapo, na kitambulisho cha kodi kinachochapishwa kwenye bili. Kumkaj haiwasilishi kodi wala kutoa ankara za kielektroniki za serikali popote.
+currency_use_help	Sogeza na gusa Tumia kwa sarafu yoyote inayoungwa mkono.
+day_close_help	Kurekodi kufunga siku huhifadhi muhtasari huu (na tofauti ya droo ikiwa imehesabiwa) kwenye kumbukumbu ya ukaguzi. Haizimii mauzo.
+expenses_word	Gharama
+feature_access_help	Ufikiaji wa vipengele vya mfanyakazi aliyechaguliwa (gusa baada ya kuongeza)
+fresh_book_tabiyat	Anza upya = katalogi tupu (ongeza bidhaa baadaye). Kitabu = andika hapa chini akiba ya kuanzia na nani anayekudaiwa.
+fresh_selected	Fresh imechaguliwa — katalogi itabaki tupu. Gusa Done ukiwa tayari.
+gross_word	Jumla kuu
+how_start	Ungependa kuanza vipi?
+later_country_pack	Baadaye: Mipangilio → tumia pakiti ya nchi kwa majina ya kodi na malipo.
+local_badge	NDANI
+mix_type_hint_tabiyat	Gawanya katika taslimu / UPI / kadi / mkopo ikihitajika. Mkopo unahitaji mteja hapo juu.
+money_in_sales	Pesa inayoingia (mauzo)
+net_word	Halisi
+offline_badge	NJE YA MTANDAO
+optional_login_help	Kuingia kwa hiari (kitambulisho + nenosiri). Mmiliki huweka mara moja; baadaye mtumiaji pekee ndiye anayeweza kubadilisha nenosiri.
+or_unlock_login	Au fungua kwa kitambulisho cha kuingia + nenosiri
+or_unlock_shop_login	Au fungua kwa kuingia dukani
+shop_login_help	Si lazima: fungua kwa jina la mtumiaji na nenosiri la wafanyakazi wa duka hili badala ya PIN (inafanya kazi nje ya mtandao).
+cloud_account_title	Akaunti ya Tabiyat
+cloud_account_help	Jisajili au ingia ukitumia akaunti ile ile ya tabiyat.shop/account. Inaunda kitambulisho chako cha wingu na mpango wa bure.
+cloud_name_ph	Jina (si lazima)
+cloud_email_ph	Barua pepe
+cloud_password_ph	Nenosiri
+cloud_continue	Endelea
+cloud_forgot	Umesahau nenosiri?
+cloud_web_methods	Google na njia nyingine kwenye tovuti
+cloud_signing_in	Inaingia…
+cloud_sending_reset	Inatuma kiungo cha kuweka upya…
+cloud_forgot_sent	Ikiwa barua pepe hiyo ina akaunti, kiungo cha kuweka upya kinakuja.
+cloud_welcome	Umeingia kama {user} · {plan}
+cloud_created	Akaunti imeundwa. Angalia barua pepe yako kuthibitisha unapoweza.
+cloud_cancel	Ghairi
+permission_preset	Kipimo cha ruhusa
+product_only_tabiyat	Tabiyat ni mfumo wa uendeshaji wa duka la dawa: uuzaji wa dawa, uhifadhi wa kundi/muda wa kuisha, mkopo na vitabu — nje ya mtandao kwenye vifaa vyako. Bendera za Ratiba H / Rx ni maezo ya mmiliki, si utiifu.
+purchases_cogs	Ununuzi (COGS)
+restore_help	Rejesha: chagua hifadhi. Vitabu vinafunguka kama vilivyokuwa wakati huo; vya sasa vinahifadhiwa kwanza, kwa hiyo unaweza kurudisha.
+wipe_data_heading	Futa data za ndani
+wipe_data_help	Mmiliki pekee - chaguo sawa na uondoaji wa Windows. Rekodi za biashara husafisha historia ya biashara lakini huhifadhi bidhaa na kuweka mipangilio (kama vile PIN ya kufungua dharura). Usanidi wa duka huondoa hifadhidata ya vitabu. Mapendeleo ya skrini hufuta dirisha/lugha. Thibitisha kwa PIN ya Mmiliki. PIN ya kufungua dharura kwenye Timu ni tofauti (kufuta kwa siri wakati wa kufungua).
+wipe_trading	Rekodi za biashara
+wipe_schema	Usanidi wa duka
+wipe_ui	Mapendeleo ya skrini
+wipe_owner_pin_ph	PIN ya mmiliki ili kufuta
+wipe_delete_selected	Futa vilivyochaguliwa
+wipe_owner_only	Mmiliki pekee ndiye anayeweza kufuta data za ndani.
+restore_owner_only	Mmiliki pekee ndiye anayeweza kurejesha nakala rudufu.
+wipe_owner_pin_needed	Weka PIN ya mmiliki ili kufuta data za ndani.
+wipe_nothing_selected	Chagua kwanza nini cha kufuta.
+wipe_done	Data za ndani zilizochaguliwa zimefutwa.
+wipe_schema_done	Usanidi wa duka umefutwa — chagua Server au Client ili kuendelea.
+rounded_total	Jumla iliyozungushwa
+setup_app_tabiyat	Sanidi Tabiyat
+shop_logo_optional	Nembo ya duka (si lazima)
+stock_type_help	Andika jina la bidhaa (sehemu yake inatosha), idadi, kisha rekebisha. Bidhaa ambazo bado hazijahesabiwa zinahitaji Anza kuhesabu mara moja.
+team_owner_help	Mmiliki humtengeneza kila mtu kwa jina, cheo cha jukumu, kipimo cha ruhusa, na PIN ya kuanzia. Mmiliki hawezi kubadilisha PIN ya mtu yeyote baadaye — mtu huyo pekee ndiye anayeweza kusasisha PIN yake.
+staff_name_ph	Jina / kitambulisho cha mfanyakazi
+staff_copy_hire_ph	Kopia mipangilio kutoka (chaguo)
+staff_copy_hire	Tumia mipangilio ya mtu huyu
+staff_edit_name_ph	Jina la kuonyesha
+staff_rename	Hifadhi jina
+staff_copy_edit_ph	Kopia mipangilio kutoka kwa mtu mwingine
+staff_copy_edit	Kopia mipangilio yao kwenye ulichuchua
+staff_copy_edit_onto	Kopia mipangilio yao kwenye {name}
+staff_deactivate_named	Ondoa {name}
+staff_renamed	Jina limeshahifadhiwa
+staff_setup_copied_hire	Mipangilio ilikopiwa kutoka kwa {name} – weka jina mpya na PIN, kisha Ongeza wafanyakazi
+staff_setup_copied_edit	Iliongezwa mipangilio ya {from} kwenye {to}
+staff_copy_need_selected	Chagua mtu wa kwanza kuweka
+staff_copy_same	Ni mtu huyo – chagua mtu mwingine
+staff_rename_need_selected	Chagua mtu gani kuibadilisha jina lake kwanza
+team_pick_hint	Chagua ni nani wa kubadilisha — skrini, haki za pesa na stesheni huonekana kwa ajili ya mtu huyo pekee.
+team_features_changed	Mipangilio imebadilishwa — Hifadhi mipangilio kwa mtu huyu
+team_rights_changed	Haki zimebadilishwa — Hifadhi mipangilio kwa mtu huyu
+they_owe_us	Wanatdaiwa
+unit_at_cap	Bei ya kitengo
+units_help	Misimbo ya lebo za bidhaa (kg, piece, bag). Kila kitengo lazima kiunganishwe — moja kwa moja au kupitia vitengo vingine — na kiwango (kg · cm · ml · pc), mf. 1 crate = 2 box na 1 box = 20 cm. Ubadilishaji: 1 from = factor to. Sarafu kamwe si vitengo.
+units_picker_help	Gusa Washa/Zima ili kuonyesha kitengo katika viteua vya Nunua na Vipengee. Vizio vya nje bado vinabadilisha.
+unit_picker_on	Washa
+unit_picker_off	Zima
+we_owe_them	Tunawadaiwa
+who_unlocking	Nani anafungua?
+locked_word	Imefungwa
+set_owner_pin	WEKA PIN YA MMILIKI
+enter_owner_passcode	INGIZA MSIMBO WA MMILIKI
+enter_staff_passcode	INGIZA MSIMBO WA MFANYAKAZI
+pin_hint_choose	Chagua tarakimu 4–12 (kibodi au pedi) · Enter/Sawa kuhifadhi
+pin_hint_new	PIN mpya ya mmiliki ya tarakimu 4–12 (kibodi au pedi) · Enter/Sawa
+pin_hint_shop_code	Kifaa cha duka · msimbo wa kuoanisha {}
+pin_hint_books	Kifaa hiki huhifadhi vitabu
+pin_hint_paired	Kaunta ya ziada imeoanishwa — fungua ili kuuza
+pin_hint_pair_first	Kaunta ya ziada — oanisha na kifaa cha duka kwanza
+unlock_to_continue	Fungua ili kuendelea
+no_staff_yet	Hakuna wafanyakazi bado — fungua kama Mmiliki, kisha Timu
+icon_new_selected	Ikoni: faili jipya limechaguliwa — gusa Hifadhi chapa
+icon_custom	Ikoni: alama ya duka lako mwenyewe
+icon_default	Ikoni: alama ya Kumkaj (chaguo-msingi) — chagua yako
+logo_yours	Nembo: nembo ya duka lako — inaonyeshwa kwenye skrini na risiti
+logo_default	Nembo: alama ya Kumkaj (chaguo-msingi) — chagua yako kama unayo
+setup_complete	Usanidi umekamilika
+onboard_fresh_tmpl	Mpya · {} — katalogi huanza tupu; ongeza bidhaa kwenye Bidhaa, kisha gusa Imekamilika.
+onboard_book_tmpl	Kitabu · {} — ongeza bidhaa na mkopo wa mwanzo, kisha gusa Imekamilika.
+tmpl_blurb	Kaunta ya maduka ya dawa: dawa, kundi/kuisha muda wake, khata, vitabu.
+reports_facet_title	Ripoti
+reports_facet_help	Vitabu vya siku, umri wa madeni ya wahusika, machapisho ya benki na Faida Hasara ya kipindi.
+against_bill_ph	Dhidi ya bili # hapo juu (hiari)
+aliases_ph	Lakabu, majina mafupi - koma imetenganishwa
+amount_blank_full_ph	Kiasi (tupu = salio kamili)
+amount_owed_ph	Kiasi kinachodaiwa
+amount_ph	Kiasi
+amount_received_ph	Kiasi kilichopokelewa
+amount_we_pay_ph	Kiasi tunacholipa
+business_name_ph	Jina la biashara
+code_bag_ph	Msimbo (bag)
+conv_factor_ph	Kizigeu (25 = 1 bag → 25 kg)
+country_code_ph	Msimbo wa nchi mf. IN, GB, US, AE, BR
+credit_khata_amount_ph	Kiasi cha mkopo / akaunti
+credit_limit_ph	Kikomo cha mkopo (0 = hakuna)
+from_code_ph	Kutoka msimbo (bag)
+login_id_opt_ph	Kitambulisho cha kuingia (hiari)
+manager_pin_ph	PIN ya meneja (ikiwa tu huwezi kubatilisha)
+new_branch_name_ph	Jina la tawi jipya
+new_password_ph	Nenosiri jipya (hiari)
+new_pin_ph	PIN mpya (tarakimu 4–12)
+note_bank_ph	Kumbuka (kuweka, kutoa, …)
+note_buy_expense_ph	Kumbuka (mafuta, kodi, …)
+options_tabiyat_ph	Chaguo (Ukubwa*: Ndogo=199, Kubwa=399…)
+phone_ph	Simu
+place_name_ph	Jina la mahali hapa
+qty_example_ph	Kiasi (mf. 1.5 kwa kg)
+quantity_ph	Kiasi
+reason_required_ph	Sababu (inahitajika)
+service_pct_ph	Huduma % hiari 0/10/12
+short_code_ph	Msimbo mfupi (MG02)
+starting_password_ph	Nenosiri la kuanzia (hiari)
+starting_pin_ph	PIN ya kuanzia (tarakimu 4–12)
+tax_rate_ph	Kiwango cha ushuru au % (mf. 5, 18)
+to_code_ph	Hadı msimbo (kg)
+uncleared_no_ph	Namba ambayo haijafutwa hapo juu
+unit_cost_ph	Gharama ya kitengo
+unit_name_bag_ph	Jina (Bag)
+unit_plate_ph	Kitengo (tupu = kila moja)
+pay_credit	Mkopo
+book_kind_today	Kitabu cha leo
+book_kind_month	Kitabu cha mwezi huu
+book_kind_aging	Inayodaiwa / debiti-krediti
+book_kind_balance	Karatasi ya mizania
+order_help	Gusa bidhaa ili kuiongeza.
+categories_help	Gusa «Tumia» kuweka bidhaa iliyo juu chini ya kategoria hiyo. Picha inapa kategoria picha; bila hiyo inaonyesha herufi za kwanza.
+dish_search_ph	Tafuta jina, salt/muundo au msimbo pau…
+sizes_as_items_ph	Ukubwa kama bidhaa tofauti (hiari) — Nusu=120, Kamili=200
+dish_group_ph	Kikundi cha nguvu / pakiti (si lazima) - k.m. Kitambaa cha 500 mg
+discount	Punguzo
+remove_discount	Ondoa punguzo
+apply_discount	Weka punguzo
+save_opening_cash	Hifadhi pesa ya kuanzia
+close_shift_print	Funga zamu na chapisha risiti
+discount_ph	10% au 50
+discount_reason_ph	Sababu (mteja wa kawaida, kuchelewa…)
+opening_float_ph	Pesa iliyowekwa droo asubuhi
+shift_counted_ph	Pesa iliyohesabiwa wakati wa kukabidhi
+opening_float	Pesa ya kuanzia
+shift_handover	Kukabidhi zamu
+shift_since	Zamu hii tangu
+expected_in_drawer	Inatarajiwa droo
+right_discount	Kutoa punguzo
+new_category_row	Kundi jipya — linaundwa ukihifadhi bidhaa
+your_category	Kundi lako
+suggested_category	Imependekezwa - kutoka kwa vitu vyetu
+category_search_ph	Kundi — tafuta lako au andika jipya
+cancel_item_short	Ghairi
+return_to_customer	Rudisha kwa mteja
+short_by	Pungufu
+tip_not_sale	Bakshishi (ya wafanyakazi, si mauzo)
+right_settle	Pokea malipo
+right_allowed	Inaruhusiwa
+right_with_approval	Kwa idhini
+right_denied	Hairuhusiwi
+editing_staff	Haki za
+finding_server	Inatafuta seva ya duka kwenye Wi‑Fi hii…
+no_server_found	Hakuna seva iliyopatikana. Hakikisha kifaa cha duka kiko kwenye Wi‑Fi ileile na kasha za ziada zimeruhusiwa, au andika IP yake.
+servers_found_pick	Gusa duka unalotaka kuunganisha.
+server_host_selected	Inatumia {host} — weka msimbo wa kuoanisha, kisha Oanisha sasa.
+approval_pin_ph	PIN ya meneja (ikiombwa tu)
+menu_search_ph	Tafuta bidhaa au msimbo mfupi
+customer_paid_ph	Mteja amelipa
+tip_ph	Bakshishi
+find_server	Tafuta seva ya duka
+bill_format	Muundo wa bili
+bill_header_ph	Anwani | simu
+fssai_ph	Leseni ya dawa No. (hiari - maneno yako)
+bill_footer_ph	Chini (mf. Asante, karibu tena)
+kot_field_on	onyesha
+kot_field_off	ficha
+kot_field_show	Onyesha
+kot_field_hide	Ficha
+bill_line_shop	Duka
+bill_line_address	Anwani
+bill_line_fssai	FSSAI
+bill_line_title	Kichwa
+bill_line_customer	Mteja
+bill_line_bill_no	Nambari ya bili
+bill_line_time	Wakati
+bill_line_cashier	Keshia
+bill_line_items	Bidhaa
+bill_line_total	Jumla
+bill_line_footer	Chini
+bill_line_upi	UPI
+kot_weight_light	Nyembamba
+bill_kot_panel_help	Mpangilio wa bili na upana wa maudhui. Cashier ndiye aliyetoa au kulipa bili - habari kamili ya mauzo itasalia kwenye vitabu.
+std_size_ph	k.m. 18, 20, 26…
+kot_weight_regular	Kawaida
+kot_weight_bold	Nzito
+kot_align_start	Anza
+kot_align_center	Katikati
+kot_align_end	Mwisho
+content_width_bill	Upana wa muundo wa bilio (mm)
+content_width_ph	Au andika upana wa maudhui, 40–210 mm
+content_width_bill_help	Jinsi bili ya mteja inavyochapishwa kwa upana. Chaguomsingi 210 mm (ukurasa). Utelezi mwembamba wa 58 mm, utelezi wa upana wa 80 mm, 112 mm inchi 4, upana wa 210 mm A4. Andika thamani yoyote kutoka 40 hadi 210. Tiketi zina upana wake kwenye kichupo cha kuteleza.
+vp_paper_width	Upana wa maudhui (mm)
+vp_paper_width_ph	Au andika upana wa maudhui, 40–210 mm
+vp_paper_width_help	Upana wa maudhui umewekwa chini ya umbizo la Bill & Slip — kando kwa bili (chaguo-msingi 210 mm) na tiketi (chaguo-msingi 80 mm).
+std_size	Ukubwa wa herufi
+kot_copies	Nakala
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Jaribu bilio
+test_bill_sent	Mchoro wa bilio umepigwa
+test_print_no_printer	Hakuna chapa kwa kazi hiyo — chague moja kwenye skrini hii
+std_print	Ukubwa wa kuchapisha bili
+std_print_help	Ukubwa wa fonti kwa kazi za bili za Picha ya Kawaida na Mwongozo wa Mazingira kwenye vichapishi vya Mfumo wa Uendeshaji/hati (weka pointi — si Ndogo/Kawaida/Kubwa). Ukubwa sawa kwenye mielekeo yote miwili.
+save_std_print	Hifadhi ukubwa wa kuchapisha
+std_print_saved	Ukubwa wa kuchapisha umehifadhiwa
+print_brand_kit	Seti ya chapa ya chapa
+print_brand_kit_help	Muhuri wa hiari na picha za QR kwenye nyuso za bili na onyesho la mteja wa LAN. Dynamic UPI QR kutoka VPA hapo juu bado inafanya kazi wakati hakuna picha ya QR ya malipo iliyowekwa.
+choose_stamp	Chagua muhuri
+clear_stamp	Ondoa muhuri
+stamp_set	Muhuri: kwenye faili - unaonyeshwa kwenye onyesho la mteja na jina lake kwenye bili zilizochapishwa
+stamp_none	Muhuri: hakuna
+choose_payment_qr	Chagua QR ya malipo
+clear_payment_qr	Ondoa QR ya malipo
+payment_qr_set	QR ya Malipo: kwenye faili - inayoonyeshwa kwenye onyesho la mteja (inachukua nafasi ya UPI QR hapo)
+payment_qr_none	QR ya malipo: hakuna — QR ya kiasi kutoka UPI unapolipa
+team_pick_ph	Jina la mfanyakazi wa kuhariri
+select_staff	Chagua mfanyakazi huyu
+rights_help	Vitendo vya pesa kwa mtu huyu — gusa ili kuzungusha: Kuruhusiwa → Inahitaji PIN ya bosi → Hairuhusiwi. Chapisha bili tena ni bili tu; sehemu ni orodha hapa chini.
+own_item_name	Tumia kama jina lako la bidhaa
+on_your_menu	Katika orodha ya dawa
+edit	Hariri
+schemes	Ofa
+schemes_help	Nunua moja upate moja, punguzo, na vifurushi. Mfano: paracetamol 2, vitamini 1.
+scheme_bogo_ph	paracetamol 2, vitamini 1
+add_scheme	Ongeza BOGO
+schedule_ph	Saa (mf. Jumatatu-Ijumaa 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	Mpokeaji UPI (si lazima)
+show_upi_qr	Onyesha QR ya UPI
+close_upi_qr	Funga
+upi_qr_help	Mteja huchanganua na kulipa. Gusa Chukua malipo baada ya wao kulipa. Skrini ya pili: fungua URL ya Seva/onyesho kwenye LAN.
+role_help_customer	Jukumu: Mteja — AR (wanatudaiwa). Kampuni hiyo hiyo inaweza kuwa msambazaji pia.
+role_help_both	Majukumu: Mteja + Msambazaji — mhusika mmoja, vitabu vya khata na vya kulipa, halisi katika Ripoti.
+role_help_supplier	Jukumu: Msambazaji — AP kwa manunuzi.
+price_ph	Bei
+price_ph_gst_inside	Bei ({tax} imejumuishwa)
+taxable_value	Thamani inayotozwa kodi
+gst_inside_price_note	({tax} imejumuishwa)
+template_heading	Vitu vya kuanzia
+template_info	Vitengo vya {c} na vipengee vya {d} vilivyo na picha, tayari kuongezwa. Bei zinaanzia ₹0 — weka yako baada ya hapo.
+template_import	Leta kiolezo chote
+template_confirm	Ungependa kuongeza vipengee vya {d} na kategoria zake? Vipengee ulivyonavyo vikae kama vilivyo.
+template_yes	Ndiyo, leta
+template_importing	Inaingiza dawa…
+template_import_progress	Inaingiza… {d}/{t}
+template_done	Kila kitu kutoka kwa kiolezo chetu kiko kwenye vipengee vyako.
+template_imported	Vipengee vya {d} vimeongezwa na aina za {c} - weka bei zao kwenye skrini hii
+client_template_heading	Leta katalogi
+client_template_info	{title}: {c} kategoria, {d} vipengee vyenye bei, picha na lakabu. Vipengee vinavyokosekana pekee - majina ambayo tayari unakaa.
+client_template_import	Ingiza dawa hizi
+client_template_confirm	Ungependa kuongeza vipengee vya {d} kutoka {title}? Vipengee ulivyonavyo vikae kama vilivyo.
+client_template_importing	Inaingiza {title}…
+client_template_done	Kila bidhaa kutoka {title} iko kwenye vipengee vyako.
+client_template_imported	Vipengee vya {d} vilivyoongezwa na kategoria za {c} kutoka {title}
+app_template_heading	Violezo vya duka
+app_template_blurb	Chagua katalogi ya kuanzia na mipangilio ya duka. «Piga hapo sasa» huacha rafu tupu.
+app_template_skip	Piga hapo sasa
+app_template_status	Seva iko tayari — leta kiolezo, au ruka
+app_template_importing	Inapokea {title}…
+app_template_import_selected	Leta kilichochaguliwa
+app_template_wipe_warn	Hii hufuta data ya biashara kwenye vitabu (mauzo, leja) na kutumia mipangilio ya duka ya kiolezo. Endelea?
+app_template_wipe_continue	Endelea
+app_template_wipe_cancel	Ghairi
+app_template_from_device	Leta kutoka kifaa hiki
+app_template_from_device_help	Chagua folda yenye template.json (na shop_defaults.json ikiwa ipo).
+settings_app_tmpl_note	Vifurushi kamili vya duka: katalogi na mipangilio ya duka. Kuleta tena kifurushi hufuta mauzo na leja, kisha hutumia mipangilio ya duka ya kifurushi.
+app_tmpl_named	Kiolezo cha duka {name}
+cancel	Ghairi
+removing	Inaondoa…
+removed	Imeondolewa
+updating_order	Inasasisha…
+order_updated	Oda imesasishwa
+opening_client	Kupanua mteja…
+preparing_desk	Kuanzisha meza…
+opening_server	Kupanua mtendaji…
+creating_server	Kuunda mtendaji…
+setup_restoring	Inarejesha nakala rudufu…
+setup_restored	Imerejeshwa — fungua kwa PIN ya Mmiliki kutoka nakala hiyo.
+add_dishes	Ongeza dawa
+order_so_far	Kwenye oda hii: {n} · {total}
+no_dish_match	Hakuna kipengee kinacholingana na "{q}"
+pick_done	Tayari
+dishes_n	{n} vitu
+reorder_ph	Nunua zaidi ikifika
+set_reorder	Weka kiwango cha kuagiza tena
+low_stock_alert	Inakaribia kwisha — nunua mapema: {items}
+unpriced_note	Vipengee vya {n} kwenye bidhaa zako bado havina bei - vitatozwa 0 hadi utakapoweka kimoja.
+show_unpriced	Onyesha bidhaa tu bila bei
+show_all_dishes	Onyesha vitu vyote
+role_title_rest_ph	Cheo (mf. kapteni)
+preset_help_rest	Keshia: kuuza. Meneja: kuuza + bidhaa + kufuta/kurekebisha.
+kind_resale	Dawa iliyonunuliwa
+kind_dish	Haihesabiwi
+buy_unit_ph	Kipimo (kg, lita, vipande)
+add_another_way	+ Njia nyingine
+parts_status	Imewekwa {a} kati ya {b} · imebaki {c}
+save_expense	Hifadhi gharama
+rest_ph	Kilichobaki
+low_badge	Kidogo
+stock_empty	Bado hakuna akiba — unachorekodi kwenye Nunua kitaonekana hapa.
+recent_changes	Mabadiliko ya karibuni
+lane_declared_label	Ankara ya kodi
+lane_owner_label	Memo ya taslimu
+money_lane_bill	Bilio: {lane}
+sel_copy	Nakili
+sel_select_all	Chagua zote
+sel_copied	Imenakiliwa
+nav_loading	Inapakia…
+bill_line_logo	Nembo
+bill_logo_picture	Picha
+bill_logo_help	Upana na urefu kwa px. Tupu hufuata picha: moja tupu huhifadhi umbo, zote mbili tupu hutumia ukubwa wake; zote mbili zikiwekwa huitosheleza ndani, kamwe haivutwi. Hakuna picha: nembo inayoonyeshwa huhifadhi urefu wake kama nafasi tupu; Ficha huiondoa.
+bill_logo_choose	Chagua picha
+bill_logo_remove	Ondoa picha
+bill_logo_none	Hakuna picha
+bill_logo_unreadable	Si picha ambayo programu inaweza kusoma
+bill_logo_width	Upana (px)
+bill_logo_height	Urefu (px)
+bill_logo_tones	Rangi za kijivu
+bill_logo_tones_help	Thabiti: kila nukta nyeusi au nyeupe, kwa nembo zilizo wazi. Yenye kivuli: kijivu huwa michoro ya nukta ndogo, kwa picha na kivuli laini.
+bill_logo_solid	Thabiti
+bill_logo_shaded	Yenye kivuli
+print_head_dots	Upana wa kichwa cha kuchapisha (nukta)
+print_head_dots_help	Nukta kwenye upana wa kichwa cha joto — 384 kwenye printa nyingi za 58 mm, 576 kwenye nyingi za 80 mm, 832 kwenye baadhi ya 104 mm (tazama mwongozo wake). Kwa ESC/POS pekee. Risiti pana zaidi hukatwa kwenye ukingo wa kichwa badala ya kuendelea mstari unaofuata. Tupu: hutumwa kama ilivyochorwa.
+settings_sec_sms	SMS ya karibu
+sms_local_help	Kwenye simu: fungua SMS Gateway, ruhusu programu mpya, andika msimbo wa tarakimu 6. Wi-Fi ile ile. Bila simu, SMS inabaki kwenye foleni na kaunta inaendelea.
+sms_local_code_ph	Msimbo wa ruhusa wa tarakimu 6
+sms_local_pair	Oanisha simu
+sms_local_forget	Sahau simu
+sms_local_unpaired	Hakuna simu iliyooanishwa — SMS inabaki kwenye foleni
+sms_local_paired	Imeoanishwa: {url}
+sms_local_server_only	Oanisha simu ya SMS kwenye kifaa cha duka
+sms_local_pairing	Inatafuta simu kwenye Wi-Fi...
+sms_local_paired_ok	Simu imeunganishwa. SMS iliyo kwenye foleni itatumwa.
+sms_local_forgotten	Simu ya SMS imesahaulika. Ujumbe unabaki kwenye foleni.
+sms_local_bad_code	Andika msimbo wa tarakimu 6 kutoka SMS Gateway
+sms_local_busy	Simu tayari inatafutwa
+sms_local_not_allowed	Hairuhusiwi kubadilisha uoanishaji wa SMS

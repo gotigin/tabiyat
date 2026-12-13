@@ -1,0 +1,951 @@
+# Manipuri — ꯃꯤꯇꯩꯂꯣꯟ (mni). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	ꯕꯥꯔꯀꯣꯗ / EAN
+composition_ph	ꯁꯜꯠ / ꯁꯦꯝꯕ (ꯊꯤꯕ ꯌꯥꯏ)
+schedule_h_off	ꯁꯦꯗ꯭ꯌꯨꯜ H — ꯊꯤꯡꯕ (ꯃꯄꯨꯒꯤ ꯃꯈꯨꯠ)
+schedule_h_on	ꯁꯦꯗ꯭ꯌꯨꯜ H — ꯍꯥꯡꯗꯣꯛꯄ (ꯃꯄꯨꯒꯤ ꯃꯈꯨꯠ)
+rx_expected_off	Rx ꯄꯥꯡꯒꯗꯕ — ꯊꯤꯡꯕ (ꯃꯄꯨꯒꯤ ꯃꯈꯨꯠ)
+rx_expected_on	Rx ꯄꯥꯡꯒꯗꯕ — ꯍꯥꯡꯗꯣꯛꯄ (ꯃꯄꯨꯒꯤ ꯃꯈꯨꯠ)
+rx_note_ph	ꯄꯔꯆꯥꯒꯤ ꯅꯣꯠ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ — ꯅꯍꯥꯛꯀꯤ ꯋꯥꯍꯩ)
+batch_ph	ꯕꯦꯆ ꯅꯝꯕꯔ
+expiry_ph	ꯑꯦꯛꯁꯄꯥꯌꯔꯤ (YYYY-MM-DD)
+expiry_alerts	ꯑꯦꯛꯁꯄꯥꯌꯔꯤ ꯋꯥꯉꯥꯡ (ꯃꯇꯨꯡꯒꯤ ꯅꯨꯃꯤꯠ ꯷)
+expiry_none	ꯃꯇꯨꯡꯒꯤ ꯅꯨꯃꯤꯠ ꯷ꯗ ꯕꯦꯆ ꯑꯃꯠꯇ ꯑꯦꯛꯁꯄꯥꯌꯔ ꯇꯧꯔꯣꯏ.
+rx_nudge	ꯃꯄꯨꯅ Rx / ꯁꯦꯗ꯭ꯌꯨꯜ H ꯃꯈꯨꯠ ꯊꯝꯂꯦ — ꯃꯊꯧ ꯂꯩꯔꯕꯗꯤ ꯅꯣꯠ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ.
+unlock	ꯍꯥꯡꯗꯣꯛꯎ
+sell	ꯌꯣꯟꯕ
+buy	ꯂꯩꯊꯣꯛꯕ
+books	ꯅꯨꯃꯤꯠꯀꯤ ꯂꯥꯏꯔꯤꯛ
+books_help	ꯉꯁꯤꯒꯤ ꯐꯤꯕꯝ. ꯌꯣꯟꯕ = ꯁꯦꯟ ꯂꯨꯛꯄ. ꯂꯩꯊꯣꯛꯕ = ꯂꯩꯊꯣꯛꯕ ꯑꯃꯁꯨꯡ ꯆꯥꯟꯕ. ꯄꯥꯔꯇꯤ = ꯈꯥꯇꯥ ꯀꯦꯟꯅꯕ ꯑꯃꯁꯨꯡ ꯄꯤꯔꯤꯕ.
+buy_help	ꯆꯥꯟꯕꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯑꯃꯁꯨꯡ ꯄꯤꯔꯤꯕꯒꯤ ꯕꯤꯜ (ꯁꯦꯟ ꯊꯣꯔꯛꯄ). ꯌꯥꯎꯅꯕ ꯑꯁꯤ ꯃꯤꯒꯤ ꯂꯥꯏꯔꯤꯛꯇ ꯂꯩ.
+sell_money_in	ꯍꯤꯗꯥꯛ ꯌꯣꯟꯕꯤꯌꯨ
+buy_money_out	ꯆꯥꯟꯕ / ꯄꯤꯔꯤꯕꯒꯤ ꯕꯤꯜ
+record_purchase	ꯂꯩꯕ ꯏꯕꯤꯌꯨ
+add_expense	ꯆꯥꯟꯕꯒꯤ ꯂꯥꯏꯔꯤꯛ
+bank_book	ꯕꯦꯡꯛꯀꯤ ꯂꯥꯏꯔꯤꯛ
+credit_help	ꯃꯤꯒꯤ ꯃꯁꯛ ꯑꯃꯈꯛꯇꯅꯤ (ꯃꯤꯡ ꯍꯣꯟꯅꯕ ꯌꯥꯏ). ꯀꯦꯟꯅꯕꯅ ꯈꯥꯇꯥ ꯂꯩ (ꯃꯈꯣꯌꯅ ꯂꯦꯟꯏ); ꯄꯤꯔꯤꯕꯅ ꯄꯣꯠ ꯄꯤ (ꯑꯩꯈꯣꯌꯅ ꯂꯦꯟꯏ); ꯑꯅꯤꯃꯛ ꯆꯨꯝꯕꯅꯤ. ꯂꯥꯏꯔꯤꯛ ꯇꯣꯈꯥꯏ; ꯔꯤꯄꯣꯔꯇꯅ ꯁꯦꯟꯊꯣꯛ ꯎꯠꯏ.
+party_kind_ph	ꯊꯕꯛ: ꯀꯦꯟꯅꯕ, ꯄꯤꯔꯤꯕ, ꯑꯅꯤꯃꯛ…
+reports_help	ꯅꯨꯃꯤꯠꯀꯤ ꯂꯥꯏꯔꯤꯛ, ꯂꯦꯟꯕ ꯑꯃꯁꯨꯡ ꯑꯩꯈꯣꯌꯅ ꯂꯦꯟꯕ, ꯕꯦꯡꯛꯀꯤ ꯂꯥꯏꯔꯤꯛ, ꯆꯥꯟꯕꯒꯤ ꯂꯥꯏꯔꯤꯛ, ꯂꯥꯟꯖꯥ ꯑꯃꯁꯨꯡ ꯃꯥꯡꯈꯤ.
+reports_today	ꯅꯨꯃꯤꯠꯀꯤ ꯂꯥꯏꯔꯤꯛ (ꯉꯁꯤ)
+reports_month	ꯂꯥꯟꯖꯥ ꯑꯃꯁꯨꯡ ꯃꯥꯡꯈꯤ (ꯊꯥ)
+reports_aging	ꯂꯩꯔꯤꯕ / ꯂꯦꯟ-ꯂꯦꯟ
+reports_balance_sheet	ꯕꯦꯂꯦꯟꯁ ꯁꯤꯠ
+reports	ꯕꯦꯡꯛꯀꯤ ꯂꯥꯏꯔꯤꯛ ꯑꯃꯁꯨꯡ ꯂ&ꯃ
+undo	ꯇꯧꯗꯕ ꯍꯟꯕꯤꯔꯛꯎ
+stock_minus	− ꯁ꯭ꯇꯣꯛ
+stock_plus	+ ꯁ꯭ꯇꯣꯛ
+settle_cash	ꯁꯦꯟꯅ ꯄꯤꯕꯤꯌꯨ
+settle_card	ꯀꯥꯔꯗꯅ ꯄꯤꯕꯤꯌꯨ
+items	ꯍꯤꯗꯥꯛꯁꯤꯡ
+nav_items	ꯍꯤꯗꯥꯛꯁꯤꯡ
+items_help	ꯁꯦꯝꯅꯕꯒꯤꯗꯃꯛ ꯄꯣꯠ ꯑꯃ ꯅꯝꯕꯤꯌꯨ. ꯑꯅꯧꯕ ꯄꯣꯠꯅ ꯐꯣꯔꯝ ꯍꯥꯎꯗꯣꯛꯏ. ꯃꯤꯡ ꯅꯠꯇ꯭ꯔꯒ ꯑꯄꯤꯛꯄ ꯀꯣꯗꯅ ꯊꯤꯕꯤꯌꯨ, ꯃꯃꯜ ꯊꯝꯕꯤꯌꯨ (꯰ ꯆꯨꯝꯕꯅꯤ), ꯃꯇꯨꯡꯗ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ. ꯍꯧꯖꯤꯛ ꯑꯣꯏꯅ ꯄꯥꯡꯈꯤꯕ ꯌꯣꯟꯕ ꯑꯗꯨ ꯃꯃꯜ ꯊꯥꯈꯤꯕ ꯃꯤꯡꯗ ꯂꯩ.
+add_item	ꯄꯣꯠ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+new_item	ꯄꯣꯠ ꯑꯅꯧꯕ
+adding_item	ꯄꯣꯠ ꯑꯅꯧꯕ ꯍꯥꯞꯆꯤꯟꯂꯤ
+editing_item	ꯁꯦꯝꯂꯤ
+save	ꯊꯝꯎ
+remove	ꯂꯣꯠꯎ
+removed_items	ꯂꯣꯠꯈꯤꯕ ꯄꯣꯠ
+removed_help	ꯍꯜꯂꯛꯄꯅ ꯄꯣꯠ ꯑꯗꯨ ꯄꯣꯠꯁꯤꯡꯗ ꯃꯁꯤꯒꯨꯝꯅ ꯍꯜꯂꯛꯏ — ꯃꯃꯜ, ꯁꯛꯇꯝ ꯑꯃꯁꯨꯡ ꯐꯨꯡ.
+restore_item	ꯍꯟꯕꯤꯔꯛꯎ
+empty_catalog	ꯍꯤꯗꯥꯛ ꯍꯧꯖꯤꯛ ꯂꯩꯇꯦ.
+total	ꯑꯄꯨꯟꯕ
+cash	ꯁꯦꯟ
+upi	UPI
+card	ꯀꯥꯔꯗ
+credit	ꯄꯥꯔꯇꯤ
+clear	ꯁꯦꯡꯗꯣꯛꯎ
+today_prefix	ꯉꯁꯤ
+owed	ꯂꯩꯔꯤꯕ
+back	ꯍꯟꯖꯤꯜꯂꯨ
+sold_out	ꯂꯣꯏꯔꯦ
+restock	ꯍꯟꯅ ꯃꯄꯥꯡꯕꯤꯌꯨ
+not_tracked	ꯂꯤꯁꯤꯡ ꯇꯧꯗꯦ
+in_stock	ꯁ꯭ꯇꯣꯛꯇ
+marked_sold_out	ꯂꯣꯏꯔꯦ ꯍꯥꯌꯅ ꯃꯥꯏꯊꯤꯜ ꯄꯤꯔꯦ
+qty	ꯃꯁꯤꯡ
+actual	ꯑꯁꯣꯌꯕ
+applied	ꯁꯤꯖꯤꯟꯅꯔꯦ
+note_ph	ꯋꯥꯍꯩ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+rounded	ꯃꯨꯟꯗꯣꯛꯂꯦ
+split	ꯈꯥꯏꯗꯣꯛꯎ
+bill_item_layout	ꯄꯣꯠꯀꯤ ꯁꯦꯝꯗꯣꯛ
+bill_item_layout_columns	ꯀꯣꯂꯝ
+bill_item_layout_stacked	ꯆꯦꯠꯄ
+bill_item_header	ꯀꯣꯂꯝꯒꯤ ꯃꯤꯡ
+bill_item_name	ꯍꯤꯗꯥꯛꯀꯤ ꯃꯤꯡ
+bill_item_qty	ꯃꯁꯤꯡ
+bill_item_price	ꯃꯃꯜ
+bill_item_amount	ꯁꯦꯟ
+bill_item_note	Rx / ꯌꯣꯟꯕꯒꯤ ꯅꯣꯠ
+bill_item_col_sep	ꯀꯣꯂꯝꯒꯤ ꯂꯥꯏꯟ
+slip_col_width	ꯄꯥꯛ (mm)
+paper_heading	ꯚꯔꯆꯨꯑꯦꯜ ꯆꯦ
+paper_size	{w} × {h} mm
+paper_roll	{w} mm ꯔꯣꯜ
+paper_not_set	ꯆꯦ ꯑꯗꯨ ꯍꯧꯖꯤꯛ ꯐꯥꯑꯣꯕꯥ ꯈꯉꯗ꯭ꯔꯤ
+na	—
+virtual_width_mm	ꯚꯔꯆꯨꯑꯦꯜ ꯄꯥꯛ (mm)
+virtual_length_mm	ꯚꯔꯆꯨꯑꯦꯜ ꯑꯁꯥꯡꯕ (mm)
+reported_width_mm	ꯔꯤꯄꯣꯔꯠ ꯇꯧꯔꯕ ꯄꯥꯛ (mm)
+reported_length_mm	ꯔꯤꯄꯣꯔꯠ ꯇꯧꯔꯕ ꯑꯁꯥꯡꯕ (mm)
+reported_paper	ꯔꯤꯄꯣꯔꯠ ꯇꯧꯔꯕ: {paper}
+virtual_paper	ꯚꯔꯆꯨꯑꯦꯜ: {paper}
+printer_paper_help	ꯔꯤꯄꯣꯔꯠ ꯇꯧꯔꯕ ꯍꯥꯏꯕꯁꯤ ꯄ꯭ꯔꯤꯟꯇꯔ ꯑꯁꯤꯒꯤ ꯗ꯭ꯔꯥꯏꯚꯔꯅ ꯁꯦꯝꯂꯤꯕ ꯆꯦꯅꯤ; ꯑꯦꯞꯅ ꯃꯗꯨ ꯄꯥꯕ ꯈꯛꯇꯅꯤ, ꯑꯃꯁꯨꯡ “—” ꯍꯥꯏꯕꯁꯤ ꯍꯪꯒꯗꯕ ꯗ꯭ꯔꯥꯏꯚꯔ ꯂꯩꯇꯦ ꯍꯥꯏꯕꯅꯤ꯫ ꯚꯔꯆꯨꯑꯦꯜ ꯍꯥꯏꯕꯁꯤ ꯄ꯭ꯔꯤꯟꯇꯔꯗ꯭ꯥ ꯇꯁꯦꯡꯅ ꯂꯩ ꯍꯥꯏꯅ ꯅꯍꯥꯛꯅ ꯍꯥꯏꯕ ꯆꯦꯅꯤ, mm ꯗ꯭ꯥ; ꯑꯍꯥꯡꯕ ꯑꯁꯥꯡꯕ ꯍꯥꯏꯕꯁꯤ ꯔꯣꯜꯅꯤ꯫ ꯄ꯭ꯔꯤꯟꯇꯔꯅ ꯃꯁꯥꯒꯤ ꯆꯦꯗ꯭ꯥ ꯐꯣꯡꯏ; ꯚꯔꯆꯨꯑꯦꯜ ꯆꯦꯅ ꯃꯗꯨꯒꯤ ꯀꯌꯥ ꯑꯁꯦꯡꯕ ꯆꯦꯅꯣ ꯍꯥꯏꯕ ꯑꯦꯞꯇ꯭ꯥ ꯈꯪꯍꯟꯏ, ꯃꯃꯥꯡꯗ꯭ꯥ ꯌꯦꯡꯕ, ꯂꯥꯃꯥꯏꯒꯤ ꯑꯁꯥꯡꯕ ꯑꯃꯁꯨꯡ ꯁ꯭ꯂꯤꯞꯀꯤ ꯃꯐꯝꯒꯤꯗꯃꯛ꯫ ꯄ꯭ꯔꯤꯟꯇꯔ ꯊꯤꯕꯤꯌꯨ ꯅ ꯑꯍꯥꯡꯕ ꯚꯔꯆꯨꯑꯦꯜ ꯆꯦ ꯃꯄꯨꯡ ꯐꯥꯍꯟꯏ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯅ ꯁꯦꯝꯂꯕꯗꯨ ꯀꯩꯗꯧꯉꯩꯗꯁꯨ ꯍꯣꯡꯗꯣꯛꯇꯦ꯫
+preview_help	ꯁ꯭ꯂꯤꯞ ꯑꯁꯤ ꯃꯈꯥꯗ꯭ꯥ ꯈꯅꯈꯤꯕ ꯄ꯭ꯔꯤꯟꯇꯔꯗ꯭ꯥ ꯐꯣꯡꯗꯣꯛꯂꯤꯕ ꯃꯑꯣꯡꯗ꯭ꯥ, ꯃꯗꯨꯒꯤ ꯚꯔꯆꯨꯑꯦꯜ ꯆꯦꯗ꯭ꯥ ꯑꯆꯨꯝꯕ ꯆꯥꯡꯗ꯭ꯥ꯫ ꯑꯉꯧꯕ ꯑꯁꯤ ꯐꯣꯡꯕ ꯃꯐꯝꯅꯤ, ꯃꯆꯨ ꯑꯃꯨꯕ ꯆꯦꯗ꯭ꯥ ꯄ꯭ꯔꯤꯟꯇꯔꯅ ꯌꯧꯗꯦ, ꯑꯃꯁꯨꯡ ꯃꯆꯨ ꯁꯥꯗꯕ ꯏꯟꯛ ꯀꯛꯂꯤ꯫ ꯀꯣꯔꯝ ꯃꯥꯄꯜ ꯑꯁꯤ ꯆꯦꯅꯤ: ꯁ꯭ꯂꯤꯞ ꯂꯩꯒꯗꯕ ꯃꯐꯝꯗ꯭ꯥ ꯇꯦꯞ ꯇꯧꯕꯤꯌꯨ꯫ ꯁꯥꯡꯕ ꯁ꯭ꯂꯤꯞ ꯂꯥꯃꯥꯏ ꯍꯦꯟꯅ ꯃꯔꯥꯡꯗ꯭ꯥ ꯆꯠꯂꯤ꯫ ꯄ꯭ꯔꯤꯟꯇꯔ ꯈꯅꯕꯅ ꯃꯃꯥꯡꯗ꯭ꯥ ꯌꯦꯡꯕ ꯈꯛꯇꯃꯛ ꯍꯣꯡꯗꯣꯛꯏ꯫
+slip_col_start	ꯍꯧꯔꯛꯐꯝꯒꯤ ꯃꯐꯝ (px)
+slip_col_end	ꯂꯣꯏꯔꯛꯐꯝꯒꯤ ꯃꯐꯝ (px)
+slip_columns	ꯀꯣꯂꯝꯁꯤꯡ
+slip_col_header	ꯃꯤꯡ
+slip_columns_help	ꯀꯣꯂꯝ ꯈꯨꯗꯤꯡꯃꯛꯀꯤ ꯄꯥꯛꯇꯥ ꯃꯁꯤꯒꯤ ꯍꯧꯔꯛꯐꯝ ꯑꯃꯁꯨꯡ ꯂꯣꯏꯔꯛꯐꯝꯒꯤ ꯃꯐꯝ ꯌꯥꯎꯏ꯫ ꯏꯕ ꯑꯁꯤ ꯃꯁꯥꯒꯤ ꯀꯣꯂꯝꯒꯤ ꯃꯅꯨꯡꯗꯥ ꯀꯣꯌꯁꯤꯜꯂꯤ; ꯀꯟꯇꯦꯟꯇꯀꯤ ꯄꯥꯛ ꯍꯦꯟꯒꯠꯂꯕꯥ ꯑꯗꯨ ꯆꯦ ꯑꯃꯁꯨꯡ ꯄ꯭ꯔꯤꯚ꯭ꯌꯨꯗꯥ ꯀꯀꯊꯠꯂꯤ꯫
+bill_total_qty_label	ꯃꯁꯤꯡ ꯑꯄꯨꯟꯕꯒꯤ ꯃꯤꯡ
+bill_total_subtotal_label	ꯑꯄꯨꯟꯕ ꯑꯄꯤꯛꯄꯒꯤ ꯃꯤꯡ
+bill_total_grand_label	ꯑꯄꯨꯟꯕ ꯑꯆꯧꯕꯒꯤ ꯃꯤꯡ
+bill_total_paid_label	ꯄꯤꯔꯕ ꯑꯄꯨꯟꯕꯒꯤ ꯃꯤꯡ
+bill_meta_pair	ꯂꯥꯏꯟ ꯁꯤꯡꯕꯤꯌꯨ
+bill_pair_alone	ꯃꯁꯥ
+bill_item_piece_on	ꯍꯥꯡꯗꯣꯛꯄ
+bill_item_piece_off	ꯊꯤꯡꯕ
+bill_total_qty	ꯃꯁꯤꯡ ꯑꯄꯨꯟꯕ
+bill_total_subtotal	ꯑꯄꯨꯟꯕ ꯑꯄꯤꯛꯄ
+bill_total_grand	ꯑꯄꯨꯟꯕ ꯑꯆꯧꯕ
+bill_total_number_under	ꯃꯁꯤꯡ ꯃꯁꯤꯒꯤ ꯃꯈꯥꯗ
+bill_total_caption_under	ꯃꯤꯡ ꯃꯁꯤꯒꯤ ꯃꯈꯥꯗ
+bill_total_own_line	ꯃꯁꯥꯒꯤ ꯂꯥꯏꯟ
+bill_total_caption_with	ꯃꯁꯤꯡꯒ ꯂꯣꯏꯅꯅ
+bill_total_caption_none	ꯃꯤꯡ ꯂꯩꯇꯦ
+bill_total_place_help	“ꯃꯁꯥꯒꯤ ꯂꯥꯏꯟ” ꯅ ꯑꯄꯨꯟꯕ ꯑꯁꯤ ꯃꯊꯟꯇꯅ ꯐꯣꯡꯏ꯫ ꯀꯣꯂꯝ ꯑꯃꯒꯤ ꯃꯈꯥꯗ ꯂꯩꯔꯕꯗꯤ ꯃꯁꯤꯒꯤ ꯃꯁꯤꯡ ꯑꯗꯨ ꯄꯣꯠꯂꯝꯒꯤ ꯀꯣꯂꯝ ꯑꯗꯨꯗ, ꯂꯥꯏꯟ ꯑꯁꯤꯒꯤ ꯆꯥꯎꯕ ꯑꯃꯁꯨꯡ ꯑꯊꯥꯕꯒꯤ ꯃꯑꯣꯡꯗ ꯐꯣꯡꯏ; ꯀꯣꯂꯝ ꯑꯃ ꯊꯟꯗ꯭ꯔꯤꯐꯥꯎꯕ ꯑꯄꯨꯟꯕꯁꯤꯡꯅ ꯄꯔꯦꯡ ꯑꯃ ꯁꯔꯨꯛ ꯌꯥꯅꯩ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯑꯅꯧꯕ ꯄꯔꯦꯡ ꯍꯧꯏ꯫ ꯃꯤꯡ ꯑꯗꯨ ꯃꯁꯤꯡꯒ ꯂꯣꯏꯅꯅ, ꯑꯇꯣꯞꯄ ꯀꯣꯂꯝꯒꯤ ꯃꯈꯥꯗ ꯆꯠꯏ, ꯅꯠꯇ꯭ꯔꯒ ꯊꯥꯗꯣꯛꯏ꯫ ꯇꯦꯛꯁ, ꯁꯔꯚꯤꯁ, ꯔꯥꯎꯟꯗꯤꯡ ꯑꯃꯁꯨꯡ ꯄꯦꯃꯦꯟꯇꯀꯤ ꯂꯥꯏꯟꯁꯤꯡꯅ “ꯑꯄꯨꯟꯕ ꯑꯄꯤꯛꯄ” ꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯏ꯫
+kot_unassigned	ꯊꯕꯛ ꯄꯤꯗ꯭ꯔꯤꯕ
+settings_hub_help	ꯐꯝ ꯑꯃ ꯑꯃ ꯍꯥꯡꯗꯣꯛꯎ — ꯂꯥꯟꯊꯣꯛ ꯏꯀꯥꯏ, ꯈꯟꯕ ꯃꯦꯟꯅ.
+settings_sec_language	ꯂꯣꯟ ꯑꯃꯁꯨꯡ ꯁꯦꯟꯒꯤ ꯃꯃꯤꯡ
+settings_sec_country	ꯂꯩꯄꯥꯛ ꯑꯃꯁꯨꯡ ꯀꯔ
+settings_sec_tills	ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ
+settings_sec_brand	ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡ
+settings_sec_units	ꯌꯨꯅꯤꯠ ꯑꯃꯁꯨꯡ ꯍꯣꯡꯗꯣꯛꯄ
+settings_sec_pickers	ꯀꯔꯒꯤ ꯆꯥꯡ
+settings_sec_printers	ꯄ꯭ꯔꯤꯟꯇꯔ
+settings_sec_bill	ꯕꯤꯜ ꯑꯃꯁꯨꯡ ꯁ꯭ꯂꯤꯞ ꯃꯑꯣꯡ
+settings_sec_selling	ꯄꯥꯟꯗꯝ ꯑꯃꯁꯨꯡ ꯌꯣꯟꯕ
+settings_sec_alerts	ꯄꯥꯎꯖꯦꯜ
+alerts_help	ꯐꯤꯚꯝꯒꯤ ꯄꯥꯎꯖꯦꯜ ꯅꯍꯥꯛꯀꯤ ꯁ꯭ꯛꯔꯤꯟꯗ ꯆꯥꯎꯔꯥꯛꯅ ꯆꯠꯂꯤ (ꯁꯦꯀꯦꯟ)
+snack_secs_ph	ꯁꯦꯀꯦꯟ (3–60, ꯃꯔꯨ 10)
+snack_secs_save	ꯄꯥꯎꯖꯦꯜꯒꯤ ꯃꯇꯝ ꯊꯝꯕꯤꯌꯨ
+snack_secs_saved	ꯄꯥꯎꯖꯦꯜꯒꯤ ꯃꯇꯝ ꯊꯝꯂꯦ — ꯁꯦꯀꯦꯟ {n}
+settings_sec_backup	ꯀꯣꯄꯤ ꯑꯃꯁꯨꯡ ꯍꯟꯕꯤꯔꯛꯄ
+settings_sec_diag	ꯑꯔꯥꯟꯕ ꯌꯦꯡꯕ
+diag_privacy_help	ꯂꯥꯏꯔꯤꯛ ꯃꯁꯤꯟ ꯑꯁꯤꯗ ꯂꯩ. ꯂꯣꯟꯁꯤꯟꯕ (PIN, ꯄꯥꯁꯋꯥꯔꯗ) ꯏꯗꯦ. ꯄꯦꯛ ꯃꯁꯤꯟꯗꯒꯤ ꯊꯣꯔꯛꯄꯅ ꯅꯍꯥꯛꯀꯤ ꯃꯦꯟꯅ ꯌꯥꯕ ꯃꯈꯨꯗꯤꯡ ꯃꯇꯝ ꯃꯇꯝꯗ ꯃꯊꯧ ꯇꯥꯏ — ꯌꯣꯟꯗꯦ, ꯃꯤꯑꯣꯏ ꯑꯇꯣꯞꯄꯗ ꯄꯤꯗꯦ.
+diag_level	ꯋꯥꯔꯣꯜꯒꯤ ꯆꯥꯡ
+diag_level_error	ꯑꯔꯥꯟꯕ
+diag_level_warn	ꯆꯦꯠꯅꯕ
+diag_level_info	ꯄꯥꯎ
+diag_level_debug	ꯌꯦꯡꯕ
+diag_support_start	ꯃꯤꯅꯤꯠ 30ꯒꯤ ꯃꯇꯦꯡ ꯍꯧꯕꯤꯌꯨ
+diag_support_stop	ꯃꯇꯦꯡꯒꯤ ꯃꯇꯝ ꯂꯣꯏꯁꯤꯟꯕꯤꯌꯨ
+diag_support_started	ꯃꯇꯦꯡꯒꯤ ꯃꯇꯝ ꯍꯥꯡꯗꯣꯛꯈꯤ — ꯌꯦꯡꯕ ꯋꯥꯔꯣꯜ ꯃꯤꯅꯤꯠ 30
+diag_support_ended	ꯃꯇꯦꯡꯒꯤ ꯃꯇꯝ ꯂꯣꯏꯔꯦ
+diag_export_local	ꯃꯅꯨꯡꯒꯤ ꯀꯣꯄꯤ ꯊꯣꯔꯛꯄꯤꯌꯨ
+diag_export_local_done	ꯃꯅꯨꯡꯒꯤ ꯌꯦꯡꯕ ꯁꯦꯝꯃꯤ {path} — ꯀꯣꯄꯤ ꯊꯝꯅꯕ ꯐꯝ ꯈꯟꯕꯤꯌꯨ
+diag_approve_send	ꯃꯁꯤꯟ ꯑꯁꯤꯗꯒꯤ ꯊꯣꯔꯛꯄ ꯌꯥꯕꯤꯌꯨ
+diag_send_help	ꯌꯥꯕ ꯑꯁꯤ ꯄꯦꯛ ꯑꯃꯒꯤꯗꯃꯛꯇꯅꯤ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯂꯣꯏ. ꯃꯇꯝ ꯈꯔꯥ — ꯄꯣꯠ ꯁꯦꯝꯕ ꯅꯠꯇ꯭ꯔꯒ ꯐꯒꯠꯍꯟꯅꯕꯈꯛꯇ. ꯃꯤꯑꯣꯏ ꯑꯇꯣꯞꯄꯗ ꯁꯤꯡꯗꯦ. Linux, Windows, macOS ꯑꯃꯁꯨꯡ Androidꯗ ꯊꯕꯛ ꯇꯧꯏ.
+diag_send_approved	ꯄꯦꯛ ꯑꯃ ꯌꯥꯔꯦ (ꯊꯨꯅ ꯂꯣꯏꯒꯅꯤ)
+diag_export_send	ꯁꯤꯡꯅꯕ ꯄꯦꯛ ꯁꯦꯝꯕꯤꯌꯨ (ꯌꯥꯕ ꯃꯊꯧ ꯇꯥꯏ)
+diag_export_send_done	ꯁꯤꯡꯅꯕ ꯄꯦꯛ ꯁꯦꯝꯃꯤ {path} — ꯊꯝꯅꯕ ꯐꯝ ꯈꯟꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ Kumkaj ꯃꯇꯦꯡꯗꯈꯛꯇ ꯊꯥꯕꯤꯌꯨ
+diag_save_bundle	ꯌꯦꯡꯕꯒꯤ ꯀꯣꯄꯤ ꯊꯝꯕꯤꯌꯨ
+diag_bundle_saved	ꯌꯦꯡꯕꯒꯤ ꯀꯣꯄꯤ {path}ꯗ ꯊꯝꯂꯦ
+diag_bundle_failed	ꯌꯦꯡꯕꯒꯤ ꯀꯣꯄꯤ ꯊꯝꯕ ꯉꯝꯗꯦ — ꯑꯃꯨꯛ ꯍꯟꯅ ꯍꯣꯠꯅꯕꯤꯌꯨ
+diag_clear	ꯌꯦꯡꯕꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯁꯦꯡꯗꯣꯛꯎ
+diag_cleared	ꯌꯦꯡꯕꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯁꯦꯡꯗꯣꯛꯈꯤ
+sidebar_settings	ꯁ꯭ꯛꯔꯤꯟꯒꯤ ꯃꯄꯥꯟ
+sidebar_settings_help	ꯃꯄꯥꯟꯒꯤ ꯕꯥꯔꯒꯤ ꯃꯁꯛ. ꯂꯥꯏꯟ ꯊꯥꯗꯣꯛꯎ, ꯃꯇꯥꯡ ꯍꯣꯡꯗꯣꯛꯅꯕ. ꯁ꯭ꯋꯤꯆ ꯍꯣꯡꯗꯣꯛꯎ, ꯎꯠꯅꯕ ꯅꯠꯇ꯭ꯔꯒ ꯂꯥꯞꯅꯕ. ꯁꯦꯝꯐꯝ ꯑꯃꯁꯨꯡ ꯊꯤꯡꯕ ꯕꯥꯔꯗ ꯂꯩꯔꯣꯝꯃꯤ.
+sidebar_always_on_short	ꯍꯥꯡꯗꯣꯛꯂꯣꯝ
+sidebar_menu_items	ꯄꯣꯠ
+sidebar_enable_all	ꯄꯨꯝꯅꯃꯛ ꯍꯥꯡꯗꯣꯛꯎ
+sidebar_disable_all	ꯄꯨꯝꯅꯃꯛ ꯊꯤꯡꯕꯤꯌꯨ
+sidebar_order_saved	ꯃꯄꯥꯟꯒꯤ ꯃꯇꯥꯡ ꯊꯝꯂꯦ
+sidebar_visibility_saved	ꯃꯄꯥꯟꯒꯤ ꯎꯕ ꯊꯝꯂꯦ
+sales	ꯌꯣꯟꯕ
+day_close	ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ
+reports_expenses	ꯕꯦꯡꯛꯀꯤ ꯂꯥꯏꯔꯤꯛ ꯑꯃꯁꯨꯡ ꯂ&ꯃ
+nav_reports	ꯔꯤꯄꯣꯔꯇ
+nav_settings	ꯁꯦꯝꯐꯝ
+nav_lock	ꯊꯤꯡꯕꯤꯌꯨ
+all_items	ꯄꯣꯠ ꯄꯨꯝꯅꯃꯛ
+frequent	ꯌꯥꯝꯅ ꯌꯣꯟꯕ
+added_items	ꯍꯥꯞꯆꯤꯟꯈꯤꯕ ꯄꯣꯠ
+added_items_empty	ꯕꯤꯜ ꯑꯁꯤꯗ ꯍꯧꯖꯤꯛ ꯀꯔꯤꯁꯨ ꯂꯩꯇꯦ — ꯄꯣꯠ ꯄꯨꯝꯅꯃꯛ ꯅꯠꯇ꯭ꯔꯒ ꯐꯨꯡ ꯑꯃꯗꯒꯤ ꯄꯣꯠ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ.
+frequent_config_help	ꯂꯣꯏꯈꯤꯕ ꯕꯤꯜꯗꯒꯤ ꯌꯥꯝꯅ ꯌꯣꯟꯈꯤꯕ ꯄꯣꯠ. ꯅꯨꯃꯤꯠ ꯀꯌꯥ ꯌꯦꯡꯒꯗꯒꯦ ꯑꯃꯁꯨꯡ ꯄꯣꯠ ꯀꯌꯥ ꯎꯠꯀꯗꯒꯦ ꯊꯝꯕꯤꯌꯨ.
+frequent_days_ph	ꯅꯨꯃꯤꯠ (1)
+frequent_limit_ph	ꯄꯣꯠ (24)
+frequent_apply	ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+frequent_saved	ꯌꯥꯝꯅ ꯌꯣꯟꯕ: ꯑꯔꯣꯏꯕ ꯅꯨꯃꯤꯠ {d}, ꯃꯊꯛꯀꯤ {n} — ꯄꯣꯠ {c}
+frequent_empty	ꯃꯇꯝ ꯑꯁꯤꯗ ꯂꯣꯏꯔꯕ ꯕꯤꯜ ꯍꯧꯖꯤꯛ ꯂꯩꯇꯦ — ꯕꯤꯜ ꯄꯤꯕꯤꯌꯨ (₹0 ꯁꯦꯝꯐꯝꯅ ꯌꯥꯔꯕꯗꯤ) ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯃꯐꯝ ꯑꯁꯤꯗ ꯎꯒꯅꯤ.
+zero_sales	ꯃꯃꯜ ꯁꯨꯅ꯭ꯌꯥꯒꯤ ꯌꯣꯟꯕ
+zero_sales_help	₹0 ꯃꯃꯜꯒꯤ ꯄꯣꯠ ꯑꯃꯁꯨꯡ ₹0ꯗ ꯁꯦꯝꯈꯤꯕ ꯕꯤꯜ ꯌꯥꯕꯤꯌꯨ (ꯃꯈꯥ ꯇꯥꯅ / ꯃꯄꯨꯒꯤ ꯄꯥꯝꯕ). ꯍꯧꯔꯛꯄꯗ ꯍꯥꯡꯗꯣꯛꯄ, ꯃꯈꯥ ꯇꯥꯅ ꯀꯕꯔ ꯌꯥꯝꯅ ꯌꯣꯟꯕ ꯑꯃꯁꯨꯡ ꯅꯨꯃꯤꯠꯀꯤ ꯂꯥꯏꯔꯤꯛꯇ ꯎꯠꯅꯕ.
+zero_sales_on	₹0 ꯌꯥꯕꯤꯌꯨ
+zero_sales_off	ꯃꯃꯜ ꯃꯊꯧ ꯇꯥꯏ
+zero_sales_saved_on	ꯃꯃꯜ ꯁꯨꯅ꯭ꯌꯥꯒꯤ ꯌꯣꯟꯕ ꯌꯥꯔꯦ
+zero_sales_saved_off	ꯌꯣꯟꯕꯅ ꯃꯃꯜ ₹0ꯗꯒꯤ ꯋꯥꯡꯕ ꯂꯩꯒꯗꯕꯅꯤ
+added	ꯍꯥꯞꯆꯤꯟꯈꯤ
+owes_word	ꯂꯦꯟꯏ
+selected_word	ꯈꯟꯈꯤ
+chip_clear_credit	ꯁꯦꯡꯗꯣꯛꯎ — ꯂꯦꯟꯕ ꯅꯠꯇ꯭ꯔꯒ ꯃꯃꯥꯡ ꯁꯦꯟ ꯂꯧꯕꯤꯌꯨ
+chip_missing_customer	ꯈꯟꯈꯤꯕ ꯀꯦꯟꯅꯕ ꯃꯥꯡꯈꯤ — ꯍꯟꯅ ꯈꯟꯕꯤꯌꯨ
+chip_no_customer	ꯀꯦꯟꯅꯕ ꯍꯧꯖꯤꯛ ꯂꯩꯇꯦ — ꯃꯤꯡ ꯏꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯂꯦꯟꯕ ꯅꯝꯃꯨ
+credit_summary_fmt	ꯀꯦꯟꯅꯕ {} · ꯍꯥꯡꯗꯣꯛꯂꯤꯕ ꯂꯦꯟꯕ {} · ꯊꯝꯂꯤꯕ ꯃꯃꯥꯡ ꯁꯦꯟ {}
+recent_label	ꯅꯛꯄ:
+inventory	ꯁ꯭ꯇꯣꯛ
+branches	ꯁꯥꯈꯥ
+credit_customers	ꯃꯤ (ꯈꯥꯇꯥ ꯑꯃꯁꯨꯡ ꯄꯤꯔꯤꯕ)
+customer_name_ph	ꯃꯤꯒꯤ ꯃꯤꯡ
+new_customer_ph	ꯃꯤ ꯑꯅꯧꯕꯒꯤ ꯃꯤꯡ
+item_price_ph	ꯃꯃꯜ
+start_template	ꯄꯣꯠ
+team	ꯂꯨꯞ
+team_pins	ꯂꯨꯞ ꯑꯃꯁꯨꯡ PIN
+my_pin_settings	ꯑꯩꯒꯤ PIN
+settings_hub_help_my_pin	ꯃꯁꯤꯟ ꯑꯁꯤꯗ ꯆꯪꯂꯛꯄ ꯃꯤꯑꯣꯏꯒꯤ ꯍꯥꯡꯗꯣꯛꯄ PIN ꯍꯣꯡꯗꯣꯛꯎ.
+team_self_help	ꯆꯪꯕ ꯑꯃ: PIN ꯑꯅꯧꯕ, ꯄꯥꯁꯋꯥꯔꯗ ꯑꯅꯧꯕ, ꯅꯠꯇ꯭ꯔꯒ ꯑꯅꯤꯃꯛ. ꯕꯣꯛꯁ ꯍꯥꯏꯗꯕ ꯊꯝꯕꯤꯌꯨ, ꯍꯧꯖꯤꯛ ꯂꯩꯕ ꯊꯝꯅꯕ. ꯁ꯭ꯛꯔꯤꯟ ꯅꯠꯇ꯭ꯔꯒ ꯍꯛ ꯑꯇꯣꯞꯄ ꯃꯊꯧ ꯇꯥꯔꯕꯗꯤ ꯃꯄꯨꯗ ꯍꯪꯕꯤꯌꯨ.
+pick	ꯂꯧꯕꯤꯌꯨ
+advance	ꯃꯃꯥꯡ ꯁꯦꯟ
+owner	ꯃꯄꯨ
+staff	ꯊꯕꯛꯇꯧꯕ
+photo	ꯁꯛꯇꯝ
+ok	OK
+this_shop	Server
+extra_till	ꯈꯣꯡꯖꯦꯜ
+off	ꯊꯤꯡꯕ
+server	Server
+client	ꯈꯣꯡꯖꯦꯜ
+language_currency	ꯂꯣꯟ ꯑꯃꯁꯨꯡ ꯁꯦꯟꯒꯤ ꯃꯃꯤꯡ
+language	ꯂꯣꯟ
+language_setup_hint	ꯃꯁꯤꯟ ꯑꯁꯤꯒꯤ ꯂꯣꯟ ꯁꯨꯕꯤꯌꯨ, ꯅꯠꯇ꯭ꯔꯒ ꯃꯁꯥꯅ ꯈꯟꯕꯤꯌꯨ.
+lang_follow_platform	ꯃꯁꯤꯟꯒꯤ ꯂꯣꯟ
+lang_pick_user	ꯂꯣꯟ ꯈꯟꯕꯤꯌꯨ
+lang_platform_now	ꯃꯁꯤꯟꯒꯤ ꯂꯣꯟ ꯍꯧꯖꯤꯛ
+selected_language	ꯈꯟꯈꯤ
+this_device	ꯃꯁꯤꯟ ꯑꯁꯤ
+device_use_q	ꯃꯁꯤꯟ ꯑꯁꯤ ꯀꯔꯝꯅ ꯁꯤꯖꯤꯟꯅꯒꯅꯤ?
+choose_server	server ꯈꯟꯕꯤꯌꯨ
+choose_server_hint	ꯂꯩꯔꯤꯕ server ꯍꯥꯡꯗꯣꯛꯎ, ꯅꯠꯇ꯭ꯔꯒ ꯂꯨꯆꯤꯡ ꯑꯇꯣꯞꯄꯒꯤꯗꯃꯛ ꯁꯥꯕꯤꯌꯨ.
+create_new_server	server ꯑꯅꯧꯕ ꯁꯥꯕꯤꯌꯨ
+open_server	ꯍꯥꯡꯗꯣꯛꯎ
+new_server_name_ph	server ꯑꯅꯧꯕꯒꯤ ꯃꯤꯡ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+server_remove_pin_ph	ꯃꯄꯨꯒꯤ PIN, server ꯂꯣꯠꯅꯕ
+only_owner_remove_server	ꯃꯄꯨꯅꯈꯛꯇ server ꯂꯣꯠꯄ ꯌꯥꯏ
+owner_pin_remove_server	server ꯑꯁꯤ ꯂꯣꯠꯅꯕ ꯃꯄꯨꯒꯤ PIN ꯃꯊꯧ ꯇꯥꯏ
+device_setup_help	ꯃꯁꯤꯒꯤ ꯗꯤꯚꯥꯏꯁ ꯑꯁꯤ ꯀꯦꯟꯐꯝ (Server) ꯅꯠꯇ꯭ꯔꯒ ꯍꯦꯟꯒꯠꯄ ꯇꯤꯜ (ꯈꯣꯡꯖꯦꯜ) ꯑꯣꯏꯕ ꯌꯥꯏ। ꯑꯃ ꯍꯥꯡꯗꯣꯛꯂꯕꯗ ꯑꯇꯣꯞꯄ ꯃꯥꯡꯗꯦ। ꯆꯨꯞꯄ ꯈꯣꯡꯖꯦꯜꯅ ꯀꯦꯟꯐꯝ ꯅꯤꯡꯁꯤꯡꯏ — ꯔꯤꯁ꯭ꯇꯥꯔꯠ ꯈꯨꯗꯤꯡꯃꯛꯇ ꯆꯨꯞꯄ ꯀꯣꯗ ꯃꯊꯧ ꯇꯥꯗꯦ। ꯍꯧꯖꯤꯛ Server ꯂꯩꯇ꯭ꯔꯕꯗ «ꯀꯣꯄꯤ ꯍꯟꯕꯤꯔꯛꯎ»ꯅ ꯅꯍꯥꯛꯅ ꯈꯟꯈꯤꯕ ꯐꯥꯏꯜꯗꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯍꯥꯡꯗꯣꯛꯏ (ꯌꯦꯡꯕ Settings ꯍꯟꯕꯤꯔꯛꯄ ꯃꯥꯟꯅꯕ)।
+currency	ꯁꯦꯟꯒꯤ ꯃꯃꯤꯡ
+backup	ꯀꯣꯄꯤ
+use	ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+dont_use	ꯁꯤꯖꯤꯟꯅꯗꯕꯤꯌꯨ
+add_branch	ꯁꯥꯈꯥ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_conversion	ꯍꯣꯡꯗꯣꯛꯄ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_dishes_items	ꯄꯣꯠ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_item_plain	ꯄꯣꯠ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_note	ꯋꯥꯍꯩ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_opening_balance	ꯍꯧꯔꯤꯕ ꯂꯩꯔꯤꯕ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_staff	ꯊꯕꯛꯇꯧꯕ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_unit	ꯌꯨꯅꯤꯠ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+add_use_name	ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ / ꯃꯤꯡ ꯑꯁꯤ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+allow_extra_tills	ꯐꯝ ꯍꯦꯟꯕ ꯌꯥꯕꯤꯌꯨ
+amend	ꯁꯦꯝꯕꯤꯌꯨ
+apply_country_pack	ꯂꯩꯄꯥꯛꯀꯤ ꯄꯦꯛ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+datetime_appearance	ꯇꯥꯡ ꯑꯃꯁꯨꯡ ꯃꯇꯝꯒꯤ ꯃꯑꯣꯡ
+datetime_appearance_help	ꯂꯥꯏꯔꯤꯛꯅ ꯃꯅꯨꯡꯗ ꯆꯍꯤ ꯑꯍꯥꯟꯕ RFC3339 ꯊꯝꯃꯤ. ꯃꯁꯤꯅ ꯕꯤꯜ, ꯔꯤꯄꯣꯔꯇ ꯑꯃꯁꯨꯡ ꯁ꯭ꯛꯔꯤꯟꯗ ꯇꯥꯡ ꯑꯃꯁꯨꯡ ꯃꯇꯝ ꯀꯔꯝꯅ ꯎꯠꯀꯗꯒꯦ ꯍꯣꯟꯏ.
+datetime_example	ꯍꯧꯖꯤꯛꯀꯤ ꯈꯨꯗꯝ: {ex}
+date_order	ꯇꯥꯡꯒꯤ ꯃꯇꯥꯡ
+date_order_dmy	ꯅ/ꯊ/ꯆ
+date_order_mdy	ꯊ/ꯅ/ꯆ
+date_order_ymd	ꯆ-ꯊ-ꯅ
+time_format	ꯄꯨꯡ
+time_format_24h	ꯄꯨꯡ 24
+time_format_12h	ꯄꯨꯡ 12
+attach_bill_photo	ꯕꯤꯜꯒꯤ ꯁꯛꯇꯝ ꯌꯣꯟꯕꯤꯌꯨ
+attach_pdf	PDF ꯌꯣꯟꯕꯤꯌꯨ
+attach_photo	ꯁꯛꯇꯝ ꯌꯣꯟꯕꯤꯌꯨ
+attachments_last_expense	ꯌꯣꯟꯕ (ꯆꯥꯟꯕ ꯑꯔꯣꯏꯕ)
+bank	ꯕꯦꯡꯛ
+bank_in	ꯕꯦꯡꯛ ꯆꯪꯕ
+bank_out	ꯕꯦꯡꯛ ꯊꯣꯔꯛꯄ
+bank_reconciliation	ꯕꯦꯡꯛ ꯆꯨꯝꯅꯕ
+bank_to_till	ꯕꯦꯡꯛ → ꯐꯝ
+book_add_dish	ꯂꯥꯏꯔꯤꯛ — ꯄꯣꯠ ꯍꯥꯞꯆꯤꯟꯕ
+book_opening_credit	ꯂꯥꯏꯔꯤꯛ — ꯍꯧꯔꯤꯕ ꯂꯦꯟꯕ
+branch_name_sell_ph	ꯌꯣꯟꯕ ꯁꯥꯈꯥꯒꯤ ꯃꯤꯡ
+bring_my_book	ꯑꯩꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯄꯨꯔꯛꯎ
+business_tax_id_ph	ꯂꯨꯆꯤꯡꯒꯤ ꯀꯔ ꯃꯁꯛ
+caption_bank	ꯕꯦꯡꯛ
+caption_bills	ꯕꯤꯜ
+caption_outstanding	ꯂꯩꯔꯤꯕ
+caption_payments_today	ꯉꯁꯤꯒꯤ ꯄꯤꯕ
+caption_today	ꯉꯁꯤ
+card_amount_ph	ꯀꯥꯔꯗꯒꯤ ꯁꯦꯟ
+cash_amount_ph	ꯁꯦꯟꯒꯤ ꯆꯥꯡ
+cash_memo	ꯁꯦꯟꯒꯤ ꯋꯥꯍꯩ
+choose_icon	ꯃꯁꯛ ꯈꯟꯕꯤꯌꯨ
+choose_logo	ꯂꯣꯒꯣ ꯈꯟꯕꯤꯌꯨ
+clear_icon	ꯃꯁꯛ ꯁꯦꯡꯗꯣꯛꯎ
+clear_photo	ꯁꯛꯇꯝ ꯁꯦꯡꯗꯣꯛꯎ
+copy_day_book_csv	ꯅꯨꯃꯤꯠꯀꯤ ꯂꯥꯏꯔꯤꯛ CSV ꯀꯣꯄꯤ
+copy_day_close	ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ ꯀꯣꯄꯤ
+copy_items_csv	ꯄꯣꯠ CSV ꯀꯣꯄꯤ
+copy_outstanding_csv	ꯂꯩꯔꯤꯕ CSV ꯀꯣꯄꯤ
+copy_parties_csv	ꯃꯤ CSV ꯀꯣꯄꯤ
+copy_party_ledger_csv	ꯃꯤꯒꯤ ꯂꯥꯏꯔꯤꯛ CSV ꯀꯣꯄꯤ
+copy_receipt	ꯔꯤꯁꯤꯠ ꯀꯣꯄꯤ
+share_whatsapp	WhatsAppꯗ ꯁꯤꯡꯕꯤꯌꯨ
+lan_pages_heading	Wi‑Fiꯗ ꯀꯦꯟꯅꯕꯒꯤ ꯂꯥꯏꯃꯌ
+lan_pages_help	ꯀꯦꯟꯐꯝ ꯑꯁꯤꯒꯤ Wi‑Fiꯗ ꯀꯦꯟꯅꯕꯒꯤ ꯂꯥꯏꯃꯌ ꯎꯠꯐꯝ ꯑꯃꯁꯨꯡ ꯋꯥꯐꯝꯒꯤꯗꯃꯛ ꯊꯕꯛ ꯇꯧꯏ. ꯃꯣꯕꯥꯏꯜ ꯗꯦꯇꯥꯗ ꯂꯩꯕꯁꯤꯡꯅ ꯃꯇꯨꯡꯗ ꯀ꯭ꯂꯥꯎꯗ ꯃꯊꯧ. ꯀꯥꯔꯗ ꯇꯔꯃꯤꯅꯜ ꯅꯠꯇ꯭ꯔꯒ ꯄꯦꯃꯦꯟꯇ ꯂꯤꯡꯛ ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ ꯑꯃꯁꯨꯡ ꯀꯥꯎꯟꯇꯔ ꯊꯤꯡꯍꯟꯗꯦ.
+diag_send_heading	ꯃꯁꯤꯟ ꯑꯁꯤꯗꯒꯤ ꯊꯣꯔꯛꯄ
+crm_heading	ꯀꯦꯟꯅꯕ ꯑꯃꯁꯨꯡ ꯄꯥꯎꯖꯦꯜ
+crm_help	ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ, ꯊꯥꯖꯕ, ꯊꯕꯛ ꯇꯧꯗꯕ ꯑꯃꯁꯨꯡ ꯃꯊꯛꯀꯤ ꯀꯩꯗꯧꯅꯨꯡ — SMS ꯅꯠꯇ꯭ꯔꯒ WhatsApp ꯂꯥꯏꯟ. ꯄꯥꯎꯖꯦꯜꯗ {name} ꯑꯃꯁꯨꯡ {points} ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ. ꯃꯄꯨꯅ ꯊꯥꯕ ꯅꯝꯃꯤ; ꯃꯁꯥꯅ ꯊꯣꯔꯛꯇꯦ.
+crm_queue_sms	SMS ꯂꯥꯏꯟ
+crm_queue_wa	WhatsApp ꯂꯥꯏꯟ
+crm_seg_bday_week	ꯆꯌꯣꯜꯒꯤ ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ
+crm_seg_bday_month	ꯊꯥꯒꯤ ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ
+crm_seg_phone	ꯐꯣꯟ ꯂꯩꯕ
+crm_seg_loyalty	ꯊꯥꯖꯕ
+crm_seg_inactive	ꯊꯕꯛ ꯇꯧꯗꯕ
+crm_seg_top	ꯍꯦꯟꯅ ꯆꯥꯟꯕ
+birthday_ph	ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ (MM-DD ꯅꯠꯇ꯭ꯔꯒ YYYY-MM-DD)
+crm_message_ph	ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ ꯅꯨꯡꯉꯥꯏꯕ {name}! ꯅꯍꯥꯛꯅ ꯄꯣꯏꯟꯇ {points} ꯂꯩ.
+till_apply_redeem	ꯕꯤꯜꯗ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+till_clear_redeem	ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯡꯗꯣꯛꯎ
+till_wallet_topup	ꯋꯥꯂꯦꯠ ꯃꯄꯥꯡꯕꯤꯌꯨ
+till_issue_voucher	ꯚꯥꯎꯆꯔ ꯄꯤꯕꯤꯌꯨ
+till_points_ph	ꯁꯤꯖꯤꯟꯅꯕ ꯄꯣꯏꯟꯇ
+till_wallet_ph	ꯆꯥꯟꯅꯕ ꯋꯥꯂꯦꯠ ꯁꯦꯟ
+till_voucher_code_ph	ꯚꯥꯎꯆꯔ ꯀꯣꯗ
+till_voucher_amt_ph	ꯚꯥꯎꯆꯔ ꯁꯦꯟ (ꯍꯥꯏꯗꯕ = ꯄꯨꯝꯅꯃꯛ)
+till_wallet_topup_ph	ꯋꯥꯂꯦꯠꯇ ꯍꯥꯞꯆꯤꯟꯅꯕ ꯁꯦꯟ
+till_voucher_issue_amt_ph	ꯄꯤꯅꯕ ꯚꯥꯎꯆꯔ ꯁꯦꯟ
+till_voucher_issue_code_ph	ꯚꯥꯎꯆꯔ ꯀꯣꯗ ꯑꯅꯧꯕ
+bulk_price_apply	ꯃꯃꯜ ꯌꯥꯝꯕ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+copy_report	ꯔꯤꯄꯣꯔꯇ ꯀꯣꯄꯤ
+counted_cash_ph	ꯕꯣꯛꯁꯇ ꯂꯤꯁꯤꯡ ꯇꯧꯔꯕ ꯁꯦꯟ
+country_tax	ꯂꯩꯄꯥꯛ ꯑꯃꯁꯨꯡ ꯀꯔ
+create_backup	ꯀꯣꯄꯤ ꯁꯥꯕꯤꯌꯨ
+credit_limit_heading	ꯂꯦꯟꯕꯒꯤ ꯆꯥꯡ (ꯈꯟꯈꯤꯕ / ꯃꯤꯡ ꯄꯤꯔꯕ ꯃꯤ)
+delete_party	ꯈꯟꯈꯤꯕ ꯃꯤ ꯀꯛꯊꯠꯎ
+done_open_books	ꯂꯣꯏꯔꯦ — ꯂꯥꯏꯔꯤꯛ ꯍꯥꯡꯗꯣꯛꯎ
+drawer_count	ꯕꯣꯛꯁ ꯂꯤꯁꯤꯡ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+expense_heading	ꯆꯥꯟꯕ
+export_day	ꯅꯨꯃꯤꯠ ꯊꯣꯔꯛꯄꯤꯌꯨ
+extra_note_bill_ph	ꯕꯤꯜ / ꯌꯣꯟꯕ ꯑꯁꯤꯗ ꯋꯥꯍꯩ ꯍꯦꯟꯕ
+extra_tills_heading	ꯐꯝ ꯍꯦꯟꯕ
+other_devices_help_heading	ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ ꯁꯦꯝꯕꯤꯌꯨ
+other_devices_help	ꯗꯤꯚꯥꯏꯁ ꯑꯁꯤꯗ (Server): ꯑꯇꯣꯞꯄ ꯗꯤꯚꯥꯏꯁ → ꯀꯥꯎꯟꯇꯔ ꯍꯦꯟꯅ ꯌꯥꯕ. ꯄꯦꯌꯔ ꯀꯣꯗ ꯑꯃꯁꯨꯡ Wi‑Fi ꯂꯝ ꯌꯦꯡꯕꯤꯌꯨ. ꯎꯔꯕꯗꯤ ꯑꯇꯣꯞꯄ ꯗꯤꯚꯥꯏꯁ ꯁꯝꯅꯕ ꯌꯥꯕ ꯅꯝꯕꯤꯌꯨ. ꯀꯝꯄ꯭ꯌꯨꯇꯔꯗ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯁꯤꯅ ꯍꯧꯕꯤꯌꯨ ꯅꯝꯕꯤꯌꯨ. ꯑꯇꯣꯞꯄ ꯗꯤꯚꯥꯏꯁ ꯈꯨꯗꯤꯡꯃꯛꯇ: ꯑꯦꯞ ꯊꯝꯕꯤꯌꯨ, ꯈꯣꯡꯖꯦꯜ ꯃꯑꯣꯡ ꯈꯟꯕꯤꯌꯨ, ꯀꯦꯟꯐꯝꯒꯤ Server ꯊꯤꯕꯤꯌꯨ (ꯅꯠꯇ꯭ꯔꯒ ꯂꯝ ꯏꯕꯤꯌꯨ), ꯄꯦꯌꯔ ꯀꯣꯗ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ, ꯍꯧꯖꯤꯛ ꯄꯦꯌꯔ. Wi‑Fi ꯇꯣꯛꯄꯗ ꯑꯣꯔꯗꯔ ꯗꯤꯚꯥꯏꯁꯇ ꯂꯩ ꯑꯃꯁꯨꯡ Server ꯄꯥꯎꯈꯨꯝ ꯄꯤꯔꯛꯄꯗ ꯆꯠꯏ. ꯄ꯭ꯔꯤꯟꯇꯔ ꯍꯦꯟꯅ Serverꯗ ꯊꯝꯃꯤ (ꯁꯦꯝꯐꯝ → ꯄ꯭ꯔꯤꯟꯇꯔ) — ꯀꯥꯎꯟꯇꯔ ꯍꯦꯟꯅꯅ ꯕꯤꯜ ꯃꯐꯝ ꯑꯗꯨꯗ ꯊꯥꯏ.
+forget_shop	ꯀꯦꯟꯐꯝ ꯑꯁꯤ ꯀꯥꯎꯕꯤꯌꯨ
+goods_received	ꯄꯣꯠ ꯐꯪꯈꯤ
+import_day	ꯅꯨꯃꯤꯠ ꯆꯪꯍꯟꯕꯤꯌꯨ
+import_items_csv_plain	ꯄꯣꯠ CSV ꯆꯪꯍꯟꯕꯤꯌꯨ…
+import_parties_csv	ꯃꯤ CSV ꯆꯪꯍꯟꯕꯤꯌꯨ…
+item_name	ꯄꯣꯠꯀꯤ ꯃꯤꯡ
+login_id_ph	ꯁꯤꯖꯤꯟꯅꯔꯤꯕꯒꯤ ꯃꯤꯡ
+mark_cleared	ꯁꯦꯡꯗꯣꯛꯈꯤ ꯍꯥꯌꯅ ꯃꯥꯏꯊꯤꯜ ꯄꯤꯕꯤꯌꯨ
+new_party_clear	ꯃꯤ ꯑꯅꯧꯕ (ꯐꯣꯔꯝ ꯁꯦꯡꯗꯣꯛꯎ)
+new_party_kind_supplier_ph	ꯃꯤ ꯑꯅꯧꯕꯒꯤ ꯃꯈꯜ (ꯄꯤꯔꯤꯕ)
+next_order	ꯌꯥꯕ ꯃꯊꯪ (ꯐꯝ ꯁꯦꯡꯗꯣꯛꯎ)
+note_gstin_ph	ꯋꯥꯍꯩ / GSTIN / ꯋꯥꯔꯦꯞ ꯅꯤꯡꯁꯤꯡꯕ
+notes_attach_party	ꯋꯥꯍꯩ ꯑꯃꯁꯨꯡ ꯌꯣꯟꯕ (ꯈꯟꯈꯤꯕ ꯃꯤ)
+notes_attach_sale	ꯋꯥꯍꯩ ꯑꯃꯁꯨꯡ ꯌꯣꯟꯕ (ꯈꯟꯈꯤꯕ ꯌꯣꯟꯕ)
+on_account_ap	ꯑꯦꯀꯥꯎꯟꯇꯇ (AP)
+org_optional_ph	ꯂꯨꯞ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+paid_by	ꯄꯤꯔꯤꯕ
+paid_now	ꯍꯧꯖꯤꯛ ꯄꯤꯔꯦ
+pair_now	ꯍꯧꯖꯤꯛ ꯄꯦꯌꯔ
+pairing_code_ph	ꯄꯦꯌꯔ ꯀꯣꯗ
+party_name_selected_ph	ꯃꯤꯒꯤ ꯃꯤꯡ (ꯅꯠꯇ꯭ꯔꯒ ꯈꯟꯈꯤꯕ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ)
+password_ph	ꯄꯥꯁꯋꯥꯔꯗ
+pay_ap_card	AP ꯀꯥꯔꯗꯅ ꯄꯤꯕꯤꯌꯨ
+pay_ap_cash	AP ꯁꯦꯟꯅ ꯄꯤꯕꯤꯌꯨ
+pay_ap_heading	ꯑꯩꯈꯣꯌꯅ ꯂꯦꯟꯕ ꯄꯤꯕꯤꯌꯨ (AP)
+pay_ap_upi	AP UPIꯅ ꯄꯤꯕꯤꯌꯨ
+pay_selected_heading	ꯈꯟꯈꯤꯕ ꯄꯤꯕꯤꯌꯨ (ꯂꯦꯟꯕ ꯂꯣꯏꯁꯤꯟꯕ / ꯃꯃꯥꯡ ꯁꯦꯟ ꯂꯧꯕꯤꯌꯨ)
+print_open	ꯄ꯭ꯔꯤꯟꯇ / ꯍꯥꯡꯗꯣꯛꯎ
+reason_amend_ph	ꯁꯦꯝꯕ / ꯇꯣꯛꯄ / ꯍꯟꯕꯤꯔꯛꯄꯒꯤ ꯔꯤꯖꯟ
+reason_note_ph	ꯔꯤꯖꯟ / ꯋꯥꯍꯩ (ꯃꯥꯡꯈꯤ, ꯂꯤꯁꯤꯡ, …)
+record_day_close	ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ ꯏꯕꯤꯌꯨ
+business_day	«ꯉꯁꯤ» ꯑꯁꯤ ꯀꯗꯥꯏꯗꯥ ꯔꯤꯁꯦꯠ ꯇꯧꯕꯒꯦ?
+business_day_help	«ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ ꯐꯥꯑꯣꯕꯥ»ꯅꯥ «ꯅꯨꯃꯤꯠꯀꯤ ꯂꯥꯏꯔꯤꯛ» ꯑꯁꯤ ꯅꯨꯃꯤꯗꯥꯡꯋꯥꯏꯔꯃꯒꯤ ꯃꯇꯨꯡꯗꯥ ꯆꯠꯂꯤ, ꯅꯍꯥꯛꯅꯥ ꯅꯨꯃꯤꯠ ꯑꯗꯨ ꯂꯣꯏꯔꯕꯥ ꯔꯦꯀꯣꯔꯗ ꯇꯧꯗ꯭ꯔꯤꯐꯥꯑꯣꯕꯥ. «ꯅꯨꯃꯤꯗꯥꯡꯋꯥꯏꯔꯃꯗꯥ» ꯂꯣꯀꯦꯜ ꯇꯥꯏꯃꯒꯤ ꯄꯨꯡ ꯰꯰:꯰꯰ꯗꯥ ꯀꯀꯊꯠꯂꯤ꯫
+biz_day_until_close	ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ ꯐꯥꯑꯣꯕꯥ
+biz_day_midnight	ꯅꯨꯃꯤꯗꯥꯡꯋꯥꯏꯔꯃꯗꯥ
+business_day_saved	ꯕꯤꯖꯤꯅꯦꯁ ꯗꯦ ꯁꯦꯇꯤꯡ ꯁꯦꯚ ꯇꯧꯈ꯭ꯔꯦ
+report_day_lens	«ꯉꯁꯤ» ꯑꯁꯤꯒꯨꯝꯅꯥ ꯎꯠꯀꯅꯤ
+report_day_lens_help	ꯃꯁꯤꯅꯥ ꯚꯤꯎ ꯑꯗꯨ ꯈꯛꯇꯃꯛ ꯍꯣꯡꯗꯣꯀꯏ — «ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ»ꯅꯥ «ꯉꯁꯤ» ꯔꯤꯁꯦꯠ ꯇꯧꯕꯥ ꯃꯇꯃꯗꯥ ꯍꯣꯡꯗꯦ꯫ «ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ»ꯅꯥ ꯑꯔꯣꯏꯕꯥ ꯅꯨꯃꯤꯠ ꯂꯣꯏꯔꯕꯥ ꯃꯇꯨꯡꯗꯥ ꯆꯠꯂꯤ; «ꯅꯨꯃꯤꯗꯥꯡꯋꯥꯏꯔꯃꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯑꯦꯟ.ꯗꯤ.ꯑꯦ» ꯂꯣꯀꯦꯜ ꯇꯥꯏꯃꯒꯤ ꯄꯨꯡ ꯰꯰:꯰꯰ꯗꯥ ꯀꯀꯊꯠꯂꯤ꯫
+report_lens_day_close	ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ
+report_lens_midnight	ꯅꯨꯃꯤꯗꯥꯡꯋꯥꯏꯔꯃꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ ꯑꯦꯟ.ꯗꯤ.ꯑꯦ
+refresh_from_shop	ꯀꯦꯟꯐꯝꯗꯒꯤ ꯑꯅꯧ ꯇꯧꯕꯤꯌꯨ
+refund	ꯁꯦꯟ ꯍꯟꯕꯤꯔꯛꯎ
+remove_selected	ꯈꯟꯈꯤꯕ ꯂꯣꯠꯎ
+request_bill	ꯕꯤꯜ ꯍꯪꯕꯤꯌꯨ
+restaurant_name_ph	ꯀꯦꯟꯐꯝꯒꯤ ꯃꯤꯡ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+restore_backup	ꯀꯣꯄꯤ ꯍꯟꯕꯤꯔꯛꯎ
+role_both	ꯑꯅꯤꯃꯛ
+role_admin	ꯑꯦꯗꯃꯤꯟ
+role_cashier	ꯁꯦꯟ ꯌꯦꯡꯕ
+role_customer	ꯀꯦꯟꯅꯕ
+role_manager	ꯃꯄꯨꯔꯣꯏ
+history_retention	ꯂꯨꯆꯤꯡꯒꯤ ꯄꯨꯌꯥ
+history_retention_help	ꯍꯧꯔꯥꯛꯄ ꯌꯣꯟꯕ ꯑꯃꯁꯨꯡ ꯍꯧꯔꯥꯛꯄ ꯇꯤꯀꯦꯠ ꯃꯁꯥꯃꯛꯅ ꯍꯥꯎꯗꯣꯛꯏ. ꯍꯤꯗꯥꯛ, ꯊꯕꯛ ꯇꯧꯔꯤꯕ ꯑꯃꯁꯨꯡ ꯁꯦꯝꯐꯝ ꯂꯩ. ꯍꯧꯖꯤꯛ ꯍꯥꯎꯗꯣꯛꯄꯅ ꯂꯣꯟꯊꯣꯛ ꯈꯨꯗꯤꯡꯃꯛ ꯂꯧꯊꯣꯛꯏ ꯑꯃꯁꯨꯡ ꯁꯦꯝꯐꯝ ꯊꯝꯃꯤ.
+history_off	ꯊꯝꯕꯤꯌꯨ
+history_day_close	ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ ꯃꯇꯝꯗ
+history_after_hours	ꯄꯨꯡꯒꯤ ꯃꯇꯨꯡꯗ
+history_hours_ph	ꯄꯨꯡ (1–168, ꯃꯔꯨ 4)
+history_hours_save	ꯄꯨꯡ ꯊꯝꯕꯤꯌꯨ
+history_clear_now	ꯄꯨꯌꯥ ꯍꯧꯖꯤꯛ ꯁꯦꯡꯗꯣꯛꯎ
+history_hours_saved	ꯄꯨꯌꯥꯒꯤ ꯄꯨꯡ ꯊꯝꯂꯦ
+rollup	ꯈꯣꯝꯖꯤꯟꯕ
+save_brand	ꯃꯤꯡ ꯊꯝꯕꯤꯌꯨ
+save_business_id	ꯂꯨꯆꯤꯡꯒꯤ ꯃꯁꯛ ꯊꯝꯕꯤꯌꯨ
+save_features	ꯊꯝꯎ
+save_features_named	{name} ꯊꯝꯕꯤꯌꯨ
+save_features_ok	{name}ꯒꯤ ꯁꯦꯝꯕ ꯊꯝꯂꯦ
+save_names	ꯃꯤꯡ ꯊꯝꯕꯤꯌꯨ
+second_way	ꯂꯝ ꯑꯅꯤꯁꯨꯕ
+server_ip_ph	Server IP (ꯈꯨꯗꯝ 192.168.1.10)
+set_credit_limit	ꯆꯥꯡ ꯃꯤꯗ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+set_login_selected	ꯆꯪꯕ ꯈꯟꯈꯤꯕꯗ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+set_login_named	ꯆꯪꯕ {name}ꯗ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+shop	ꯀꯦꯟꯐꯝ
+show	ꯎꯠꯂꯨ
+spreadsheet_csv	ꯁ꯭ꯞꯔꯦꯗꯁꯤꯠ (CSV)
+start_fresh	ꯑꯅꯧ ꯍꯧꯕꯤꯌꯨ
+stop_extra_tills	ꯐꯝ ꯍꯦꯟꯕ ꯊꯤꯡꯕꯤꯌꯨ
+backup_auto	ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯃꯛꯇ ꯃꯁꯥꯅ ꯀꯣꯄꯤ · ꯑꯔꯣꯏꯕ {when} · ꯅꯨꯃꯤꯠ 14 ꯍꯥꯟꯅ {dir}ꯗ ꯊꯝꯃꯤ.
+backup_auto_none	ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯃꯛꯇ ꯃꯁꯥꯅ ꯀꯣꯄꯤ — ꯑꯍꯥꯟꯕ ꯃꯇꯝ ꯈꯔꯥꯗ ꯆꯠꯒꯅꯤ.
+backup_copy_to	ꯀꯣꯄꯤ {dir}ꯗꯁꯨ ꯆꯠꯏ.
+backup_copy_btn	ꯀꯣꯄꯤ ꯐꯣꯜꯗꯔꯗꯁꯨ ꯄꯨꯕꯤꯌꯨ…
+autostart_off	ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯁꯤꯒ ꯍꯧꯕꯤꯌꯨ
+autostart_on	ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯁꯤꯒ ꯍꯧꯏ ✓ — ꯅꯝꯃꯨ, ꯊꯤꯡꯅꯕ
+autostart_done_on	ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯁꯤ ꯍꯧꯔꯕ ꯃꯇꯝꯗ ꯑꯦꯞ ꯍꯥꯡꯗꯣꯛꯏ — ꯃꯤ ꯇꯥꯔꯕ ꯃꯇꯨꯡꯗ ꯀꯦꯟꯐꯝꯒꯤ server ꯍꯟꯕꯤꯔꯛꯏ.
+autostart_done_off	ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯁꯤ ꯍꯧꯔꯕ ꯃꯇꯝꯗ ꯑꯦꯞ ꯍꯥꯡꯗꯣꯛꯇꯦ.
+device_forgotten	ꯀꯦꯟꯐꯝꯅ ꯃꯁꯤꯟ ꯑꯁꯤ ꯀꯥꯎꯔꯦ — ꯀꯦꯟꯐꯝꯒꯤ ꯍꯧꯖꯤꯛꯀꯤ ꯀꯣꯗꯒ ꯍꯟꯅ ꯄꯦꯌꯔ. ꯉꯥꯏꯔꯤꯕ ꯌꯥꯕ ꯊꯝꯃꯤ.
+lan_offline	ꯀꯦꯟꯐꯝꯒꯤ server ꯌꯧꯕ ꯉꯝꯗꯦ
+forget_device	ꯀꯥꯎꯕꯤꯌꯨ
+last_seen	ꯎꯈꯤ
+copy_pair_code	ꯄꯦꯌꯔ ꯀꯣꯗ ꯀꯣꯄꯤ
+new_pair_code	ꯄꯦꯌꯔ ꯀꯣꯗ ꯑꯅꯧꯕ
+pair_finishing	ꯄꯦꯌꯔ ꯂꯣꯏꯔꯤ… ꯀꯦꯟꯐꯝꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯁꯤꯖꯤꯟꯅꯔꯤ
+pair_opening	ꯐꯝ ꯍꯥꯡꯗꯣꯛꯂꯤ…
+lan_offline_waiting	ꯀꯦꯟꯐꯝꯒꯤ server ꯌꯧꯕ ꯉꯝꯗꯦ · {n} ꯉꯥꯏꯔꯤ
+lan_connecting	ꯀꯦꯟꯐꯝꯗ ꯌꯣꯟꯂꯤ…
+lan_live	ꯍꯧꯖꯤꯛ
+lan_sending	{n} ꯊꯥꯔꯤ
+lan_sign_in_to_send	ꯍꯟꯅ ꯆꯪꯂꯛꯎ, {n} ꯊꯥꯅꯕ
+lan_pair_again	ꯃꯁꯤꯟ ꯑꯁꯤ ꯍꯟꯅ ꯄꯦꯌꯔ
+lan_update_app	ꯑꯦꯞ ꯑꯅꯧ ꯇꯧꯕꯤꯌꯨ — ꯃꯁꯤꯟ ꯑꯁꯤ ꯑꯃꯁꯨꯡ ꯀꯦꯟꯐꯝꯒꯤ serverꯒꯤ ꯚꯔꯖꯟ ꯇꯣꯈꯥꯏ
+allow_firewall	ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ ꯌꯣꯟꯕ ꯌꯥꯕꯤꯌꯨ
+firewall_blocked	ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯁꯤꯒꯤ ꯐꯥꯌꯔꯋꯥꯜꯅ ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ ꯊꯤꯡꯂꯤ — ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ ꯌꯣꯟꯕ ꯌꯥꯕꯤꯌꯨ ꯅꯝꯃꯨ.
+firewall_waiting	ꯑꯦꯗꯃꯤꯟꯒꯤ ꯍꯪꯕ ꯉꯥꯏꯔꯤ…
+lan_join_help	ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄꯗ: ꯈꯣꯡꯖꯦꯜ ꯃꯣꯗ → ꯀꯦꯟꯐꯝꯒꯤ server ꯊꯤꯕꯤꯌꯨ (ꯅꯠꯇ꯭ꯔꯒ {addr} ꯏꯕꯤꯌꯨ) → ꯄꯦꯌꯔ ꯀꯣꯗ {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	ꯃꯁꯤꯟ ꯑꯁꯤ Wi‑Fiꯗ ꯌꯣꯟꯕꯤꯌꯨ, ꯑꯦꯗ꯭ꯔꯦꯁ ꯐꯪꯅꯕ.
+lan_not_listening	ꯃꯁꯤꯟ ꯌꯥꯗꯦ (ꯄꯣꯔꯇ {port} ꯁꯤꯖꯤꯟꯅꯔꯤ). ꯑꯦꯞ ꯍꯟꯅ ꯍꯧꯕꯤꯌꯨ.
+lan_tills_off	ꯐꯝ ꯍꯦꯟꯕ ꯊꯤꯡꯂꯦ. ꯌꯥꯕꯤꯌꯨ, ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ ꯌꯥꯎꯅꯕ.
+paired_with	ꯄꯦꯌꯔ ꯇꯧꯔꯦ · {url}
+not_paired	ꯄꯦꯌꯔ ꯇꯧꯗꯦ
+choose_device_use	Server ꯅꯠꯇ꯭ꯔꯒ ꯈꯣꯡꯖꯦꯜ ꯈꯟꯕꯤꯌꯨ.
+paired_note	ꯄꯦꯌꯔ ꯇꯧꯔꯦ. ꯍꯥꯡꯗꯣꯛꯎ, ꯌꯣꯟꯅꯕ, ꯅꯠꯇ꯭ꯔꯒ ꯑꯔꯣꯏꯕꯒꯤꯗꯃꯛ ꯑꯅꯧ ꯇꯧꯕꯤꯌꯨ.
+last_update_at	ꯑꯅꯧ ꯇꯧꯕ ꯑꯔꯣꯏꯕ: {time}.
+pair_intro	server ꯊꯤꯕꯤꯌꯨ, ꯅꯠꯇ꯭ꯔꯒ ꯃꯁꯤꯒꯤ ꯑꯦꯗ꯭ꯔꯦꯁ ꯑꯃꯁꯨꯡ ꯄꯦꯌꯔ ꯀꯣꯗ ꯏꯕꯤꯌꯨ.
+queue_waiting	ꯀꯦꯟꯐꯝ ꯌꯧꯅꯕ ꯉꯥꯏꯔꯤ ({n}):
+queue_tries	ꯃꯇꯝ {n} ꯍꯣꯠꯅꯈꯤ · ꯄꯥꯎꯈꯨꯝ ꯑꯔꯣꯏꯕ: {e}
+save_backup_copy	ꯀꯣꯄꯤ ꯊꯝꯕꯤꯌꯨ…
+backup_copy_saved	ꯀꯣꯄꯤ ꯊꯝꯂꯦ — ꯃꯁꯤꯟ ꯑꯁꯤꯒꯤ ꯃꯄꯥꯟꯗ ꯊꯝꯕꯤꯌꯨ (USB ꯅꯠꯇ꯭ꯔꯒ ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ)
+backup_copy_overdue	ꯅꯨꯃꯤꯠ {n} ꯃꯁꯤꯟ ꯑꯁꯤꯗꯒꯤ ꯀꯣꯄꯤ ꯊꯣꯔꯛꯇꯦ — ꯁꯦꯝꯐꯝ → ꯀꯣꯄꯤ
+backup_copy_failed	ꯀꯣꯄꯤ ꯃꯐꯝ ꯑꯗꯨꯗ ꯊꯝꯕ ꯉꯝꯗꯦ — ꯐꯝ ꯑꯇꯣꯞꯄ ꯈꯟꯕꯤꯌꯨ
+clock_off	ꯃꯁꯤꯟ ꯑꯁꯤꯒꯤ ꯄꯨꯡ ꯀꯦꯟꯐꯝꯒꯤ serverꯗꯒꯤ ꯃꯤꯅꯤꯠ {min} ꯇꯣꯈꯥꯏ — ꯃꯁꯤꯟ ꯑꯁꯤꯗ ꯃꯇꯝ ꯆꯨꯝꯕ ꯊꯝꯕꯤꯌꯨ
+printers_heading	ꯄ꯭ꯔꯤꯟꯇꯔ
+printers_help	ꯄ꯭ꯔꯤꯟꯇꯔ ꯊꯤꯕꯤꯌꯨ, ꯈꯟꯅꯕ ꯑꯃ ꯅꯝꯕꯤꯌꯨ, ꯃꯇꯨꯡꯗ ꯗꯤꯚꯥꯏꯁ ꯑꯗꯨꯗꯒꯤ ꯈꯛꯇꯅ ꯆꯦꯛꯁꯤꯟꯕ ꯂꯃꯥꯏ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯕꯤꯌꯨ. ꯕꯤꯜ ꯄ꯭ꯔꯤꯟꯇꯔ: ꯕꯤꯜ ꯑꯃꯁꯨꯡ ꯁ꯭ꯂꯤꯞ ꯃꯑꯣꯡ → ꯕꯤꯜ.
+printers_host_only	ꯄ꯭ꯔꯤꯟꯇꯔ ꯀꯦꯟꯐꯝꯒꯤ ꯗꯤꯚꯥꯏꯁꯇ (Server) ꯊꯝꯃꯤ. ꯀꯥꯎꯟꯇꯔ ꯑꯁꯤꯅ ꯕꯤꯜ ꯑꯃꯁꯨꯡ ꯍꯧꯔꯥꯛꯄ ꯇꯤꯀꯦꯠ ꯃꯐꯝ ꯑꯗꯨꯗ ꯊꯥꯏ — ꯊꯤꯕ / ꯍꯥꯞꯆꯤꯟꯕ / ꯊꯕꯛ ꯄꯤꯕ Serverꯗ ꯂꯩ. ꯆꯦꯛꯁꯤꯟꯕ ꯂꯃꯥꯏ ꯑꯃꯁꯨꯡ ꯕꯤꯜ ꯄ꯭ꯔꯤꯟꯇ ꯆꯥꯎꯕꯥꯟ Serverꯗ ꯆꯠꯏ.
+printers_find_heading	ꯄ꯭ꯔꯤꯟꯇꯔ ꯊꯤꯕꯤꯌꯨ
+printers_find_tip	ꯊꯤꯕꯅ ꯃꯁꯤꯟ ꯑꯁꯤ ꯌꯦꯡꯏ, ꯂꯤꯁ꯭ꯇ ꯑꯅꯧ ꯊꯝꯃꯤ.
+printers_pool_empty	(ꯍꯧꯖꯤꯛ ꯂꯩꯇꯦ — ꯊꯤꯕꯤꯌꯨ ꯅꯝꯃꯨ)
+printer_assign_dd	ꯑꯁꯣꯌꯕ ꯄ꯭ꯔꯤꯟꯇꯔ: {place}
+printer_assign_pick	ꯑꯁꯣꯌꯕ ꯄ꯭ꯔꯤꯟꯇꯔ ꯈꯟꯕꯤꯌꯨ
+printer_profile_heading	ꯁꯦꯝꯗꯣꯛ
+vp_delivery_heading	ꯌꯧꯍꯟꯕ
+vp_delivery_help	ꯚꯔꯆꯨꯑꯦꯜ ꯄ꯭ꯔꯤꯟꯇꯔ ꯑꯁꯤꯅ ꯊꯕꯛ ꯀꯔꯝꯅ ꯊꯥꯏ — OS ꯂꯥꯏꯔꯤꯛ, ꯔꯣ ꯕꯥꯏꯠ, ꯅꯠꯇ꯭ꯔꯒ ESC/POS. ꯁ꯭ꯂꯤꯞꯀꯤ ꯋꯥꯐꯝ (ꯃꯌꯦꯛ ꯆꯥꯎꯕꯥꯟ, ꯀꯣꯟꯕ, ꯃꯥꯔꯖꯤꯟ) ꯕꯤꯜ / ꯁ꯭ꯂꯤꯞ ꯃꯑꯣꯡꯅ ꯂꯦꯞꯏ, ꯃꯐꯝ ꯑꯁꯤꯗ ꯅꯠꯇꯦ.
+vp_delivery_spooler	ꯁꯤꯁ꯭ꯇꯦꯝ ꯂꯥꯏꯔꯤꯛ (ꯁꯤꯁ꯭ꯇꯦꯝ ꯂꯥꯏꯟ)
+vp_delivery_escpos	ESC/POS ꯑꯁꯥꯕ ꯄꯥꯎꯖꯦꯜ
+virtual_printer_new	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯑꯅꯧꯕ
+virtual_printer_selected	“{name}” ꯁꯦꯝꯂꯤ — ꯂꯤꯁ꯭ꯇꯇ ꯑꯇꯣꯞꯄ ꯅꯝꯃꯨ, ꯍꯣꯡꯗꯣꯛꯅꯕ
+config_layout_portrait	ꯂꯦꯡꯗꯣꯛꯄ
+config_layout_landscape	ꯄꯥꯏꯕ
+config_send_os	ꯁꯤꯁ꯭ꯇꯦꯝ ꯂꯥꯏꯟ
+config_send_escpos	ESC/POS
+virtual_printers_heading	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ
+virtual_printers_empty	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯍꯧꯖꯤꯛ ꯂꯩꯇꯦ — ꯃꯈꯥꯗ ꯆꯥꯡ ꯊꯝꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯊꯝꯕꯤꯌꯨ. ꯂꯩꯔꯕ ꯃꯇꯨꯡꯗ ꯂꯤꯁ꯭ꯇꯇ ꯑꯃ ꯅꯝꯃꯨ, ꯁꯦꯝꯅꯕ.
+virtual_printer_name_ph	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝꯒꯤ ꯃꯤꯡ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+virtual_printer_create	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯁꯥꯕꯤꯌꯨ
+virtual_printer_save	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯊꯝꯕꯤꯌꯨ
+virtual_printer_delete	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯀꯛꯊꯠꯎ
+virtual_printer_created	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ “{name}” ꯁꯥꯔꯦ
+virtual_printer_deleted	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ “{name}” ꯀꯛꯈꯤ
+virtual_printer_updated	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯑꯅꯧ ꯇꯧꯔꯦ
+virtual_printer_updated_named	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ “{name}” ꯑꯅꯧ ꯇꯧꯔꯦ
+virtual_draft_layout	ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯃꯊꯪꯒꯤꯗꯃꯛ ꯆꯥꯡ ꯊꯝꯂꯦ
+virtual_need_real	ꯑꯁꯣꯌꯕ ꯄ꯭ꯔꯤꯟꯇꯔ ꯍꯧꯖꯤꯛ ꯈꯟꯕꯤꯌꯨ
+virtual_need_select	ꯀꯛꯅꯕ ꯄ꯭ꯔꯤꯟꯇꯔ ꯃꯤꯇꯝ ꯈꯟꯕꯤꯌꯨ
+real_printer_selected	ꯈꯟꯈꯤ: {name}
+route_editing	ꯁꯦꯝꯂꯤ: {name}
+route_cleared	{name} ꯁꯦꯡꯗꯣꯛꯈꯤ
+route_tap_selected	ꯈꯟꯈꯤ
+printer_target_ph	ꯁꯤꯁ꯭ꯇꯦꯝ ꯄ꯭ꯔꯤꯟꯇꯔꯒꯤ ꯃꯤꯡ ꯅꯠꯇ꯭ꯔꯒ host:9100
+printer_target_default	ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯁꯤꯒꯤ ꯃꯔꯨ ꯄ꯭ꯔꯤꯟꯇꯔ (ꯑꯦꯗ꯭ꯔꯦꯁ ꯍꯥꯏꯗꯕ)
+route_bill	ꯕꯤꯜ
+station_print_pick_first	ꯑꯍꯥꯟꯕꯗ ꯗꯤꯁꯄꯦꯟꯁꯔꯤ ꯁꯔꯨꯛ ꯈꯟꯕꯤꯌꯨ
+bill_printers_dd	ꯕꯤꯜꯒꯤ ꯄ꯭ꯔꯤꯟꯇꯔ
+bill_printers_dd_n	ꯕꯤꯜꯒꯤ ꯄ꯭ꯔꯤꯟꯇꯔ {n} · ꯅꯝꯃꯨ, ꯍꯣꯡꯗꯣꯛꯅꯕ
+printer_mode_first	ꯊꯕꯛ ꯇꯧꯕ ꯑꯍꯥꯟꯕ
+printer_mode_all	ꯄꯨꯝꯅꯃꯛꯇ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯕꯤꯌꯨ
+station_vp_attached	ꯄ꯭ꯔꯤꯟꯇꯔ ꯌꯣꯟꯈꯤ
+station_vp_detached	ꯄ꯭ꯔꯤꯟꯇꯔ ꯐꯝꯂꯝꯗꯒꯤ ꯂꯣꯠꯈꯤ
+print_test_page	ꯇꯦꯁ꯭ꯇ ꯂꯃꯥꯏ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯕꯤꯌꯨ
+no_printer_assigned	ꯄ꯭ꯔꯤꯟꯇꯔ ꯂꯩꯇꯦ
+test_page_pick_first	ꯇꯦꯁ꯭ꯇ ꯂꯃꯥꯏꯒꯤꯗꯃꯛ ꯄ꯭ꯔꯤꯟꯇꯔ ꯍꯧꯖꯤꯛ ꯈꯟꯕꯤꯌꯨ — ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯇꯦꯁ꯭ꯇ ꯂꯃꯥꯏ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯕꯤꯌꯨ
+test_printers_dd	ꯇꯦꯁ꯭ꯇ ꯂꯃꯥꯏꯒꯤ ꯄ꯭ꯔꯤꯟꯇꯔ
+test_printers_dd_n	ꯇꯦꯁ꯭ꯇ ꯂꯃꯥꯏꯒꯤ ꯄ꯭ꯔꯤꯟꯇꯔ {n} · ꯅꯝꯃꯨ, ꯍꯣꯡꯗꯣꯛꯅꯕ
+test_printer_picked	ꯇꯦꯁ꯭ꯇ: {name}
+test_printer_cleared	ꯇꯦꯁ꯭ꯇ ꯇꯧꯗꯦ: {name}
+test_page_sent_n	ꯇꯦꯁ꯭ꯇ ꯂꯃꯥꯏ ꯄ꯭ꯔꯤꯟꯇꯔ {n}ꯗ ꯊꯥꯔꯦ
+printers_saved	ꯊꯝꯂꯦ
+test_page_sent_one	ꯇꯦꯁ꯭ꯇ ꯂꯃꯥꯏ {name}ꯗ ꯊꯥꯔꯦ — ꯄ꯭ꯔꯤꯟꯇꯔ ꯑꯗꯨ ꯌꯦꯡꯕꯤꯌꯨ
+printers_found	{n} ꯐꯪꯈꯤ: {list}
+printers_find_synced	{n} ꯐꯪꯈꯤ — {new} ꯑꯅꯧꯕ
+printer_already_added	ꯍꯥꯞꯆꯤꯟꯈ꯭ꯔꯦ
+printer_already_saved	ꯊꯝꯈ꯭ꯔꯦ: {name}
+find_printers	ꯄ꯭ꯔꯤꯟꯇꯔ ꯊꯤꯕꯤꯌꯨ
+printers_looking	ꯊꯤꯔꯤ…
+saving_printer	ꯄ꯭ꯔꯤꯟꯇꯔ ꯍꯥꯞꯆꯤꯟꯂꯤ…
+cancelled	ꯀꯦꯟꯁꯦꯜ ꯇꯧꯈ꯭ꯔꯦ
+press_back_again_exit	ꯊꯣꯛꯅꯕ ꯍꯟꯅ “ꯍꯟꯖꯤꯜꯂꯨ” ꯅꯝꯃꯨ
+printers_tap_find	ꯊꯤꯕꯤꯌꯨ ꯅꯝꯃꯨ, ꯃꯁꯤꯟ ꯑꯁꯤꯅ ꯁꯤꯖꯤꯟꯅꯕ ꯌꯥꯕ ꯄ꯭ꯔꯤꯟꯇꯔ ꯂꯤꯁ꯭ꯇ ꯎꯠꯅꯕ.
+printers_none_found	ꯐꯪꯗꯦ — ꯁꯤꯁ꯭ꯇꯦꯝ ꯄ꯭ꯔꯤꯟꯇꯔꯒꯤ ꯃꯤꯡ ꯅꯠꯇ꯭ꯔꯒ IP ꯏꯕꯤꯌꯨ (ꯈꯨꯗꯝ 192.168.1.50).
+printer_from_find	{name} ꯍꯥꯞꯆꯤꯟꯈꯤ
+queue_refused	ꯀꯦꯟꯐꯝꯅ ꯌꯥꯗꯦ ({n}) — ꯈꯨꯗꯤꯡꯃꯛ ꯌꯣꯟꯕꯒꯤ ꯐꯝꯗ ꯌꯦꯡꯕꯤꯌꯨ:
+clear_not_accepted	ꯌꯦꯡꯈꯤ — ꯂꯤꯁ꯭ꯇ ꯑꯁꯤ ꯁꯦꯡꯗꯣꯛꯎ
+device_name_ph	ꯃꯁꯤꯟ ꯑꯁꯤꯒꯤ ꯃꯤꯡ
+lan_last_update	ꯑꯅꯧ ꯇꯧꯕ ꯑꯔꯣꯏꯕ {time}
+lan_not_accepted	{n} ꯌꯥꯗꯦ
+connected_now	ꯍꯧꯖꯤꯛ ꯌꯣꯟꯂꯦ
+backup_failed	ꯃꯁꯥ ꯀꯣꯄꯤ ꯑꯔꯣꯏꯕ ꯃꯥꯏ ꯄꯥꯛꯇꯦ: {e}
+backup_overdue	ꯅꯨꯃꯤꯠ {n} ꯀꯣꯄꯤ ꯂꯩꯇꯦ — ꯃꯁꯤꯟ ꯑꯁꯤꯗ ꯑꯦꯞ ꯍꯥꯡꯗꯣꯛꯂꯨ, ꯀꯣꯄꯤ ꯇꯧꯕ ꯉꯝꯅꯕ.
+disk_low	ꯃꯁꯤꯟ ꯑꯁꯤꯗ MB {mb}ꯈꯛꯇ ꯂꯩꯔꯦ — ꯀꯣꯄꯤ ꯊꯨꯅ ꯃꯥꯏ ꯄꯥꯛꯇꯔꯣꯏ. ꯐꯝ ꯍꯥꯏꯗꯕ ꯁꯦꯝꯕꯤꯌꯨ.
+connection_to_shop	ꯀꯦꯟꯐꯝꯒꯤ ꯌꯣꯟꯕ
+supplier_name_ph	ꯄꯤꯔꯤꯕꯒꯤ ꯃꯤꯡ (ꯅꯠꯇ꯭ꯔꯒ ꯃꯤ)
+supplier_ph	ꯄꯤꯔꯤꯕ
+switch_device	ꯃꯁꯤꯟ ꯑꯁꯤ ꯍꯣꯡꯗꯣꯛꯎ
+take_payment	ꯄꯤꯕ ꯂꯧꯕꯤꯌꯨ
+tax_added_till	{tax} ꯃꯄꯥꯟ
+tax_inside_price	{tax} ꯃꯅꯨꯡ
+tax_invoice	ꯀꯔꯒꯤ ꯕꯤꯜ
+till_to_bank	ꯐꯝ → ꯕꯦꯡꯛ
+units_heading	ꯌꯨꯅꯤꯠ
+unlock_after_pairing	PIN ꯏꯕꯤꯌꯨ
+unlock_with_login	ꯆꯪꯕꯅ ꯍꯥꯡꯗꯣꯛꯎ
+unmark	ꯃꯥꯏꯊꯤꯜ ꯂꯣꯠꯎ
+update_my_password	ꯑꯩꯒꯤ ꯄꯥꯁꯋꯥꯔꯗ ꯑꯅꯧ ꯇꯧꯕꯤꯌꯨ
+update_my_pin	ꯑꯩꯒꯤ ꯆꯪꯕ ꯑꯅꯧ ꯇꯧꯕꯤꯌꯨ
+duress_heading	ꯑꯔꯥꯟꯕ ꯍꯥꯡꯗꯣꯛꯄ PIN (ꯃꯄꯨꯈꯛꯇ)
+duress_help	ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ. ꯍꯥꯡꯗꯣꯛꯄꯗ ꯅꯍꯥꯛꯀꯤ ꯃꯍꯨꯠꯇ PIN ꯑꯁꯤ ꯏꯔꯕꯗꯤ ꯂꯥꯏꯔꯤꯛꯀꯤ ꯋꯥꯐꯝ ꯄꯨꯝꯅꯃꯛ ꯍꯥꯎꯗꯣꯛꯏ (ꯌꯣꯟꯕ, ꯈꯥꯇꯥ, ꯍꯧꯔꯛꯐꯝ) ꯑꯃꯁꯨꯡ ꯀꯥꯎꯟꯇꯔ ꯃꯄꯨ ꯑꯣꯏꯅ ꯑꯆꯨꯝꯕ ꯎꯠꯇꯨꯅ ꯍꯥꯡꯗꯣꯛꯏ — ꯍꯤꯗꯥꯛ, ꯃꯃꯜ, ꯀꯥꯎꯟꯇꯔ, ꯊꯕꯛ ꯇꯧꯔꯤꯕ ꯑꯃꯁꯨꯡ ꯁꯦꯝꯐꯝ ꯂꯩ. ꯁ꯭ꯀꯤꯃꯥ ꯑꯃꯁꯨꯡ ꯁꯦꯝꯐꯝ ꯍꯥꯎꯗꯣꯛꯇꯦ. ꯍꯥꯡꯗꯣꯛꯍꯟꯕ ꯄꯤꯕ ꯃꯇꯝꯗꯒꯤ ꯈꯛꯇꯅ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ. ꯊꯤꯡꯍꯟꯅꯕ ꯍꯥꯎꯗꯕ ꯊꯝꯕꯤꯌꯨ ꯑꯃꯁꯨꯡ ꯊꯝꯎ. ꯀꯅꯒꯤ PINꯒ ꯃꯥꯟꯅꯗꯕꯅꯤ.
+duress_pin_ph	ꯑꯔꯥꯟꯕ PIN (ꯗꯤꯖꯤꯠ 4–12)
+duress_confirm_ph	ꯍꯟꯅ ꯏꯕꯤꯌꯨ, ꯅꯦꯝꯅꯕ
+save_duress_pin	ꯑꯔꯥꯟꯕ PIN ꯊꯝꯕꯤꯌꯨ
+clear_duress_pin	ꯑꯔꯥꯟꯕ PIN ꯊꯤꯡꯕꯤꯌꯨ
+duress_on	ꯑꯔꯥꯟꯕ ꯍꯥꯡꯗꯣꯛꯄ PIN ꯍꯥꯡꯗꯣꯛꯂꯦ
+duress_off	ꯑꯔꯥꯟꯕ ꯍꯥꯡꯗꯣꯛꯄ PIN ꯊꯤꯡꯂꯦ
+duress_saved	ꯑꯔꯥꯟꯕ ꯍꯥꯡꯗꯣꯛꯄ PIN ꯊꯝꯂꯦ
+duress_cleared	ꯑꯔꯥꯟꯕ ꯍꯥꯡꯗꯣꯛꯄ PIN ꯊꯤꯡꯈꯤ
+upi_amount_ph	UPI ꯁꯦꯟ
+void	ꯇꯣꯛꯎ
+write_off_ap	AP ꯀꯛꯊꯠꯎ
+write_off_heading	ꯀꯛꯊꯠꯎ (ꯄꯤꯗꯅ ꯁꯦꯡꯗꯣꯛꯎ)
+write_off_nil	ꯀꯛꯊꯠꯎ / ꯂꯩꯔꯤꯕ ꯁꯨꯅ꯭ꯌꯥ
+your_brand	ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡ (ꯑꯦꯞ ꯃꯅꯨꯡ)
+your_categories	ꯅꯍꯥꯛꯀꯤ ꯐꯨꯡ
+account_kind	ꯑꯦꯀꯥꯎꯟꯇꯀꯤ ꯃꯈꯜ (ꯑꯃ ꯅꯝꯃꯨ)
+actual_total_cap	ꯑꯁꯣꯌꯕ ꯑꯄꯨꯟꯕ
+amend_help	ꯌꯣꯟꯕ ꯈꯟꯕꯤꯌꯨ, ꯁꯦꯝꯅꯕ, ꯇꯣꯛꯅꯕ, ꯅꯠꯇ꯭ꯔꯒ ꯁꯦꯟ ꯍꯟꯕꯤꯔꯛꯅꯕ. ꯁꯦꯝꯕꯅ ꯄꯨꯌꯥ ꯄꯨꯝꯅꯃꯛ ꯊꯝꯏ. ꯃꯨꯟꯗꯣꯛꯂꯕ ꯑꯄꯨꯟꯕ ꯁꯤꯖꯤꯟꯅꯔꯕꯒ ꯆꯨꯝꯅ ꯍꯧꯏ — ꯃꯨꯟꯗꯣꯛꯅꯕꯈꯛꯇ ꯁꯦꯝꯕꯤꯌꯨ. ꯇꯣꯛꯄ ꯑꯃꯁꯨꯡ ꯍꯟꯕꯤꯔꯛꯄꯅ ꯃꯄꯨ ꯅꯠꯇ꯭ꯔꯒ ꯃꯄꯨꯔꯣꯏꯒꯤ PIN ꯃꯊꯧ ꯇꯥꯕ ꯌꯥꯏ (ꯃꯊꯛꯇ ꯏꯕ; ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡꯒ ꯏꯃꯤ).
+applied_total_cap	ꯁꯤꯖꯤꯟꯅꯔꯕ ꯑꯄꯨꯟꯕ
+bank_balance	ꯕꯦꯡꯛꯀꯤ ꯂꯩꯔꯤꯕ
+bank_net_today	ꯕꯦꯡꯛꯀꯤ ꯁꯦꯟꯊꯣꯛ ꯉꯁꯤ
+branch_export_help	ꯊꯣꯔꯛꯄꯅ branch_snapshot_CODE_DATE.json ꯀꯣꯄꯤ ꯐꯣꯜꯗꯔꯗ ꯏꯏ, ꯀ꯭ꯂꯤꯞꯕꯣꯔꯗꯗ ꯀꯣꯄꯤ ꯇꯧꯏ. ꯑꯥꯎꯇꯂꯦꯠ ꯑꯇꯣꯞꯄꯒꯤ ꯅꯨꯃꯤꯠ ꯆꯪꯍꯟꯅꯕ ꯃꯁꯤꯒꯤ ꯐꯥꯏꯜ import_branch_snapshot.json ꯑꯣꯏꯅ ꯐꯣꯜꯗꯔ ꯑꯗꯨꯗ ꯊꯝꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯆꯪꯍꯟꯕꯤꯌꯨ ꯅꯝꯃꯨ.
+brand_shown_help	ꯑꯦꯞ ꯃꯅꯨꯡꯒꯤ ꯁ꯭ꯛꯔꯤꯟꯗ ꯎꯠꯏ. ꯊꯝꯈꯤꯕ ꯑꯦꯞꯀꯤ ꯃꯤꯡ ꯑꯃꯁꯨꯡ ꯃꯁꯛ ꯃꯁꯤꯟ ꯑꯁꯤꯗ ꯄ꯭ꯂꯦꯠꯐꯣꯔꯝ ꯂꯤꯁ꯭ꯇꯀꯤ ꯃꯇꯨꯡ ꯏꯟꯅ ꯂꯩꯔꯣꯝꯃꯤ.
+app_icon	ꯑꯦꯞꯀꯤ ꯃꯁꯛ
+logo_help	ꯑꯦꯞ ꯁ꯭ꯛꯔꯤꯟꯗ ꯀꯦꯟꯐꯝꯒꯤ ꯃꯤꯡ ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ.
+onboard_layout	ꯅꯍꯥꯛꯅ ꯐꯪꯕ
+item_photo_help	ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ. ꯁꯛꯇꯝ ꯂꯩꯇꯕꯗꯤ ꯄꯣꯠꯀꯤ ꯃꯤꯡꯗꯒꯤ ꯃꯌꯦꯛ ꯑꯍꯥꯟꯕ ꯎꯠꯏ.
+stamp_heading	ꯁꯤꯜ
+stamp_image_help	ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯈꯤꯕ ꯕꯤꯜ ꯑꯃꯁꯨꯡ ꯀꯦꯟꯅꯕ ꯎꯠꯐꯝꯗ ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ ꯁꯤꯜꯒꯤ ꯁꯛꯇꯝ.
+payment_qr_heading	ꯄꯤꯕ QR
+payment_qr_image_help	ꯕꯤꯜ ꯑꯃꯁꯨꯡ ꯀꯦꯟꯅꯕ ꯎꯠꯐꯝꯗ ꯂꯦꯞꯂꯕ QR; ꯅꯠꯇ꯭ꯔꯒ ꯁꯦꯟ ꯄꯤꯕꯅ ꯃꯊꯛꯇꯒꯤ VPAꯗꯒꯤ ꯍꯣꯟꯕ UPI QR ꯁꯤꯖꯤꯟꯅꯏ.
+cash_in_hand	ꯈꯨꯠꯀꯤ ꯁꯦꯟ (ꯐꯝ)
+change_my_pin_heading	ꯑꯩꯒꯤ ꯆꯪꯕ
+connect_to_server	Serverꯗ ꯌꯣꯟꯕꯤꯌꯨ
+counter_locked	ꯐꯝ 01 · ꯊꯤꯡꯂꯦ
+country_pack_help	ꯂꯩꯄꯥꯛꯀꯤ ꯄꯦꯛꯅ ꯀꯔꯒꯤ ꯃꯤꯡ ꯑꯃꯁꯨꯡ ꯍꯤꯁꯥꯕ, ꯊꯨꯅ ꯄꯤꯕꯒꯤ ꯂꯝ, ꯑꯃꯁꯨꯡ ꯕꯤꯜꯗ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯕ ꯂꯨꯆꯤꯡꯒꯤ ꯃꯁꯛ ꯊꯝꯏ. Kumkajꯅ ꯀꯔ ꯊꯥꯗꯦ, ꯂꯩꯄꯥꯛꯀꯤ ꯏ-ꯕꯤꯜ ꯄꯤꯗꯦ.
+currency_use_help	ꯂꯥꯟꯊꯣꯛꯎ ꯑꯃꯁꯨꯡ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ ꯅꯝꯃꯨ, ꯁꯦꯟꯒꯤ ꯃꯃꯤꯡ ꯈꯨꯗꯤꯡꯃꯛꯇ.
+day_close_help	ꯅꯨꯃꯤꯠ ꯊꯤꯡꯕ ꯏꯕꯅ ꯋꯥꯔꯣꯜ ꯑꯁꯤ (ꯑꯃꯁꯨꯡ ꯕꯣꯛꯁꯀꯤ ꯇꯣꯈꯥꯏꯕ, ꯂꯤꯁꯤꯡ ꯇꯧꯔꯕꯗꯤ) ꯑꯣꯗꯤꯠ ꯂꯣꯒꯗ ꯊꯝꯏ. ꯌꯣꯟꯕ ꯊꯤꯡꯗꯦ.
+expenses_word	ꯆꯥꯟꯕ
+feature_access_help	ꯃꯈꯣꯌꯅ ꯍꯥꯡꯗꯣꯛꯄ ꯌꯥꯕ — ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ; ꯃꯊꯛꯀꯤ ꯊꯕꯛꯅ ꯃꯔꯨ ꯊꯝꯈ꯭ꯔꯦ
+fresh_book_tabiyat	ꯑꯅꯧꯕ = ꯍꯥꯎꯗꯕ ꯄꯣꯠꯂꯣꯟ (ꯄꯣꯠ ꯃꯇꯨꯡꯗ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ). ꯂꯥꯏꯔꯤꯛ = ꯃꯈꯥꯗ ꯍꯧꯔꯛꯄ ꯁ꯭ꯇꯣꯛ ꯑꯃꯁꯨꯡ ꯀꯅꯥꯅ ꯅꯪꯗ ꯂꯦꯟꯕꯒꯦ ꯏꯕꯤꯌꯨ.
+fresh_selected	ꯑꯅꯧ ꯈꯟꯈꯤ — ꯂꯤꯁ꯭ꯇ ꯍꯥꯏꯗꯕ ꯂꯩꯔꯣꯝꯃꯤ. ꯁꯦꯝꯃꯤꯕ ꯃꯇꯝꯗ ꯂꯣꯏꯔꯦ ꯅꯝꯃꯨ.
+gross_word	ꯑꯄꯨꯟꯕ ꯑꯔꯥꯟꯕ
+how_start	ꯀꯔꯝꯅ ꯍꯧꯕ ꯄꯥꯝꯕꯤꯕꯅꯣ?
+later_country_pack	ꯃꯇꯨꯡꯗ: ꯁꯦꯝꯐꯝ → ꯀꯔ ꯑꯃꯁꯨꯡ ꯄꯤꯕꯒꯤ ꯃꯤꯡꯒꯤꯗꯃꯛ ꯅꯍꯥꯛꯀꯤ ꯂꯩꯄꯥꯛꯀꯤ ꯄꯦꯛ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ.
+local_badge	ꯃꯅꯨꯡ
+mix_type_hint_tabiyat	ꯃꯊꯧ ꯇꯥꯔꯕꯗꯤ ꯁꯦꯟ / UPI / ꯀꯥꯔꯗ / ꯂꯦꯟꯕꯗ ꯈꯥꯏꯗꯣꯛꯎ. ꯂꯦꯟꯕꯅ ꯃꯊꯛꯇ ꯀꯦꯟꯅꯕ ꯃꯊꯧ ꯇꯥꯏ.
+money_in_sales	ꯁꯦꯟ ꯆꯪꯕ (ꯌꯣꯟꯕ)
+net_word	ꯁꯦꯟꯊꯣꯛ
+offline_badge	ꯑꯣꯐꯂꯥꯏꯟ
+optional_login_help	ꯆꯪꯕ ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ (ꯃꯁꯛ + ꯄꯥꯁꯋꯥꯔꯗ). ꯃꯄꯨꯅ ꯃꯇꯝ ꯑꯃ ꯊꯝꯏ; ꯁꯤꯖꯤꯟꯅꯔꯤꯕꯅꯈꯛꯇ ꯃꯇꯨꯡꯗ ꯄꯥꯁꯋꯥꯔꯗ ꯍꯣꯡꯗꯣꯛꯄ ꯌꯥꯏ.
+or_unlock_login	ꯅꯠꯇ꯭ꯔꯒ ꯆꯪꯕꯒꯤ ꯃꯁꯛ + ꯄꯥꯁꯋꯥꯔꯗꯅ ꯍꯥꯡꯗꯣꯛꯎ
+or_unlock_shop_login	ꯅꯠꯔꯒꯥ ꯗꯨꯀꯥꯟ ꯂꯣꯒꯏꯅꯒꯥ ꯂꯣꯌꯅꯅꯥ ꯑꯅꯂꯣꯛ ꯇꯧꯕꯥ꯫
+shop_login_help	ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ: PINꯒꯤ ꯃꯍꯨꯠꯇ ꯀꯦꯟꯐꯝ ꯑꯁꯤꯒꯤ ꯁ꯭ꯇꯥꯐ ꯁꯤꯖꯤꯟꯅꯔꯤꯕꯒꯤ ꯃꯤꯡ ꯑꯃꯁꯨꯡ ꯄꯥꯁꯋꯥꯔꯗꯅ ꯍꯥꯡꯗꯣꯛꯎ (ꯑꯣꯐꯂꯥꯏꯟꯗ ꯊꯕꯛ ꯇꯧꯏ)꯫
+cloud_account_title	Tabiyat ꯑꯦꯀꯥꯎꯟꯇ
+cloud_account_help	tabiyat.shop/account ꯒꯤ ꯃꯔꯃ꯭ꯅꯥ ꯑꯌꯥꯀꯥꯎꯅ꯭ꯇ ꯑꯗꯨꯅꯥ ꯔꯦꯖꯤꯁ꯭ꯇꯔ ꯇꯧꯕꯤꯌꯨ ꯅꯇ꯭ꯇ꯭ꯔꯒꯥ ꯁꯥꯏꯅ ꯏꯅ ꯇꯧꯕꯤꯌꯨ। ꯅꯍꯥꯀ꯭ꯀꯤ cloud id ꯑꯃꯁꯨꯪ ꯐ꯭ꯔꯤ ꯄ꯭ꯂ꯭ꯌꯥꯅ ꯁꯦꯃ꯭ꯃꯤ।
+cloud_name_ph	ꯃꯤꯡ (ꯑꯣꯄꯁꯟꯅꯦꯜ)
+cloud_email_ph	ꯏꯃꯦꯏꯜ
+cloud_password_ph	ꯄꯥꯁꯋꯥꯔꯗ
+cloud_continue	ꯃꯈꯥ ꯆꯠꯂꯨ
+cloud_forgot	ꯄꯥꯁꯋꯥꯔꯗ ꯀꯥꯎꯔꯤꯕꯔꯥ?
+cloud_web_methods	ꯋꯦꯕꯁꯥꯏꯇꯇ Google ꯑꯃꯁꯨꯡ ꯑꯇꯣꯞꯄ ꯃꯑꯣꯡꯁꯤꯡ
+cloud_signing_in	ꯆꯪꯂꯤ…
+cloud_sending_reset	ꯔꯤꯁꯦꯠ ꯂꯤꯡꯛ ꯊꯥꯔꯤ…
+cloud_forgot_sent	ꯏꯃꯦꯏꯜ ꯑꯗꯨꯗ ꯑꯦꯀꯥꯎꯟꯇ ꯂꯩꯔꯕꯗꯤ, ꯔꯤꯁꯦꯠ ꯂꯤꯡꯛ ꯂꯥꯛꯂꯤ꯫
+cloud_welcome	{user} · {plan} ꯑꯣꯏꯅ ꯆꯪꯂꯦ
+cloud_created	ꯑꯦꯀꯥꯎꯟꯇ ꯁꯦꯝꯈ꯭ꯔꯦ꯫ ꯌꯥꯔꯕꯗ ꯏꯃꯦꯏꯜ ꯌꯦꯡꯁꯤꯟꯕꯤꯌꯨ, ꯆꯥꯡꯗꯝꯅꯕ꯫
+cloud_cancel	ꯇꯣꯛꯎ
+permission_preset	ꯊꯕꯛ
+product_only_tabiyat	Tabiyat ꯑꯁꯤ ꯍꯤꯗꯥꯛ ꯀꯦꯟꯐꯝ ꯆꯠꯍꯟꯕ ꯁꯤꯁ꯭ꯇꯦꯝꯅꯤ: ꯍꯤꯗꯥꯛ ꯌꯣꯟꯕ, ꯕꯦꯆ/ꯑꯦꯛꯁꯄꯥꯌꯔꯤ ꯂꯥꯏꯔꯤꯛ, ꯈꯥꯇꯥ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯔꯤꯛ — ꯅꯍꯥꯛꯀꯤ ꯗꯤꯚꯥꯏꯁꯇ ꯑꯣꯐꯂꯥꯏꯟ. ꯁꯦꯗ꯭ꯌꯨꯜ H / Rx ꯃꯈꯨꯠ ꯑꯁꯤ ꯃꯄꯨꯒꯤ ꯅꯣꯠꯅꯤ, ꯆꯠꯅꯕꯤ ꯅꯠꯇꯦ.
+purchases_cogs	ꯂꯩꯕ (COGS)
+restore_help	ꯍꯟꯕꯤꯔꯛꯎ: ꯀꯣꯄꯤ ꯈꯟꯕꯤꯌꯨ. ꯂꯥꯏꯔꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅ ꯍꯥꯡꯗꯣꯛꯏ; ꯍꯧꯖꯤꯛꯀꯤ ꯂꯥꯏꯔꯤꯛ ꯍꯧꯖꯤꯛ ꯊꯝꯃꯤ, ꯃꯗꯨꯅ ꯇꯧꯗꯕ ꯍꯟꯕꯤꯔꯛꯄ ꯌꯥꯏ.
+wipe_data_heading	ꯃꯅꯨꯡꯒꯤ ꯗꯥꯇꯥ ꯀꯛꯊꯠꯎ
+wipe_data_help	ꯃꯄꯨꯗꯒꯤ ꯈꯛꯇꯅ — Windows ꯂꯧꯊꯣꯛꯄꯒ ꯃꯥꯟꯅꯕ ꯈꯟꯕ. ꯂꯣꯟꯊꯣꯛ ꯋꯥꯐꯝꯅ ꯂꯣꯟꯊꯣꯛ ꯍꯧꯔꯛꯐꯝ ꯍꯥꯎꯗꯣꯛꯏ ꯑꯗꯨꯕꯨ ꯄꯣꯠ ꯑꯃꯁꯨꯡ ꯁꯦꯝꯐꯝ ꯊꯝꯃꯤ (ꯑꯦꯃꯔꯖꯦꯟꯁꯤ ꯍꯥꯡꯗꯣꯛꯄ PINꯒꯨꯝ). ꯀꯦꯟꯐꯝ ꯁꯦꯝꯐꯝꯅ ꯂꯥꯏꯔꯤꯛ ꯗꯦꯇꯥꯕꯦꯁ ꯂꯧꯊꯣꯛꯏ. ꯁ꯭ꯛꯔꯤꯟ ꯄꯥꯝꯕꯅ ꯋꯤꯟꯗꯣ/ꯂꯣꯟ ꯍꯥꯎꯗꯣꯛꯏ. ꯃꯄꯨꯒꯤ PINꯅ ꯁꯣꯌꯗꯅꯕꯤꯌꯨ. ꯂꯨꯞꯇꯒꯤ ꯑꯦꯃꯔꯖꯦꯟꯁꯤ ꯍꯥꯡꯗꯣꯛꯄ PIN ꯇꯣꯈꯥꯏ (ꯍꯥꯡꯗꯣꯛꯄꯗ ꯂꯣꯠꯇꯨꯅ ꯍꯥꯎꯗꯣꯛꯄ).
+wipe_trading	ꯂꯨꯆꯤꯡꯒꯤ ꯂꯥꯏꯔꯤꯛ
+wipe_schema	ꯀꯦꯟꯐꯝ ꯁꯦꯝꯕ
+wipe_ui	ꯁ꯭ꯛꯔꯤꯟ ꯄꯥꯝꯕ
+wipe_owner_pin_ph	ꯃꯄꯨꯒꯤ PIN, ꯀꯛꯊꯠꯅꯕ
+wipe_delete_selected	ꯈꯟꯈꯤꯕ ꯀꯛꯊꯠꯎ
+wipe_owner_only	ꯃꯄꯨꯅꯈꯛꯇ ꯃꯅꯨꯡꯒꯤ ꯗꯥꯇꯥ ꯀꯛꯊꯠꯄ ꯌꯥꯏ.
+restore_owner_only	ꯃꯄꯨꯅꯈꯛꯇ ꯀꯣꯄꯤ ꯍꯟꯕꯤꯔꯛꯄ ꯌꯥꯏ.
+wipe_owner_pin_needed	ꯃꯄꯨꯒꯤ PIN ꯏꯕꯤꯌꯨ, ꯃꯅꯨꯡꯒꯤ ꯗꯥꯇꯥ ꯀꯛꯊꯠꯅꯕ.
+wipe_nothing_selected	ꯀꯛꯊꯠꯅꯕ ꯍꯧꯖꯤꯛ ꯈꯟꯕꯤꯌꯨ.
+wipe_done	ꯈꯟꯈꯤꯕ ꯃꯅꯨꯡꯒꯤ ꯗꯥꯇꯥ ꯀꯛꯈꯤ.
+wipe_schema_done	ꯀꯦꯟꯐꯝ ꯁꯦꯝꯕ ꯀꯛꯈꯤ — Server ꯅꯠꯇ꯭ꯔꯒ ꯈꯣꯡꯖꯦꯜ ꯈꯟꯕꯤꯌꯨ, ꯃꯈꯥ ꯆꯠꯅꯕ.
+rounded_total	ꯃꯨꯟꯗꯣꯛꯂꯕ ꯑꯄꯨꯟꯕ
+setup_app_tabiyat	Tabiyat ꯁꯦꯝꯕꯤꯌꯨ
+shop_logo_optional	ꯀꯦꯟꯐꯝ ꯂꯣꯒꯣ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+stock_type_help	ꯄꯣꯠꯀꯤ ꯃꯤꯡ ꯏꯕꯤꯌꯨ (ꯁꯔꯨꯛ ꯑꯃ ꯌꯥꯏ), ꯃꯁꯤꯡ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯁꯦꯝꯕꯤꯌꯨ. ꯍꯧꯖꯤꯛ ꯂꯤꯁꯤꯡ ꯇꯧꯗꯔꯕ ꯄꯣꯠꯅ ꯂꯤꯁꯤꯡ ꯍꯧꯕꯤꯌꯨ ꯃꯇꯝ ꯑꯃ ꯃꯊꯧ ꯇꯥꯏ.
+team_owner_help	ꯃꯤ ꯍꯥꯏꯗꯕ ꯊꯝꯕꯤꯌꯨ, ꯃꯤꯑꯣꯏ ꯍꯥꯞꯆꯤꯟꯅꯕ: ꯃꯤꯡ, ꯊꯕꯛ, ꯁꯤꯖꯤꯟꯅꯔꯤꯕꯒꯤ ꯃꯤꯡ, PIN, ꯑꯃꯁꯨꯡ ꯄꯥꯁꯋꯥꯔꯗ ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ. ꯃꯤꯑꯣꯏ ꯈꯟꯕꯤꯌꯨ, ꯐꯣꯔꯝ ꯃꯈꯜ ꯑꯗꯨ ꯁꯦꯝꯅꯕ — ꯃꯤꯡ, ꯁꯤꯖꯤꯟꯅꯔꯤꯕꯒꯤ ꯃꯤꯡ, ꯄꯥꯁꯋꯥꯔꯗ, ꯁ꯭ꯛꯔꯤꯟ, ꯑꯃꯁꯨꯡ ꯍꯛ — ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯊꯝꯕꯤꯌꯨ. ꯅꯍꯥꯛꯀꯤ PIN ꯑꯃꯁꯨꯡ ꯄꯥꯁꯋꯥꯔꯗ ꯃꯈꯥꯗ ꯆꯪꯕ ꯑꯃꯅꯤ. ꯃꯄꯨꯅ ꯃꯤꯑꯣꯏ ꯑꯇꯣꯞꯄꯒꯤ PIN ꯍꯣꯡꯗꯣꯛꯇꯦ.
+staff_name_ph	ꯊꯕꯛꯇꯧꯕꯒꯤ ꯃꯤꯡ
+staff_copy_hire_ph	ꯁꯦꯝꯕ ꯀꯣꯄꯤ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+staff_copy_hire	ꯃꯤꯑꯣꯏ ꯑꯁꯤꯒꯤ ꯁꯦꯝꯕ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+staff_edit_name_ph	ꯎꯠꯄ ꯃꯤꯡ
+staff_rename	ꯃꯤꯡ ꯊꯝꯕꯤꯌꯨ
+staff_copy_edit_ph	ꯃꯤꯑꯣꯏ ꯑꯇꯣꯞꯄꯗꯒꯤ ꯁꯦꯝꯕ ꯀꯣꯄꯤ
+staff_copy_edit	ꯃꯈꯣꯌꯒꯤ ꯁꯦꯝꯕ ꯈꯟꯈꯤꯕꯗ ꯀꯣꯄꯤ
+staff_copy_edit_onto	ꯃꯈꯣꯌꯒꯤ ꯁꯦꯝꯕ {name}ꯗ ꯀꯣꯄꯤ
+staff_deactivate_named	{name} ꯂꯣꯠꯎ
+staff_renamed	ꯃꯤꯡ ꯊꯝꯂꯦ
+staff_setup_copied_hire	ꯁꯦꯝꯕ {name}ꯗꯒꯤ ꯀꯣꯄꯤ ꯇꯧꯔꯦ — ꯃꯤꯡ ꯑꯃꯁꯨꯡ PIN ꯑꯅꯧꯕ ꯊꯝꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯊꯕꯛꯇꯧꯕ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+staff_setup_copied_edit	{from}ꯒꯤ ꯁꯦꯝꯕ {to}ꯗ ꯀꯣꯄꯤ ꯇꯧꯔꯦ
+staff_copy_need_selected	ꯁꯦꯝꯅꯕ ꯀꯅꯥ ꯍꯧꯖꯤꯛ ꯈꯟꯕꯤꯌꯨ
+staff_copy_same	ꯃꯤꯑꯣꯏ ꯑꯗꯨꯅꯤ — ꯃꯤꯑꯣꯏ ꯑꯇꯣꯞꯄ ꯈꯟꯕꯤꯌꯨ
+staff_rename_need_selected	ꯃꯤꯡ ꯍꯣꯡꯗꯣꯛꯅꯕ ꯀꯅꯥ ꯍꯧꯖꯤꯛ ꯈꯟꯕꯤꯌꯨ
+team_pick_hint	ꯀꯅꯥ ꯁꯦꯝꯒꯗꯒꯦ ꯈꯟꯕꯤꯌꯨ — ꯁ꯭ꯛꯔꯤꯟ, ꯁꯦꯟꯒꯤ ꯍꯛ ꯑꯃꯁꯨꯡ ꯁ꯭ꯇꯦꯁꯟ ꯃꯤ ꯑꯗꯨꯒꯤꯗꯃꯛꯇꯒꯤ ꯈꯛꯇꯅ ꯎꯠꯏ.
+team_features_changed	ꯁ꯭ꯛꯔꯤꯟ ꯍꯣꯡꯗꯣꯛꯈꯤ — ꯃꯤꯑꯣꯏ ꯑꯁꯤꯒꯤꯗꯃꯛ ꯁꯦꯝꯕ ꯊꯝꯕꯤꯌꯨ
+team_rights_changed	ꯍꯛ ꯍꯣꯡꯗꯣꯛꯈꯤ — ꯃꯤꯑꯣꯏ ꯑꯁꯤꯒꯤꯗꯃꯛ ꯁꯦꯝꯕ ꯊꯝꯕꯤꯌꯨ
+they_owe_us	ꯃꯈꯣꯌꯅ ꯑꯩꯈꯣꯌꯕꯨ ꯂꯦꯟꯏ
+unit_at_cap	ꯌꯨꯅꯤꯠ @
+units_help	ꯄꯣꯠ ꯃꯤꯡꯒꯤ ꯀꯣꯗ (kg, ꯄꯤꯁ, ꯕꯦꯒ). ꯌꯨꯅꯤꯠ ꯈꯨꯗꯤꯡꯃꯛ ꯃꯔꯨ (kg · cm · ml · pc)ꯗ ꯌꯣꯟꯒꯗꯕꯅꯤ — ꯁꯣꯏꯗꯅ ꯅꯠꯇ꯭ꯔꯒ ꯌꯨꯅꯤꯠ ꯑꯇꯣꯞꯄ ꯆꯥꯎꯅ, ꯈꯨꯗꯝ 1 ꯀ꯭ꯔꯦꯠ = 2 ꯕꯣꯛꯁ ꯑꯃꯁꯨꯡ 1 ꯕꯣꯛꯁ = 20 cm. ꯍꯣꯡꯗꯣꯛꯄ: 1 ꯗꯒꯤ = ꯐꯦꯛꯇꯔ ꯗ. ꯁꯦꯟꯒꯤ ꯃꯃꯤꯡ ꯌꯨꯅꯤꯠ ꯑꯣꯏꯗꯦ.
+units_picker_help	ꯂꯩꯕ ꯑꯃꯁꯨꯡ ꯄꯣꯠ ꯈꯟꯕꯗ ꯌꯨꯅꯤꯠ ꯑꯃ ꯎꯠꯅꯕ ꯍꯥꯡꯗꯣꯛꯄ/ꯊꯤꯡꯕ ꯅꯝꯕꯤꯌꯨ. ꯊꯤꯡꯕ ꯌꯨꯅꯤꯠ ꯍꯣꯟꯕ ꯍꯧꯖꯤꯛꯁꯨ ꯇꯧꯏ.
+unit_picker_on	ꯍꯥꯡꯗꯣꯛꯄ
+unit_picker_off	ꯊꯤꯡꯕ
+we_owe_them	ꯑꯩꯈꯣꯌꯅ ꯃꯈꯣꯌꯕꯨ ꯂꯦꯟꯏ
+who_unlocking	ꯀꯅꯥꯅ ꯍꯥꯡꯗꯣꯛꯂꯤꯕꯅꯣ?
+locked_word	ꯊꯤꯡꯂꯦ
+set_owner_pin	ꯃꯄꯨꯒꯤ PIN ꯊꯝꯕꯤꯌꯨ
+enter_owner_passcode	ꯃꯄꯨꯒꯤ ꯄꯥꯁꯀꯣꯗ ꯏꯕꯤꯌꯨ
+enter_staff_passcode	ꯊꯕꯛꯇꯧꯕꯒꯤ ꯄꯥꯁꯀꯣꯗ ꯏꯕꯤꯌꯨ
+pin_hint_choose	ꯗꯤꯖꯤꯠ 4–12 ꯈꯟꯕꯤꯌꯨ · Enter ꯅꯠꯇ꯭ꯔꯒ ꯍꯥꯡꯗꯣꯛꯎ, ꯊꯝꯅꯕ
+pin_hint_new	ꯃꯄꯨꯒꯤ PIN ꯑꯅꯧꯕ ꯗꯤꯖꯤꯠ 4–12 · Enter ꯅꯠꯇ꯭ꯔꯒ ꯍꯥꯡꯗꯣꯛꯎ
+pin_hint_shop_code	ꯀꯦꯟꯐꯝꯒꯤ ꯃꯁꯤꯟ · ꯄꯦꯌꯔ ꯀꯣꯗ {}
+pin_hint_books	ꯃꯁꯤꯟ ꯑꯁꯤꯅ ꯂꯥꯏꯔꯤꯛ ꯊꯝꯏ
+pin_hint_paired	ꯐꯝ ꯍꯦꯟꯕ ꯄꯦꯌꯔ ꯇꯧꯔꯦ — ꯍꯥꯡꯗꯣꯛꯎ, ꯌꯣꯟꯅꯕ
+pin_hint_pair_first	ꯐꯝ ꯍꯦꯟꯕ — ꯀꯦꯟꯐꯝꯒꯤ ꯃꯁꯤꯟ ꯍꯧꯖꯤꯛ ꯄꯦꯌꯔ
+unlock_to_continue	ꯍꯥꯡꯗꯣꯛꯎ, ꯃꯈꯥ ꯆꯠꯅꯕ
+no_staff_yet	ꯊꯕꯛꯇꯧꯕ ꯍꯧꯖꯤꯛ ꯂꯩꯇꯦ — ꯃꯄꯨ ꯑꯣꯏꯅ ꯍꯥꯡꯗꯣꯛꯎ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯂꯨꯞ
+icon_new_selected	ꯃꯁꯛ: ꯐꯥꯏꯜ ꯑꯅꯧꯕ ꯈꯟꯈꯤ — ꯃꯤꯡ ꯊꯝꯕꯤꯌꯨ ꯅꯝꯃꯨ
+icon_custom	ꯃꯁꯛ: ꯐꯝꯒꯤ ꯃꯁꯥꯒꯤ ꯃꯤꯡ
+icon_default	ꯃꯁꯛ: Kumkaj ꯃꯤꯡ (ꯃꯔꯨ) — ꯃꯁꯥꯒꯤ ꯑꯃ ꯈꯟꯕꯤꯌꯨ
+logo_yours	ꯂꯣꯒꯣ: ꯅꯍꯥꯛꯀꯤ ꯀꯦꯟꯐꯝ ꯂꯣꯒꯣ — ꯁ꯭ꯛꯔꯤꯟ ꯑꯃꯁꯨꯡ ꯔꯤꯁꯤꯠꯇ ꯎꯠꯏ
+logo_default	ꯂꯣꯒꯣ: Kumkaj ꯃꯤꯡ (ꯃꯔꯨ) — ꯂꯩꯔꯕꯗꯤ ꯅꯍꯥꯛꯀꯤ ꯈꯟꯕꯤꯌꯨ
+setup_complete	ꯁꯦꯝꯕ ꯂꯣꯏꯔꯦ
+onboard_fresh_tmpl	ꯑꯅꯧ · {} — ꯂꯤꯁ꯭ꯇ ꯍꯥꯏꯗꯕ ꯍꯧꯏ; ꯄꯣꯠꯇ ꯄꯣꯠ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯂꯣꯏꯔꯦ.
+onboard_book_tmpl	ꯂꯥꯏꯔꯤꯛ · {} — ꯄꯣꯠ ꯑꯃꯁꯨꯡ ꯍꯧꯔꯤꯕ ꯂꯦꯟꯕ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯂꯣꯏꯔꯦ.
+tmpl_blurb	ꯍꯤꯗꯥꯛ ꯀꯥꯎꯟꯇꯔ: ꯍꯤꯗꯥꯛ, ꯕꯦꯆ/ꯑꯦꯛꯁꯄꯥꯌꯔꯤ, ꯈꯥꯇꯥ, ꯂꯥꯏꯔꯤꯛ.
+reports_facet_title	ꯔꯤꯄꯣꯔꯇ
+reports_facet_help	ꯅꯨꯃꯤꯠꯀꯤ ꯂꯥꯏꯔꯤꯛ, ꯃꯤꯒꯤ ꯆꯍꯤ, ꯕꯦꯡꯛ ꯏꯕ, ꯑꯃꯁꯨꯡ ꯃꯇꯝꯒꯤ ꯂꯥꯟꯊꯣꯛ-ꯃꯥꯡꯕ.
+against_bill_ph	ꯃꯊꯛꯀꯤ ꯕꯤꯜ #ꯒ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+aliases_ph	ꯑꯇꯣꯞꯄ ꯃꯤꯡ, ꯑꯄꯤꯛꯄ ꯃꯤꯡ — ꯀꯃꯥꯅ ꯈꯥꯏꯗꯣꯛꯄ
+amount_blank_full_ph	ꯁꯦꯟ (ꯍꯥꯏꯗꯕ = ꯂꯩꯔꯤꯕ ꯄꯨꯝꯅꯃꯛ)
+amount_owed_ph	ꯂꯦꯟꯕ ꯁꯦꯟ
+amount_ph	ꯁꯦꯟ
+amount_received_ph	ꯐꯪꯈꯤꯕ ꯁꯦꯟ
+amount_we_pay_ph	ꯑꯩꯈꯣꯌꯅ ꯄꯤꯕ ꯁꯦꯟ
+business_name_ph	ꯂꯨꯆꯤꯡꯒꯤ ꯃꯤꯡ
+code_bag_ph	ꯀꯣꯗ (ꯕꯦꯒ)
+conv_factor_ph	ꯐꯦꯛꯇꯔ (25 = 1 ꯕꯦꯒ → 25 kg)
+country_code_ph	ꯂꯩꯄꯥꯛ ꯀꯣꯗ ꯈꯨꯗꯝ IN, GB, US, AE, BR
+credit_khata_amount_ph	ꯂꯦꯟꯕ / ꯈꯥꯇꯥ ꯁꯦꯟ
+credit_limit_ph	ꯂꯦꯟꯕꯒꯤ ꯆꯥꯡ (0 = ꯂꯩꯇꯦ)
+from_code_ph	ꯀꯣꯗ ꯗꯒꯤ (ꯕꯦꯒ)
+login_id_opt_ph	ꯁꯤꯖꯤꯟꯅꯔꯤꯕꯒꯤ ꯃꯤꯡ (ꯃꯊꯧ ꯇꯥꯏ, ꯇꯣꯈꯥꯏ)
+manager_pin_ph	ꯃꯄꯨꯔꯣꯏ PIN, ꯌꯥꯅꯕ (ꯇꯣꯛꯄ ꯉꯝꯗꯔꯕꯗꯈꯛꯇ)
+new_branch_name_ph	ꯁꯥꯈꯥ ꯑꯅꯧꯕꯒꯤ ꯃꯤꯡ
+new_password_ph	ꯄꯥꯁꯋꯥꯔꯗ ꯑꯅꯧꯕ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+new_pin_ph	PIN ꯑꯅꯧꯕ (ꯗꯤꯖꯤꯠ 4–12)
+note_bank_ph	ꯋꯥꯍꯩ (ꯊꯝꯕ, ꯊꯣꯔꯛꯄ, …)
+note_buy_expense_ph	ꯋꯥꯍꯩ (ꯌꯨ, ꯂꯨꯍꯥꯡ, …)
+options_tabiyat_ph	ꯈꯟꯕ — ꯆꯥꯎꯕ*: ꯄꯤꯛꯄ=199, ꯆꯥꯎꯕ=399…
+phone_ph	ꯐꯣꯟ
+place_name_ph	ꯐꯝ ꯑꯁꯤꯒꯤ ꯃꯤꯡ
+qty_example_ph	ꯃꯁꯤꯡ (ꯈꯨꯗꯝ kgꯒꯤꯗꯃꯛ 1.5)
+quantity_ph	ꯃꯁꯤꯡ
+reason_required_ph	ꯔꯤꯖꯟ (ꯃꯊꯧ ꯇꯥꯏ)
+service_pct_ph	ꯁꯔꯕꯤꯁ % ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ 0/10/12
+short_code_ph	ꯀꯣꯗ ꯇꯦꯟꯕ (MG02)
+starting_password_ph	ꯍꯧꯔꯤꯕ ꯄꯥꯁꯋꯥꯔꯗ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+starting_pin_ph	ꯍꯧꯔꯤꯕ PIN (ꯗꯤꯖꯤꯠ 4–12)
+tax_rate_ph	ꯀꯔꯒꯤ ꯆꯥꯡꯒꯤ ꯃꯤꯡ ꯅꯠꯇ꯭ꯔꯒ % — ꯃꯔꯨ, ꯍꯟꯊꯕ, 0, 5, 12, 18, 20
+to_code_ph	ꯀꯣꯗ ꯗ (kg)
+uncleared_no_ph	ꯁꯦꯡꯗꯣꯛꯇꯔꯕ # ꯃꯊꯛ
+unit_cost_ph	ꯌꯨꯅꯤꯠ ꯃꯃꯜ
+unit_name_bag_ph	ꯃꯤꯡ (ꯕꯦꯒ)
+unit_plate_ph	ꯌꯨꯅꯤꯠ (ꯁꯤꯟꯗꯕ = ꯈꯨꯗꯤꯡꯃꯛ)
+pay_credit	ꯂꯦꯟꯕ
+book_kind_today	ꯉꯁꯤꯒꯤ ꯂꯥꯏꯔꯤꯛ
+book_kind_month	ꯊꯥ ꯑꯁꯤꯒꯤ ꯂꯥꯏꯔꯤꯛ
+book_kind_aging	ꯂꯩꯔꯤꯕ / ꯂꯦꯟ-ꯂꯦꯟ
+book_kind_balance	ꯕꯦꯂꯦꯟꯁ ꯁꯤꯠ
+order_help	ꯄꯣꯠ ꯅꯝꯃꯨ, ꯍꯥꯞꯆꯤꯟꯅꯕ.
+categories_help	ꯃꯊꯛꯀꯤ ꯑꯥꯏꯇꯦꯝ ꯑꯗꯨ ꯃꯁꯤꯒꯤ ꯀꯦꯇꯦꯒꯣꯔꯤꯗ ꯊꯝꯅꯕ «ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ» ꯇꯦꯞ ꯇꯧ। ꯐꯣꯇꯣꯅ ꯀꯦꯇꯦꯒꯣꯔꯤꯗ ꯄꯤꯛꯆꯔ ꯄꯤ꯫ ꯂꯩꯇꯔꯕꯗ ꯑꯦꯅꯤꯁꯤꯑꯦꯜ ꯎꯠꯂꯤ꯫
+dish_search_ph	ꯃꯤꯡ, ꯁꯜꯠ ꯅꯠꯇ꯭ꯔꯒ ꯕꯥꯔꯀꯣꯗ ꯊꯤꯕꯤꯌꯨ…
+sizes_as_items_ph	ꯆꯥꯎꯕ ꯄꯣꯠ ꯇꯣꯈꯥꯏ ꯑꯣꯏꯅ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ) — ꯁꯔꯨꯛ=120, ꯄꯨꯝ=200
+dish_group_ph	ꯃꯍꯧ / ꯄꯦꯛ ꯂꯨꯞ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ) — ꯈꯨꯗꯝ 500mg ꯁ꯭ꯠꯔꯤꯞ
+discount	ꯍꯟꯊꯕ
+remove_discount	ꯍꯟꯊꯕ ꯂꯣꯠꯎ
+apply_discount	ꯍꯟꯊꯕ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+save_opening_cash	ꯍꯧꯔꯤꯕ ꯁꯦꯟ ꯊꯝꯕꯤꯌꯨ
+close_shift_print	ꯁꯤꯐꯠ ꯊꯤꯡꯕꯤꯌꯨ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯔꯤꯛ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯕꯤꯌꯨ
+discount_ph	10% ꯅꯠꯇ꯭ꯔꯒ 50
+discount_reason_ph	ꯔꯤꯖꯟ (ꯈꯨꯗꯝ ꯀꯩꯗꯧꯅꯨꯡ ꯂꯩꯔꯣꯝ, ꯆꯥꯛ ꯅꯨꯡꯉꯥꯏꯇꯕ)
+opening_float_ph	ꯉꯌꯥꯏꯔꯣꯏ ꯕꯣꯛꯁꯇ ꯊꯝꯈꯤꯕ ꯁꯦꯟ
+shift_counted_ph	ꯄꯤꯕ ꯃꯇꯝꯗ ꯂꯤꯁꯤꯡ ꯇꯧꯔꯕ ꯁꯦꯟ
+opening_float	ꯍꯧꯔꯤꯕ ꯁꯦꯟ (ꯐ꯭ꯂꯣꯠ)
+shift_handover	ꯁꯤꯐꯠ ꯄꯤꯕ
+shift_since	ꯁꯤꯐꯠ ꯑꯁꯤ
+expected_in_drawer	ꯕꯣꯛꯁꯇ ꯉꯥꯏꯕ
+right_discount	ꯍꯟꯊꯕ ꯄꯤꯕꯤꯌꯨ
+new_category_row	ꯐꯨꯡ ꯑꯅꯧꯕ — ꯄꯣꯠ ꯊꯝꯔꯕ ꯃꯇꯝꯗ ꯁꯥꯏ
+your_category	ꯅꯍꯥꯛꯀꯤ ꯐꯨꯡ
+suggested_category	ꯄꯥꯎꯖꯦꯜ — ꯑꯩꯈꯣꯌꯒꯤ ꯄꯣꯠꯇꯒꯤ
+category_search_ph	ꯐꯨꯡ — ꯅꯍꯥꯛꯀꯤ ꯊꯤꯕꯤꯌꯨ ꯅꯠꯇ꯭ꯔꯒ ꯑꯅꯧꯕ ꯏꯕꯤꯌꯨ
+cancel_item_short	ꯇꯣꯛꯎ
+return_to_customer	ꯀꯦꯟꯅꯕꯗ ꯍꯟꯕꯤꯔꯛꯎ
+short_by	ꯀꯝꯕ
+tip_not_sale	ꯍꯦꯟꯕ ꯁꯦꯟ (ꯊꯕꯛꯇꯧꯕꯒꯤ, ꯌꯣꯟꯕ ꯅꯠꯇꯦ)
+right_settle	ꯄꯤꯕ ꯂꯧꯕꯤꯌꯨ
+right_allowed	ꯌꯥꯕ
+right_with_approval	ꯌꯥꯅꯕꯒ ꯂꯣꯏꯅꯅ
+right_denied	ꯌꯥꯗꯦ
+editing_staff	ꯁꯦꯝꯂꯤ
+finding_server	ꯀꯦꯟꯐꯝꯒꯤ Server Wi‑Fi ꯑꯁꯤꯗ ꯊꯤꯔꯤ…
+no_server_found	ꯐꯪꯗꯦ. Serverꯗ: ꯁꯦꯝꯐꯝ → ꯃꯁꯤꯟ ꯑꯇꯣꯞꯄ → ꯐꯝ ꯍꯦꯟꯕ ꯌꯥꯕꯤꯌꯨ (Wi‑Fi ꯑꯗꯨ). ꯅꯠꯇ꯭ꯔꯒ ꯃꯐꯝ ꯑꯗꯨꯗ ꯎꯠꯂꯤꯕ IP ꯏꯕꯤꯌꯨ.
+servers_found_pick	ꯌꯣꯟꯅꯕ ꯄꯥꯝꯕ ꯀꯦꯟꯐꯝ ꯅꯝꯃꯨ.
+server_host_selected	{host} ꯁꯤꯖꯤꯟꯅꯔꯤ — ꯄꯦꯌꯔ ꯀꯣꯗ ꯏꯕꯤꯌꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯍꯧꯖꯤꯛ ꯄꯦꯌꯔ.
+approval_pin_ph	ꯃꯄꯨꯔꯣꯏ PIN (ꯍꯪꯈꯤꯕꯗꯈꯛꯇ)
+menu_search_ph	ꯄꯣꯠ ꯅꯠꯇ꯭ꯔꯒ ꯀꯣꯗ ꯇꯦꯟꯕ ꯊꯤꯕꯤꯌꯨ
+customer_paid_ph	ꯀꯦꯟꯅꯕꯅ ꯄꯤꯔꯦ
+tip_ph	ꯍꯦꯟꯕ ꯁꯦꯟ
+find_server	ꯀꯦꯟꯐꯝꯒꯤ Server ꯊꯤꯕꯤꯌꯨ
+bill_format	ꯕꯤꯜꯒꯤ ꯁꯦꯝꯗꯣꯛ
+bill_header_ph	ꯂꯩꯐꯝ | ꯐꯣꯟ
+fssai_ph	ꯍꯤꯗꯥꯛ ꯂꯥꯏꯁꯦꯟꯁ ꯅꯝꯕꯔ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ — ꯅꯍꯥꯛꯀꯤ ꯋꯥꯍꯩ)
+bill_footer_ph	ꯃꯈꯥ ꯋꯥꯍꯩ (ꯈꯨꯗꯝ ꯊꯥꯒꯠꯆꯔꯤ, ꯍꯟꯅ ꯂꯥꯛꯎ)
+kot_field_on	ꯎꯠꯄ
+kot_field_off	ꯂꯥꯞꯄ
+kot_field_show	ꯎꯠꯂꯨ
+kot_field_hide	ꯂꯥꯞꯄꯤꯌꯨ
+bill_line_shop	ꯀꯦꯟꯐꯝ
+bill_line_address	ꯂꯩꯐꯝ
+bill_line_fssai	FSSAI
+bill_line_title	ꯃꯤꯡꯃꯛ
+bill_line_customer	ꯀꯦꯟꯅꯕ
+bill_line_bill_no	ꯕꯤꯜ ꯅꯝꯕꯔ
+bill_line_time	ꯃꯇꯝ
+bill_line_cashier	ꯁꯦꯟ ꯌꯦꯡꯕ
+bill_line_items	ꯄꯣꯠ
+bill_line_total	ꯑꯄꯨꯟꯕ
+bill_line_footer	ꯃꯈꯥ ꯋꯥꯍꯩ
+bill_line_upi	UPI
+kot_weight_light	ꯑꯉꯧꯕ
+bill_kot_panel_help	ꯕꯤꯜ ꯃꯄꯥꯟ ꯑꯃꯁꯨꯡ ꯋꯥꯐꯝ ꯑꯄꯥꯛꯄ. ꯁꯦꯟ ꯌꯦꯡꯕ ꯑꯁꯤ ꯕꯤꯜ ꯄꯤꯕ ꯅꯠꯇ꯭ꯔꯒ ꯁꯦꯝꯈꯤꯕ ꯃꯤ — ꯌꯣꯟꯕꯒꯤ ꯋꯥꯔꯤ ꯄꯨꯝꯕ ꯂꯥꯏꯔꯤꯛꯇ ꯂꯩ.
+std_size_ph	ꯈꯨꯗꯝ 18, 20, 26…
+kot_weight_regular	ꯃꯇꯧ
+kot_weight_bold	ꯆꯥꯎꯕ
+kot_align_start	ꯍꯧꯕꯤꯌꯨ
+kot_align_center	ꯃꯌꯥꯏ
+kot_align_end	ꯂꯣꯏꯕ
+content_width_bill	ꯕꯤꯜꯒꯤ ꯃꯅꯨꯡ ꯑꯋꯥꯡꯕ (mm)
+content_width_ph	ꯅꯠꯇ꯭ꯔꯒ ꯃꯅꯨꯡ ꯑꯋꯥꯡꯕ ꯏꯕꯤꯌꯨ, 40–210 mm
+content_width_bill_help	ꯀꯦꯟꯅꯕꯒꯤ ꯕꯤꯜ ꯀꯌꯥꯝ ꯑꯄꯥꯛꯅ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯏ. ꯍꯧꯔꯛꯄ 210 mm (ꯂꯃꯥꯏ). 58 mm ꯑꯄꯤꯛꯄ ꯁ꯭ꯂꯤꯞ, 80 mm ꯑꯄꯥꯛꯄ ꯁ꯭ꯂꯤꯞ, 112 mm 4-ꯏꯟꯆ, 210 mm A4-ꯑꯄꯥꯛꯄ. 40ꯗꯒꯤ 210 ꯐꯥꯎꯕ ꯃꯁꯤꯡ ꯑꯃ ꯏꯕꯤꯌꯨ. ꯇꯤꯀꯦꯠꯀꯤ ꯑꯄꯥꯛꯄ ꯁ꯭ꯂꯤꯞ ꯇꯦꯕꯇ ꯂꯩ.
+vp_paper_width	ꯃꯅꯨꯡꯒꯤ ꯑꯋꯥꯡꯕ (mm)
+vp_paper_width_ph	ꯅꯠꯇ꯭ꯔꯒ ꯃꯅꯨꯡ ꯑꯋꯥꯡꯕ ꯏꯕꯤꯌꯨ, 40–210 mm
+vp_paper_width_help	ꯋꯥꯐꯝ ꯑꯄꯥꯛꯄ ꯕꯤꯜ ꯑꯃꯁꯨꯡ ꯁ꯭ꯂꯤꯞ ꯃꯑꯣꯡꯒꯤ ꯃꯈꯥꯗ ꯊꯝꯃꯤ — ꯕꯤꯜꯒꯤꯗꯃꯛ ꯇꯣꯈꯥꯏ (ꯍꯧꯔꯛꯄ 210 mm) ꯑꯃꯁꯨꯡ ꯇꯤꯀꯦꯠꯀꯤꯗꯃꯛ ꯇꯣꯈꯥꯏ (ꯍꯧꯔꯛꯄ 80 mm).
+std_size	ꯃꯌꯦꯛ ꯆꯥꯎꯕ
+kot_copies	ꯀꯣꯄꯤ
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	ꯕꯤꯜ ꯊꯣꯛꯄꯤꯌꯨ
+test_bill_sent	ꯕꯤꯜ ꯃꯃꯥꯡ ꯌꯦꯡꯕ ꯊꯥꯔꯦ
+test_print_no_printer	ꯊꯕꯛ ꯑꯗꯨꯒꯤ ꯄ꯭ꯔꯤꯟꯇꯔ ꯂꯩꯇꯦ — ꯁ꯭ꯛꯔꯤꯟ ꯑꯁꯤꯗ ꯑꯃ ꯈꯟꯕꯤꯌꯨ
+std_print	ꯕꯤꯜ ꯄ꯭ꯔꯤꯟꯇꯀꯤ ꯆꯥꯎꯕ
+std_print_help	OS / ꯂꯥꯏꯔꯤꯛ ꯄ꯭ꯔꯤꯟꯇꯔꯗ ꯁ꯭ꯇꯦꯟꯗꯔꯗ ꯄꯣꯔꯇ꯭ꯔꯦꯠ ꯑꯃꯁꯨꯡ ꯂꯦꯟꯗꯁ꯭ꯀꯦꯞ ꯕꯤꯜ ꯊꯕꯛꯀꯤ ꯐꯣꯟꯇ ꯆꯥꯎꯕꯥꯟ (ꯄꯣꯏꯟꯇ ꯏꯕꯤꯌꯨ — ꯑꯄꯤꯛꯄ/ꯑꯆꯨꯝꯕ/ꯆꯥꯎꯕ ꯅꯠꯇꯦ). ꯃꯥꯏ ꯑꯅꯤꯗ ꯆꯥꯎꯕꯥꯟ ꯑꯃ.
+save_std_print	ꯕꯤꯜ ꯄ꯭ꯔꯤꯟꯇꯀꯤ ꯆꯥꯎꯕ ꯊꯝꯕꯤꯌꯨ
+std_print_saved	ꯕꯤꯜ ꯄ꯭ꯔꯤꯟꯇꯀꯤ ꯆꯥꯎꯕ ꯊꯝꯂꯦ
+print_brand_kit	ꯄ꯭ꯔꯤꯟꯇ ꯃꯤꯡ ꯀꯤꯠ
+print_brand_kit_help	ꯕꯤꯜꯒꯤ ꯃꯃꯥꯏ ꯑꯃꯁꯨꯡ LAN ꯀꯦꯟꯅꯕ ꯎꯠꯐꯝꯗ ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ ꯁꯤꯜ ꯑꯃꯁꯨꯡ ꯁꯦꯟ ꯄꯤꯕ QR ꯁꯛꯇꯝ. ꯁꯦꯟ ꯄꯤꯕ QR ꯁꯛꯇꯝ ꯂꯩꯇꯕꯁꯨ ꯃꯊꯛꯇꯒꯤ VPAꯗꯒꯤ ꯍꯣꯟꯕ UPI QR ꯊꯕꯛ ꯇꯧꯏ.
+choose_stamp	ꯁꯤꯜ ꯈꯟꯕꯤꯌꯨ
+clear_stamp	ꯁꯤꯜ ꯀꯛꯊꯠꯎ
+stamp_set	ꯁꯤꯜ: ꯐꯥꯏꯜꯗ ꯂꯩ — ꯀꯦꯟꯅꯕ ꯎꯠꯐꯝꯗ ꯎꯠꯏ ꯑꯃꯁꯨꯡ ꯄ꯭ꯔꯤꯟꯇ ꯕꯤꯜꯗ ꯃꯤꯡ ꯄꯤ
+stamp_none	ꯁꯤꯜ: ꯂꯩꯇꯦ
+choose_payment_qr	ꯄꯤꯕ QR ꯈꯟꯕꯤꯌꯨ
+clear_payment_qr	ꯄꯤꯕ QR ꯀꯛꯊꯠꯎ
+payment_qr_set	ꯁꯦꯟ ꯄꯤꯕ QR: ꯐꯥꯏꯜꯗ ꯂꯩ — ꯀꯦꯟꯅꯕ ꯎꯠꯐꯝꯗ ꯎꯠꯏ (ꯃꯐꯝ ꯑꯗꯨꯗ ꯃꯁꯤꯡ UPI QR ꯍꯣꯟꯏ)
+payment_qr_none	ꯄꯤꯕ QR: ꯂꯩꯇꯦ — ꯄꯤꯕ ꯃꯇꯝꯗ UPI IDꯗꯒꯤ ꯁꯦꯟ QR
+team_pick_ph	ꯁꯦꯝꯅꯕ ꯊꯕꯛꯇꯧꯕ — ꯃꯤꯡ, ꯁꯤꯖꯤꯟꯅꯔꯤꯕꯒꯤ ꯃꯤꯡ, ꯅꯠꯇ꯭ꯔꯒ ꯈꯟꯕ
+select_staff	ꯊꯕꯛꯇꯧꯕ ꯑꯁꯤ ꯈꯟꯕꯤꯌꯨ
+rights_help	ꯃꯤ ꯑꯁꯤꯒꯤ ꯁꯦꯟ ꯊꯕꯛ — ꯆꯠꯅꯕ ꯅꯝꯕꯤꯌꯨ: ꯌꯥꯕ → ꯕꯣꯁ PIN ꯃꯊꯧ → ꯌꯥꯗꯦ. ꯕꯤꯜ ꯑꯃꯨꯛ ꯍꯟꯅ ꯄ꯭ꯔꯤꯟꯇ ꯇꯧꯕ ꯕꯤꯜꯗꯒꯤ ꯈꯛꯇꯅ; ꯁꯔꯨꯛ ꯃꯈꯥꯗꯒꯤ ꯆꯦꯛ ꯂꯤꯁ꯭ꯇ.
+own_item_name	ꯃꯁꯤ ꯅꯍꯥꯛꯀꯤ ꯄꯣꯠ ꯃꯤꯡ ꯑꯣꯏꯅ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ
+on_your_menu	ꯍꯤꯗꯥꯛ ꯂꯤꯁ꯭ꯇꯇ
+edit	ꯁꯦꯝꯕꯤꯌꯨ
+schemes	ꯁ꯭ꯀꯤꯝ / ꯑꯣꯐꯔ
+schemes_help	ꯑꯃ ꯂꯩꯕꯗ ꯑꯃ ꯐꯪꯕ, ꯄꯔꯁꯦꯟꯇ ꯍꯟꯊꯍꯟꯕ, ꯑꯃꯁꯨꯡ ꯂꯦꯞꯈꯤꯕ ꯕꯟꯗꯜ. ꯈꯨꯗꯝ: ꯄꯦꯔꯥꯁꯤꯇꯥꯃꯣꯜ ꯲ ꯂꯩꯕꯗ ꯚꯤꯇꯥꯃꯤꯟ ꯱ ꯐꯪꯕꯤꯌꯨ.
+scheme_bogo_ph	ꯄꯦꯔꯥꯁꯤꯇꯥꯃꯣꯜ ꯲ ꯂꯩꯕꯗ ꯚꯤꯇꯥꯃꯤꯟ ꯱ ꯐꯪꯕꯤꯌꯨ
+add_scheme	BOGO ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI ꯐꯪꯕꯒꯤ ꯃꯤꯡ (ꯌꯥꯕ ꯑꯣꯏꯔꯕꯗꯤ)
+show_upi_qr	UPI QR ꯎꯠꯂꯨ
+close_upi_qr	ꯊꯤꯡꯕꯤꯌꯨ
+upi_qr_help	ꯀꯦꯟꯅꯕꯅ ꯁ꯭ꯀꯦꯟ ꯇꯧꯔꯒ ꯁꯦꯟ ꯄꯤ. ꯃꯈꯣꯌꯅ ꯁꯦꯟ ꯄꯤꯔꯕꯒꯤ ꯃꯇꯨꯡꯗ ꯁꯦꯟ ꯂꯧꯕꯤꯌꯨ ꯅꯝꯕꯤꯌꯨ. ꯑꯅꯤꯁꯨꯕ ꯁ꯭ꯛꯔꯤꯟ: LANꯗ Server URL /display ꯍꯥꯡꯗꯣꯛꯎ.
+role_help_customer	ꯊꯕꯛ: ꯀꯦꯟꯅꯕ — ꯈꯥꯇꯥ (ꯃꯈꯣꯌꯅ ꯑꯩꯈꯣꯌꯕꯨ ꯂꯦꯟꯏ). ꯃꯤ ꯑꯗꯨꯅ ꯄꯣꯠꯁꯨ ꯄꯤꯕ ꯌꯥꯏ.
+role_help_both	ꯊꯕꯛ: ꯀꯦꯟꯅꯕ + ꯄꯤꯔꯤꯕ — ꯃꯤ ꯑꯃ, ꯈꯥꯇꯥ ꯑꯃꯁꯨꯡ ꯄꯤꯅꯕ ꯂꯥꯏꯔꯤꯛ, ꯔꯤꯄꯣꯔꯇꯇ ꯁꯦꯟꯊꯣꯛ.
+role_help_supplier	ꯊꯕꯛ: ꯄꯤꯔꯤꯕ — ꯂꯩꯕꯒꯤꯗꯃꯛ ꯑꯩꯈꯣꯌꯅ ꯃꯈꯣꯌꯕꯨ ꯂꯦꯟꯏ.
+price_ph	ꯃꯃꯜ
+price_ph_gst_inside	ꯃꯃꯜ ({tax} ꯌꯥꯎꯔꯦ)
+taxable_value	ꯀꯔ ꯄꯤꯅꯕ ꯃꯃꯜ
+gst_inside_price_note	({tax} ꯌꯥꯎꯔꯦ)
+template_heading	ꯍꯧꯔꯛꯄ ꯄꯣꯠ
+template_info	ꯐꯨꯡ {c} ꯑꯃꯁꯨꯡ ꯁꯛꯇꯝ ꯂꯩꯕ ꯄꯣꯠ {d}, ꯍꯥꯞꯆꯤꯟꯅꯕ ꯁꯦꯝꯈꯤ. ꯃꯃꯜ ₹0ꯗꯒꯤ ꯍꯧꯏ — ꯃꯇꯨꯡꯗ ꯅꯍꯥꯛꯀꯤ ꯊꯝꯕꯤꯌꯨ.
+template_import	ꯃꯤꯡ ꯄꯨꯝꯅꯃꯛ ꯆꯪꯍꯟꯕꯤꯌꯨ
+template_confirm	ꯃꯈꯣꯌꯒꯤ ꯐꯨꯡꯒ ꯂꯣꯌꯅꯅ ꯄꯣꯠ {d} ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ? ꯍꯧꯖꯤꯛ ꯂꯩꯔꯤꯕ ꯄꯣꯠ ꯃꯁꯤꯒꯨꯝꯅ ꯂꯩ.
+template_yes	ꯍꯣꯏ, ꯆꯪꯍꯟꯕꯤꯌꯨ
+template_importing	ꯍꯤꯗꯥꯛ ꯂꯧꯔꯛꯂꯤ…
+template_import_progress	ꯆꯪꯍꯟꯂꯤ… {d}/{t}
+template_done	ꯑꯩꯈꯣꯌꯒꯤ ꯈꯨꯗꯝꯗꯒꯤ ꯄꯣꯠ ꯈꯨꯗꯤꯡꯃꯛ ꯅꯍꯥꯛꯀꯤ ꯄꯣꯠꯇ ꯂꯩ.
+template_imported	ꯄꯣꯠ {d} ꯑꯃꯁꯨꯡ ꯐꯨꯡ {c} ꯍꯥꯞꯆꯤꯟꯈꯤ — ꯁ꯭ꯛꯔꯤꯟ ꯑꯁꯤꯗ ꯃꯈꯣꯌꯒꯤ ꯃꯃꯜ ꯊꯝꯕꯤꯌꯨ
+client_template_heading	ꯄꯣꯠꯂꯣꯟ ꯂꯧꯔꯛꯎ
+client_template_info	{title}: ꯐꯨꯡ {c}, ꯃꯃꯜ, ꯁꯛꯇꯝ ꯑꯃꯁꯨꯡ ꯑꯇꯣꯞꯄ ꯃꯤꯡ ꯂꯩꯕ ꯄꯣꯠ {d}. ꯂꯩꯇꯕ ꯄꯣꯠꯇꯒꯤ ꯈꯛꯇꯅ — ꯍꯧꯖꯤꯛ ꯂꯩꯔꯤꯕ ꯃꯤꯡ ꯂꯩ.
+client_template_import	ꯍꯤꯗꯥꯛ ꯑꯁꯤꯁꯤꯡ ꯂꯧꯔꯛꯎ
+client_template_confirm	{title}ꯗꯒꯤ ꯄꯣꯠ {d} ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ? ꯍꯧꯖꯤꯛ ꯂꯩꯔꯤꯕ ꯄꯣꯠ ꯃꯁꯤꯒꯨꯝꯅ ꯂꯩ.
+client_template_importing	{title} ꯆꯪꯍꯟꯂꯤ…
+client_template_done	{title}ꯗꯒꯤ ꯄꯣꯠ ꯈꯨꯗꯤꯡꯃꯛ ꯅꯍꯥꯛꯀꯤ ꯄꯣꯠꯇ ꯂꯩ.
+client_template_imported	{title}ꯗꯒꯤ ꯄꯣꯠ {d} ꯑꯃꯁꯨꯡ ꯐꯨꯡ {c} ꯍꯥꯞꯆꯤꯟꯈꯤ
+app_template_heading	ꯗꯨꯀꯥꯟꯒꯤ ꯇꯦꯝꯄ꯭ꯂꯦꯠꯁꯤꯡ
+app_template_blurb	ꯁ꯭ꯇꯥꯔꯇꯑꯞ ꯀꯦꯇꯥꯂꯣꯒ ꯑꯃꯁꯨꯡ ꯗꯨꯀꯥꯟ ꯁꯦꯇꯤꯡ ꯈꯜꯂꯨ꯫ «ꯍꯧꯖꯤꯛ ꯀꯣꯏꯗꯣꯛꯎ»ꯅ ꯐꯝ ꯂꯤꯁ꯭ꯠ ꯑꯍꯥꯡꯕ ꯑꯣꯏ.
+app_template_skip	ꯍꯧꯖꯤꯛ ꯀꯣꯏꯗꯣꯛꯎ
+app_template_status	ꯁꯔꯚꯔ ꯁꯦꯝ ꯁꯥꯔꯦ — ꯇꯦꯝꯄ꯭ꯂꯦꯠ ꯑꯃꯥ ꯏꯝꯄꯣꯔꯠ ꯇꯧꯕꯤꯌꯨ, ꯅꯠꯇ꯭ꯔꯒꯥ ꯊꯥꯗꯣꯛꯄꯤꯌꯨ
+app_template_importing	{title} ꯁꯤꯖꯤꯟꯅꯔꯤ…
+app_template_import_selected	ꯈꯅꯕꯥ ꯑꯗꯨ ꯏꯝꯄꯣꯔꯠ ꯇꯧꯕꯤꯌꯨ
+app_template_wipe_warn	ꯃꯁꯤꯅꯥ ꯑꯦꯀꯥꯎꯟꯇꯁꯤꯡꯗꯥ ꯂꯩꯕꯥ ꯇ꯭ꯔꯦꯗꯤꯡ ꯗꯦꯇꯥ (ꯁꯦꯂꯁ, ꯂꯦꯖꯔꯁꯤꯡ) ꯀ꯭ꯂꯤꯌꯔ ꯇꯧꯏ ꯑꯃꯁꯨꯡ ꯇꯦꯃꯞꯂꯦꯠꯀꯤ ꯗꯨꯀꯥꯟ ꯁꯦꯇꯤꯡꯁꯤꯡ ꯑꯦꯞꯂꯥꯏ ꯇꯧꯏ꯫ ꯃꯈꯥ ꯆꯠꯊꯕꯥ ꯄꯥꯝꯕꯤꯕ꯭ꯔꯥ?
+app_template_wipe_continue	ꯃꯈꯥ ꯆꯠꯂꯨ
+app_template_wipe_cancel	ꯇꯣꯛꯎ
+app_template_from_device	ꯗꯤꯚꯥꯏꯁ ꯑꯁꯤꯗꯒꯤ ꯏꯝꯄꯣꯔꯠ ꯇꯧꯕꯥ
+app_template_from_device_help	template.json (ꯑꯃꯁꯨꯡ, ꯑꯣꯄꯁꯅꯦꯜ ꯑꯣꯏꯅꯥ, shop_defaults.json) ꯌꯥꯎꯕꯥ ꯐꯣꯜꯗꯔ ꯑꯃꯥ ꯈꯜꯂꯨ꯫
+settings_app_tmpl_note	ꯃꯄꯨꯡꯐꯥꯕꯥ ꯗꯨꯀꯥꯟ ꯇꯦꯃꯞꯂꯦꯠꯁꯤꯡ: ꯀꯦꯇꯥꯂꯣꯒ ꯑꯃꯁꯨꯡ ꯗꯨꯀꯥꯟ ꯁꯦꯇꯤꯡꯁꯤꯡ꯫ ꯑꯃꯨꯛ ꯍꯟꯅꯥ ꯏꯝꯄꯣꯔꯠ ꯇꯧꯕꯅꯥ ꯁꯦꯂꯁ ꯑꯃꯁꯨꯡ ꯂꯦꯖꯔꯁꯤꯡ ꯀ꯭ꯂꯤꯌꯔ ꯇꯧꯏ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗꯥ ꯇꯦꯃꯞꯂꯦꯠꯀꯤ ꯗꯨꯀꯥꯟ ꯁꯦꯇꯤꯡꯁꯤꯡ ꯑꯦꯞꯂꯥꯏ ꯇꯧꯏ꯫
+app_tmpl_named	{name} ꯗꯨꯀꯥꯟ ꯇꯦꯃꯞꯂꯦꯠ
+cancel	ꯇꯣꯛꯎ
+removing	ꯂꯧꯊꯣꯛꯂꯤ…
+removed	ꯂꯧꯊꯣꯛꯂꯦ
+updating_order	ꯑꯄꯗꯦꯠ ꯇꯧꯔꯤ…
+order_updated	ꯑꯣꯔꯗꯔ ꯑꯄꯗꯦꯠ ꯇꯧꯔꯦ
+opening_client	ꯈꯣꯡꯖꯦꯜ ꯍꯥꯡꯗꯣꯛꯂꯤ…
+preparing_desk	ꯇꯦꯕꯜ ꯁꯦꯝꯂꯤ…
+opening_server	Server ꯍꯥꯡꯗꯣꯛꯂꯤ…
+creating_server	Server ꯁꯥꯂꯤ…
+setup_restoring	ꯕꯦꯛꯑꯄ ꯍꯟꯗꯣꯛꯂꯤ…
+setup_restored	ꯍꯟꯗꯣꯛꯂꯦ — ꯃꯁꯤꯒꯤ ꯕꯦꯛꯑꯄꯒꯤ ꯃꯄꯨ PIN ꯅ ꯍꯥꯡꯗꯣꯛꯎ।
+add_dishes	ꯍꯤꯗꯥꯛ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+order_so_far	ꯌꯥꯕ ꯑꯁꯤꯗ: {n} · {total}
+no_dish_match	“{q}”ꯒ ꯆꯥꯅꯕ ꯄꯣꯠ ꯂꯩꯇꯦ
+pick_done	ꯂꯣꯏꯔꯦ
+dishes_n	ꯄꯣꯠ {n}
+reorder_ph	ꯍꯦꯟꯕ ꯂꯩꯕ ꯆꯥꯡ
+set_reorder	ꯍꯟꯅ ꯂꯩꯅꯕ ꯆꯥꯡ ꯊꯝꯕꯤꯌꯨ
+low_stock_alert	ꯀꯝꯂꯤ — ꯊꯨꯅ ꯂꯩꯕꯤꯌꯨ: {items}
+unpriced_note	ꯅꯍꯥꯛꯀꯤ ꯄꯣꯠꯇ ꯄꯣꯠ {n}ꯗ ꯍꯧꯖꯤꯛ ꯃꯃꯜ ꯂꯩꯇꯦ — ꯅꯍꯥꯛꯅ ꯊꯝꯔꯤꯐꯥꯎꯕ ꯃꯈꯣꯌ ꯰ꯗ ꯕꯤꯜ ꯇꯧꯏ.
+show_unpriced	ꯃꯃꯜ ꯂꯩꯇꯕ ꯄꯣꯠꯇꯒꯤ ꯈꯛꯇꯅ ꯎꯠꯕꯤꯌꯨ
+show_all_dishes	ꯄꯣꯠ ꯄꯨꯝꯅꯃꯛ ꯎꯠꯕꯤꯌꯨ
+role_title_rest_ph	ꯊꯕꯛꯀꯤ ꯃꯤꯡ (ꯈꯨꯗꯝ Captain, ꯆꯥꯛ ꯍꯧꯕ)
+preset_help_rest	ꯁꯦꯟ ꯌꯦꯡꯕ: ꯌꯣꯟꯕ. ꯃꯄꯨꯔꯣꯏ: ꯌꯣꯟꯕ + ꯄꯣꯠ + ꯇꯣꯛꯄ/ꯁꯦꯝꯕ.
+kind_resale	ꯂꯩꯈꯤꯕ ꯍꯤꯗꯥꯛ
+kind_dish	ꯁ꯭ꯇꯣꯛ ꯎꯅꯨ
+buy_unit_ph	ꯌꯨꯅꯤꯠ (kg, litre, pcs)
+add_another_way	+ ꯂꯝ ꯑꯇꯣꯞꯄ ꯍꯥꯞꯆꯤꯟꯕꯤꯌꯨ
+parts_status	{b}ꯒꯤ {a} ꯏꯈꯤ · {c} ꯂꯩꯔꯦ
+save_expense	ꯆꯥꯟꯕ ꯊꯝꯕꯤꯌꯨ
+rest_ph	ꯑꯇꯣꯞꯄ
+low_badge	ꯀꯝꯕ
+stock_empty	ꯂꯤꯁꯤꯡ ꯍꯧꯖꯤꯛ ꯂꯩꯇꯦ — ꯂꯩꯕꯗ ꯏꯕ ꯃꯐꯝ ꯑꯁꯤꯗ ꯎꯏ.
+recent_changes	ꯍꯧꯖꯤꯛꯀꯤ ꯍꯣꯡꯗꯣꯛꯄ
+lane_declared_label	ꯀꯔꯒꯤ ꯕꯤꯜ
+lane_owner_label	ꯁꯦꯟꯒꯤ ꯋꯥꯍꯩ
+money_lane_bill	ꯕꯤꯜ: {lane}
+sel_copy	ꯀꯣꯄꯤ ꯇꯧ
+sel_select_all	ꯄꯨꯝꯅꯃꯛ ꯈꯟꯕ
+sel_copied	ꯀꯣꯄꯤ ꯇꯧꯔꯦ
+nav_loading	ꯂꯣꯗ ꯇꯧꯔꯤ…
+bill_line_logo	ꯂꯣꯒꯣ
+bill_logo_picture	ꯃꯃꯤ
+bill_logo_help	ꯄꯥꯛ ꯑꯃꯁꯨꯡ ꯑꯋꯥꯡ px ꯗꯥ꯫ ꯑꯍꯥꯡꯕꯥ ꯊꯃꯂꯕꯗꯤ ꯃꯃꯤꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅꯥ: ꯑꯃꯥ ꯑꯍꯥꯡꯕꯥ ꯑꯣꯏꯔꯕꯗꯤ ꯃꯑꯣꯡ ꯊꯝꯃꯤ, ꯑꯅꯤꯃꯛ ꯑꯍꯥꯡꯕꯥ ꯑꯣꯏꯔꯕꯗꯤ ꯃꯁꯥꯒꯤ ꯆꯥꯡ; ꯑꯅꯤꯃꯛ ꯊꯃꯂꯕꯗꯤ ꯃꯅꯨꯡꯗꯥ ꯆꯨꯅꯕꯥ ꯊꯝꯃꯤ, ꯀꯩꯗꯧꯉꯩꯗꯁꯨ ꯁꯥꯡꯍꯟꯗꯦ꯫ ꯃꯃꯤ ꯂꯩꯇꯔꯕꯗꯤ: ꯎꯠꯂꯤꯕꯥ ꯂꯣꯒꯣꯅꯥ ꯃꯁꯥꯒꯤ ꯑꯋꯥꯡ ꯑꯍꯥꯡꯕꯥ ꯃꯐꯝ ꯑꯣꯏꯅꯥ ꯊꯝꯃꯤ; ꯂꯣꯠꯄꯅꯥ ꯂꯧꯊꯣꯛꯏ꯫
+bill_logo_choose	ꯃꯃꯤ ꯈꯟꯕꯤꯌꯨ
+bill_logo_remove	ꯃꯃꯤ ꯂꯧꯊꯣꯛꯄꯤꯌꯨ
+bill_logo_none	ꯃꯃꯤ ꯂꯩꯇꯦ
+bill_logo_unreadable	ꯑꯦꯞ ꯑꯁꯤꯅꯥ ꯄꯥꯕꯥ ꯉꯝꯕꯥ ꯃꯃꯤ ꯅꯠꯇꯦ
+bill_logo_width	ꯄꯥꯛ (px)
+bill_logo_height	ꯑꯋꯥꯡ (px)
+bill_logo_tones	ꯃꯨꯕꯨ
+bill_logo_tones_help	ꯀꯟꯕꯥ: ꯃꯆꯤꯟ ꯈꯨꯗꯤꯡꯃꯛ ꯑꯃꯨꯕꯥ ꯅꯠꯔꯒꯥ ꯑꯉꯧꯕꯥ, ꯃꯌꯦꯛ ꯁꯦꯡꯕꯥ ꯂꯣꯒꯣꯒꯤꯗꯃꯛ꯫ ꯑꯃꯝꯕꯥ ꯌꯥꯎꯕꯥ: ꯃꯨꯕꯨ ꯑꯁꯤ ꯃꯆꯤꯟ ꯃꯆꯥꯒꯤ ꯃꯑꯣꯡ ꯑꯣꯏꯔꯛꯏ, ꯐꯣꯇꯣ ꯑꯃꯁꯨꯡ ꯇꯞꯄꯥ ꯑꯃꯝꯕꯒꯤꯗꯃꯛ꯫
+bill_logo_solid	ꯀꯟꯕꯥ
+bill_logo_shaded	ꯑꯃꯝꯕꯥ ꯌꯥꯎꯕꯥ
+print_head_dots	ꯄ꯭ꯔꯤꯟꯇ ꯍꯦꯗꯀꯤ ꯄꯥꯛ (ꯗꯣꯠ)
+print_head_dots_help	ꯊꯔꯃꯦꯜ ꯍꯦꯗꯀꯤ ꯄꯥꯛꯇꯥ ꯗꯣꯠꯀꯤ ꯃꯁꯤꯡ — 58 mm ꯄ꯭ꯔꯤꯟꯇꯔ ꯀꯌꯥꯗꯥ 384, 80 mm ꯀꯌꯥꯗꯥ 576, 104 mm ꯈꯔꯗꯥ 832 (ꯃꯦꯅꯨꯑꯦꯜ ꯌꯦꯡꯕꯤꯌꯨ)꯫ ESC/POS ꯒꯤꯗꯃꯛ ꯈꯛꯇꯅꯤ꯫ ꯃꯁꯤꯗꯒꯤ ꯄꯥꯛꯀꯥꯎꯕ ꯔꯁꯤꯗ ꯍꯦꯗꯀꯤ ꯃꯃꯥꯡꯗꯥ ꯀꯅꯤ, ꯃꯇꯨꯡꯒꯤ ꯂꯥꯏꯅꯗꯥ ꯆꯨꯝꯕꯥ ꯇꯧꯗꯦ꯫ ꯑꯁꯦꯡꯕ: ꯂꯥꯛꯄꯥ ꯃꯇꯨꯡꯗꯥ ꯊꯥꯗꯣꯛꯀꯅꯤ꯫
+settings_sec_sms	ꯂꯣꯀꯦꯜ SMS
+sms_local_help	ꯐꯣꯟꯗ: SMS Gateway ꯍꯥꯡꯗꯣꯛꯄꯤꯌꯨ, ꯑꯦꯞ ꯑꯅꯕꯨ ꯌꯥꯖꯩ, ꯈꯨꯠꯁꯥ 6 ꯒꯤ ꯀꯣꯗ ꯏꯕꯤꯌꯨ. ꯑꯗꯨꯃꯛ Wi-Fi. ꯐꯣꯟ ꯁꯝꯅꯕ ꯉꯝꯗ꯭ꯔꯕꯗꯤ SMS ꯂꯥꯏꯟꯗ ꯂꯩ, ꯀꯥꯎꯟꯇꯔ ꯆꯠꯂꯤ.
+sms_local_code_ph	ꯈꯨꯠꯁꯥ 6 ꯒꯤ ꯌꯥꯕ ꯀꯣꯗ
+sms_local_pair	ꯐꯣꯟ ꯁꯝꯅꯕꯤꯌꯨ
+sms_local_forget	ꯐꯣꯟ ꯀꯥꯎꯈ꯭ꯔꯕꯤꯌꯨ
+sms_local_unpaired	ꯐꯣꯟ ꯁꯝꯅꯕ ꯉꯝꯗ꯭ꯔꯦ — SMS ꯂꯥꯏꯟꯗ ꯂꯩ
+sms_local_paired	ꯁꯝꯅꯕ ꯇꯧꯔꯦ: {url}
+sms_local_server_only	ꯗꯨꯀꯥꯟꯒꯤ ꯗꯤꯚꯥꯏꯁꯇ SMS ꯐꯣꯟ ꯁꯝꯅꯕꯤꯌꯨ
+sms_local_pairing	Wi-Fi ꯗ ꯐꯣꯟ ꯊꯤꯕꯤ...
+sms_local_paired_ok	ꯐꯣꯟ ꯁꯝꯅꯕ ꯇꯧꯔꯦ. ꯂꯥꯏꯟꯒꯤ SMS ꯆꯠꯀꯅꯤ.
+sms_local_forgotten	SMS ꯐꯣꯟ ꯀꯥꯎꯈ꯭ꯔꯦ. ꯄꯥꯎ ꯂꯥꯏꯟꯗ ꯂꯩꯒꯅꯤ.
+sms_local_bad_code	SMS Gateway ꯒꯤ ꯈꯨꯠꯁꯥ 6 ꯀꯣꯗ ꯏꯕꯤꯌꯨ
+sms_local_busy	ꯐꯣꯟ ꯍꯥꯟꯅ ꯊꯤꯔꯤ
+sms_local_not_allowed	SMS ꯁꯝꯅꯕ ꯍꯣꯡꯗꯣꯛꯄ ꯌꯥꯗꯦ

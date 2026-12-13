@@ -1,0 +1,237 @@
+# Latvian — Latviešu (lv). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Piemērs
+download_free	Lejupielādēt bez maksas
+whatsapp_for_a_demo	Demonstrācija WhatsApp
+free_on_android_windows_and	Bez maksas Android, Windows un Linux.
+the_pharmacy_counter	aptiekas lete
+pharmacy_counter	Aptiekas lete
+tabiyat_the_pharmacy_counter	TABIYAT · APTIEKAS LETE
+pharmacy_counter_offline_your_books	Aptiekas lete. Bezsaistē. Jūsu grāmatvedība.
+medicines_barcode_and_salt_search	Zāles, meklēšana pēc svītrkoda un aktīvās vielas, partija un derīguma termiņš jūsu pašu uzskaitei — jūsu ierīcēs. Tikai īpašnieka atzīmes; nekad viltota atbilstība zāļu likumam.
+tap_the_bill_to_walk	Pieskarieties čekam, lai izietu cauri pārdošanai pie kases
+cash_memo	Kases čeks
+ready	Gatavs
+total	Kopā
+tap_to_add_the_first	Pieskarieties, lai pievienotu pirmās zāles
+example_pharmacy_lines_not_a	Aptiekas piemēra rindas, nevis īsta kase. Tabiyat iet to pašu ceļu: pārdošana → norēķins → dienas grāmata.
+n_2_counter_sell	2 · PĀRDOŠANA PIE KASES
+medicine_quantity_pay_three_taps	Zāles, daudzums, samaksa — trīs pieskārieni.
+upi_qr_ready	UPI QR gatavs
+example_bill	Čeka piemērs
+fast_counter_billing	Ātri norēķini pie letes
+add_the_line_set_the	Pievienojiet rindu, iestatiet daudzumu, norēķinieties — skaidrā naudā, ar UPI vai dalīti.
+gst_tax_invoice_or_cash	GST nodokļu rēķins vai kases čeks
+the_bill_lane_you_need	Dokumenta veids, kas vajadzīgs pārdošanai.
+day_book_follows	Dienas grāmata seko
+every_tender_lands_in_books	Katrs maksājums nonāk Grāmatvedībā, kad noslēdzat pārdošanu.
+n_3_barcode_salt	3 · SVĪTRKODS UN AKTĪVĀ VIELA
+scan_the_barcode_or_find	Noskenējiet svītrkodu — vai atrodiet pēc aktīvās vielas.
+search	Meklēt
+composition_paracetamol_strip_of_10	Sastāvs: paracetamols · 10 tablešu blisteris
+salt_amoxicillin	Aktīvā viela: amoksicilīns
+ranks_barcode_name_and_composition	Sakārto pēc svītrkoda, nosaukuma un sastāva kopā.
+wedge_scanner_or_type_enter	Tastatūras režīma skeneris vai Enter — rinda nonāk čekā.
+barcode_first	Vispirms svītrkods
+scan_or_paste_the_code	Noskenējiet vai ielīmējiet kodu; parādās atbilstība katalogā.
+salt_composition	Aktīvā viela / sastāvs
+type_the_salt_when_the	Ierakstiet aktīvo vielu, ja klients nenosauca preču zīmi.
+owner_rx_schedule_h_flags	Īpašnieka atzīmes: recepšu zāles / Schedule H
+reminders_you_set_not_a	Jūsu iestatīti atgādinājumi — nevis likumā noteikts reģistrs un nevis medicīnisks padoms.
+n_4_batch_expiry	4 · PARTIJA UN DERĪGUMS
+batch_and_expiry_on_your	Partija un derīguma termiņš jūsu uzskaitē — brīdinājumi īpašniekam.
+buy_batch_a12	Pirkums · partija A12
+expires_2027_03_alert_in	Derīgs līdz 2027-03 · brīdinājums pēc 7 dienām
+ors_sachets_batch_b04	ORS paciņas · partija B04
+expires_2026_11_near_expiry	Derīgs līdz 2026-11 · josla „drīz beigsies derīgums“ Grāmatvedībā
+shop_bookkeeping_only_not_drugs	Tikai veikala uzskaite — nevis atbilstība zāļu likumam.
+batch_on_buy	Partija pirkumā
+record_batch_and_expiry_when	Reģistrējiet partiju un derīguma termiņu, kad pienāk preces.
+near_expiry_alerts	Brīdinājumi par beidzošos derīgumu
+books_and_sell_can_hint	Grāmatvedība un Pārdošana var atgādināt, pirms datums paiet.
+owner_practice	Īpašnieka prakse
+fefo_hints_and_rx_notes	FEFO ieteikumi un recepšu piezīmes — jums jāievēro; Tabiyat reģistrē to, ko ievadāt.
+n_5_khata	5 · PARĀDU BURTNĪCA
+customer_credit_and_supplier_dues	Klientu kredīts un parādi piegādātājiem vienā pušu grāmatā.
+mehta_clinic_customer	Mehtas klīnika · Klients
+due_from_earlier	Iepriekšējais parāds
+today_s_sale_due	+ šodienas pirkums (uz parāda)
+balance	Atlikums
+settle_later_part_cash_part	Norēķinieties vēlāk — daļu skaidrā naudā, daļu ar UPI. Parādi piegādātājiem ir tajā pašā ekrānā Puses.
+due_on_the_bill	Čeka parāds
+leave_a_balance_on_khata	Atstājiet atlikumu parādu burtnīcā bez atsevišķas uzskaites lietotnes.
+supplier_buys_too	Arī pirkumi no piegādātājiem
+who_you_owe_updates_when	Jūsu parādi atjauninās, kad pienāk preces.
+auditable	Pārbaudāms
+who_when_and_how_much	Kas, kad un cik — paliek dienas grāmatā.
+n_6_internet_down	6 · INTERNETS PAZUDA?
+the_internet_drops_the_counter	Internets pazūd. Kase turpina pārdot.
+router_no_internet	Maršrutētājs: nav interneta
+main_counter_selling_and_settling	Galvenā kase: pārdod un norēķinās
+second_till_joined_on_your	Otrā kase: savienota jūsu pašu Wi-Fi tīklā
+books_live_on_the_shop	Grāmatvedība atrodas veikala ierīcēs
+when_the_internet_drops_nothing	Kad internets pazūd, nekas pie aptiekas letes to negaida.
+one_server_lan_clients	Viens serveris, LAN klienti
+extra_tills_share_the_same	Papildu kases izmanto to pašu grāmatvedību caur veikala tīklu.
+n_7_free_forever_locally	7 · LOKĀLI BEZ MAKSAS UZ VISIEM LAIKIEM
+free_forever_on_your_devices	Bez maksas uz visiem laikiem jūsu ierīcēs.
+no_per_bill_charge	Nav maksas par čeku
+no_fee_per_sale_medicine	Lokālajā instalācijā nav maksas par pārdošanu, zālēm, kasi vai darbinieka PIN kodu.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Tas pats Tabiyat tālrunī un galddatora kasē.
+optional_kumkaj_cloud	Kumkaj Cloud pēc izvēles
+yearly_steady_6k_swift_12k	Gadā Steady ₹6k · Swift ₹14k · Priority ₹28k bez nodokļiem (vai pielāgots piedāvājums). Iegāde: /shop.
+n_8_start	8 · SĀCIET
+put_tabiyat_on_the_counter	Ieviesiet Tabiyat pie letes.
+download_free_or_whatsapp_for	Lejupielādējiet bez maksas vai rakstiet WhatsApp, lai saņemtu demonstrāciju atbilstoši jūsu aptiekai un pilsētai.
+privacy	Privātums
+terms	Noteikumi
+cancellation	Atcelšana
+cloud_shop	Mākoņa veikals
+account	Konts
+chapter_counter_sell	Pārdošana pie kases
+chapter_barcode_salt	Svītrkods un aktīvā viela
+chapter_batch_expiry	Partija un derīgums
+chapter_khata	Parādu burtnīca
+chapter_extra_till	Papildu kase
+chapter_offline	Bezsaistē
+chapter_start	Sākums
+bill_selling	Notiek pārdošana
+bill_settle	Norēķins
+bill_paid	Samaksāts
+bill_next_line	Pieskarieties, lai pievienotu nākamo rindu
+bill_settle_hint	Pieskarieties, lai norēķinātos — skaidrā naudā vai ar UPI
+bill_upi_paid	UPI ₹ 162 · samaksāts
+bill_paid_line	Samaksāts · dienas grāmata atjaunināta
+lan_eyebrow	6 · PAPILDU KASE
+lan_title	Vēl viena kase veikala Wi-Fi tīklā.
+cta_installers_note	Instalētāji parādīsies šeit, tiklīdz katrs būs izturējis instalēšanas pārbaudi tīrā datorā. Līdz tam lūdziet demonstrāciju WhatsApp.
+cta_whatsapp_soon	WhatsApp demonstrāciju līnija drīz tiks atvērta. Jūsu ziņa būs: „{message}“.
+acct_page_title	Konts — Tabiyat
+acct_lede	Viens konts vietnei un lietotnēm — tā pati veidlapa, vai esat jauns, vai atgriežaties.
+acct_email	E-pasts
+acct_name_optional	Vārds (nav obligāts)
+acct_password	Parole
+acct_continue	Turpināt
+acct_forgot	Aizmirsāt paroli?
+acct_reset_hint	Nosūtīsim atiestatīšanas saiti uz e-pastu. Izmantojiet to pašu adresi, ar kuru reģistrējāties.
+acct_send_reset	Nosūtīt atiestatīšanas saiti
+acct_cancel	Atcelt
+acct_or_continue	vai turpiniet ar
+acct_phone	Tālrunis
+acct_mobile	Mobilā tālruņa numurs
+acct_send_sms	Nosūtīt SMS kodu
+acct_sms_code	SMS kods
+acct_sms_expired	SMS sesija ir beigusies — pieprasiet jaunu kodu.
+acct_auth_timeout	Neizdevās sazināties ar pieteikšanās pakalpojumiem. Pārbaudiet interneta savienojumu un atsvaidziniet lapu.
+acct_confirm_code	Apstiprināt kodu
+acct_signed_in	Pieteicies
+acct_signed_in_as	Pieteicies kā
+acct_status	Statuss
+acct_sign_in_methods	Pieteikšanās veidi
+acct_cloud_username	Mākoņa lietotājvārds
+acct_plan	Plāns
+acct_resend_verify	Atkārtoti nosūtīt apstiprinājuma e-pastu
+acct_sign_out	Izrakstīties
+acct_current_password	Pašreizējā parole
+acct_email_for_password	E-pasts pieteikšanai ar paroli
+acct_new_password	Jaunā parole
+acct_confirm_new_password	Apstipriniet jauno paroli
+acct_add_way	Pievienot citu pieteikšanās veidu
+acct_link_hint	Piesaistiet vairākus veidus tam pašam kontam, lai varētu atjaunot piekļuvi, ja kāds no tiem nedarbojas.
+acct_link_google	Piesaistīt Google
+acct_link_microsoft	Piesaistīt Microsoft
+acct_link_github	Piesaistīt GitHub
+acct_link_phone	Piesaistīt tālruni
+acct_send_sms_link	Nosūtīt SMS piesaistei
+acct_confirm_link_phone	Apstiprināt un piesaistīt tālruni
+shop_page_title	Veikals — Tabiyat
+shop_lede	Gada mākoņa plāni — nodokļi tiek pievienoti apmaksas laikā. Visa Tabiyat lietotne jūsu pašu ierīcēs paliek bez maksas uz visiem laikiem, bez reklāmām.
+shop_cart	Grozs
+shop_cart_empty_hint	Jūsu grozs ir tukšs. Pievienojiet Steady, Swift vai Priority.
+shop_checkout	Noformēt pirkumu
+shop_clear	Notīrīt
+shop_checkout_hint	Noformējot pirkumu, vispirms piesakāties sadaļā Konts, pēc tam sākas maksājums.
+acct_billing_hint	Gada plāni — nodokļus pievieno maksājumu starpnieks apmaksas laikā. Lokālā lietošana paliek bez maksas uz visiem laikiem. Pielāgotais plāns — pēc piedāvājuma (var būt zem Steady vai virs Priority).
+shop_cloud_plans	Mākoņa plāni
+acct_federated	Federētā pieteikšanās
+acct_err_invalid_email	Ievadiet derīgu e-pasta adresi.
+acct_err_weak_password	Izmantojiet paroli ar vismaz 6 rakstzīmēm.
+acct_err_wrong_password	Nepareiza parole.
+acct_err_invalid_credential	Nepareizs e-pasts vai parole.
+acct_err_popup_closed	Pieteikšanās logs tika aizvērts.
+acct_err_popup_cancelled	Pieteikšanās tika atcelta.
+acct_err_unauthorized_domain	Šis domēns nav autorizēts Firebase Auth.
+acct_err_method_disabled	Šis pieteikšanās veids vēl nav iespējots.
+acct_err_too_many	Pārāk daudz mēģinājumu. Mēģiniet vēlāk vēlreiz.
+acct_err_phone_format	Izmantojiet pilnu tālruņa numuru ar valsts kodu (piem., +91…).
+acct_err_sms_code	Šis SMS kods ir nepareizs, vai tā derīgums ir beidzies.
+acct_err_no_account	Konta ar šo e-pastu nav. Turpiniet, lai to izveidotu, vai izmantojiet citu veidu.
+acct_err_recent_login	Drošības nolūkos piesakieties vēlreiz, tad atkārtojiet šo izmaiņu.
+acct_err_credential_in_use	Šis pieteikšanās veids jau tiek izmantots citā kontā.
+acct_err_email_in_use	Šis e-pasts jau tiek izmantots citā kontā.
+acct_err_already_linked	Šis veids jau ir piesaistīts šim kontam.
+acct_err_exists_other_method	Konts ar šo e-pastu jau pastāv, bet ar citu pieteikšanās veidu. Vispirms piesakieties ar to, pēc tam piesaistiet šo konta lapā.
+acct_err_generic	Kaut kas nogāja greizi.
+acct_method_password	E-pasts un parole
+acct_pw_hint_change	Nomainiet paroli. Apstiprināsiet ar pašreizējo.
+acct_pw_hint_add	Pievienojiet paroli, lai varētu pieteikties arī ar e-pastu (noderīgi, ja pakalpojuma sniedzējs nav pieejams).
+acct_pw_change	Mainīt paroli
+acct_pw_add	Pievienot paroli
+acct_billing_off	Norēķini mākoņa API vēl nav iespējoti.
+price_quote	Piedāvājums
+price_per_year	₹{amount}/gadā bez nodokļiem
+acct_pay_received	Maksājums saņemts — atjauninām jūsu plānu…
+acct_pay_declined	Maksājums noraidīts vai neizdevās
+acct_pay_failed_detail	{detail}. Jūsu plāns netika mainīts.
+acct_checkout_closed	Pirkuma noformēšana aizvērta — maksājums nav veikts. Jūsu plāns nav mainījies.
+acct_checkout_failed	Pirkuma noformēšana neizdevās
+acct_pay_with	Maksāt ar {provider}
+acct_plan_until	{plan} · līdz {date}
+acct_unavailable	Nav pieejams
+acct_continue_hint	Turpiniet ar e-pastu, pakalpojuma sniedzēju vai tālruni.
+acct_signed_in_fallback	(pieteicies)
+acct_email_verified	E-pasts apstiprināts
+acct_email_unverified	E-pasts vēl nav apstiprināts — pārbaudiet iesūtni
+acct_signed_in_phone	Pieteicies ar tālruni
+acct_none_listed	Pagaidām nav neviena
+acct_signed_in_status	Jūs esat pieteicies.
+acct_created	Konts izveidots. Kad varat, pārbaudiet e-pastu un apstipriniet to.
+acct_reset_sent	Ja šim e-pastam ir konts, atiestatīšanas saite jau ir ceļā. Pārbaudiet iesūtni.
+acct_another_method	cits veids
+acct_exists_via	Konts adresei {email} jau pastāv ar {method}. Vispirms piesakieties tādā veidā, pēc tam piesaistiet šo pakalpojuma sniedzēju konta lapā.
+acct_enter_current_pw	Ievadiet pašreizējo paroli.
+acct_relogin_retry	Izrakstieties un piesakieties vēlreiz, tad mēģiniet vēlreiz.
+acct_pw_mismatch	Jaunā parole un apstiprinājums nesakrīt.
+acct_pw_updated	Parole atjaunināta.
+acct_enter_email_pw	Ievadiet e-pastu pieteikšanai ar paroli.
+acct_pw_added	Parole pievienota. Tagad varat pieteikties arī ar e-pastu.
+acct_method_linked	Pieteikšanās veids piesaistīts.
+acct_phone_linked	Tālrunis piesaistīts šim kontam.
+acct_verify_sent	Apstiprinājuma e-pasts nosūtīts — pārbaudiet iesūtni.
+shop_pricing_soon	Cenas drīzumā
+shop_request_quote	Pieprasīt piedāvājumu
+shop_add_to_cart	Pievienot grozam
+shop_notify_later	Paziņot man vēlāk
+shop_included	Iekļauts
+shop_in_cart	{plan} ir jūsu grozā.
+shop_remove	Noņemt
+shop_cart_is_empty	Grozs ir tukšs.
+shop_prices_unpublished	Pašapkalpošanās cenas šim produktam vēl nav publicētas. Pieprasiet pielāgotu piedāvājumu vai ieskatieties vēlāk.
+shop_cart_cleared	Grozs iztukšots.
+plan_free_title	Bez maksas uz visiem laikiem
+plan_free_blurb	Pilns lokālais produkts jūsu ierīcēs. Bez maksas par mākoni.
+plan_steady_blurb	Aktīvs mākonis · 10 GB · mazāks joslas platums
+plan_swift_blurb	Aktīvs mākonis · 25 GB · vidējs joslas platums
+plan_priority_blurb	Aktīvs mākonis · 50 GB · lielākais standarta joslas platums
+plan_custom_title	Pielāgots
+plan_custom_blurb	Saskaņota kvota un joslas platums. Piedāvājums var būt zem Steady vai virs Priority.
+boot_loading	Notiek ielāde…
+boot_starting	Notiek palaišana…
+boot_reload	Pārlādēt
+boot_slow	Lēna savienojuma gadījumā tas var aizņemt nedaudz ilgāku laiku.
+boot_load_failed	Šo lapu neizdevās ielādēt. Pārbaudiet savienojumu.
+boot_start_failed	Šo lapu neizdevās palaist.
+boot_no_webgl	Šai lapai ir nepieciešams WebGL, bet šajā pārlūkprogrammā tas ir izslēgts.
+lang_search_placeholder	Meklējiet starp {n} valodām…
+lang_search_label	Valodu meklēšana
+lang_no_match	Neatbilst neviena valoda

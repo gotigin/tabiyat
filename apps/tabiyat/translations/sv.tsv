@@ -1,0 +1,951 @@
+# Swedish — Svenska (sv). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Streckkod / EAN
+composition_ph	Salt (kemiskt) / sammansättning (sökbar)
+schedule_h_off	Schema H – av (ägarflagga)
+schedule_h_on	Schema H — på (ägarens flagga)
+rx_expected_off	Rx förväntat — av (ägarflagga)
+rx_expected_on	Rx förväntat — på (ägarens flagga)
+rx_note_ph	Receptnotis (valfritt – din formulering)
+batch_ph	Batch nr.
+expiry_ph	Upphörande (ÅÅÅÅ-MM-DD)
+expiry_alerts	Varningar om upphörande (kommande 7 dagar)
+expiry_none	Inga batcher går ut under de kommande 7 dagarna.
+rx_nudge	Ägare flaggad Rx / Schema H — lägg till en anteckning om det behövs.
+unlock	Lås upp
+sell	Sälja
+buy	Köp
+books	Dagbok
+books_help	Dagens läge. Sälja = pengar in. Köp = köp & utgifter. Parter = kreditkunder & leverantörer.
+buy_help	Utgiftsverifikationer och leverantörsfakturor (pengar ut). På konto ligger kvar i partens bok.
+sell_money_in	Sälj mediciner
+buy_money_out	Utgift / leverantörsfaktura
+record_purchase	Bokför inköp
+add_expense	Utgiftsverifikation
+bank_book	Bankbok
+credit_help	Part-id är unikt (namn får upprepas). En kund har ett konto (är skyldig oss); en leverantör säljer lager till oss (vi är skyldiga dem); båda går bra. Böckerna hålls isär; rapporter visar netto.
+party_kind_ph	Roller: kund, leverantör, båda…
+reports_help	Dagbok, gäldenärer och borgenärer, bankbok, utgiftsverifikationer, resultat.
+reports_today	Dagbok (idag)
+reports_month	Resultat (månad)
+reports_aging	Utestående / Dr-Kr
+reports_balance_sheet	Balansräkning
+reports	Bankbok och resultat
+undo	Ångra
+stock_minus	− Lager
+stock_plus	+ Lager
+settle_cash	Ta emot kontant
+settle_card	Ta emot kort
+items	Mediciner
+nav_items	Mediciner
+items_help	Tryck på ett objekt för att redigera det. Nytt objekt rensar formuläret. Sök på namn eller kortkod, ange ett pris (0 är bra), och sedan Lägg till. Redan registrerade försäljningar behåller det namn de åtalades för.
+add_item	Lägg till artikel
+new_item	Ny artikel
+adding_item	Lägger till en ny artikel
+editing_item	Redigerar
+save	Spara
+remove	Ta bort
+removed_items	Borttagna artiklar
+removed_help	Restore sätter tillbaka objektet i artiklar precis som det var — pris, foto och kategori.
+restore_item	Återställ
+empty_catalog	Inga mediciner än.
+total	Totalt
+cash	Kontant
+upi	UPI
+card	Kort
+credit	Parter
+clear	Rensa
+today_prefix	Idag
+owed	utestående
+back	Tillbaka
+sold_out	Ej tillgänglig
+restock	Fyll på
+not_tracked	Följs inte
+in_stock	i lager
+marked_sold_out	Markerad som ej tillgänglig
+qty	Vikt/Antal
+actual	Faktiskt
+applied	Tillämpat
+note_ph	Anteckning (valfritt)
+rounded	AVRUNDAT
+split	Dela
+bill_item_layout	Artikeluppställning
+bill_item_layout_columns	Kolumner
+bill_item_layout_stacked	Staplad
+bill_item_header	Kolumnrubriker
+bill_item_name	Läkemedelsnamn
+bill_item_qty	Antal
+bill_item_price	Pris
+bill_item_amount	Belopp
+bill_item_note	Rx / rea not
+bill_item_col_sep	Kolumnlinjer
+slip_col_width	Bredd (mm)
+paper_heading	Virtuellt papper
+paper_size	{w} × {h} mm
+paper_roll	{w} mm-rulle
+paper_not_set	papper ännu okänt
+na	E/T
+virtual_width_mm	Virtuell bredd (mm)
+virtual_length_mm	Virtuell längd (mm)
+reported_width_mm	Rapporterad bredd (mm)
+reported_length_mm	Rapporterad längd (mm)
+reported_paper	Rapporterat: {paper}
+virtual_paper	Virtuellt: {paper}
+printer_paper_help	Rapporterat är det papper som den här skrivarens drivrutin är inställd på; appen läser det bara, och E/T betyder att det inte finns någon drivrutin att fråga. Virtuellt är det papper du säger verkligen ligger i skrivaren, i mm; tom längd är en rulle. Skrivaren skriver ut på sitt eget papper; det virtuella papperet talar om för appen hur mycket av det som är riktigt papper, för förhandsvisningen, sidlängden och kvittots placering. Hitta skrivare fyller i ett tomt virtuellt papper och ändrar aldrig ett som du har ställt in.
+preview_help	Det här kvittot så som det skrivs ut på skrivaren som valts nedan, i verklig storlek på dess virtuella papper. Vitt är där den skriver, grått papper är utom skrivarens räckhåll, och blekt bläck skärs av. De nio rutorna är papperet: tryck där kvittot ska sitta. Ett långt kvitto fortsätter på fler sidor. Att välja skrivare ändrar bara förhandsvisningen.
+slip_col_start	Startavstånd (px)
+slip_col_end	Slutavstånd (px)
+slip_columns	Kolumner
+slip_col_header	Rubrik
+slip_columns_help	Varje kolumns bredd inkluderar dess start- och slutavstånd. Texten radbryts inom sin kolumn; det som går utanför innehållsbredden klipps bort – på papper och i förhandsvisningen.
+bill_total_qty_label	Etikett för totalt antal
+bill_total_subtotal_label	Etikett för delsumma
+bill_total_grand_label	Etikett för totalsumma
+bill_total_paid_label	Etikett för betalt
+bill_meta_pair	Dela rad med
+bill_pair_alone	Ensam
+bill_item_piece_on	På
+bill_item_piece_off	Av
+bill_total_qty	Totalt antal
+bill_total_subtotal	Delsumma
+bill_total_grand	Totalsumma
+bill_total_number_under	Tal under
+bill_total_caption_under	Etikett under
+bill_total_own_line	Egen rad
+bill_total_caption_with	Vid talet
+bill_total_caption_none	Ingen etikett
+bill_total_place_help	Egen rad skriver ut den här summan för sig. Under en kolumn skrivs talet ut i den artikelkolumnen, i den här radens storlek och vikt; summor delar en rad tills en kolumn är upptagen, sedan börjar en ny rad. Etiketten står vid talet, under en annan kolumn eller utelämnas. Rader för skatt, service, avrundning och betalning följer Delsumma.
+kot_unassigned	Otilldelad
+settings_hub_help	Öppna ett område i taget — mindre scrollning, tydligare val.
+settings_sec_language	Språk och valuta
+settings_sec_country	Land och skatt
+settings_sec_tills	Andra enheter
+settings_sec_brand	Ditt varumärke
+settings_sec_units	Enheter och omvandlingar
+settings_sec_pickers	Skattesatser
+settings_sec_printers	Skrivare
+settings_sec_bill	Bill & Slip-format
+settings_sec_selling	Erbjudanden och försäljning
+settings_sec_alerts	Aviseringar
+alerts_help	Hur länge statusmeddelanden ligger kvar på skärmen för dig (den här inloggningen).
+snack_secs_ph	Sekunder (3–60, standard 10)
+snack_secs_save	Spara aviseringstid
+snack_secs_saved	Aviseringstid sparad — {n} sekunder
+settings_sec_backup	Säkerhetskopiera och återställa
+settings_sec_diag	Diagnostik
+diag_privacy_help	Loggar stannar på den här enheten. Hemligheter (PIN, lösenord) lagras aldrig. Att dela ett paket från enheten kräver ditt uttryckliga godkännande varje gång – aldrig sålt eller ges till tredje part.
+diag_level	Detaljnivå
+diag_level_error	Fel
+diag_level_warn	Varningar
+diag_level_info	Info
+diag_level_debug	Felsök
+diag_support_start	Starta en 30-minuters supportsession
+diag_support_stop	Avsluta supportsessionen
+diag_support_started	Supportsession på — Felsök detaljer i 30 minuter
+diag_support_ended	Supportsessionen avslutad
+diag_export_local	Exportera lokal kopia
+diag_export_local_done	Lokal diagnostik redo vid {path} — välj var du vill spara en kopia
+diag_approve_send	Godkänn delning från den här enheten
+diag_send_help	Godkännandet är ett paket och upphör sedan att gälla. Tillfälligt – används endast för att fixa eller förbättra produkten. Delas inte med tredje part. Fungerar på Linux, Windows, macOS och Android.
+diag_send_approved	Del godkänd för ett paket (går snart ut)
+diag_export_send	Skapa delningspaket (behöver godkännande)
+diag_export_send_done	Dela paket redo på {path} — välj var du vill spara och skicka sedan endast till Kumkaj-support
+diag_save_bundle	Spara diagnostikkopia
+diag_bundle_saved	Diagnostikkopia sparad till {path}
+diag_bundle_failed	Det gick inte att spara diagnostikkopian – försök igen
+diag_clear	Rensa diagnostiska loggar
+diag_cleared	Diagnostikloggarna rensades
+sidebar_settings	Sidofält
+sidebar_settings_help	Samma ikoner som sidoräcket. Dra en rad för att ändra ordning. Vrid reglaget för att visa eller dölja. Inställningar och lås förblir alltid på baren.
+sidebar_always_on_short	Alltid på
+sidebar_menu_items	Föremål
+sidebar_enable_all	Aktivera alla
+sidebar_disable_all	Inaktivera alla
+sidebar_order_saved	Beställningen i sidofältet har sparats
+sidebar_visibility_saved	Sidofältets synlighet har sparats
+sales	Försäljning
+day_close	Dagsavslut
+reports_expenses	Bankbok och resultat
+nav_reports	Rapporter
+nav_settings	Inställningar
+nav_lock	Lås
+all_items	Alla föremål
+frequent	Frekvent
+added_items	Tillagda föremål
+added_items_empty	Inget på den här fakturan ännu – lägg till ett objekt från Alla artiklar eller en kategori.
+frequent_config_help	Mest sålda föremål från färdigställda räkningar. Ställ in hur många dagar du ska titta på och hur många objekt som ska visas.
+frequent_days_ph	Dagar (1)
+frequent_limit_ph	Artiklar (24)
+frequent_apply	Ansök
+frequent_saved	Frekventa: senaste {d} dag(ar), topp {n} — {c} objekt
+frequent_empty	Inga slutförda försäljningar under denna period ännu – betala en räkning (0 INR tillåtet när inställningarna säger det) och de visas här.
+zero_sales	Nollvärde försäljning
+zero_sales_help	Tillåt varor till 0 INR och räkningar som regleras till 0 INR (gratis/ägarens önskemål). På som standard så att gratisomslag fortfarande visas i vanliga böcker och dagböcker.
+zero_sales_on	Tillåt 0 INR
+zero_sales_off	Kräv pris
+zero_sales_saved_on	Nollförsäljning tillåten
+zero_sales_saved_off	Försäljningen måste ha ett pris över 0 INR
+added	Tillagd
+owes_word	är skyldig
+selected_word	Vald
+chip_clear_credit	klara — Kreditera eller ta förskott
+chip_missing_customer	Vald kund saknas — välj igen
+chip_no_customer	Ingen kund ännu – skriv ett namn och tryck sedan på Kredit
+credit_summary_fmt	{} kunder · öppen kredit {} · hållna förskott {}
+recent_label	Senaste:
+inventory	Inventering
+branches	Grenar
+credit_customers	Parter (khata och leverantörer)
+customer_name_ph	Partiets namn
+new_customer_ph	Nytt partinamn
+item_price_ph	Pris
+start_template	Produkt
+team	Team
+team_pins	Team & PIN-koder
+my_pin_settings	Min PIN-kod
+settings_hub_help_my_pin	Ändra upplåsnings-PIN för personen som är inloggad på den här enheten.
+team_self_help	En inloggning: en ny PIN-kod, ett nytt lösenord eller båda. Lämna en ruta tom för att behålla det du har. Fråga ägaren om du behöver andra skärmar eller rättigheter.
+pick	Välj
+advance	Förskott
+owner	Ägare
+staff	Personal
+photo	Foto
+ok	OK
+this_shop	Server
+extra_till	Klient
+off	Av
+server	Server
+client	Klient
+language_currency	Språk och valuta
+language	Språk
+language_setup_hint	Följ enhetens språk eller välj ett själv.
+lang_follow_platform	Enhetens språk
+lang_pick_user	Välj språk
+lang_platform_now	Enhetens språk nu
+selected_language	Vald
+this_device	DENNA ENHET
+device_use_q	Hur kommer den här enheten att användas?
+choose_server	Välj en server
+choose_server_hint	Öppna en befintlig server eller skapa en för ett annat företag.
+create_new_server	Skapa ny server
+open_server	Öppna
+new_server_name_ph	Nytt servernamn (valfritt)
+server_remove_pin_ph	Ägarens PIN-kod för att ta bort en server
+only_owner_remove_server	Endast ägaren kan ta bort en server
+owner_pin_remove_server	Ägarens PIN-kod krävs för att ta bort den här servern
+device_setup_help	Den här enheten kan vara butiken (Server) eller en extra kassa (Klient). Att öppna den ena raderar inte den andra. En parkopplad Klient kommer ihåg butiken — ingen parkopplingskod vid varje omstart. Utan Server ännu öppnar «Återställ säkerhetskopia» böckerna från en fil du väljer (samma kontroller som Återställ i Inställningar).
+currency	Valuta
+backup	Säkerhetskopiering
+use	Använd
+dont_use	Använd inte
+add_branch	Lägg till gren
+add_conversion	Lägg till konvertering
+add_dishes_items	Lägg till objekt
+add_item_plain	Lägg till artikel
+add_note	Lägg till anteckning
+add_opening_balance	Lägg till ingående saldo
+add_staff	Lägg till personal
+add_unit	Lägg till enhet
+add_use_name	Lägg till / använd detta namn
+allow_extra_tills	Tillåt extra kassar
+amend	Ändra
+apply_country_pack	Använd landspaket
+datetime_appearance	Datum & tid utseende
+datetime_appearance_help	Böcker håller första året RFC3339 inne. Dessa ändrar bara hur datum och klockor ser ut på räkningar, rapporter och skärmen.
+datetime_example	Exempel nu: {ex}
+date_order	Beställning av datum
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Klocka
+time_format_24h	24 timmar om dygnet
+time_format_12h	12 timmar
+attach_bill_photo	Bifoga räkningsfoto
+attach_pdf	Bifoga PDF
+attach_photo	Bifoga foto
+attachments_last_expense	Bilagor (senaste utgiften)
+bank	Bank
+bank_in	Banka in
+bank_out	Bank ut
+bank_reconciliation	Bankavstämning
+bank_to_till	Bank → kassa
+book_add_dish	Bok — lägg till objekt
+book_opening_credit	Bok — inledande kredit
+branch_name_sell_ph	Filialnamn att sälja från
+bring_my_book	Ta med min bok
+business_tax_id_ph	Företagsskattenummer
+caption_bank	BANK
+caption_bills	RÄKNINGAR
+caption_outstanding	ENESTÅENDE
+caption_payments_today	BETALNINGAR IDAG
+caption_today	IDAG
+card_amount_ph	Kortbelopp
+cash_amount_ph	Kontantbelopp
+cash_memo	Kontantmemo
+choose_icon	Välj ikon
+choose_logo	Välj logotyp
+clear_icon	Rensa ikon
+clear_photo	Rensa foto
+copy_day_book_csv	Kopiera dagbok CSV
+copy_day_close	Kopiera dagsavslut
+copy_items_csv	Kopiera objekt CSV
+copy_outstanding_csv	Kopiera utestående CSV
+copy_parties_csv	Kopiera partier CSV
+copy_party_ledger_csv	Kopiera partibok CSV
+copy_receipt	Kopiera kvitto
+share_whatsapp	Dela WhatsApp
+lan_pages_heading	Kundsidor på Wi-Fi
+lan_pages_help	På den här butikens Wi-Fi fungerar kundsidor för visningstavlan och feedback. Personer på mobildata behöver Cloud senare. En kortterminal eller betalningslänk är valfri och blockerar aldrig disken.
+diag_send_heading	Dela av den här enheten
+crm_heading	Kunder & meddelanden
+crm_help	Födelsedag, lojalitet, inaktiva och bästa gäster – kö SMS eller WhatsApp-avsikter. Använd {name} och {points} i meddelandet. Ägarkranar skicka; inget smäller av sig själv.
+crm_queue_sms	Kö SMS
+crm_queue_wa	Ställ WhatsApp i kö
+crm_seg_bday_week	Födelsedagsvecka
+crm_seg_bday_month	Födelsedag månad
+crm_seg_phone	Med telefon
+crm_seg_loyalty	Lojalitet
+crm_seg_inactive	Inaktiv
+crm_seg_top	Största gäster
+birthday_ph	Födelsedag (MM-DD eller ÅÅÅÅ-MM-DD)
+crm_message_ph	Grattis på födelsedagen {name}! Du har {points} poäng.
+till_apply_redeem	Ansök på faktura
+till_clear_redeem	Rensa inlösen
+till_wallet_topup	Fyll på plånboken
+till_issue_voucher	Utfärda kupong
+till_points_ph	Poäng att lösa in
+till_wallet_ph	Plånboksbelopp att spendera
+till_voucher_code_ph	Verifikationskod
+till_voucher_amt_ph	Verifikationsbelopp (tomt = alla)
+till_wallet_topup_ph	Påfyllning av plånboksbelopp
+till_voucher_issue_amt_ph	Utfärda kupongbelopp
+till_voucher_issue_code_ph	Ny kupongkod
+bulk_price_apply	Tillämpa bulkpris
+copy_report	Kopiera rapporten
+counted_cash_ph	Räknade kontanter i lådan
+country_tax	Land och skatt
+create_backup	Skapa backup
+credit_limit_heading	Kreditgräns (vald / namngiven part)
+delete_party	Ta bort vald part
+done_open_books	Klart - öppna böcker
+drawer_count	Antal lådor (valfritt)
+expense_heading	Kostnad
+export_day	Exportdag
+extra_note_bill_ph	Extra notering på denna faktura/försäljning
+extra_tills_heading	Extra kassar
+other_devices_help_heading	Konfigurera andra enheter
+other_devices_help	På den här enheten (Server): Andra enheter → Tillåt extra kassar. Notera ihopkopplingskoden och Wi-Fi-adressen. Tryck på Tillåt andra enheter att ansluta om det visas. På en dator trycker du på Starta med den här datorn. På varje annan enhet: installera appen, välj Klientläge, Hitta butikens server (eller skriv adressen), ange kopplingskoden, Koppla nu. Beställningar väntar på enheten om Wi-Fi sjunker och går när servern svarar igen. Extra skrivare ställs in på servern (Inställningar → Skrivare) — extra kassar skickar räkningar dit.
+forget_shop	Glöm den här butiken
+goods_received	Varor mottagna
+import_day	Importdag
+import_items_csv_plain	Importera objekt CSV...
+import_parties_csv	Importera partier CSV...
+item_name	Objektets namn
+login_id_ph	Användarnamn
+mark_cleared	Mark rensat
+new_party_clear	Nytt parti (tydlig form)
+new_party_kind_supplier_ph	Ny parttyp (leverantör)
+next_order	Nästa beställning (clear desk)
+note_gstin_ph	Anmärkning / GSTIN / avtalspåminnelse
+notes_attach_party	Anteckningar och bilagor (vald part)
+notes_attach_sale	Anteckningar och bilagor (vald rea)
+on_account_ap	På konto (AP)
+org_optional_ph	Organisation (valfritt)
+paid_by	Betalas av
+paid_now	Betalt nu
+pair_now	Para ihop nu
+pairing_code_ph	Parningskod
+party_name_selected_ph	Partinamn (eller använd valt)
+password_ph	Lösenord
+pay_ap_card	Betala AP-kort
+pay_ap_cash	Betala AP kontant
+pay_ap_heading	Betala vad vi är skyldiga dem (AP)
+pay_ap_upi	Betala AP UPI
+pay_selected_heading	Vald lön (reglera skuld / ta förskott)
+print_open	Skriv ut / öppna
+reason_amend_ph	Orsak till ändring / annullering / återbetalning
+reason_note_ph	Orsak/anmärkning (slöseri, räkning, …)
+record_day_close	Bokför dagsavslut
+business_day	När börjar «Idag» om?
+business_day_help	Med «Till dagsavslut» fortsätter «Dagbok» efter midnatt tills du bokför dagsavslutet. Med «Midnatt enligt kalendern» bryts dagen kl. 00:00 lokal tid.
+biz_day_until_close	Till dagsavslut
+biz_day_midnight	Midnatt enligt kalendern
+business_day_saved	Arbetsdag sparad
+report_day_lens	Visa «Idag» enligt
+report_day_lens_help	Endast visning — ändrar inte när «Dagsavslut» startar om «Idag». «Enligt dagsavslut» följer senaste dagsavslutet; «Enligt midnatt» bryter kl. 00:00 lokal tid.
+report_lens_day_close	Enligt dagsavslut
+report_lens_midnight	Enligt midnatt
+refresh_from_shop	Uppdatera från butiken
+refund	Återbetalning
+remove_selected	Ta bort markerade
+request_bill	Begär räkning
+restaurant_name_ph	Butiksnamn (valfritt)
+restore_backup	Återställ säkerhetskopia
+role_both	Båda
+role_admin	Admin
+role_cashier	Kassörska
+role_customer	Kund
+role_manager	Chef
+history_retention	Handelshistorik
+history_retention_help	Autorensa gamla reor och gamla biljetter. Mediciner, personal och inställningar stannar. Clear rensar nu alla handelsrader och fortsätter inställningen.
+history_off	Behåll
+history_day_close	Vid dagsavslut
+history_after_hours	Efter timmar
+history_hours_ph	Timmar (1–168, standard 4)
+history_hours_save	Spara timmar
+history_clear_now	Rensa historik nu
+history_hours_saved	Historik timmar sparade
+rollup	Sammanställning
+save_brand	Spara varumärke
+save_business_id	Spara företags-id
+save_features	Spara
+save_features_named	Spara {name}
+save_features_ok	Sparade inställningar för {name}
+save_names	Spara namn
+second_way	Andra sättet
+server_ip_ph	Server-IP (t.ex. 192.168.1.10)
+set_credit_limit	Tillämpa gräns på parten
+set_login_selected	Använd inloggning på valda
+set_login_named	Ansök inloggning på {name}
+shop	Butik
+show	Visa
+spreadsheet_csv	Kalkylblad (CSV)
+start_fresh	Börja fräscht
+stop_extra_tills	Stoppa extra kassar
+backup_auto	Säkerhetskopieras automatiskt varje dag · senaste {when} · de senaste 14 dagarna sparas i {dir}.
+backup_auto_none	Säkerhetskopieras automatiskt varje dag – den första körs på ett ögonblick.
+backup_copy_to	Kopior går också till {dir}.
+backup_copy_btn	Kopiera även säkerhetskopior till en mapp...
+autostart_off	Börja med den här datorn
+autostart_on	Startar med den här datorn ✓ — tryck för att stoppa
+autostart_done_on	Den här datorn öppnar nu appen när den startar — butikens server är tillbaka efter ett strömavbrott.
+autostart_done_off	Den här datorn öppnar inte längre appen när den startar.
+device_forgotten	Butiken glömde den här enheten — koppla ihop den igen med butikens nuvarande kod. Beställningar som väntar på den behålls.
+lan_offline	Butiksservern går inte att nå
+forget_device	Glöm
+last_seen	sett
+copy_pair_code	Kopiera ihopkopplingskoden
+new_pair_code	Ny parningskod
+pair_finishing	Avslutar par... applicerar butikens böcker
+pair_opening	Öppnar kassan...
+lan_offline_waiting	Butiksservern går inte att nå · {n} väntar
+lan_connecting	Ansluter till butik...
+lan_live	Live
+lan_sending	{n} skickar
+lan_sign_in_to_send	Logga in igen för att skicka {n}
+lan_pair_again	Para ihop den här enheten igen
+lan_update_app	Uppdatera appen – den här enheten och butikens server har olika versioner
+allow_firewall	Tillåt andra enheter att ansluta
+firewall_blocked	Den här datorns brandvägg blockerar andra enheter — tryck på Tillåt andra enheter att ansluta.
+firewall_waiting	Väntar på adminprompten...
+lan_join_help	På den andra enheten: Klientläge → Hitta butikens server (eller skriv {addr}) → parningskod {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Anslut den här enheten till Wi-Fi för en adress.
+lan_not_listening	Accepterar inte enheter (port {port} upptagen). Starta om appen.
+lan_tills_off	Extra kassar är avstängda. Tillåt dem att låta en annan enhet gå med.
+paired_with	Parat · {url}
+not_paired	Inte parat
+choose_device_use	Välj Server eller Klient.
+paired_note	Parat. Lås upp för att sälja, eller uppdatera för det senaste.
+last_update_at	Senaste uppdatering: {time}.
+pair_intro	Hitta servern eller skriv in dess adress och kopplingskod.
+queue_waiting	Väntar på att nå butiken ({n}):
+queue_tries	Försökt {n} gånger · senaste svar: {e}
+save_backup_copy	Spara en säkerhetskopia...
+backup_copy_saved	Säkerhetskopiering sparad – håll den borta från den här enheten (ett USB-minne eller annan enhet)
+backup_copy_overdue	Ingen säkerhetskopia har lämnat den här enheten på {n} dagar — Inställningar → Säkerhetskopiering
+backup_copy_failed	Säkerhetskopieringen kunde inte sparas där – välj en annan plats
+clock_off	Den här enhetens klocka är {min} min utanför butikens server – ställ in rätt tid på den här enheten
+printers_heading	Skrivare
+printers_help	Hitta skrivare, tryck på en för att välja den och skriv sedan ut en testsida endast på den enheten. Billskrivare: Bill & Slip-format → Bill.
+printers_host_only	Skrivare ställs in på butiksenheten (server). Denna kassa skickar räkningar och gamla biljetter dit — Hitta/lägg till/tilldela stannar på servern. Testsida och fakturautskriftsstorlek går till servern.
+printers_find_heading	Hitta skrivare
+printers_find_tip	Find skannar den här enheten och håller listan uppdaterad.
+printers_pool_empty	(ingen ännu - tryck på Hitta)
+printer_assign_dd	Riktig skrivare: {place}
+printer_assign_pick	Välj riktig skrivare
+printer_profile_heading	Plan
+vp_delivery_heading	Leverans
+vp_delivery_help	Hur den här virtuella skrivaren skickar jobb – OS-dokument, råbyte eller ESC/POS. Slipinnehåll (typstorlek, omslag, marginaler) bestäms av räkningen / Slip-formatet, inte här.
+vp_delivery_spooler	OS-dokument (systemspooler)
+vp_delivery_escpos	ESC/POS termiska kommandon
+virtual_printer_new	Ny virtuell skrivare
+virtual_printer_selected	Redigera "{name}" – tryck på en annan i listan för att byta
+config_layout_portrait	Porträtt
+config_layout_landscape	Landskap
+config_send_os	Systemspooler
+config_send_escpos	ESC/POS
+virtual_printers_heading	Virtuella skrivare
+virtual_printers_empty	Inga virtuella skrivare än – ange värden nedan och sedan Spara. När du har några, tryck på en i listan för att redigera.
+virtual_printer_name_ph	Virtuell skrivarnamn (valfritt)
+virtual_printer_create	Skapa virtuell skrivare
+virtual_printer_save	Spara virtuell skrivare
+virtual_printer_delete	Ta bort virtuell skrivare
+virtual_printer_created	Virtuell skrivare "{name}" skapad
+virtual_printer_deleted	Raderad virtuell skrivare "{name}"
+virtual_printer_updated	Virtuell skrivare uppdaterad
+virtual_printer_updated_named	Virtuell skrivare "{name}" uppdaterad
+virtual_draft_layout	Värden inställda för nästa virtuella skrivare
+virtual_need_real	Välj en riktig skrivare först
+virtual_need_select	Välj en virtuell skrivare att ta bort
+real_printer_selected	Valt: {name}
+route_editing	Redigering: {name}
+route_cleared	Rensat {name}
+route_tap_selected	valt
+printer_target_ph	Systemskrivarens namn eller värd:9100
+printer_target_default	den här datorns vanliga skrivare (tom adress)
+route_bill	Nota
+station_print_pick_first	Välj en apoteksavdelning först
+bill_printers_dd	Skrivare för räkningen
+bill_printers_dd_n	{n} skrivare för räkningen · tryck för att ändra
+printer_mode_first	Först fungerar det
+printer_mode_all	Skriv ut på alla
+station_vp_attached	Skrivare ansluten
+station_vp_detached	Skrivaren har tagits bort från stationen
+print_test_page	Skriv ut en testsida
+no_printer_assigned	Ingen skrivare
+test_page_pick_first	Välj skrivare för en testsida först — sedan Skriv ut en testsida
+test_printers_dd	Skrivare för en testsida
+test_printers_dd_n	{n} skrivare för en testsida · tryck för att ändra
+test_printer_picked	Testa på: {name}
+test_printer_cleared	Testar inte på: {name}
+test_page_sent_n	Testsida skickad till {n} skrivare(r)
+printers_saved	Sparad
+test_page_sent_one	Testsida skickad till {name} — kontrollera den skrivaren
+printers_found	Hittade {n}: {list}
+printers_find_synced	Hittade {n} — {new} ny
+printer_already_added	redan lagt till
+printer_already_saved	Redan sparad: {name}
+find_printers	Hitta skrivare
+printers_looking	Letar...
+saving_printer	Lägger till skrivare...
+cancelled	Avbruten
+press_back_again_exit	Tryck på Tillbaka igen för att avsluta
+printers_tap_find	Tryck på Hitta för att lista skrivare som den här enheten kan använda.
+printers_none_found	Ingen hittades – skriv ett systemskrivarnamn eller en IP (t.ex. 192.168.1.50).
+printer_from_find	Lade till {name}
+queue_refused	Godkänns inte av butiken ({n}) — kontrollera var och en vid disken:
+clear_not_accepted	Markerad – rensa den här listan
+device_name_ph	Den här enhetens namn
+lan_last_update	senaste uppdatering {time}
+lan_not_accepted	{n} accepteras inte
+connected_now	ansluten nu
+backup_failed	Den senaste automatiska säkerhetskopieringen misslyckades: {e}
+backup_overdue	Ingen säkerhetskopiering på {n} dagar – håll appen öppen på den här enheten så att den kan säkerhetskopiera.
+disk_low	Endast {mb} MB ledigt på den här enheten — säkerhetskopieringar kommer snart att misslyckas. Frigör lite utrymme.
+connection_to_shop	Anslutning till butiken
+supplier_name_ph	Leverantörens namn (eller part)
+supplier_ph	Leverantör
+switch_device	Byt den här enheten
+take_payment	Ta betalt
+tax_added_till	{tax} exklusivt
+tax_inside_price	{tax} inklusive
+tax_invoice	Skattefaktura
+till_to_bank	Kassa → bank
+units_heading	Enheter
+unlock_after_pairing	Ange PIN-kod
+unlock_with_login	Lås upp med inloggning
+unmark	Avmarkera
+update_my_password	Uppdatera mitt lösenord
+update_my_pin	Uppdatera min inloggning
+duress_heading	PIN-kod för nödupplåsning (endast ägare)
+duress_help	Frivillig. Om denna PIN-kod skrivs in vid upplåsning istället för din, raderas alla bokposter (försäljning, reskontra, historik) och kassan öppnas som ägaren ser normalt ut - mediciner, priser, diskar, personal och inställningar stannar. Schema och konfiguration raderas inte. Använd endast om du tvingas låsa upp. Lämna tomt och spara för att stänga av. Aldrig samma som någons PIN-kod.
+duress_pin_ph	Nöd-PIN (4–12 siffror)
+duress_confirm_ph	Skriv igen för att bekräfta
+save_duress_pin	Spara nöd-PIN
+clear_duress_pin	Stäng av nöd-PIN
+duress_on	PIN-kod för nödupplåsning är på
+duress_off	PIN-koden för nödlåsning är avstängd
+duress_saved	PIN-koden för nödupplåsning har sparats
+duress_cleared	PIN-kod för nödupplåsning avstängd
+upi_amount_ph	UPI-belopp
+void	Makulera
+write_off_ap	Skriv av AP
+write_off_heading	Avskriva (rensa utan betalning)
+write_off_nil	Avskrivning / noll saldo
+your_brand	Ditt varumärke (i appen)
+your_categories	Dina kategorier
+account_kind	Kontotyp (tryck på en)
+actual_total_cap	FAKTISK TOTALT
+amend_help	Välj en försäljning för att ändra, ogiltigförklara eller återbetala. Ändringar håller hela historiken. Avrundad summa börjar lika med Tillämpad — redigera endast till runda. Ogiltig och återbetalning kan behöva en PIN-kod för ägare eller chef (skriven ovan, registrerad med ditt namn).
+applied_total_cap	TILLÄMPAD TOTALT
+bank_balance	Banksaldo
+bank_net_today	Banknetto idag
+branch_export_help	Export skriver branch_snapshot_CODE_DATE.json till backup-mappen och kopierar den till urklipp. För att importera en annan butiks dag, spara filen som import_branch_snapshot.json i samma mapp och tryck sedan på Importera.
+brand_shown_help	Visas på skärmar inuti appen. Det installerade appnamnet och ikonen på den här enheten kvarstår som plattformslistan.
+app_icon	App-ikon
+logo_help	Valfritt butiksmärke på skärmar i appen.
+onboard_layout	Vad du får
+item_photo_help	Frivillig. Utan ett foto visar vi initialer från objektets namn.
+stamp_heading	Stämpel
+stamp_image_help	Valfri stämpelbild på tryckta räkningar och kunddisplayen.
+payment_qr_heading	Betalning QR
+payment_qr_image_help	Statisk QR på räkningar och kunddisplay; I annat fall använder du en dynamisk UPI QR från VPA ovan.
+cash_in_hand	Kontanter i handen (till)
+change_my_pin_heading	Min inloggning
+connect_to_server	Anslut till servern
+counter_locked	Räknare 01 · Låst
+country_pack_help	Ett landspaket anger skattenamnet och matematiken, räls för omedelbar betalning och företags-ID tryckt på räkningar. Kumkaj lämnar inte in skatter eller utfärdar statliga e-fakturor någonstans.
+currency_use_help	Bläddra och tryck på Använd för valfri valuta som stöds.
+day_close_help	Om du registrerar en stängd dag sparas denna sammanfattning (och lådavvikelse om den räknas) i granskningsloggen. Det slutar inte sälja.
+expenses_word	Utgifter
+feature_access_help	Vad de kan öppna — valfritt; jobbet ovan anger redan en standard
+fresh_book_tabiyat	Färsk = tom katalog (lägg till objekt senare). Bok = typ ingående lager och vem som är skyldig dig nedan.
+fresh_selected	Ny markerad — katalogen förblir tom. Tryck på Klar när du är klar.
+gross_word	Grovt
+how_start	Hur vill du börja?
+later_country_pack	Senare: Inställningar → tillämpa ditt landspaket för skatte- och betaletiketter.
+local_badge	LOKAL
+mix_type_hint_tabiyat	Dela på kontanter / UPI / kort / kredit om det behövs. Kredit behöver en kund ovan.
+money_in_sales	Pengar i (försäljning)
+net_word	Netto
+offline_badge	OFFLINE
+optional_login_help	Valfri inloggning (id + lösenord). Ägaren sätter en gång; endast användaren kan ändra lösenordet senare.
+or_unlock_login	Eller lås upp med inloggnings-id + lösenord
+or_unlock_shop_login	Eller lås upp med butiksinloggning
+shop_login_help	Valfritt: lås upp med den här butikens personalanvändarnamn och lösenord i stället för PIN (fungerar offline).
+cloud_account_title	Tabiyat-konto
+cloud_account_help	Registrera dig eller logga in med samma konto som tabiyat.shop/account. Skapar ditt moln-id och gratisplan.
+cloud_name_ph	Namn (valfritt)
+cloud_email_ph	E-post
+cloud_password_ph	Lösenord
+cloud_continue	Fortsätt
+cloud_forgot	Glömt lösenord?
+cloud_web_methods	Google och andra metoder på webbplatsen
+cloud_signing_in	Loggar in…
+cloud_sending_reset	Skickar återställningslänk…
+cloud_forgot_sent	Om den e-postadressen har ett konto är en återställningslänk på väg.
+cloud_welcome	Inloggad som {user} · {plan}
+cloud_created	Konto skapat. Kontrollera din e-post för att verifiera när du kan.
+cloud_cancel	Avbryt
+permission_preset	Jobb
+product_only_tabiyat	Tabiyat är apotekets operativsystem: medicinförsäljning, batch-/förfallobokföring, krediter och böcker – offline på dina enheter. Schema H / Rx-flaggor är ägaranteckningar, inte överensstämmelse.
+purchases_cogs	Köp (COGS)
+restore_help	Återställ: välj en säkerhetskopia. Böckerna öppnas som de var då; böckerna som de är nu sparas först, så detta kan ångras.
+wipe_data_heading	Ta bort lokal data
+wipe_data_help	Endast ägare – samma val som avinstallation av Windows. Affärsregister rensar handelshistorik men behåller föremål och inställningar (som PIN-koden för nödlåsning). Butiksinställningar tar bort bokdatabasen. Skärminställningar rensar fönster/språk. Bekräfta med ägarens PIN-kod. PIN-koden för nödupplåsning på Team är separat (doldtorkning vid upplåsning).
+wipe_trading	Affärsrekord
+wipe_schema	Butiksinställning
+wipe_ui	Skärminställningar
+wipe_owner_pin_ph	Ägarens PIN-kod att radera
+wipe_delete_selected	Ta bort markerade
+wipe_owner_only	Endast ägaren kan radera lokal data.
+restore_owner_only	Endast ägaren kan återställa en säkerhetskopia.
+wipe_owner_pin_needed	Ange ägar-PIN för att radera lokal data.
+wipe_nothing_selected	Välj vad som ska raderas först.
+wipe_done	Vald lokal data raderad.
+wipe_schema_done	Butiksinställningar raderade — välj Server eller Klient för att fortsätta.
+rounded_total	Avrundat totalt
+setup_app_tabiyat	Konfigurera Tabiyat
+shop_logo_optional	Butikslogotyp (valfritt)
+stock_type_help	Skriv in objektets namn (en del av det räcker), en kvantitet och justera sedan. Föremål som inte räknas ännu behöver Börja spåra en gång.
+team_owner_help	Lämna personen tom för att lägga till någon: namn, jobb, användarnamn, PIN-kod och ett valfritt lösenord, sedan Lägg till. Välj en person att redigera samma typ av formulär – namn, användarnamn, lösenord, skärmar och rättigheter – och sedan Spara. Din egen PIN-kod och ditt lösenord är en inloggning längst ned. Ägaren ändrar inte någon annans PIN-kod.
+staff_name_ph	Personalens namn
+staff_copy_hire_ph	Kopiera inställningar från (valfritt)
+staff_copy_hire	Använd den här personens inställningar
+staff_edit_name_ph	Visningsnamn
+staff_rename	Spara namn
+staff_copy_edit_ph	Kopiera inställningarna från en annan person
+staff_copy_edit	Kopiera deras inställning till valda
+staff_copy_edit_onto	Kopiera deras inställningar till {name}
+staff_deactivate_named	Ta bort {name}
+staff_renamed	Namnet har sparats
+staff_setup_copied_hire	Inställningen kopierad från {name} — ställ in ett nytt namn och PIN-kod, sedan Lägg till personal
+staff_setup_copied_edit	Kopierade {from}s inställning till {to}
+staff_copy_need_selected	Välj vem som ska redigeras först
+staff_copy_same	Det är samma person - välj någon annan
+staff_rename_need_selected	Välj vem du ska byta namn på först
+team_pick_hint	Välj vem du vill redigera – skärmar, pengarrättigheter och stationer visas endast för den personen.
+team_features_changed	Skärmarna ändrade — Spara inställningarna för den här personen
+team_rights_changed	Rättigheter ändrade — Spara inställningarna för den här personen
+they_owe_us	De är skyldiga oss
+unit_at_cap	Enhet @
+units_help	Koder för artikeletiketter (kg, styck, påse). Varje enhet ska länka — direkt eller genom andra enheter — till en standard (kg · cm · ml · st), t.ex. 1 låda = 2 låda och 1 låda = 20 cm. Omvandlingar: 1 från = faktor till. Valuta är aldrig enheter.
+units_picker_help	Tryck på På/Av för att visa en enhet i Köp- och Varuväljare. Av enheter konverterar fortfarande.
+unit_picker_on	På
+unit_picker_off	Av
+we_owe_them	Vi är skyldiga dem
+who_unlocking	Vem låser upp?
+locked_word	Låst
+set_owner_pin	STÄLL IN ÄGARE PIN
+enter_owner_passcode	SKRIV IN ÄGARE LÖSENKOD
+enter_staff_passcode	SKRIV IN PERSONALENS LÖSENKOD
+pin_hint_choose	Välj 4–12 siffror · Enter eller Lås upp för att spara
+pin_hint_new	Ny 4–12-siffrig ägar-PIN · Ange eller lås upp
+pin_hint_shop_code	Handla enhet · kopplingskod {}
+pin_hint_books	Denna enhet håller böckerna
+pin_hint_paired	Extra till parat – lås upp för att sälja
+pin_hint_pair_first	Extra till — koppla ihop till butiksenheten först
+unlock_to_continue	Lås upp för att fortsätta
+no_staff_yet	Ingen personal ännu – lås upp som ägare och sedan Team
+icon_new_selected	Ikon: ny fil vald — tryck på Spara varumärke
+icon_custom	Ikon: anpassat platsmärke
+icon_default	Ikon: Kumkaj-märke (standard) — välj en anpassad
+logo_yours	Logotyp: din butikslogotyp — visas på skärmar och kvitton
+logo_default	Logotyp: Kumkaj-märke (standard) — välj din egen om du har en
+setup_complete	Installationen är klar
+onboard_fresh_tmpl	Färsk · {} — katalogen börjar tom; lägg till objekt i Objekt och sedan Klar.
+onboard_book_tmpl	Boka · {} — lägg till föremål och öppningskredit och sedan Klar.
+tmpl_blurb	Apoteksräknare: mediciner, batch/utgångsdatum, khata, böcker.
+reports_facet_title	Rapporter
+reports_facet_help	Dagböcker, åldersanalys per part, bankposter och resultat per period.
+against_bill_ph	Mot räkning # ovan (valfritt)
+aliases_ph	Alias, korta namn — kommaseparerade
+amount_blank_full_ph	Belopp (tomt = fullt saldo)
+amount_owed_ph	Skuldbelopp
+amount_ph	Belopp
+amount_received_ph	Mottaget belopp
+amount_we_pay_ph	Belopp vi betalar
+business_name_ph	Företagsnamn
+code_bag_ph	Kod (väska)
+conv_factor_ph	Faktor (25 = 1 påse → 25 kg)
+country_code_ph	Landskod t.ex. IN, GB, US, AE, BR
+credit_khata_amount_ph	Kredit / khata belopp
+credit_limit_ph	Kreditgräns (0 = ingen)
+from_code_ph	Från kod (påse)
+login_id_opt_ph	Användarnamn (obligatoriskt, unikt)
+manager_pin_ph	Chefs-PIN att godkänna (endast om du inte kan annullera)
+new_branch_name_ph	Nytt filialnamn
+new_password_ph	Nytt lösenord (valfritt)
+new_pin_ph	Ny PIN-kod (4–12 siffror)
+note_bank_ph	Notera (insättning, uttag, ...)
+note_buy_expense_ph	Obs (bränsle, hyra, …)
+options_tabiyat_ph	Alternativ — Storlek*: Liten=199, Stor=399…
+phone_ph	Telefon
+place_name_ph	Namnet på denna plats
+qty_example_ph	Antal (t.ex. 1,5 för kg)
+quantity_ph	Kvantitet
+reason_required_ph	Orsak (obligatoriskt)
+service_pct_ph	Service % valfritt 0/10/12
+short_code_ph	Kortkod (MG02)
+starting_password_ph	Startlösenord (valfritt)
+starting_pin_ph	Start-PIN (4–12 siffror)
+tax_rate_ph	Skattesats eller % (t.ex. 5, 18)
+to_code_ph	Till kod (kg)
+uncleared_no_ph	Oavstämt # ovan
+unit_cost_ph	Enhetskostnad
+unit_name_bag_ph	Namn (påse)
+unit_plate_ph	Enhet (tomt = varje)
+pay_credit	Kredit
+book_kind_today	Idag böcker
+book_kind_month	Böcker denna månad
+book_kind_aging	Utestående / debet-kredit
+book_kind_balance	Balansräkning
+order_help	Tryck på ett objekt för att lägga till det.
+categories_help	Tryck på Använd för att spara objektet ovan under den kategorin. Foto ger kategorin en bild; utan en visar den sina initialer.
+dish_search_ph	Sök namn, salt eller streckkod...
+sizes_as_items_ph	Storlekar som separata artiklar (valfritt) — Hälften=120, Hel=200
+dish_group_ph	Styrka / packgrupp (valfritt) — t.ex. 500mg remsa
+discount	Rabatt
+remove_discount	Ta bort rabatten
+apply_discount	Använd rabatt
+save_opening_cash	Spara öppningspengar
+close_shift_print	Stäng växeln och skriv ut lappen
+discount_ph	10 % eller 50
+discount_reason_ph	Orsak (t.ex. stamgäst, sen mat)
+opening_float_ph	Kontanter lades i byrålådan i morse
+shift_counted_ph	Kontanter räknas vid överlämnandet
+opening_float	Öppna kontanter (float)
+shift_handover	Skiftöverlämning
+shift_since	Denna förändring sedan
+expected_in_drawer	Förväntas i låda
+right_discount	Ge rabatt
+new_category_row	Ny kategori – skapas när du sparar objektet
+your_category	Din kategori
+suggested_category	Föreslagna — från våra varor
+category_search_ph	Kategori – sök efter din eller skriv en ny
+cancel_item_short	Avbryt
+return_to_customer	Återgå till kund
+short_by	Kort av
+tip_not_sale	Tips (personalens, inte en rea)
+right_settle	Ta betalt
+right_allowed	Tillåtet
+right_with_approval	Med godkännande
+right_denied	Inte tillåtet
+editing_staff	Redigerar
+finding_server	Letar efter butikens server på detta Wi-Fi...
+no_server_found	Ingen hittades. På servern: Inställningar → Andra enheter → Tillåt extra kassar (samma Wi-Fi). Eller skriv in IP-adressen som visas där.
+servers_found_pick	Tryck på butiken du vill ansluta till.
+server_host_selected	Använd {host} — ange kopplingskoden och sedan Koppla nu.
+approval_pin_ph	Chefs-PIN (endast om tillfrågad)
+menu_search_ph	Sök objekt eller kortkod
+customer_paid_ph	Kunden betalade
+tip_ph	Tips
+find_server	Hitta butikens server
+bill_format	Notaformat
+bill_header_ph	Adress | telefon
+fssai_ph	Narkotikatillstånd nr. (valfritt – din formulering)
+bill_footer_ph	Sidfot (t.ex. Tack, besök igen)
+kot_field_on	visa
+kot_field_off	gömma sig
+kot_field_show	Visa
+kot_field_hide	Göm
+bill_line_shop	Butik
+bill_line_address	Adress
+bill_line_fssai	FSSAI
+bill_line_title	Titel
+bill_line_customer	Kund
+bill_line_bill_no	Notanr
+bill_line_time	Tid
+bill_line_cashier	Kassör
+bill_line_items	Föremål
+bill_line_total	Totalt
+bill_line_footer	Sidfot
+bill_line_upi	UPI
+kot_weight_light	Ljus
+bill_kot_panel_help	Billlayout och innehållsbredd. Kassören är den som utfärdade eller betalade räkningen - hela försäljningsberättelsen finns kvar i böckerna.
+std_size_ph	t.ex. 18, 20, 26...
+kot_weight_regular	Vanligt
+kot_weight_bold	Fet
+kot_align_start	Starta
+kot_align_center	Centrerad
+kot_align_end	Slut
+content_width_bill	Fakturans innehållsbredd (mm)
+content_width_ph	Eller skriv en innehållsbredd, 40–210 mm
+content_width_bill_help	Hur bred kundräkningen skrivs ut. Standard 210 mm (sida). 58 mm smal slip, 80 mm bred slip, 112 mm 4 tum, 210 mm A4 bred. Ange valfritt värde från 40 till 210. Biljetterna har sin egen bredd på lappfliken.
+vp_paper_width	Innehållsbredd (mm)
+vp_paper_width_ph	Eller skriv en innehållsbredd, 40–210 mm
+vp_paper_width_help	Innehållsbredd ställs in under Bill & Slip-format — separat för notan (standard 210 mm) och biljetten (standard 80 mm).
+std_size	Teckenstorlek
+kot_copies	Kopior
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Testräkning
+test_bill_sent	Förhandsgranskning av faktura har skickats
+test_print_no_printer	Ingen skrivare för det jobbet – välj en på den här skärmen
+std_print	Notautskriftsstorlek
+std_print_help	Teckenstorlek för standard stående och liggande faktureringsjobb på OS/dokumentskrivare (inmatningspunkter — inte Liten/Normal/Stor). Samma storlek på båda riktningarna.
+save_std_print	Spara räkningens utskriftsstorlek
+std_print_saved	Notautskriftsstorleken har sparats
+print_brand_kit	Tryckmärkessats
+print_brand_kit_help	Valfri stämpel och QR-bilder för betalning på sedlar och LAN-kunddisplayen. Dynamisk UPI QR från VPA ovan fungerar fortfarande när ingen QR-bild för betalning är inställd.
+choose_stamp	Välj stämpel
+clear_stamp	Tydlig stämpel
+stamp_set	Stämpel: på fil — visas på kundens display och namnges på utskrivna räkningar
+stamp_none	Stämpel: ingen
+choose_payment_qr	Välj betalning QR
+clear_payment_qr	Rensa betalning QR
+payment_qr_set	Betalnings-QR: på fil — visas på kunddisplayen (ersätter beloppet UPI QR där)
+payment_qr_none	Betalnings-QR: ingen — belopp QR från UPI-ID vid betalning
+team_pick_ph	Personal att redigera - namn, användarnamn eller val
+select_staff	Välj denna personal
+rights_help	Pengaåtgärder för den här personen — tryck för att cykla: Tillåtet → Behöver chefs-PIN → Ej tillåtet. Skriv ut räkningen igen är bara räkningar; avsnitten är checklistan nedan.
+own_item_name	Använd detta som ditt eget objektnamn
+on_your_menu	I medicinlistan
+edit	Redigera
+schemes	System/erbjudanden
+schemes_help	Köp-en-få-en, procent rabatt och fasta paket. Exempel: Köp 2 paracetamol få 1 vitamin.
+scheme_bogo_ph	Köp 2 paracetamol få 1 vitamin
+add_scheme	Lägg till BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI-betalningsmottagarens namn (valfritt)
+show_upi_qr	Visa UPI QR
+close_upi_qr	Stäng
+upi_qr_help	Kunden skannar och betalar. Tryck på Ta betalning efter att de har betalat. Andra skärmen: öppna Server URL / visa på LAN.
+role_help_customer	Roll: Kund – khata (de är skyldiga oss). Samma part kan också leverera lager.
+role_help_both	Roller: Kund + Leverantör — en part, khata och betalningsböcker, netto i Rapporter.
+role_help_supplier	Roll: Leverantör – vi är skyldiga dem för inköp.
+price_ph	Pris
+price_ph_gst_inside	Pris ({tax} inklusive)
+taxable_value	Skattepliktigt värde
+gst_inside_price_note	({tax} inklusive)
+template_heading	Förrättsartiklar
+template_info	{c}-kategorier och {d}-objekt med foton, redo att läggas till. Priserna börjar på 0 INR – ställ in ditt efter.
+template_import	Importera komplett mall
+template_confirm	Lägga till {d}-objekt med deras kategorier? Föremål du redan har stannar som de är.
+template_yes	Ja, importera
+template_importing	Importerar läkemedel...
+template_import_progress	Importerar... {d}/{t}
+template_done	Varje föremål från vår mall finns på dina föremål.
+template_imported	Lade till {d}-artiklar och {c}-kategorier — ställ in deras priser på den här skärmen
+client_template_heading	Importera katalog
+client_template_info	{title}: {c}-kategorier, {d}-artiklar med priser, foton och alias. Saknade endast föremål — namn du redan har kvar.
+client_template_import	Importera dessa läkemedel
+client_template_confirm	Lägga till {d}-objekt från {title}? Föremål du redan har stannar som de är.
+client_template_importing	Importerar {title}...
+client_template_done	Varje föremål från {title} finns på dina föremål.
+client_template_imported	Lade till {d}-objekt och {c}-kategorier från {title}
+app_template_heading	Butiksmallar
+app_template_blurb	Välj en startkatalog och butiksinställningar. «Hoppa över nu» lämnar hyllan tom.
+app_template_skip	Hoppa över nu
+app_template_status	Servern är redo — importera en mall eller hoppa över
+app_template_importing	Ansöker {title}...
+app_template_import_selected	Importera valda
+app_template_wipe_warn	Detta rensar böckernas affärsdata (försäljning, reskontra) och tillämpar mallens butiksinställningar. Fortsätta?
+app_template_wipe_continue	Fortsätt
+app_template_wipe_cancel	Avbryt
+app_template_from_device	Importera från den här enheten
+app_template_from_device_help	Välj en mapp som innehåller template.json (och shop_defaults.json om den finns).
+settings_app_tmpl_note	Kompletta butikspaket: katalog och butiksinställningar. Att importera ett paket igen rensar försäljning och reskontra och tillämpar sedan paketets butiksinställningar.
+app_tmpl_named	Butiksmall {name}
+cancel	Avbryt
+removing	Tar bort…
+removed	Borttaget
+updating_order	Uppdaterar…
+order_updated	Beställningen uppdaterad
+opening_client	Öppnar klient...
+preparing_desk	Förbereder skrivbordet...
+opening_server	Öppnar server...
+creating_server	Skapar server...
+setup_restoring	Återställer säkerhetskopia…
+setup_restored	Återställd — lås upp med ägar-PIN från den säkerhetskopian.
+add_dishes	Lägg till mediciner
+order_so_far	På denna beställning: {n} · {total}
+no_dish_match	Inget objekt matchar "{q}"
+pick_done	Klart
+dishes_n	{n} objekt
+reorder_ph	Köp fler på
+set_reorder	Ställ in omordningsnivå
+low_stock_alert	Snart slut – köp snart: {items}
+unpriced_note	{n}-artiklar på dina föremål har inget pris än – de faktureras till 0 tills du ställer in ett.
+show_unpriced	Visa endast varor utan pris
+show_all_dishes	Visa alla objekt
+role_title_rest_ph	Rolltitel (t.ex. kapten)
+preset_help_rest	Kassör: sälja. Manager: sälja + varor + ogiltigförklara/ändra.
+kind_resale	Köpte medicin
+kind_dish	Räkna inte lager
+buy_unit_ph	Enhet (kg, liter, st)
+add_another_way	+ Lägg till ett annat sätt
+parts_status	Angett {a} av {b} · {c} kvar
+save_expense	Spara utgifter
+rest_ph	Vila
+low_badge	Låg
+stock_empty	Inget i lager ännu — det du spelar in på Köp visas här.
+recent_changes	Senaste ändringarna
+lane_declared_label	Skattefaktura
+lane_owner_label	Kontantmemo
+money_lane_bill	Nota: {lane}
+sel_copy	Kopiera
+sel_select_all	Markera allt
+sel_copied	Kopierat
+nav_loading	Läser in…
+bill_line_logo	Logotyp
+bill_logo_picture	Bild
+bill_logo_help	Bredd och höjd i px. Tomt följer bilden: en tom behåller formen, båda tomma använder bildens egen storlek; båda angivna passar in den, aldrig utdragen. Ingen bild: en visad logotyp behåller sin höjd som tomt utrymme; Dölj tar bort den.
+bill_logo_choose	Välj bild
+bill_logo_remove	Ta bort bild
+bill_logo_none	Ingen bild
+bill_logo_unreadable	Inte en bild som appen kan läsa
+bill_logo_width	Bredd (px)
+bill_logo_height	Höjd (px)
+bill_logo_tones	Gråtoner
+bill_logo_tones_help	Heltäckande: varje punkt svart eller vit, för skarpa logotyper. Skuggad: grått blir fina punktmönster, för foton och mjuk skuggning.
+bill_logo_solid	Heltäckande
+bill_logo_shaded	Skuggad
+print_head_dots	Skrivhuvudets bredd (punkter)
+print_head_dots_help	Punkter över termohuvudet — 384 på de flesta 58 mm-skrivare, 576 på de flesta 80 mm, 832 på vissa 104 mm (se manualen). Endast för ESC/POS. Ett bredare kvitto klipps vid huvudets kant och radbryts inte till nästa rad. Tomt: skickas som ritat.
+settings_sec_sms	Lokal SMS
+sms_local_help	På telefonen: öppna SMS Gateway, tillåt en ny app och skriv den 6-siffriga koden. Samma Wi-Fi. Utan telefon stannar SMS i kön och disken fortsätter.
+sms_local_code_ph	6-siffrig tillåtelsekod
+sms_local_pair	Parkoppla telefon
+sms_local_forget	Glöm telefon
+sms_local_unpaired	Ingen telefon parkopplad — SMS stannar i kön
+sms_local_paired	Parkopplad: {url}
+sms_local_server_only	Parkoppla SMS-telefonen på butikens enhet
+sms_local_pairing	Söker telefonen på Wi-Fi...
+sms_local_paired_ok	Telefon parkopplad. SMS i kön skickas.
+sms_local_forgotten	SMS-telefon glömd. Meddelanden stannar i kön.
+sms_local_bad_code	Skriv den 6-siffriga koden från SMS Gateway
+sms_local_busy	Telefonen söks redan
+sms_local_not_allowed	SMS-parkopplingen får inte ändras

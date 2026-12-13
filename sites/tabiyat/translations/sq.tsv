@@ -1,0 +1,237 @@
+# Albanian — Shqip (sq). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Shembull
+download_free	Shkarkoje falas
+whatsapp_for_a_demo	Demonstrim në WhatsApp
+free_on_android_windows_and	Falas për Android, Windows dhe Linux.
+the_pharmacy_counter	banaku i farmacisë
+pharmacy_counter	Banaku i farmacisë
+tabiyat_the_pharmacy_counter	TABIYAT · BANAKU I FARMACISË
+pharmacy_counter_offline_your_books	Banaku i farmacisë. Pa lidhje. Librat e tu.
+medicines_barcode_and_salt_search	Barna, kërkim me barkod dhe me lëndën aktive, partia dhe skadimi për librat e tu — në pajisjet e tua. Vetëm shënime të pronarit; kurrë përputhshmëri e rreme me ligjin e barnave.
+tap_the_bill_to_walk	Prek kuponin për të kaluar një shitje në arkë
+cash_memo	Kupon arke
+ready	Gati
+total	Totali
+tap_to_add_the_first	Prek për të shtuar barin e parë
+example_pharmacy_lines_not_a	Rreshta shembull nga një farmaci, jo arkë e vërtetë. Tabiyat ndjek të njëjtën rrugë: shitje → shlyerje → libri i ditës.
+n_2_counter_sell	2 · SHITJE NË ARKË
+medicine_quantity_pay_three_taps	Bar, sasi, pagesë — tri prekje.
+upi_qr_ready	QR-ja e UPI gati
+example_bill	Kupon shembull
+fast_counter_billing	Faturim i shpejtë në banak
+add_the_line_set_the	Shto rreshtin, vendos sasinë, shlyej — para në dorë, UPI ose e ndarë.
+gst_tax_invoice_or_cash	Faturë tatimore GST ose kupon arke
+the_bill_lane_you_need	Lloji i dokumentit që i duhet shitjes.
+day_book_follows	Libri i ditës pason
+every_tender_lands_in_books	Çdo pagesë shkon te Librat kur mbyll shitjen.
+n_3_barcode_salt	3 · BARKOD DHE LËNDË AKTIVE
+scan_the_barcode_or_find	Skano barkodin — ose gjeje sipas lëndës aktive.
+search	Kërko
+composition_paracetamol_strip_of_10	Përbërja: paracetamol · fletë me 10
+salt_amoxicillin	Lënda aktive: amoksicilinë
+ranks_barcode_name_and_composition	Rendit barkodin, emrin dhe përbërjen së bashku.
+wedge_scanner_or_type_enter	Skaner tastiere ose Enter — rreshti shkon në kupon.
+barcode_first	Barkodi i pari
+scan_or_paste_the_code	Skano ose ngjit kodin; shfaqet përputhja nga katalogu.
+salt_composition	Lënda aktive / përbërja
+type_the_salt_when_the	Shkruaj lëndën aktive kur klienti nuk tha emrin tregtar.
+owner_rx_schedule_h_flags	Shënime të pronarit: recetë / Schedule H
+reminders_you_set_not_a	Kujtesa që i vendos ti — jo regjistër ligjor, jo këshillë mjekësore.
+n_4_batch_expiry	4 · PARTIA DHE SKADIMI
+batch_and_expiry_on_your	Partia dhe skadimi në librat e tu — sinjalizime për pronarin.
+buy_batch_a12	Blerje · partia A12
+expires_2027_03_alert_in	Skadon 2027-03 · sinjalizim pas 7 ditësh
+ors_sachets_batch_b04	Qeskat ORS · partia B04
+expires_2026_11_near_expiry	Skadon 2026-11 · shirit „afër skadimit“ te Librat
+shop_bookkeeping_only_not_drugs	Vetëm kontabiliteti i dyqanit — jo përputhshmëri me ligjin e barnave.
+batch_on_buy	Partia në blerje
+record_batch_and_expiry_when	Regjistro partinë dhe skadimin kur vjen malli.
+near_expiry_alerts	Sinjalizime për skadim të afërt
+books_and_sell_can_hint	Librat dhe Shitja mund të të paralajmërojnë para se të kalojë data.
+owner_practice	Praktika e pronarit
+fefo_hints_and_rx_notes	Sugjerimet FEFO dhe shënimet e recetave janë për t’u ndjekur nga ti — Tabiyat regjistron atë që fut.
+n_5_khata	5 · FLETORJA E BORXHEVE
+customer_credit_and_supplier_dues	Kredia e klientëve dhe detyrimet ndaj furnitorëve në një libër palësh.
+mehta_clinic_customer	Klinika Mehta · Klient
+due_from_earlier	Borxh i mëparshëm
+today_s_sale_due	+ shitja e sotme (me borxh)
+balance	Gjendja
+settle_later_part_cash_part	Shlyej më vonë — pjesë me para në dorë, pjesë me UPI. Detyrimet ndaj furnitorëve ndajnë të njëjtin ekran Palët.
+due_on_the_bill	Borxh në kupon
+leave_a_balance_on_khata	Lër një gjendje në fletoren e borxheve pa aplikacion të veçantë kontabiliteti.
+supplier_buys_too	Edhe blerjet nga furnitorët
+who_you_owe_updates_when	Borxhet e tua përditësohen kur vjen malli.
+auditable	I verifikueshëm
+who_when_and_how_much	Kush, kur dhe sa — mbetet në librin e ditës.
+n_6_internet_down	6 · RA INTERNETI?
+the_internet_drops_the_counter	Interneti bie. Arka vazhdon të shesë.
+router_no_internet	Ruteri: pa internet
+main_counter_selling_and_settling	Arka kryesore: shet dhe shlyen
+second_till_joined_on_your	Arka e dytë: e lidhur në Wi-Fi-në tënde
+books_live_on_the_shop	Librat ndodhen në pajisjet e dyqanit
+when_the_internet_drops_nothing	Kur bie interneti, asgjë në banakun e farmacisë nuk e pret.
+one_server_lan_clients	Një server, klientë LAN
+extra_tills_share_the_same	Arkat shtesë ndajnë të njëjtët libra përmes rrjetit të dyqanit.
+n_7_free_forever_locally	7 · FALAS PËRGJITHMONË NË VEND
+free_forever_on_your_devices	Falas përgjithmonë në pajisjet e tua.
+no_per_bill_charge	Pa tarifë për kupon
+no_fee_per_sale_medicine	Pa tarifë për shitje, bar, arkë ose PIN punonjësi në instalimin lokal.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	I njëjti Tabiyat në telefon dhe në arkën e kompjuterit.
+optional_kumkaj_cloud	Kumkaj Cloud opsional
+yearly_steady_6k_swift_12k	Vjetore Steady ₹6k · Swift ₹14k · Priority ₹28k pa taksa (ose ofertë e personalizuar). Bli në /shop.
+n_8_start	8 · FILLO
+put_tabiyat_on_the_counter	Vendose Tabiyat në banak.
+download_free_or_whatsapp_for	Shkarkoje falas, ose na shkruaj në WhatsApp për një demonstrim sipas farmacisë dhe qytetit tënd.
+privacy	Privatësia
+terms	Kushtet
+cancellation	Anulimi
+cloud_shop	Dyqani cloud
+account	Llogaria
+chapter_counter_sell	Shitje në arkë
+chapter_barcode_salt	Barkod dhe lëndë aktive
+chapter_batch_expiry	Partia dhe skadimi
+chapter_khata	Fletorja e borxheve
+chapter_extra_till	Arkë shtesë
+chapter_offline	Pa lidhje
+chapter_start	Fillimi
+bill_selling	Po shitet
+bill_settle	Shlyerja
+bill_paid	E paguar
+bill_next_line	Prek për të shtuar rreshtin e radhës
+bill_settle_hint	Prek për të shlyer — para në dorë ose UPI
+bill_upi_paid	UPI ₹ 162 · e paguar
+bill_paid_line	E paguar · libri i ditës u përditësua
+lan_eyebrow	6 · ARKË SHTESË
+lan_title	Një arkë tjetër në Wi-Fi-në e dyqanit.
+cta_installers_note	Instaluesit do të shfaqen këtu sapo secili të kalojë instalimin në një makinë të pastër. Deri atëherë, kërko një demonstrim në WhatsApp.
+cta_whatsapp_soon	Linja e demonstrimit në WhatsApp hapet së shpejti. Mesazhi yt do të jetë: „{message}“.
+acct_page_title	Llogaria — Tabiyat
+acct_lede	Një llogari për faqen dhe aplikacionet — i njëjti formular, qoftë i ri apo i rikthyer.
+acct_email	Posta elektronike
+acct_name_optional	Emri (opsional)
+acct_password	Fjalëkalimi
+acct_continue	Vazhdo
+acct_forgot	Harrove fjalëkalimin?
+acct_reset_hint	Do të të dërgojmë me email një lidhje rivendosjeje. Përdor të njëjtën adresë me të cilën u regjistrove.
+acct_send_reset	Dërgo lidhjen e rivendosjes
+acct_cancel	Anulo
+acct_or_continue	ose vazhdo me
+acct_phone	Telefoni
+acct_mobile	Numri i celularit
+acct_send_sms	Dërgo kodin SMS
+acct_sms_code	Kodi SMS
+acct_sms_expired	Sesioni SMS ka skaduar — kërkoni një kod të ri.
+acct_auth_timeout	Nuk u arrit lidhja me shërbimet e hyrjes. Kontrollo lidhjen me internetin dhe rifresko faqen.
+acct_confirm_code	Konfirmo kodin
+acct_signed_in	Hyrja u krye
+acct_signed_in_as	Hyrje si
+acct_status	Statusi
+acct_sign_in_methods	Mënyrat e hyrjes
+acct_cloud_username	Emri i përdoruesit në cloud
+acct_plan	Plani
+acct_resend_verify	Ridërgo email-in e verifikimit
+acct_sign_out	Dil
+acct_current_password	Fjalëkalimi aktual
+acct_email_for_password	Email për hyrje me fjalëkalim
+acct_new_password	Fjalëkalimi i ri
+acct_confirm_new_password	Konfirmo fjalëkalimin e ri
+acct_add_way	Shto një mënyrë tjetër hyrjeje
+acct_link_hint	Lidh disa mënyra me të njëjtën llogari që të rikuperosh qasjen nëse njëra dështon.
+acct_link_google	Lidh Google
+acct_link_microsoft	Lidh Microsoft
+acct_link_github	Lidh GitHub
+acct_link_phone	Lidh telefonin
+acct_send_sms_link	Dërgo SMS për lidhjen
+acct_confirm_link_phone	Konfirmo dhe lidh telefonin
+shop_page_title	Dyqani — Tabiyat
+shop_lede	Plane vjetore cloud — taksat shtohen në pagesë. Aplikacioni i plotë Tabiyat në pajisjet e tua mbetet falas përgjithmonë, pa reklama.
+shop_cart	Shporta
+shop_cart_empty_hint	Shporta jote është bosh. Shto Steady, Swift ose Priority.
+shop_checkout	Paguaj
+shop_clear	Pastro
+shop_checkout_hint	Pagesa fillimisht të identifikon te Llogaria, pastaj nis pagesën.
+acct_billing_hint	Plane vjetore — taksat i shton portali i pagesave në pagesë. Përdorimi lokal mbetet falas përgjithmonë. Plani i personalizuar bëhet me ofertë (mund të jetë nën Steady ose mbi Priority).
+shop_cloud_plans	Planet cloud
+acct_federated	Hyrje e federuar
+acct_err_invalid_email	Fut një adresë email të vlefshme.
+acct_err_weak_password	Përdor një fjalëkalim me të paktën 6 karaktere.
+acct_err_wrong_password	Fjalëkalim i gabuar.
+acct_err_invalid_credential	Email-i ose fjalëkalimi është i gabuar.
+acct_err_popup_closed	Dritarja e hyrjes u mbyll.
+acct_err_popup_cancelled	Hyrja u anulua.
+acct_err_unauthorized_domain	Ky domen nuk është i autorizuar për Firebase Auth.
+acct_err_method_disabled	Kjo mënyrë hyrjeje nuk është aktivizuar ende.
+acct_err_too_many	Shumë përpjekje. Provo përsëri më vonë.
+acct_err_phone_format	Përdor numrin e plotë të telefonit me kodin e vendit (p.sh. +91…).
+acct_err_sms_code	Ky kod SMS është i gabuar ose ka skaduar.
+acct_err_no_account	Nuk ka llogari me këtë email. Vazhdo për të krijuar një, ose përdor një mënyrë tjetër.
+acct_err_recent_login	Për siguri, hyr përsëri, pastaj provo sërish këtë ndryshim.
+acct_err_credential_in_use	Kjo mënyrë hyrjeje përdoret tashmë nga një llogari tjetër.
+acct_err_email_in_use	Ky email përdoret tashmë nga një llogari tjetër.
+acct_err_already_linked	Kjo mënyrë është tashmë e lidhur me këtë llogari.
+acct_err_exists_other_method	Ekziston tashmë një llogari me këtë email, por me një mënyrë tjetër hyrjeje. Hyr fillimisht me atë mënyrë, pastaj lidhe këtë nga faqja e llogarisë.
+acct_err_generic	Diçka shkoi keq.
+acct_method_password	Email dhe fjalëkalim
+acct_pw_hint_change	Ndrysho fjalëkalimin. Do ta konfirmosh me atë aktual.
+acct_pw_hint_add	Shto një fjalëkalim që të mund të hysh edhe me email (e dobishme nëse një ofrues nuk është i disponueshëm).
+acct_pw_change	Ndrysho fjalëkalimin
+acct_pw_add	Shto fjalëkalim
+acct_billing_off	Faturimi nuk është aktivizuar ende në API-në cloud.
+price_quote	Ofertë
+price_per_year	₹{amount}/vit pa taksa
+acct_pay_received	Pagesa u mor — po rifreskojmë planin tënd…
+acct_pay_declined	Pagesa u refuzua ose dështoi
+acct_pay_failed_detail	{detail}. Plani yt nuk u ndryshua.
+acct_checkout_closed	Pagesa u mbyll — asnjë pagesë nuk u krye. Plani yt mbetet i pandryshuar.
+acct_checkout_failed	Pagesa dështoi
+acct_pay_with	Paguaj me {provider}
+acct_plan_until	{plan} · deri më {date}
+acct_unavailable	I padisponueshëm
+acct_continue_hint	Vazhdo me email, një ofrues ose telefon.
+acct_signed_in_fallback	(hyrje e kryer)
+acct_email_verified	Email-i u verifikua
+acct_email_unverified	Email-i nuk është verifikuar ende — kontrollo kutinë postare
+acct_signed_in_phone	Hyrje me telefon
+acct_none_listed	Asnjë ende
+acct_signed_in_status	Ke hyrë.
+acct_created	Llogaria u krijua. Kontrollo email-in për ta verifikuar kur të mundesh.
+acct_reset_sent	Nëse ekziston një llogari për këtë email, lidhja e rivendosjes është rrugës. Kontrollo kutinë postare.
+acct_another_method	një mënyrë tjetër
+acct_exists_via	Një llogari për {email} ekziston tashmë përmes {method}. Hyr fillimisht në atë mënyrë, pastaj lidhe këtë ofrues nga faqja e llogarisë.
+acct_enter_current_pw	Fut fjalëkalimin aktual.
+acct_relogin_retry	Dil dhe hyr përsëri, pastaj provo sërish.
+acct_pw_mismatch	Fjalëkalimi i ri dhe konfirmimi nuk përputhen.
+acct_pw_updated	Fjalëkalimi u përditësua.
+acct_enter_email_pw	Fut një email për hyrjen me fjalëkalim.
+acct_pw_added	Fjalëkalimi u shtua. Tani mund të hysh edhe me email.
+acct_method_linked	Mënyra e hyrjes u lidh.
+acct_phone_linked	Telefoni u lidh me këtë llogari.
+acct_verify_sent	Email-i i verifikimit u dërgua — kontrollo kutinë postare.
+shop_pricing_soon	Çmimet së shpejti
+shop_request_quote	Kërko ofertë
+shop_add_to_cart	Shto në shportë
+shop_notify_later	Më njofto më vonë
+shop_included	Përfshirë
+shop_in_cart	{plan} është në shportën tënde.
+shop_remove	Hiq
+shop_cart_is_empty	Shporta është bosh.
+shop_prices_unpublished	Çmimet e vetëshërbimit për këtë produkt nuk janë publikuar ende. Kërko një ofertë të personalizuar ose kthehu më vonë.
+shop_cart_cleared	Shporta u pastrua.
+plan_free_title	Falas përgjithmonë
+plan_free_blurb	Produkti i plotë lokal në pajisjet e tua. Pa tarifë cloud.
+plan_steady_blurb	Cloud aktiv · 10 GB · gjerësi brezi më e ulët
+plan_swift_blurb	Cloud aktiv · 25 GB · gjerësi brezi mesatare
+plan_priority_blurb	Cloud aktiv · 50 GB · gjerësia më e lartë standarde e brezit
+plan_custom_title	I personalizuar
+plan_custom_blurb	Kuota dhe gjerësi brezi të rëna dakord. Oferta mund të jetë nën Steady ose mbi Priority.
+boot_loading	Po ngarkohet…
+boot_starting	Po niset…
+boot_reload	Ringarko
+boot_slow	Me një lidhje të ngadaltë mund të zgjasë pak më shumë.
+boot_load_failed	Kjo faqe nuk mund të ngarkohej. Kontrollo lidhjen.
+boot_start_failed	Kjo faqe nuk mund të nisej.
+boot_no_webgl	Kjo faqe ka nevojë për WebGL, i cili është i çaktivizuar në këtë shfletues.
+lang_search_placeholder	Kërko në {n} gjuhë…
+lang_search_label	Kërkimi i gjuhëve
+lang_no_match	Asnjë gjuhë nuk përputhet

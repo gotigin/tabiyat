@@ -1,0 +1,237 @@
+# Greek — Ελληνικά (el). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Παράδειγμα
+download_free	Δωρεάν λήψη
+whatsapp_for_a_demo	Επίδειξη στο WhatsApp
+free_on_android_windows_and	Δωρεάν για Android, Windows και Linux.
+the_pharmacy_counter	ο πάγκος του φαρμακείου
+pharmacy_counter	Πάγκος φαρμακείου
+tabiyat_the_pharmacy_counter	TABIYAT · Ο ΠΑΓΚΟΣ ΤΟΥ ΦΑΡΜΑΚΕΙΟΥ
+pharmacy_counter_offline_your_books	Πάγκος φαρμακείου. Χωρίς σύνδεση. Τα βιβλία σας.
+medicines_barcode_and_salt_search	Φάρμακα, αναζήτηση με γραμμωτό κώδικα και δραστική ουσία, παρτίδα και λήξη για τα δικά σας βιβλία — στις συσκευές σας. Μόνο σημάνσεις του ιδιοκτήτη — ποτέ ψεύτικη συμμόρφωση με τη νομοθεσία για τα φάρμακα.
+tap_the_bill_to_walk	Πατήστε την απόδειξη για να περάσετε μια πώληση στο ταμείο
+cash_memo	Απόδειξη λιανικής
+ready	Έτοιμο
+total	Σύνολο
+tap_to_add_the_first	Πατήστε για να προσθέσετε το πρώτο φάρμακο
+example_pharmacy_lines_not_a	Ενδεικτικές γραμμές φαρμακείου, όχι πραγματικό ταμείο. Το Tabiyat ακολουθεί την ίδια διαδρομή: πώληση → εξόφληση → ημερολόγιο ημέρας.
+n_2_counter_sell	2 · ΠΩΛΗΣΗ ΣΤΟ ΤΑΜΕΙΟ
+medicine_quantity_pay_three_taps	Φάρμακο, ποσότητα, πληρωμή — τρία πατήματα.
+upi_qr_ready	Το QR του UPI είναι έτοιμο
+example_bill	Ενδεικτική απόδειξη
+fast_counter_billing	Γρήγορη χρέωση στον πάγκο
+add_the_line_set_the	Προσθέστε τη γραμμή, ορίστε την ποσότητα, εξοφλήστε — μετρητά, UPI ή μοιρασμένα.
+gst_tax_invoice_or_cash	Φορολογικό τιμολόγιο GST ή απόδειξη λιανικής
+the_bill_lane_you_need	Ο τύπος παραστατικού που χρειάζεται η πώληση.
+day_book_follows	Ακολουθεί το ημερολόγιο ημέρας
+every_tender_lands_in_books	Κάθε πληρωμή περνά στα Βιβλία όταν κλείνετε την πώληση.
+n_3_barcode_salt	3 · ΓΡΑΜΜΩΤΟΣ ΚΩΔΙΚΑΣ ΚΑΙ ΔΡΑΣΤΙΚΗ ΟΥΣΙΑ
+scan_the_barcode_or_find	Σαρώστε τον γραμμωτό κώδικα — ή βρείτε το από τη δραστική ουσία.
+search	Αναζήτηση
+composition_paracetamol_strip_of_10	Σύνθεση: παρακεταμόλη · ταινία των 10
+salt_amoxicillin	Δραστική ουσία: αμοξικιλλίνη
+ranks_barcode_name_and_composition	Κατατάσσει μαζί γραμμωτό κώδικα, όνομα και σύνθεση.
+wedge_scanner_or_type_enter	Σαρωτής πληκτρολογίου ή πλήκτρο Enter — η γραμμή μπαίνει στην απόδειξη.
+barcode_first	Πρώτα ο γραμμωτός κώδικας
+scan_or_paste_the_code	Σαρώστε ή επικολλήστε τον κωδικό — εμφανίζεται η αντιστοίχιση από τον κατάλογο.
+salt_composition	Δραστική ουσία / σύνθεση
+type_the_salt_when_the	Πληκτρολογήστε τη δραστική ουσία όταν ο πελάτης δεν είπε την εμπορική ονομασία.
+owner_rx_schedule_h_flags	Σημάνσεις ιδιοκτήτη: συνταγή / Schedule H
+reminders_you_set_not_a	Υπενθυμίσεις που ορίζετε εσείς — όχι νόμιμο μητρώο, ούτε ιατρική συμβουλή.
+n_4_batch_expiry	4 · ΠΑΡΤΙΔΑ ΚΑΙ ΛΗΞΗ
+batch_and_expiry_on_your	Παρτίδα και λήξη στα βιβλία σας — ειδοποιήσεις για τον ιδιοκτήτη.
+buy_batch_a12	Αγορά · παρτίδα A12
+expires_2027_03_alert_in	Λήγει 2027-03 · ειδοποίηση σε 7 ημέρες
+ors_sachets_batch_b04	Φακελάκια ORS · παρτίδα B04
+expires_2026_11_near_expiry	Λήγει 2026-11 · λωρίδα «κοντά στη λήξη» στα Βιβλία
+shop_bookkeeping_only_not_drugs	Μόνο τήρηση βιβλίων καταστήματος — όχι συμμόρφωση με τη νομοθεσία για τα φάρμακα.
+batch_on_buy	Παρτίδα στην αγορά
+record_batch_and_expiry_when	Καταγράψτε παρτίδα και λήξη όταν έρχεται το εμπόρευμα.
+near_expiry_alerts	Ειδοποιήσεις λήξης
+books_and_sell_can_hint	Τα Βιβλία και η Πώληση μπορούν να ειδοποιήσουν πριν περάσει η ημερομηνία.
+owner_practice	Πρακτική του ιδιοκτήτη
+fefo_hints_and_rx_notes	Τις υποδείξεις FEFO και τις σημειώσεις συνταγών τις ακολουθείτε εσείς — το Tabiyat καταγράφει ό,τι εισάγετε.
+n_5_khata	5 · ΤΕΦΤΕΡΙ
+customer_credit_and_supplier_dues	Πίστωση πελατών και οφειλές σε προμηθευτές σε ένα βιβλίο συναλλασσομένων.
+mehta_clinic_customer	Κλινική Μέχτα · Πελάτης
+due_from_earlier	Παλαιότερη οφειλή
+today_s_sale_due	+ σημερινή αγορά (βερεσέ)
+balance	Υπόλοιπο
+settle_later_part_cash_part	Εξοφλήστε αργότερα — μέρος μετρητά, μέρος UPI. Οι οφειλές σε προμηθευτές βρίσκονται στην ίδια οθόνη Συναλλασσόμενοι.
+due_on_the_bill	Οφειλή στην απόδειξη
+leave_a_balance_on_khata	Αφήστε υπόλοιπο στο τεφτέρι χωρίς ξεχωριστή εφαρμογή λογιστικής.
+supplier_buys_too	Και οι αγορές από προμηθευτές
+who_you_owe_updates_when	Οι οφειλές σας ενημερώνονται όταν έρχεται το εμπόρευμα.
+auditable	Ελέγξιμο
+who_when_and_how_much	Ποιος, πότε και πόσα — μένουν στο ημερολόγιο ημέρας.
+n_6_internet_down	6 · ΕΠΕΣΕ ΤΟ ΙΝΤΕΡΝΕΤ;
+the_internet_drops_the_counter	Το ίντερνετ πέφτει. Το ταμείο συνεχίζει να πουλά.
+router_no_internet	Ρούτερ: χωρίς ίντερνετ
+main_counter_selling_and_settling	Κύριο ταμείο: πουλά και εξοφλεί
+second_till_joined_on_your	Δεύτερο ταμείο: συνδεδεμένο στο δικό σας Wi-Fi
+books_live_on_the_shop	Τα βιβλία βρίσκονται στις συσκευές του καταστήματος
+when_the_internet_drops_nothing	Όταν το ίντερνετ πέφτει, τίποτα στον πάγκο του φαρμακείου δεν το περιμένει.
+one_server_lan_clients	Ένας διακομιστής, πελάτες LAN
+extra_tills_share_the_same	Τα επιπλέον ταμεία μοιράζονται τα ίδια βιβλία μέσω του δικτύου του καταστήματος.
+n_7_free_forever_locally	7 · ΔΩΡΕΑΝ ΓΙΑ ΠΑΝΤΑ, ΤΟΠΙΚΑ
+free_forever_on_your_devices	Δωρεάν για πάντα στις συσκευές σας.
+no_per_bill_charge	Χωρίς χρέωση ανά απόδειξη
+no_fee_per_sale_medicine	Χωρίς χρέωση ανά πώληση, φάρμακο, ταμείο ή PIN υπαλλήλου στην τοπική εγκατάσταση.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Το ίδιο Tabiyat στο τηλέφωνο και στο ταμείο του υπολογιστή.
+optional_kumkaj_cloud	Προαιρετικό Kumkaj Cloud
+yearly_steady_6k_swift_12k	Ετήσια: Steady ₹6k · Swift ₹14k · Priority ₹28k χωρίς φόρους (ή εξατομικευμένη προσφορά). Αγορά στο /shop.
+n_8_start	8 · ΞΕΚΙΝΗΣΤΕ
+put_tabiyat_on_the_counter	Βάλτε το Tabiyat στον πάγκο.
+download_free_or_whatsapp_for	Κατεβάστε το δωρεάν ή στείλτε μήνυμα στο WhatsApp για επίδειξη προσαρμοσμένη στο φαρμακείο και στην πόλη σας.
+privacy	Απόρρητο
+terms	Όροι
+cancellation	Ακύρωση
+cloud_shop	Κατάστημα cloud
+account	Λογαριασμός
+chapter_counter_sell	Πώληση στο ταμείο
+chapter_barcode_salt	Γραμμωτός κώδικας και δραστική ουσία
+chapter_batch_expiry	Παρτίδα και λήξη
+chapter_khata	Τεφτέρι
+chapter_extra_till	Επιπλέον ταμείο
+chapter_offline	Χωρίς σύνδεση
+chapter_start	Έναρξη
+bill_selling	Σε πώληση
+bill_settle	Εξόφληση
+bill_paid	Πληρωμένο
+bill_next_line	Πατήστε για να προσθέσετε την επόμενη γραμμή
+bill_settle_hint	Πατήστε για εξόφληση — μετρητά ή UPI
+bill_upi_paid	UPI ₹ 162 · πληρώθηκε
+bill_paid_line	Πληρώθηκε · το ημερολόγιο ημέρας ενημερώθηκε
+lan_eyebrow	6 · ΕΠΙΠΛΕΟΝ ΤΑΜΕΙΟ
+lan_title	Ακόμη ένα ταμείο στο Wi-Fi του καταστήματος.
+cta_installers_note	Τα προγράμματα εγκατάστασης θα εμφανιστούν εδώ μόλις το καθένα περάσει δοκιμή εγκατάστασης σε καθαρό σύστημα. Μέχρι τότε, ζητήστε επίδειξη στο WhatsApp.
+cta_whatsapp_soon	Η γραμμή επίδειξης στο WhatsApp ανοίγει σύντομα. Το μήνυμά σας θα γράφει: «{message}».
+acct_page_title	Λογαριασμός — Tabiyat
+acct_lede	Ένας λογαριασμός για τον ιστότοπο και τις εφαρμογές — η ίδια φόρμα είτε είστε νέος είτε επιστρέφετε.
+acct_email	E-mail
+acct_name_optional	Όνομα (προαιρετικό)
+acct_password	Κωδικός πρόσβασης
+acct_continue	Συνέχεια
+acct_forgot	Ξεχάσατε τον κωδικό;
+acct_reset_hint	Θα σας στείλουμε σύνδεσμο επαναφοράς με e-mail. Χρησιμοποιήστε τη διεύθυνση με την οποία εγγραφήκατε.
+acct_send_reset	Αποστολή συνδέσμου επαναφοράς
+acct_cancel	Ακύρωση
+acct_or_continue	ή συνεχίστε με
+acct_phone	Τηλέφωνο
+acct_mobile	Αριθμός κινητού
+acct_send_sms	Αποστολή κωδικού SMS
+acct_sms_code	Κωδικός SMS
+acct_sms_expired	Η συνεδρία SMS έληξε — ζητήστε νέο κωδικό.
+acct_auth_timeout	Δεν ήταν δυνατή η επικοινωνία με τις υπηρεσίες σύνδεσης. Ελέγξτε τη σύνδεσή σας στο ίντερνετ και ανανεώστε τη σελίδα.
+acct_confirm_code	Επιβεβαίωση κωδικού
+acct_signed_in	Συνδεθήκατε
+acct_signed_in_as	Σύνδεση ως
+acct_status	Κατάσταση
+acct_sign_in_methods	Τρόποι σύνδεσης
+acct_cloud_username	Όνομα χρήστη cloud
+acct_plan	Πακέτο
+acct_resend_verify	Επανάληψη αποστολής e-mail επαλήθευσης
+acct_sign_out	Αποσύνδεση
+acct_current_password	Τρέχων κωδικός
+acct_email_for_password	E-mail για σύνδεση με κωδικό
+acct_new_password	Νέος κωδικός
+acct_confirm_new_password	Επιβεβαίωση νέου κωδικού
+acct_add_way	Προσθήκη άλλου τρόπου σύνδεσης
+acct_link_hint	Συνδέστε πολλούς τρόπους με τον ίδιο λογαριασμό, ώστε να ανακτήσετε την πρόσβαση αν κάποιος αποτύχει.
+acct_link_google	Σύνδεση με Google
+acct_link_microsoft	Σύνδεση με Microsoft
+acct_link_github	Σύνδεση με GitHub
+acct_link_phone	Σύνδεση τηλεφώνου
+acct_send_sms_link	Αποστολή SMS για σύνδεση
+acct_confirm_link_phone	Επιβεβαίωση και σύνδεση τηλεφώνου
+shop_page_title	Κατάστημα — Tabiyat
+shop_lede	Ετήσια πακέτα cloud — οι φόροι προστίθενται στην πληρωμή. Η πλήρης εφαρμογή Tabiyat στις δικές σας συσκευές μένει δωρεάν για πάντα, χωρίς διαφημίσεις.
+shop_cart	Καλάθι
+shop_cart_empty_hint	Το καλάθι σας είναι άδειο. Προσθέστε Steady, Swift ή Priority.
+shop_checkout	Ολοκλήρωση αγοράς
+shop_clear	Εκκαθάριση
+shop_checkout_hint	Η ολοκλήρωση αγοράς σας συνδέει πρώτα στον Λογαριασμό και μετά ξεκινά την πληρωμή.
+acct_billing_hint	Ετήσια πακέτα — οι φόροι προστίθενται από την πύλη πληρωμών κατά την πληρωμή. Η τοπική χρήση μένει δωρεάν για πάντα. Το εξατομικευμένο πακέτο δίνεται με προσφορά (μπορεί να είναι κάτω από το Steady ή πάνω από το Priority).
+shop_cloud_plans	Πακέτα cloud
+acct_federated	Ομοσπονδιακή σύνδεση
+acct_err_invalid_email	Εισαγάγετε έγκυρη διεύθυνση e-mail.
+acct_err_weak_password	Χρησιμοποιήστε κωδικό με τουλάχιστον 6 χαρακτήρες.
+acct_err_wrong_password	Λάθος κωδικός.
+acct_err_invalid_credential	Λάθος e-mail ή κωδικός.
+acct_err_popup_closed	Το παράθυρο σύνδεσης έκλεισε.
+acct_err_popup_cancelled	Η σύνδεση ακυρώθηκε.
+acct_err_unauthorized_domain	Αυτός ο τομέας δεν είναι εξουσιοδοτημένος για το Firebase Auth.
+acct_err_method_disabled	Αυτός ο τρόπος σύνδεσης δεν έχει ενεργοποιηθεί ακόμη.
+acct_err_too_many	Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά αργότερα.
+acct_err_phone_format	Χρησιμοποιήστε πλήρη αριθμό τηλεφώνου με κωδικό χώρας (π.χ. +91…).
+acct_err_sms_code	Αυτός ο κωδικός SMS είναι λάθος ή έχει λήξει.
+acct_err_no_account	Δεν υπάρχει λογαριασμός με αυτό το e-mail. Συνεχίστε για να δημιουργήσετε έναν ή χρησιμοποιήστε άλλο τρόπο.
+acct_err_recent_login	Για λόγους ασφαλείας, συνδεθείτε ξανά και επαναλάβετε αυτή την αλλαγή.
+acct_err_credential_in_use	Αυτός ο τρόπος σύνδεσης χρησιμοποιείται ήδη από άλλον λογαριασμό.
+acct_err_email_in_use	Αυτό το e-mail χρησιμοποιείται ήδη από άλλον λογαριασμό.
+acct_err_already_linked	Αυτός ο τρόπος είναι ήδη συνδεδεμένος με αυτόν τον λογαριασμό.
+acct_err_exists_other_method	Υπάρχει ήδη λογαριασμός με αυτό το e-mail, αλλά με άλλο τρόπο σύνδεσης. Συνδεθείτε πρώτα με εκείνον τον τρόπο και μετά συνδέστε αυτόν από τη σελίδα του λογαριασμού σας.
+acct_err_generic	Κάτι πήγε στραβά.
+acct_method_password	E-mail και κωδικός
+acct_pw_hint_change	Αλλάξτε τον κωδικό σας. Θα επιβεβαιώσετε με τον τρέχοντα.
+acct_pw_hint_add	Προσθέστε κωδικό για να μπορείτε να συνδέεστε και με e-mail (χρήσιμο αν κάποιος πάροχος δεν είναι διαθέσιμος).
+acct_pw_change	Αλλαγή κωδικού
+acct_pw_add	Προσθήκη κωδικού
+acct_billing_off	Η χρέωση δεν έχει ενεργοποιηθεί ακόμη στο API του cloud.
+price_quote	Προσφορά
+price_per_year	₹{amount}/έτος χωρίς φόρους
+acct_pay_received	Η πληρωμή ελήφθη — ανανεώνουμε το πακέτο σας…
+acct_pay_declined	Η πληρωμή απορρίφθηκε ή απέτυχε
+acct_pay_failed_detail	{detail}. Το πακέτο σας δεν άλλαξε.
+acct_checkout_closed	Η ολοκλήρωση αγοράς έκλεισε — δεν έγινε πληρωμή. Το πακέτο σας παραμένει ίδιο.
+acct_checkout_failed	Η ολοκλήρωση αγοράς απέτυχε
+acct_pay_with	Πληρωμή με {provider}
+acct_plan_until	{plan} · έως {date}
+acct_unavailable	Μη διαθέσιμο
+acct_continue_hint	Συνεχίστε με e-mail, πάροχο ή τηλέφωνο.
+acct_signed_in_fallback	(σε σύνδεση)
+acct_email_verified	Το e-mail επαληθεύτηκε
+acct_email_unverified	Το e-mail δεν έχει επαληθευτεί ακόμη — ελέγξτε τα εισερχόμενά σας
+acct_signed_in_phone	Σύνδεση με τηλέφωνο
+acct_none_listed	Κανένα ακόμη
+acct_signed_in_status	Συνδεθήκατε.
+acct_created	Ο λογαριασμός δημιουργήθηκε. Ελέγξτε το e-mail σας για επαλήθευση όταν μπορέσετε.
+acct_reset_sent	Αν υπάρχει λογαριασμός με αυτό το e-mail, ο σύνδεσμος επαναφοράς είναι καθ’ οδόν. Ελέγξτε τα εισερχόμενά σας.
+acct_another_method	άλλος τρόπος
+acct_exists_via	Υπάρχει ήδη λογαριασμός για το {email} μέσω {method}. Συνδεθείτε πρώτα με αυτόν τον τρόπο και μετά συνδέστε αυτόν τον πάροχο από τη σελίδα του λογαριασμού σας.
+acct_enter_current_pw	Εισαγάγετε τον τρέχοντα κωδικό σας.
+acct_relogin_retry	Αποσυνδεθείτε και συνδεθείτε ξανά, μετά δοκιμάστε πάλι.
+acct_pw_mismatch	Ο νέος κωδικός και η επιβεβαίωση δεν ταιριάζουν.
+acct_pw_updated	Ο κωδικός ενημερώθηκε.
+acct_enter_email_pw	Εισαγάγετε e-mail για σύνδεση με κωδικό.
+acct_pw_added	Ο κωδικός προστέθηκε. Τώρα μπορείτε να συνδέεστε και με e-mail.
+acct_method_linked	Ο τρόπος σύνδεσης προστέθηκε.
+acct_phone_linked	Το τηλέφωνο συνδέθηκε με αυτόν τον λογαριασμό.
+acct_verify_sent	Το e-mail επαλήθευσης στάλθηκε — ελέγξτε τα εισερχόμενά σας.
+shop_pricing_soon	Οι τιμές έρχονται σύντομα
+shop_request_quote	Ζητήστε προσφορά
+shop_add_to_cart	Προσθήκη στο καλάθι
+shop_notify_later	Ειδοποιήστε με αργότερα
+shop_included	Περιλαμβάνεται
+shop_in_cart	Το {plan} είναι στο καλάθι σας.
+shop_remove	Αφαίρεση
+shop_cart_is_empty	Το καλάθι είναι άδειο.
+shop_prices_unpublished	Οι τιμές αυτοεξυπηρέτησης για αυτό το προϊόν δεν έχουν δημοσιευτεί ακόμη. Ζητήστε εξατομικευμένη προσφορά ή ελέγξτε ξανά αργότερα.
+shop_cart_cleared	Το καλάθι αδειάστηκε.
+plan_free_title	Δωρεάν για πάντα
+plan_free_blurb	Το πλήρες τοπικό προϊόν στις συσκευές σας. Χωρίς χρέωση cloud.
+plan_steady_blurb	Ενεργό cloud · 10 GB · χαμηλότερο εύρος ζώνης
+plan_swift_blurb	Ενεργό cloud · 25 GB · μεσαίο εύρος ζώνης
+plan_priority_blurb	Ενεργό cloud · 50 GB · το υψηλότερο τυπικό εύρος ζώνης
+plan_custom_title	Εξατομικευμένο
+plan_custom_blurb	Συμφωνημένο όριο και εύρος ζώνης. Η προσφορά μπορεί να είναι κάτω από το Steady ή πάνω από το Priority.
+boot_loading	Φόρτωση…
+boot_starting	Εκκίνηση…
+boot_reload	Επαναφόρτωση
+boot_slow	Με αργή σύνδεση μπορεί να χρειαστεί λίγο περισσότερος χρόνος.
+boot_load_failed	Δεν ήταν δυνατή η φόρτωση της σελίδας. Ελέγξτε τη σύνδεση.
+boot_start_failed	Δεν ήταν δυνατή η εκκίνηση της σελίδας.
+boot_no_webgl	Αυτή η σελίδα χρειάζεται WebGL, το οποίο είναι απενεργοποιημένο σε αυτό το πρόγραμμα περιήγησης.
+lang_search_placeholder	Αναζήτηση σε {n} γλώσσες…
+lang_search_label	Αναζήτηση γλωσσών
+lang_no_match	Καμία γλώσσα δεν ταιριάζει

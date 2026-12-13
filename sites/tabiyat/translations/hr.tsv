@@ -1,0 +1,237 @@
+# Croatian — Hrvatski (hr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Primjer
+download_free	Preuzmite besplatno
+whatsapp_for_a_demo	Demo putem WhatsAppa
+free_on_android_windows_and	Besplatno za Android, Windows i Linux.
+the_pharmacy_counter	ljekarnička blagajna
+pharmacy_counter	Ljekarnička blagajna
+tabiyat_the_pharmacy_counter	TABIYAT · LJEKARNIČKA BLAGAJNA
+pharmacy_counter_offline_your_books	Ljekarnička blagajna. Bez interneta. Vaše knjige.
+medicines_barcode_and_salt_search	Lijekovi, pretraga po crtičnom kodu i djelatnoj tvari, serija i rok trajanja za vaše vlastite knjige — na vašim uređajima. Samo oznake vlasnika; nikad lažna usklađenost sa zakonom o lijekovima.
+tap_the_bill_to_walk	Dodirnite račun i prođite prodaju na blagajni
+cash_memo	Gotovinski račun
+ready	Spremno
+total	Ukupno
+tap_to_add_the_first	Dodirnite za dodavanje prvog lijeka
+example_pharmacy_lines_not_a	Primjer stavki iz ljekarne, ne prava blagajna. Tabiyat ide istim putem: prodaja → naplata → dnevnik.
+n_2_counter_sell	2 · PRODAJA NA BLAGAJNI
+medicine_quantity_pay_three_taps	Lijek, količina, plaćanje — tri dodira.
+upi_qr_ready	UPI QR spreman
+example_bill	Primjer računa
+fast_counter_billing	Brza naplata na blagajni
+add_the_line_set_the	Dodajte redak, postavite količinu, naplatite — gotovina, UPI ili podijeljeno.
+gst_tax_invoice_or_cash	GST porezni račun ili gotovinski račun
+the_bill_lane_you_need	Vrsta računa koja vam treba za prodaju.
+day_book_follows	Dnevnik slijedi
+every_tender_lands_in_books	Svako plaćanje ide u Knjige kad zaključite prodaju.
+n_3_barcode_salt	3 · CRTIČNI KOD I DJELATNA TVAR
+scan_the_barcode_or_find	Skenirajte crtični kod — ili pronađite po djelatnoj tvari.
+search	Traži
+composition_paracetamol_strip_of_10	Sastav: Paracetamol · blister od 10
+salt_amoxicillin	Djelatna tvar: amoksicilin
+ranks_barcode_name_and_composition	Rangira crtični kod, naziv i sastav zajedno.
+wedge_scanner_or_type_enter	Skener kao tipkovnica ili upišite i Enter — redak ide na račun.
+barcode_first	Prvo crtični kod
+scan_or_paste_the_code	Skenirajte ili zalijepite kod; pojavljuje se podudaranje iz kataloga.
+salt_composition	Djelatna tvar / sastav
+type_the_salt_when_the	Upišite djelatnu tvar kad zaštićeni naziv nije ono što je kupac rekao.
+owner_rx_schedule_h_flags	Oznake vlasnika: recept / Schedule H
+reminders_you_set_not_a	Podsjetnici koje sami postavite — nije zakonska evidencija ni liječnički savjet.
+n_4_batch_expiry	4 · SERIJA I ROK TRAJANJA
+batch_and_expiry_on_your	Serija i rok trajanja u vašim knjigama — upozorenja za vlasnika.
+buy_batch_a12	Nabava · serija A12
+expires_2027_03_alert_in	Istječe 2027-03 · upozorenje za 7 dana
+ors_sachets_batch_b04	Vrećice ORS · serija B04
+expires_2026_11_near_expiry	Istječe 2026-11 · traka „uskoro istječe“ u Knjigama
+shop_bookkeeping_only_not_drugs	Samo knjigovodstvo trgovine — nije usklađenost sa zakonom o lijekovima.
+batch_on_buy	Serija pri nabavi
+record_batch_and_expiry_when	Zabilježite seriju i rok trajanja kad roba stigne.
+near_expiry_alerts	Upozorenja o skorom isteku
+books_and_sell_can_hint	Knjige i Prodaja mogu upozoriti prije nego što datum prođe.
+owner_practice	Praksa vlasnika
+fefo_hints_and_rx_notes	FEFO savjete i bilješke uz recepte slijedite sami — Tabiyat bilježi ono što unesete.
+n_5_khata	5 · KNJIGA DUŽNIKA
+customer_credit_and_supplier_dues	Kredit kupaca i dugovi prema dobavljačima u jednoj knjizi stranaka.
+mehta_clinic_customer	Klinika Mehta · Kupac
+due_from_earlier	Raniji dug
+today_s_sale_due	+ današnja prodaja (na dug)
+balance	Saldo
+settle_later_part_cash_part	Podmirite kasnije — dio gotovinom, dio putem UPI-ja. Obveze prema dobavljačima dijele isti zaslon Stranke.
+due_on_the_bill	Dug na računu
+leave_a_balance_on_khata	Ostavite saldo u knjizi dužnika bez zasebne knjigovodstvene aplikacije.
+supplier_buys_too	I nabava od dobavljača
+who_you_owe_updates_when	Ono što dugujete ažurira se kad roba stigne.
+auditable	Provjerljivo
+who_when_and_how_much	Tko, kada i koliko — ostaje u dnevniku.
+n_6_internet_down	6 · NEMA INTERNETA?
+the_internet_drops_the_counter	Internet padne. Blagajna nastavlja prodavati.
+router_no_internet	Usmjerivač: nema interneta
+main_counter_selling_and_settling	Glavna blagajna: prodaje i naplaćuje
+second_till_joined_on_your	Druga blagajna: povezana na vaš vlastiti Wi-Fi
+books_live_on_the_shop	Knjige su na uređajima trgovine
+when_the_internet_drops_nothing	Kad internet padne, ništa na ljekarničkoj blagajni ne čeka na njega.
+one_server_lan_clients	Jedan poslužitelj, LAN klijenti
+extra_tills_share_the_same	Dodatne blagajne dijele iste knjige preko mreže trgovine.
+n_7_free_forever_locally	7 · LOKALNO ZAUVIJEK BESPLATNO
+free_forever_on_your_devices	Zauvijek besplatno na vašim uređajima.
+no_per_bill_charge	Bez naknade po računu
+no_fee_per_sale_medicine	Bez naknade po prodaji, lijeku, blagajni ili PIN-u djelatnika na lokalnoj instalaciji.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Isti Tabiyat na telefonu i na stolnoj blagajni.
+optional_kumkaj_cloud	Neobavezni Kumkaj Cloud
+yearly_steady_6k_swift_12k	Godišnje Steady ₹6k · Swift ₹14k · Priority ₹28k bez poreza (ili ponuda po mjeri). Kupnja na /shop.
+n_8_start	8 · POČNITE
+put_tabiyat_on_the_counter	Postavite Tabiyat na blagajnu.
+download_free_or_whatsapp_for	Preuzmite besplatno ili pišite na WhatsApp za prezentaciju prema vašoj ljekarni i gradu.
+privacy	Privatnost
+terms	Uvjeti
+cancellation	Otkazivanje
+cloud_shop	Trgovina u oblaku
+account	Moj račun
+chapter_counter_sell	Prodaja na blagajni
+chapter_barcode_salt	Crtični kod i djelatna tvar
+chapter_batch_expiry	Serija i rok trajanja
+chapter_khata	Knjiga dužnika
+chapter_extra_till	Dodatna blagajna
+chapter_offline	Bez interneta
+chapter_start	Početak
+bill_selling	Prodaja u tijeku
+bill_settle	Naplati
+bill_paid	Plaćeno
+bill_next_line	Dodirnite za dodavanje sljedećeg retka
+bill_settle_hint	Dodirnite za naplatu — gotovina ili UPI
+bill_upi_paid	UPI ₹ 162 · plaćeno
+bill_paid_line	Plaćeno · dnevnik ažuriran
+lan_eyebrow	6 · DODATNA BLAGAJNA
+lan_title	Još jedna blagajna na Wi-Fiju trgovine.
+cta_installers_note	Instalacijski paketi pojavit će se ovdje čim svaki prođe instalaciju na čistom računalu. Do tada zatražite demo na WhatsAppu.
+cta_whatsapp_soon	Demo linija na WhatsAppu uskoro se otvara. Vaša poruka glasit će: „{message}“.
+acct_page_title	Račun — Tabiyat
+acct_lede	Jedan račun za stranicu i aplikacije — isti obrazac za nove i za one koji se vraćaju.
+acct_email	E-pošta
+acct_name_optional	Ime (neobavezno)
+acct_password	Lozinka
+acct_continue	Nastavi
+acct_forgot	Zaboravili ste lozinku?
+acct_reset_hint	Poslat ćemo vam poveznicu za ponovno postavljanje. Upotrijebite adresu s kojom ste se registrirali.
+acct_send_reset	Pošalji poveznicu za ponovno postavljanje
+acct_cancel	Odustani
+acct_or_continue	ili nastavite putem
+acct_phone	Telefon
+acct_mobile	Broj mobitela
+acct_send_sms	Pošalji SMS kod
+acct_sms_code	SMS kod
+acct_sms_expired	SMS sesija je istekla — zatražite novi kôd.
+acct_auth_timeout	Nije moguće povezati se s uslugama za prijavu. Provjerite vezu i osvježite stranicu.
+acct_confirm_code	Potvrdi kod
+acct_signed_in	Prijavljeni ste
+acct_signed_in_as	Prijavljeni račun
+acct_status	Stanje
+acct_sign_in_methods	Načini prijave
+acct_cloud_username	Korisničko ime u oblaku
+acct_plan	Paket
+acct_resend_verify	Ponovno pošalji e-poruku za potvrdu
+acct_sign_out	Odjava
+acct_current_password	Trenutačna lozinka
+acct_email_for_password	E-pošta za prijavu lozinkom
+acct_new_password	Nova lozinka
+acct_confirm_new_password	Potvrdite novu lozinku
+acct_add_way	Dodajte drugi način prijave
+acct_link_hint	Povežite načine s istim računom kako biste mogli vratiti pristup ako jedan zakaže.
+acct_link_google	Poveži Google
+acct_link_microsoft	Poveži Microsoft
+acct_link_github	Poveži GitHub
+acct_link_phone	Poveži telefon
+acct_send_sms_link	Pošalji SMS za povezivanje
+acct_confirm_link_phone	Potvrdi i poveži telefon
+shop_page_title	Trgovina — Tabiyat
+shop_lede	Godišnji paketi u oblaku — porez se dodaje pri plaćanju. Cijela aplikacija Tabiyat na vašim vlastitim uređajima ostaje zauvijek besplatna i bez oglasa.
+shop_cart	Košarica
+shop_cart_empty_hint	Košarica je prazna. Dodajte Steady, Swift ili Priority.
+shop_checkout	Na blagajnu
+shop_clear	Isprazni
+shop_checkout_hint	Blagajna vas najprije prijavi na račun, a zatim pokreće plaćanje.
+acct_billing_hint	Godišnji paketi — porez dodaje platni pristupnik pri plaćanju. Lokalna upotreba ostaje zauvijek besplatna. Po mjeri je ponuda (može biti ispod Steadyja ili iznad Priorityja).
+shop_cloud_plans	Paketi u oblaku
+acct_federated	Federirana prijava
+acct_err_invalid_email	Unesite valjanu adresu e-pošte.
+acct_err_weak_password	Upotrijebite lozinku od najmanje 6 znakova.
+acct_err_wrong_password	Pogrešna lozinka.
+acct_err_invalid_credential	Pogrešna e-pošta ili lozinka.
+acct_err_popup_closed	Prozor za prijavu je zatvoren.
+acct_err_popup_cancelled	Prijava je otkazana.
+acct_err_unauthorized_domain	Ova domena nije ovlaštena za Firebase Auth.
+acct_err_method_disabled	Taj način prijave još nije uključen.
+acct_err_too_many	Previše pokušaja. Pokušajte kasnije.
+acct_err_phone_format	Upotrijebite cijeli broj telefona s pozivnim brojem zemlje (npr. +91…).
+acct_err_sms_code	Taj SMS kod je pogrešan ili je istekao.
+acct_err_no_account	Nema računa s tom e-poštom. Nastavite kako biste ga stvorili ili upotrijebite drugi način.
+acct_err_recent_login	Radi sigurnosti ponovno se prijavite, a zatim ponovite ovu promjenu.
+acct_err_credential_in_use	Taj način prijave već koristi drugi račun.
+acct_err_email_in_use	Tu e-poštu već koristi drugi račun.
+acct_err_already_linked	Taj je način već povezan s ovim računom.
+acct_err_exists_other_method	S ovom e-poštom već postoji račun s drugim načinom prijave. Najprije se prijavite tim načinom, a zatim povežite ovaj na stranici računa.
+acct_err_generic	Nešto je pošlo po zlu.
+acct_method_password	E-pošta i lozinka
+acct_pw_hint_change	Promijenite lozinku. Potvrdit ćete je trenutačnom.
+acct_pw_hint_add	Dodajte lozinku kako biste se mogli prijaviti i e-poštom (korisno ako pružatelj nije dostupan).
+acct_pw_change	Promijeni lozinku
+acct_pw_add	Dodaj lozinku
+acct_billing_off	Naplata još nije uključena u API-ju oblaka.
+price_quote	Ponuda
+price_per_year	₹{amount}/god. bez poreza
+acct_pay_received	Plaćanje primljeno — osvježavamo vaš paket…
+acct_pay_declined	Plaćanje je odbijeno ili nije uspjelo
+acct_pay_failed_detail	{detail}. Vaš paket nije promijenjen.
+acct_checkout_closed	Blagajna zatvorena — plaćanje nije dovršeno. Vaš paket je nepromijenjen.
+acct_checkout_failed	Plaćanje nije uspjelo
+acct_pay_with	Plati putem {provider}
+acct_plan_until	{plan} · do {date}
+acct_unavailable	Nedostupno
+acct_continue_hint	Nastavite e-poštom, putem pružatelja ili telefonom.
+acct_signed_in_fallback	(prijavljeni)
+acct_email_verified	E-pošta potvrđena
+acct_email_unverified	E-pošta još nije potvrđena — provjerite pristiglu poštu
+acct_signed_in_phone	Prijavljeni telefonom
+acct_none_listed	Zasad ništa
+acct_signed_in_status	Prijavljeni ste.
+acct_created	Račun je stvoren. Kad stignete, potvrdite ga putem e-pošte.
+acct_reset_sent	Ako za tu e-poštu postoji račun, poveznica za ponovno postavljanje je na putu. Provjerite pristiglu poštu.
+acct_another_method	drugi način
+acct_exists_via	Račun za {email} već postoji putem {method}. Najprije se prijavite na taj način, a zatim povežite ovog pružatelja na stranici računa.
+acct_enter_current_pw	Unesite trenutačnu lozinku.
+acct_relogin_retry	Odjavite se i ponovno prijavite, a zatim pokušajte opet.
+acct_pw_mismatch	Nova lozinka i potvrda se ne podudaraju.
+acct_pw_updated	Lozinka je ažurirana.
+acct_enter_email_pw	Unesite e-poštu za prijavu lozinkom.
+acct_pw_added	Lozinka je dodana. Sada se možete prijaviti i e-poštom.
+acct_method_linked	Način prijave je povezan.
+acct_phone_linked	Telefon je povezan s ovim računom.
+acct_verify_sent	E-poruka za potvrdu poslana — provjerite pristiglu poštu.
+shop_pricing_soon	Cijene uskoro
+shop_request_quote	Zatraži ponudu
+shop_add_to_cart	Dodaj u košaricu
+shop_notify_later	Obavijesti me kasnije
+shop_included	Uključeno
+shop_in_cart	{plan} je u vašoj košarici.
+shop_remove	Ukloni
+shop_cart_is_empty	Košarica je prazna.
+shop_prices_unpublished	Cijene za samostalnu kupnju ovog proizvoda još nisu objavljene. Zatražite ponudu po mjeri ili navratite kasnije.
+shop_cart_cleared	Košarica je ispražnjena.
+plan_free_title	Zauvijek besplatno
+plan_free_blurb	Cijeli lokalni proizvod na vašim uređajima. Bez naknade za oblak.
+plan_steady_blurb	Aktivni oblak · 10 GB · niža propusnost
+plan_swift_blurb	Aktivni oblak · 25 GB · srednja propusnost
+plan_priority_blurb	Aktivni oblak · 50 GB · najviša standardna propusnost
+plan_custom_title	Po mjeri
+plan_custom_blurb	Dogovorena kvota i propusnost. Ponuda može biti ispod Steadyja ili iznad Priorityja.
+boot_loading	Učitavanje…
+boot_starting	Pokretanje…
+boot_reload	Ponovno učitaj
+boot_slow	Ako je veza spora, učitavanje može potrajati malo dulje.
+boot_load_failed	Stranica se nije mogla učitati. Provjerite vezu.
+boot_start_failed	Stranica se nije mogla pokrenuti.
+boot_no_webgl	Ovoj stranici potreban je WebGL, koji je isključen u ovom pregledniku.
+lang_search_placeholder	Pretražite {n} jezika…
+lang_search_label	Pretraga jezika
+lang_no_match	Nijedan jezik ne odgovara

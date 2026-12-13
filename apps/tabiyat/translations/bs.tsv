@@ -1,0 +1,951 @@
+# Bosnian — Bosanski (bs). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Barkod / EAN
+composition_ph	Sastav / sol (pretraživo)
+schedule_h_off	Schedule H — isključeno (oznaka vlasnika)
+schedule_h_on	Schedule H — uključeno (oznaka vlasnika)
+rx_expected_off	Rx očekivan — isključeno (oznaka vlasnika)
+rx_expected_on	Rx očekivan — uključeno (oznaka vlasnika)
+rx_note_ph	Napomena recepta (opcionalno — vaša formulacija)
+batch_ph	Broj serije
+expiry_ph	Rok važenja (GGGG-MM-DD)
+expiry_alerts	Upozorenja na isteka roka (sljedećih 7 dana)
+expiry_none	Nema serija koje ističu u narednih 7 dana.
+rx_nudge	Vlasnik je označio Rx / Schedule H — dodajte napomenu ako treba.
+unlock	Otključaj
+sell	Prodaja
+buy	Nabavka
+books	Dnevna knjiga
+books_help	Današnje stanje. Prodaja = novac unutra. Nabavka = kupovine i troškovi. Stranke = mušterije na kredit i dobavljači.
+buy_help	Troškovni nalozi i računi dobavljača (novac izlazi). Na račun ostaje u knjizi stranke.
+sell_money_in	Prodaj lijekove
+buy_money_out	Trošak / račun dobavljača
+record_purchase	Upiši kupovinu
+add_expense	Troškovni nalog
+bank_book	Bankovna knjiga
+credit_help	Id stranke je jedinstven (imena se mogu ponavljati). Mušterija vodi khatu (duguje nam); dobavljač nam prodaje robu (mi njemu dugujemo); oboje je u redu. Knjige ostaju odvojene; izvještaji pokazuju neto.
+party_kind_ph	Uloge: mušterija, dobavljač, oboje…
+reports_help	Dnevna knjiga, dužnici i povjerioci, bankovna knjiga, troškovni nalozi, dobitak i gubitak.
+reports_today	Dnevna knjiga (danas)
+reports_month	Dobitak i gubitak (mjesec)
+reports_aging	Otvoreno / dug-potr
+reports_balance_sheet	Bilans
+reports	Bankovna knjiga i D/G
+undo	Poništi
+stock_minus	− Zaliha
+stock_plus	+ Zaliha
+settle_cash	Naplati gotovinom
+settle_card	Naplati karticom
+items	Lijekovi
+nav_items	Lijekovi
+items_help	Dodirnite stavku da je uredite. Nova stavka briše obrazac. Tražite po nazivu ili kratkoj šifri, postavite cijenu (0 je u redu), zatim Dodaj. Već zabilježene prodaje čuvaju naziv po kojem su naplaćene.
+add_item	Dodaj stavku
+new_item	Nova stavka
+adding_item	Dodavanje nove stavke
+editing_item	Uređivanje
+save	Sačuvaj
+remove	Ukloni
+removed_items	Uklonjene stavke
+removed_help	Vraćanje vraća stavku u Stavke tačno kakva je bila — cijena, fotografija i kategorija.
+restore_item	Vrati
+empty_catalog	Još nema lijekova.
+total	Ukupno
+cash	Gotovina
+upi	UPI
+card	Kartica
+credit	Stranke
+clear	Očisti
+today_prefix	Danas
+owed	otvoreno
+back	Nazad
+sold_out	Nedostupno
+restock	Dopuni
+not_tracked	Ne prati se
+in_stock	na zalihi
+marked_sold_out	Označeno nedostupnim
+qty	Tež/Kol
+actual	Stvarno
+applied	Primijenjeno
+note_ph	Napomena (nije obavezna)
+rounded	ZAOKRUŽENO
+split	Podijeli
+bill_item_layout	Raspored stavki
+bill_item_layout_columns	Kolone
+bill_item_layout_stacked	Složeno
+bill_item_header	Zaglavlja kolona
+bill_item_name	Ime lijeka
+bill_item_qty	Kol.
+bill_item_price	Cijena
+bill_item_amount	Iznos
+bill_item_note	Rx / napomena prodaje
+bill_item_col_sep	Linije kolona
+slip_col_width	Širina (mm)
+paper_heading	Virtuelni papir
+paper_size	{w} × {h} mm
+paper_roll	rolna {w} mm
+paper_not_set	papir još nije poznat
+na	N/D
+virtual_width_mm	Virtuelna širina (mm)
+virtual_length_mm	Virtuelna dužina (mm)
+reported_width_mm	Prijavljena širina (mm)
+reported_length_mm	Prijavljena dužina (mm)
+reported_paper	Prijavljeno: {paper}
+virtual_paper	Virtuelno: {paper}
+printer_paper_help	Prijavljeno je papir na koji je podešen drajver ovog štampača; aplikacija ga samo čita, a N/D znači da nema drajvera koji bi se pitao. Virtuelno je papir za koji vi kažete da je stvarno u štampaču, u mm; prazna dužina je rolna. Štampač štampa na svom papiru; virtuelni papir govori aplikaciji koliko je od toga stvarni papir, za pregled, dužinu stranice i mjesto računa. Pronađi štampače popunjava prazan virtuelni papir i nikada ne mijenja onaj koji ste vi postavili.
+preview_help	Ovaj račun onako kako se štampa na štampaču odabranom ispod, u stvarnoj veličini na njegovom virtuelnom papiru. Bijelo je gdje se štampa, sivi papir je van dometa štampača, a izblijedjela tinta se odsijeca. Devet kvadrata su papir: dodirnite gdje račun treba stajati. Dug račun prelazi na naredne stranice. Odabir štampača mijenja samo pregled.
+slip_col_start	Početni razmak (px)
+slip_col_end	Završni razmak (px)
+slip_columns	Kolone
+slip_col_header	Zaglavlje
+slip_columns_help	Širina svake kolone uključuje njen početni i završni razmak. Tekst se prelama unutar svoje kolone; ono što prelazi širinu sadržaja odsijeca se na papiru i u pregledu.
+bill_total_qty_label	Natpis ukupne kol.
+bill_total_subtotal_label	Natpis međuzbira
+bill_total_grand_label	Natpis sveukupno
+bill_total_paid_label	Natpis plaćenog
+bill_meta_pair	Dijeli red s
+bill_pair_alone	Samo
+bill_item_piece_on	Uključeno
+bill_item_piece_off	Isključeno
+bill_total_qty	Ukupna kol.
+bill_total_subtotal	Međuzbir
+bill_total_grand	Sveukupno
+bill_total_number_under	Broj ispod
+bill_total_caption_under	Natpis ispod
+bill_total_own_line	Vlastiti red
+bill_total_caption_with	Uz broj
+bill_total_caption_none	Bez natpisa
+bill_total_place_help	Vlastiti red štampa ovaj zbir zasebno. Ispod kolone njegov broj se štampa u toj koloni stavki, u veličini i debljini ovog reda; zbirovi dijele jedan red dok se neka kolona ne zauzme, a zatim počinje novi red. Natpis ide uz broj, ispod druge kolone ili se izostavlja. Redovi poreza, usluge, zaokruživanja i plaćanja prate Međuzbir.
+kot_unassigned	Nedodijeljeno
+settings_hub_help	Otvorite jedno područje odjednom — manje listanja, jasniji izbor.
+settings_sec_language	Jezik i valuta
+settings_sec_country	Država i porez
+settings_sec_tills	Drugi uređaji
+settings_sec_brand	Vaš brend
+settings_sec_units	Jedinice i konverzije
+settings_sec_pickers	Poreske stope
+settings_sec_printers	Štampači
+settings_sec_bill	Format računa i slip-a
+settings_sec_selling	Akcije i prodaja
+settings_sec_alerts	Upozorenja
+alerts_help	Koliko dugo poruke statusa ostaju na ekranu za vas (ova prijava).
+snack_secs_ph	Sekunde (3–60, zadato 10)
+snack_secs_save	Sačuvaj trajanje upozorenja
+snack_secs_saved	Trajanje upozorenja sačuvano — {n} sekundi
+settings_sec_backup	Rezervna kopija i povrat
+settings_sec_diag	Dijagnostika
+diag_privacy_help	Zapisnici ostaju na ovom uređaju. Tajne (PIN, lozinke) se nikad ne čuvaju. Dijeljenje paketa van uređaja svaki put treba vaše izričito odobrenje — nikad se ne prodaje ni ne daje trećima.
+diag_level	Nivo detalja
+diag_level_error	Greške
+diag_level_warn	Upozorenja
+diag_level_info	Info
+diag_level_debug	Debug
+diag_support_start	Započni 30-min sesiju podrške
+diag_support_stop	Završi sesiju podrške
+diag_support_started	Sesija podrške uključena — Debug detalji 30 minuta
+diag_support_ended	Sesija podrške završena
+diag_export_local	Izvezi lokalnu kopiju
+diag_export_local_done	Lokalna dijagnostika spremna na {path} — odaberite gdje sačuvati kopiju
+diag_approve_send	Odobri dijeljenje van ovog uređaja
+diag_send_help	Odobrenje vrijedi za jedan paket, zatim ističe. Privremeno — samo da se proizvod popravi ili poboljša. Ne dijeli se s trećima. Radi na Linuxu, Windowsu, macOS-u i Androidu.
+diag_send_approved	Dijeljenje odobreno za jedan paket (uskoro ističe)
+diag_export_send	Napravi paket za dijeljenje (treba odobrenje)
+diag_export_send_done	Paket za dijeljenje spreman na {path} — odaberite gdje sačuvati, pa pošaljite samo podršci Kumkaj
+diag_save_bundle	Sačuvaj kopiju dijagnostike
+diag_bundle_saved	Kopija dijagnostike sačuvana u {path}
+diag_bundle_failed	Kopiju dijagnostike nije bilo moguće sačuvati — pokušajte ponovo
+diag_clear	Očisti dijagnostičke zapisnike
+diag_cleared	Dijagnostički zapisnici očišćeni
+sidebar_settings	Bočna traka
+sidebar_settings_help	Iste ikone kao bočna letvica. Povucite red da promijenite redoslijed. Prekidačem pokažite ili sakrijte. Podešavanja i Zaključavanje uvijek ostaju na traci.
+sidebar_always_on_short	Uvijek uključeno
+sidebar_menu_items	Stavke
+sidebar_enable_all	Uključi sve
+sidebar_disable_all	Isključi sve
+sidebar_order_saved	Redoslijed bočne trake sačuvan
+sidebar_visibility_saved	Vidljivost bočne trake sačuvana
+sales	Prodaja
+day_close	Zaključenje dana
+reports_expenses	Bankovna knjiga i D/G
+nav_reports	Izvještaji
+nav_settings	Podešavanja
+nav_lock	Zaključaj
+all_items	Sve stavke
+frequent	Često
+added_items	Dodata stavka/e
+added_items_empty	Na ovom računu još nema ništa — dodajte stavku iz Sve stavke ili kategorije.
+frequent_config_help	Najprodavaniji artikli iz završenih računa. Postavite koliko dana da se gleda i koliko artikala da se prikaže.
+frequent_days_ph	Dani (1)
+frequent_limit_ph	Stavke (24)
+frequent_apply	Primijeni
+frequent_saved	Često: posljednjih {d} dan(a), top {n} — {c} artikala
+frequent_empty	U ovom periodu još nema zaključene prodaje — naplatite račun (₹0 je dozvoljeno kad Podešavanja tako kažu) i pojaviće se ovdje.
+zero_sales	Prodaja vrijednosti nula
+zero_sales_help	Dozvoli proizvode sa cijenom ₹0 i račune izmirene na ₹0 (besplatno / prema želji vlasnika). Po defaultu uključeno tako da se besplatni računi i dalje pojavljuju u čestim i dnevnim knjigama.
+zero_sales_on	Dozvoli ₹0
+zero_sales_off	Traži cijenu
+zero_sales_saved_on	Prodaja vrijednosti nula dozvoljena
+zero_sales_saved_off	Prodaja mora imati cijenu iznad ₹0
+added	Dodato
+owes_word	duguje
+selected_word	Odabrano
+chip_clear_credit	očisti — Dug ili uzmi avans
+chip_missing_customer	Odabrana mušterija nedostaje — odaberite ponovo
+chip_no_customer	Još nema mušterije — upišite ime, pa dodirnite Stranke
+credit_summary_fmt	{} mušterija · otvoreni dug {} · zadržani avansi {}
+recent_label	Nedavno:
+inventory	Zalihe
+branches	Poslovnice
+credit_customers	Stranke (khata i dobavljači)
+customer_name_ph	Ime stranke
+new_customer_ph	Ime nove stranke
+item_price_ph	Cijena
+start_template	Proizvod
+team	Tim
+team_pins	Tim i PIN-ovi
+my_pin_settings	Moj PIN
+settings_hub_help_my_pin	Promijenite PIN za otključavanje osobe prijavljene na ovom uređaju.
+team_self_help	Jedna prijava: novi PIN, nova lozinka ili oboje. Ostavite polje prazno da zadržite što imate. Pitajte Vlasnika ako trebate druge ekrane ili prava.
+pick	Odaberi
+advance	Avans
+owner	Vlasnik
+staff	Osoblje
+photo	Fotografija
+ok	U redu
+this_shop	Server
+extra_till	Klijent
+off	Isključeno
+server	Server
+client	Klijent
+language_currency	Jezik i valuta
+language	Jezik
+language_setup_hint	Pratite jezik ovog uređaja ili sami odaberite.
+lang_follow_platform	Jezik uređaja
+lang_pick_user	Odaberi jezik
+lang_platform_now	Jezik uređaja sada
+selected_language	Odabrano
+this_device	OVAJ UREĐAJ
+device_use_q	Kako će se ovaj uređaj koristiti?
+choose_server	Odaberite Server
+choose_server_hint	Otvorite postojeći Server ili napravite jedan za drugi posao.
+create_new_server	Napravi novi Server
+open_server	Otvori
+new_server_name_ph	Ime novog Servera (nije obavezno)
+server_remove_pin_ph	PIN vlasnika za uklanjanje Servera
+only_owner_remove_server	Samo Vlasnik može ukloniti Server
+owner_pin_remove_server	Za uklanjanje ovog Servera potreban je PIN vlasnika
+device_setup_help	Ovaj uređaj može biti prodavnica (Server) ili dodatna kasa (Klijent). Otvaranje jednog ne briše drugi. Upareni Klijent pamti prodavnicu — bez koda uparivanja pri svakom restartu. Bez Servera još, «Vrati rezervnu kopiju» otvara knjige iz datoteke koju odaberete (iste provjere kao Vrati u Postavkama).
+currency	Valuta
+backup	Rezervna kopija
+use	Koristi
+dont_use	Ne koristi
+add_branch	Dodaj poslovnicu
+add_conversion	Dodaj konverziju
+add_dishes_items	Dodaj artikle
+add_item_plain	Dodaj stavku
+add_note	Dodaj napomenu
+add_opening_balance	Dodaj početno stanje
+add_staff	Dodaj osoblje
+add_unit	Dodaj jedinicu
+add_use_name	Dodaj / koristi ovo ime
+allow_extra_tills	Dozvoli dodatne kase
+amend	Ispravi
+apply_country_pack	Primijeni paket države
+datetime_appearance	Izgled datuma i vremena
+datetime_appearance_help	Knjige čuvaju RFC3339 sa godinom-prvo unutra. Ovo samo mijenja kako datumi i sati izgledaju na računima, izvještajima i ekranu.
+datetime_example	Primjer sada: {ex}
+date_order	Redoslijed datuma
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Sat
+time_format_24h	24 sata
+time_format_12h	12 sati
+attach_bill_photo	Priloži fotografiju računa
+attach_pdf	Priloži PDF
+attach_photo	Priloži fotografiju
+attachments_last_expense	Prilozi (zadnji trošak)
+bank	Banka
+bank_in	Uplati u banku
+bank_out	Isplati iz banke
+bank_reconciliation	Usklađenje banke
+bank_to_till	Banka → kasa
+book_add_dish	Knjiga — dodaj stavku
+book_opening_credit	Knjiga — početni dug
+branch_name_sell_ph	Ime poslovnice s koje se prodaje
+bring_my_book	Donesi moju knjigu
+business_tax_id_ph	Porezni id poslovanja
+caption_bank	BANKA
+caption_bills	RAČUNI
+caption_outstanding	OTVORENO
+caption_payments_today	PLAĆANJA DANAS
+caption_today	DANAS
+card_amount_ph	Iznos karticom
+cash_amount_ph	Iznos gotovine
+cash_memo	Gotovinski listić
+choose_icon	Odaberi ikonu
+choose_logo	Odaberi logotip
+clear_icon	Ukloni ikonu
+clear_photo	Ukloni fotografiju
+copy_day_book_csv	Kopiraj CSV dnevne knjige
+copy_day_close	Kopiraj zaključenje dana
+copy_items_csv	Kopiraj CSV stavki
+copy_outstanding_csv	Kopiraj CSV otvorenog
+copy_parties_csv	Kopiraj CSV stranaka
+copy_party_ledger_csv	Kopiraj CSV knjige stranke
+copy_receipt	Kopiraj potvrdu
+share_whatsapp	Podijeli WhatsApp
+lan_pages_heading	Stranice kupca na Wi‐Fi
+lan_pages_help	Na Wi‑Fi ove radnje stranice mušterija rade za tablu i povratne informacije. Ljudi na mobilnom internetu trebaju Cloud kasnije. Kartica terminal ili link za plaćanje su opcionalni i nikad ne blokiraju šank.
+diag_send_heading	Dijeljenje van ovog uređaja
+crm_heading	Kupci i poruke
+crm_help	Rođendan, lojalnost, neaktivni i najbolji gosti — red za SMS ili WhatsApp namjere. U poruci koristite {name} i {points}. Vlasnik dodirne slanje; ništa se samo ne šalje.
+crm_queue_sms	Stavi SMS u red
+crm_queue_wa	Stavi WhatsApp u red
+crm_seg_bday_week	Sedmica rođendana
+crm_seg_bday_month	Mjesec rođendana
+crm_seg_phone	S telefonom
+crm_seg_loyalty	Lojalnost
+crm_seg_inactive	Neaktivni
+crm_seg_top	Najveća potrošnja
+birthday_ph	Rođendan (MM-DD ili YYYY-MM-DD)
+crm_message_ph	Sretan rođendan {name}! Imate {points} bodova.
+till_apply_redeem	Primijeni na račun
+till_clear_redeem	Očisti iskorištenje
+till_wallet_topup	Nadopuni novčanik
+till_issue_voucher	Izdaj vaučer
+till_points_ph	Bodovi za iskorištavanje
+till_wallet_ph	Iznos novčanika za potrošnju
+till_voucher_code_ph	Kod vaučera
+till_voucher_amt_ph	Iznos vaučera (prazno = sve)
+till_wallet_topup_ph	Iznos nadopune novčanika
+till_voucher_issue_amt_ph	Iznos vaučera za izdavanje
+till_voucher_issue_code_ph	Kod novog vaučera
+bulk_price_apply	Primijeni skupnu cijenu
+copy_report	Kopiraj izvještaj
+counted_cash_ph	Prebrojana gotovina u ladici
+country_tax	Država i porez
+create_backup	Napravi rezervnu kopiju
+credit_limit_heading	Limit duga (odabrana / imenovana stranka)
+delete_party	Obriši odabranu stranku
+done_open_books	Gotovo — otvori knjige
+drawer_count	Brojanje ladice (nije obavezno)
+expense_heading	Trošak
+export_day	Izvezi dan
+extra_note_bill_ph	Dodatna napomena na ovom računu / prodaji
+extra_tills_heading	Dodatne kase
+other_devices_help_heading	Podesite druge uređaje
+other_devices_help	Na ovom uređaju (Server): Drugi uređaji → Dozvoli dodatne kase. Zabilježite kod uparivanja i Wi‑Fi adresu. Dodirnite Dozvoli drugim uređajima da se povežu ako se pojavi. Na računaru dodirnite Pokreni s ovim računarom. Na svakom drugom uređaju: instalirajte aplikaciju, odaberite Način Klijent, pronađite server radnje (ili upišite adresu), unesite kod uparivanja, Upari sada. Narudžbe čekaju na uređaju ako Wi‑Fi padne i odlaze kad Server opet odgovori. Dodatni štampači se postavljaju na Serveru (Podešavanja → Štampači) — dodatne kase šalju račune tamo.
+forget_shop	Zaboravi ovaj lokal
+goods_received	Roba primljena
+import_day	Uvezi dan
+import_items_csv_plain	Uvezi CSV stavki…
+import_parties_csv	Uvezi CSV stranaka…
+item_name	Ime stavke
+login_id_ph	Korisničko ime
+mark_cleared	Označi usklađenim
+new_party_clear	Nova stranka (očisti obrazac)
+new_party_kind_supplier_ph	Vrsta nove stranke (dobavljač)
+next_order	Sljedeća narudžba (očisti pult)
+note_gstin_ph	Napomena / GSTIN / podsjetnik na dogovor
+notes_attach_party	Napomene i prilozi (odabrana stranka)
+notes_attach_sale	Napomene i prilozi (odabrana prodaja)
+on_account_ap	Na račun (AP)
+org_optional_ph	Organizacija (nije obavezno)
+paid_by	Platio
+paid_now	Plaćeno sada
+pair_now	Upari sada
+pairing_code_ph	Kod uparivanja
+party_name_selected_ph	Ime stranke (ili odabrana)
+password_ph	Lozinka
+pay_ap_card	Plati AP karticom
+pay_ap_cash	Plati AP gotovinom
+pay_ap_heading	Plati što im dugujemo (AP)
+pay_ap_upi	Plati AP preko UPI
+pay_selected_heading	Plati odabrano (zatvori dug / uzmi avans)
+print_open	Odštampaj / otvori
+reason_amend_ph	Razlog ispravka / storna / povrata
+reason_note_ph	Razlog / napomena (kalo, brojanje, …)
+record_day_close	Upiši zaključenje dana
+business_day	Kada «Danas» počinje ispočetka?
+business_day_help	Uz «Do zaključenja dana» «Dnevna knjiga» teče i poslije ponoći dok ne zabilježite zaključenje dana. Uz «Kalendarska ponoć» dan završava u 00:00 po lokalnom vremenu.
+biz_day_until_close	Do zaključenja dana
+biz_day_midnight	Kalendarska ponoć
+business_day_saved	Poslovni dan sačuvan
+report_day_lens	Prikaži «Danas» kao
+report_day_lens_help	Samo prikaz — ne mijenja kada «Zaključenje dana» pokreće «Danas» ispočetka. «Po zaključenju dana» računa od posljednjeg zaključenja dana; «Po ponoći» reže u 00:00 po lokalnom vremenu.
+report_lens_day_close	Po zaključenju dana
+report_lens_midnight	Po ponoći
+refresh_from_shop	Osvježi s lokala
+refund	Povrat
+remove_selected	Ukloni odabrano
+request_bill	Zatraži račun
+restaurant_name_ph	Naziv radnje (opcionalno)
+restore_backup	Vrati rezervnu kopiju
+role_both	Oboje
+role_admin	Admin
+role_cashier	Blagajnik
+role_customer	Mušterija
+role_manager	Menadžer
+history_retention	Historija prometa
+history_retention_help	Automatski očisti stare prodaje i stare račune. Lijekovi, osoblje i postavke ostaju. Opcija 'Očisti sada' briše sve trgovačke redove i zadržava postavke.
+history_off	Zadrži
+history_day_close	Pri zaključenju dana
+history_after_hours	Nakon sati
+history_hours_ph	Sati (1–168, zadato 4)
+history_hours_save	Sačuvaj sate
+history_clear_now	Očisti historiju sada
+history_hours_saved	Sati historije sačuvani
+rollup	Sažetak
+save_brand	Sačuvaj brend
+save_business_id	Sačuvaj id poslovanja
+save_features	Sačuvaj
+save_features_named	Sačuvaj {name}
+save_features_ok	Postava sačuvana za {name}
+save_names	Sačuvaj imena
+second_way	Drugi način
+server_ip_ph	IP Servera (npr. 192.168.1.10)
+set_credit_limit	Primijeni limit na stranku
+set_login_selected	Primijeni prijavu na odabranog
+set_login_named	Primijeni prijavu na {name}
+shop	Lokal
+show	Prikaži
+spreadsheet_csv	Tabela (CSV)
+start_fresh	Počni iznova
+stop_extra_tills	Zaustavi dodatne kase
+backup_auto	Rezervna kopija svaki dan · zadnja {when} · zadnjih 14 dana čuva se u {dir}.
+backup_auto_none	Rezervna kopija svaki dan — prva kreće za trenutak.
+backup_copy_to	Kopije idu i u {dir}.
+backup_copy_btn	Kopiraj rezervne kopije i u fasciklu…
+autostart_off	Pokreni s ovim računarom
+autostart_on	Pokreće se s ovim računarom ✓ — dodirnite da zaustavite
+autostart_done_on	Ovaj računar sada otvara aplikaciju kad se uključi — server lokala se vraća nakon nestanka struje.
+autostart_done_off	Ovaj računar više ne otvara aplikaciju kad se uključi.
+device_forgotten	Lokal je zaboravio ovaj uređaj — uparite ga opet trenutnim kodom lokala. Narudžbe koje čekaju na njemu ostaju.
+lan_offline	Server lokala nedostupan
+forget_device	Zaboravi
+last_seen	viđen
+copy_pair_code	Kopiraj kod uparivanja
+new_pair_code	Novi kod uparivanja
+pair_finishing	Završavam uparivanje… primjenjujem knjige lokala
+pair_opening	Otvaram kasu…
+lan_offline_waiting	Server lokala nedostupan · {n} čeka
+lan_connecting	Spajanje na lokal…
+lan_live	Uživo
+lan_sending	{n} se šalje
+lan_sign_in_to_send	Prijavite se opet da pošaljete {n}
+lan_pair_again	Uparite ovaj uređaj opet
+lan_update_app	Ažurirajte aplikaciju — ovaj uređaj i server lokala imaju različite verzije
+allow_firewall	Dozvoli drugim uređajima da se spoje
+firewall_blocked	Vatrozid ovog računara blokira druge uređaje — dodirnite Dozvoli drugim uređajima da se spoje.
+firewall_waiting	Čeka se upit administratora…
+lan_join_help	Na drugom uređaju: način Klijent → pronađite server lokala (ili upišite {addr}) → kod uparivanja {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Spojite ovaj uređaj na Wi‑Fi da dobije adresu.
+lan_not_listening	Ne prima uređaje (port {port} zauzet). Ponovo pokrenite aplikaciju.
+lan_tills_off	Dodatne kase su isključene. Dozvolite ih da se drugi uređaj može pridružiti.
+paired_with	Upareno · {url}
+not_paired	Nije upareno
+choose_device_use	Odaberite Server ili Klijent.
+paired_note	Upareno. Otključajte za prodaju ili Osvježi za najnovije.
+last_update_at	Zadnje ažuriranje: {time}.
+pair_intro	Pronađite server ili upišite adresu i kod uparivanja.
+queue_waiting	Čeka da stigne do lokala ({n}):
+queue_tries	Pokušano {n} puta · zadnji odgovor: {e}
+save_backup_copy	Sačuvaj kopiju rezervne kopije…
+backup_copy_saved	Kopija sačuvana — držite je van ovog uređaja (USB stick ili drugi uređaj)
+backup_copy_overdue	Nijedna kopija nije napustila ovaj uređaj {n} dana — Podešavanja → Rezervna kopija
+backup_copy_failed	Kopiju nije bilo moguće sačuvati tamo — odaberite drugo mjesto
+clock_off	Sat ovog uređaja kasni ili žuri {min} min u odnosu na server lokala — postavite tačno vrijeme
+printers_heading	Štampači
+printers_help	Pronađi štampače, dodirni jedan da ga odabereš, zatim odštampaj test stranicu samo na tom uređaju. Račun štampači: Račun & Slip format → Račun.
+printers_host_only	Štampači se postavljaju na uređaju radnje (Server). Ova kasa šalje račune i stare tikete tamo — Pronađi / dodaj / dodijeli ostaju na Serveru. Probna stranica i veličina štampe računa idu na Server.
+printers_find_heading	Pronađi štampače
+printers_find_tip	Pronađi pretražuje ovaj uređaj i drži spisak svježim.
+printers_pool_empty	(još nema — dodirnite Pronađi)
+printer_assign_dd	Stvarni štampač: {place}
+printer_assign_pick	Odaberi stvarni štampač
+printer_profile_heading	Raspored
+vp_delivery_heading	Dostava
+vp_delivery_help	Kako ovaj virtuelni štampač šalje poslove — OS dokument, sirovi bajtovi ili ESC/POS. Sadržaj listića (veličina slova, prelom, margine) određuje format računa / listića, ne ovdje.
+vp_delivery_spooler	Dokument OS-a (sistemski red)
+vp_delivery_escpos	Termalne komande ESC/POS
+virtual_printer_new	Novi virtualni štampač
+virtual_printer_selected	Uređivanje „{name}” — dodirnite drugi na spisku da prebacite
+config_layout_portrait	Uspravno
+config_layout_landscape	Položeno
+config_send_os	Sistemski red
+config_send_escpos	ESC/POS
+virtual_printers_heading	Virtualni štampači
+virtual_printers_empty	Još nema virtualnih štampača — postavite vrijednosti ispod, pa Sačuvaj. Kad ih imate, dodirnite jedan na spisku za uređivanje.
+virtual_printer_name_ph	Ime virtualnog štampača (nije obavezno)
+virtual_printer_create	Napravi virtualni štampač
+virtual_printer_save	Sačuvaj virtualni štampač
+virtual_printer_delete	Obriši virtualni štampač
+virtual_printer_created	Virtualni štampač „{name}” napravljen
+virtual_printer_deleted	Obrisan virtualni štampač „{name}”
+virtual_printer_updated	Virtualni štampač ažuriran
+virtual_printer_updated_named	Virtualni štampač „{name}” ažuriran
+virtual_draft_layout	Vrijednosti za sljedeći virtualni štampač
+virtual_need_real	Prvo odaberite stvarni štampač
+virtual_need_select	Odaberite virtualni štampač za brisanje
+real_printer_selected	Odabrano: {name}
+route_editing	Uređivanje: {name}
+route_cleared	Očišćeno {name}
+route_tap_selected	odabrano
+printer_target_ph	Ime sistemskog štampača ili host:9100
+printer_target_default	uobičajeni štampač ovog računara (prazna adresa)
+route_bill	Račun
+station_print_pick_first	Prvo odaberite odjel apoteke
+bill_printers_dd	Štampači za račun
+bill_printers_dd_n	{n} štampač/a za račun · dodirnite za promjenu
+printer_mode_first	Prvi koji radi
+printer_mode_all	Štampaj na sve
+station_vp_attached	Štampač priključen
+station_vp_detached	Štampač uklonjen sa stanice
+print_test_page	Odštampaj probnu stranicu
+no_printer_assigned	Bez štampača
+test_page_pick_first	Prvo odaberite štampač(e) za probnu stranicu — zatim Odštampaj probnu stranicu
+test_printers_dd	Štampači za probnu stranicu
+test_printers_dd_n	{n} štampač/a za probnu stranicu · dodirnite za promjenu
+test_printer_picked	Proba na: {name}
+test_printer_cleared	Nema probe na: {name}
+test_page_sent_n	Probna stranica poslata na {n} štampač/a
+printers_saved	Sačuvano
+test_page_sent_one	Probna stranica poslata na {name} — provjerite taj štampač
+printers_found	Pronađeno {n}: {list}
+printers_find_synced	Pronađeno {n} — {new} novo
+printer_already_added	već dodato
+printer_already_saved	Već sačuvano: {name}
+find_printers	Pronađi štampače
+printers_looking	Tražim…
+saving_printer	Dodajem štampač…
+cancelled	Otkazano
+press_back_again_exit	Pritisnite ponovo Nazad za izlaz
+printers_tap_find	Dodirnite Pronađi da vidite štampače koje ovaj uređaj može koristiti.
+printers_none_found	Ništa nije pronađeno — upišite ime sistemskog štampača ili IP (npr. 192.168.1.50).
+printer_from_find	Dodato {name}
+queue_refused	Lokal nije prihvatio ({n}) — provjerite svaki na šanku:
+clear_not_accepted	Provjereno — očisti ovaj spisak
+device_name_ph	Ime ovog uređaja
+lan_last_update	zadnje ažuriranje {time}
+lan_not_accepted	{n} nije prihvaćeno
+connected_now	spojeno sada
+backup_failed	Zadnja automatska rezervna kopija nije uspjela: {e}
+backup_overdue	Nema rezervne kopije {n} dana — držite aplikaciju otvorenu na ovom uređaju da može kopirati.
+disk_low	Samo {mb} MB slobodno na ovom uređaju — rezervne kopije će uskoro pasti. Oslobodite prostor.
+connection_to_shop	Veza s lokalom
+supplier_name_ph	Ime dobavljača (ili stranka)
+supplier_ph	Dobavljač
+switch_device	Prebaci ovaj uređaj
+take_payment	Naplati
+tax_added_till	{tax} izvan cijene
+tax_inside_price	{tax} u cijeni
+tax_invoice	Porezni račun
+till_to_bank	Kasa → banka
+units_heading	Jedinice
+unlock_after_pairing	Unesite PIN
+unlock_with_login	Otključaj prijavom
+unmark	Makni oznaku
+update_my_password	Ažuriraj moju lozinku
+update_my_pin	Ažuriraj moju prijavu
+duress_heading	PIN za hitno otključavanje (samo Vlasnik)
+duress_help	Opcionalno. Ako se ovaj PIN upiše pri otključavanju umjesto vašeg, brišu se svi unosi knjiga (prodaje, knjige, historija) i kasa se otvara kao Vlasnik, prividno normalno — lijekovi, cijene, šankovi, osoblje i podešavanja ostaju. Šema i konfiguracija se ne brišu. Koristite samo ako ste prisiljeni da otključate. Ostavite prazno i sačuvajte da isključite. Nikad isti kao bilo čiji PIN.
+duress_pin_ph	Hitni PIN (4–12 cifara)
+duress_confirm_ph	Upišite opet za potvrdu
+save_duress_pin	Sačuvaj hitni PIN
+clear_duress_pin	Isključi hitni PIN
+duress_on	PIN za hitno otključavanje je uključen
+duress_off	PIN za hitno otključavanje je isključen
+duress_saved	PIN za hitno otključavanje sačuvan
+duress_cleared	PIN za hitno otključavanje isključen
+upi_amount_ph	Iznos UPI
+void	Storno
+write_off_ap	Otpiši AP
+write_off_heading	Otpis (očisti bez plaćanja)
+write_off_nil	Otpis / saldo nula
+your_brand	Vaš brend (u aplikaciji)
+your_categories	Vaše kategorije
+account_kind	Vrsta računa (dodirnite jednu)
+actual_total_cap	STVARNI UKUPNO
+amend_help	Odaberite prodaju za ispravak, storno ili povrat. Ispravci čuvaju punu historiju. Zaokruženi ukupno počinje jednak Primijenjenom — mijenjajte samo za zaokruživanje. Storno i povrat mogu trebati PIN Vlasnika ili Menadžera (upišite gore; bilježi se s vašim imenom).
+applied_total_cap	PRIMIJENJENI UKUPNO
+bank_balance	Stanje banke
+bank_net_today	Neto banke danas
+branch_export_help	Izvoz piše branch_snapshot_CODE_DATE.json u fasciklu rezervnih kopija i kopira ga u međuspremnik. Da uvezete dan druge poslovnice, sačuvajte njen fajl kao import_branch_snapshot.json u istu fasciklu, pa dodirnite Uvezi.
+brand_shown_help	Vidi se na ekranima u aplikaciji. Ime i ikona instalirane aplikacije na ovom uređaju ostaju kako ih vodi trgovina platforme.
+app_icon	Ikona aplikacije
+logo_help	Nije obavezno. Znak lokala na ekranima u aplikaciji.
+onboard_layout	Šta dobijate
+item_photo_help	Nije obavezno. Bez fotografije pokazujemo inicijale imena stavke.
+stamp_heading	Pečat
+stamp_image_help	Opcionalna slika pečata na odštampanim računima i na ekranu mušterije.
+payment_qr_heading	QR za plaćanje
+payment_qr_image_help	Statični QR na računima i ekranu mušterije; inače plaćanje koristi dinamički UPI QR iz VPA iznad.
+cash_in_hand	Gotovina u ruci (kasa)
+change_my_pin_heading	Moja prijava
+connect_to_server	Spoji se na Server
+counter_locked	Šank 01 · Zaključano
+country_pack_help	Paket države postavlja ime poreza i račun, kanal trenutnog plaćanja i id poslovanja koji se štampa na računima. Kumkaj nigdje ne predaje porez niti izdaje državne e-račune.
+currency_use_help	Listajte i dodirnite Koristi za bilo koju podržanu valutu.
+day_close_help	Upis zaključenja dana čuva ovaj sažetak (i razliku ladice ako je prebrojana) u revizijski zapis. Ne zaustavlja prodaju.
+expenses_word	Troškovi
+feature_access_help	Šta mogu otvoriti — nije obavezno; posao iznad već postavlja zadato
+fresh_book_tabiyat	Svježe = prazan katalog (dodajte artikle kasnije). Knjiga = unesite početno stanje zaliha i ko vam dugujebelow.
+fresh_selected	Odabrano iznova — katalog ostaje prazan. Dodirnite Gotovo kad ste spremni.
+gross_word	Bruto
+how_start	Kako želite početi?
+later_country_pack	Kasnije: Podešavanja → primijenite paket države za nazive poreza i plaćanja.
+local_badge	LOKALNO
+mix_type_hint_tabiyat	Razdvojite na gotovinu / UPI / karticu / stranke ako treba. Stranke trebaju mušteriju iznad.
+money_in_sales	Novac unutra (prodaja)
+net_word	Neto
+offline_badge	BEZ MREŽE
+optional_login_help	Neobavezna prijava (id + lozinka). Vlasnik postavlja jednom; lozinku kasnije mijenja samo korisnik.
+or_unlock_login	Ili otključajte id-em prijave + lozinkom
+or_unlock_shop_login	Ili otključajte prijavom u trgovinu
+shop_login_help	Opciono: otključajte korisničkim imenom i lozinkom osoblja ove trgovine umjesto PIN-om (radi van mreže).
+cloud_account_title	Tabiyat račun
+cloud_account_help	Registrirajte se ili prijavite sa istim računom kao tabiyat.shop/account. Kreira vaš cloud ID i besplatni plan.
+cloud_name_ph	Ime (opcionalno)
+cloud_email_ph	Email
+cloud_password_ph	Lozinka
+cloud_continue	Nastavi
+cloud_forgot	Zaboravili ste lozinku?
+cloud_web_methods	Google i druge metode na web stranici
+cloud_signing_in	Prijava…
+cloud_sending_reset	Slanje linka za resetiranje…
+cloud_forgot_sent	Ako ta e-pošta ima nalog, veza za resetovanje je na putu.
+cloud_welcome	Prijavljen kao {user} · {plan}
+cloud_created	Račun kreiran. Provjerite svoju e-poštu da potvrdite kada budete mogli.
+cloud_cancel	Otkaži
+permission_preset	Posao
+product_only_tabiyat	Tabiyat je operativni sistem za apoteku: prodaja lijekova, knjige serije i roka, kredit i knjige — van mreže na vašim uređajima. Oznake Schedule H / Rx su bilješke vlasnika, nisu usklađenost.
+purchases_cogs	Nabavke (COGS)
+restore_help	Povrat: odaberite rezervnu kopiju. Knjige se otvaraju kakve su tada bile; knjige kakve su sada prvo se sačuvaju, pa se ovo može poništiti.
+wipe_data_heading	Obriši lokalne podatke
+wipe_data_help	Samo Vlasnik — isti izbori kao pri uklanjanju na Windowsu. Poslovni zapisi brišu historiju prometa, a stavke i postavku čuvaju (kao PIN za hitno otključavanje). Postava lokala uklanja bazu knjiga. Postavke ekrana brišu prozor/jezik. Potvrdite PIN-om Vlasnika. PIN za hitno otključavanje na Timu je zaseban (skriveno brisanje pri otključavanju).
+wipe_trading	Poslovni zapisi
+wipe_schema	Postava lokala
+wipe_ui	Postavke ekrana
+wipe_owner_pin_ph	PIN vlasnika za brisanje
+wipe_delete_selected	Obriši odabrano
+wipe_owner_only	Samo Vlasnik može obrisati lokalne podatke.
+restore_owner_only	Samo Vlasnik može vratiti rezervnu kopiju.
+wipe_owner_pin_needed	Unesite PIN Vlasnika da obrišete lokalne podatke.
+wipe_nothing_selected	Prvo odaberite šta brisati.
+wipe_done	Odabrani lokalni podaci obrisani.
+wipe_schema_done	Postava lokala obrisana — odaberite Server ili Klijent za nastavak.
+rounded_total	Zaokruženi ukupno
+setup_app_tabiyat	Postavi Tabiyat
+shop_logo_optional	Logotip lokala (nije obavezno)
+stock_type_help	Upišite ime stavke (dovoljan je dio), količinu, pa prilagodite. Stavke koje se još ne broje trebaju jednom Počni pratiti.
+team_owner_help	Ostavite osobu praznu da dodate nekoga: ime, posao, korisničko ime, PIN i neobaveznu lozinku, pa Dodaj. Odaberite osobu da uredite isti obrazac — ime, korisničko ime, lozinku, ekrane i prava — pa Sačuvaj. Vaš PIN i lozinka su jedna prijava na dnu. Vlasnik ne mijenja tuđi PIN.
+staff_name_ph	Ime osoblja
+staff_copy_hire_ph	Kopiraj postavu od (nije obavezno)
+staff_copy_hire	Koristi postavu ove osobe
+staff_edit_name_ph	Ime za prikaz
+staff_rename	Sačuvaj ime
+staff_copy_edit_ph	Kopiraj postavu od druge osobe
+staff_copy_edit	Kopiraj njihovu postavu na odabranog
+staff_copy_edit_onto	Kopiraj njihovu postavu na {name}
+staff_deactivate_named	Ukloni {name}
+staff_renamed	Ime sačuvano
+staff_setup_copied_hire	Postava kopirana od {name} — postavite novo ime i PIN, pa Dodaj osoblje
+staff_setup_copied_edit	Kopirana postava od {from} na {to}
+staff_copy_need_selected	Prvo odaberite koga uređujete
+staff_copy_same	To je ista osoba — odaberite nekog drugog
+staff_rename_need_selected	Prvo odaberite kome mijenjate ime
+team_pick_hint	Odaberite koga uređujete — ekrani, novčana prava i stanice pojavljuju se samo za tu osobu.
+team_features_changed	Ekrani promijenjeni — Sačuvaj postavu za ovu osobu
+team_rights_changed	Prava promijenjena — Sačuvaj postavu za ovu osobu
+they_owe_us	Oni duguju nama
+unit_at_cap	Jedinica @
+units_help	Kodovi za oznake stavki (kg, komad, vreća). Svaka jedinica mora se vezati — direktno ili preko drugih — na standard (kg · cm · ml · pc), npr. 1 gajba = 2 kutije i 1 kutija = 20 cm. Konverzije: 1 iz = faktor u. Valute nikad nisu jedinice.
+units_picker_help	Dodirnite Uključeno/Isključeno da se jedinica vidi u izborima Nabavka i Stavke. Isključene jedinice i dalje preračunavaju.
+unit_picker_on	Uključeno
+unit_picker_off	Isključeno
+we_owe_them	Mi dugujemo njima
+who_unlocking	Ko otključava?
+locked_word	Zaključano
+set_owner_pin	POSTAVI PIN VLASNIKA
+enter_owner_passcode	UNESITE ŠIFRU VLASNIKA
+enter_staff_passcode	UNESITE ŠIFRU OSOBLJA
+pin_hint_choose	Odaberite 4–12 cifara · Enter ili Otključaj za čuvanje
+pin_hint_new	Novi PIN vlasnika od 4–12 cifara · Enter ili Otključaj
+pin_hint_shop_code	Uređaj lokala · kod uparivanja {}
+pin_hint_books	Ovaj uređaj drži knjige
+pin_hint_paired	Dodatna kasa uparena — otključajte za prodaju
+pin_hint_pair_first	Dodatna kasa — prvo je uparite s uređajem lokala
+unlock_to_continue	Otključajte za nastavak
+no_staff_yet	Još nema osoblja — otključajte kao Vlasnik, pa Tim
+icon_new_selected	Ikona: odabran novi fajl — dodirnite Sačuvaj brend
+icon_custom	Ikona: vlastiti znak lokala
+icon_default	Ikona: znak Kumkaj (zadato) — odaberite vlastiti
+logo_yours	Logotip: vaš logotip lokala — vidi se na ekranima i potvrdama
+logo_default	Logotip: znak Kumkaj (zadato) — odaberite svoj ako ga imate
+setup_complete	Postava gotova
+onboard_fresh_tmpl	Iznova · {} — katalog počinje prazan; dodajte stavke u Stavkama, pa Gotovo.
+onboard_book_tmpl	Knjiga · {} — dodajte stavke i početni dug, pa Gotovo.
+tmpl_blurb	Apotekarski šalter: lijekovi, serija/rok, khata, knjige.
+reports_facet_title	Izvještaji
+reports_facet_help	Dnevne knjige, starost dugova stranaka, knjiženja banke i D/G perioda.
+against_bill_ph	Na račun # iznad (nije obavezno)
+aliases_ph	Alias-i, skraćena imena — odvojeni zarezom
+amount_blank_full_ph	Iznos (prazno = cijelo stanje)
+amount_owed_ph	Dugovani iznos
+amount_ph	Iznos
+amount_received_ph	Primljeni iznos
+amount_we_pay_ph	Iznos koji plaćamo
+business_name_ph	Ime poslovanja
+code_bag_ph	Kod (vreća)
+conv_factor_ph	Faktor (25 = 1 vreća → 25 kg)
+country_code_ph	Kod države npr. IN, GB, US, AE, BR
+credit_khata_amount_ph	Iznos duga / khata
+credit_limit_ph	Limit duga (0 = nema)
+from_code_ph	Iz koda (vreća)
+login_id_opt_ph	Korisničko ime (obavezno, jedinstveno)
+manager_pin_ph	PIN menadžera za odobrenje (samo ako ne možete stornirati)
+new_branch_name_ph	Ime nove poslovnice
+new_password_ph	Nova lozinka (nije obavezno)
+new_pin_ph	Novi PIN (4–12 cifara)
+note_bank_ph	Napomena (uplata, isplata, …)
+note_buy_expense_ph	Napomena (gorivo, kirija, …)
+options_tabiyat_ph	Opcije — Veličina*: Mala=199, Velika=399…
+phone_ph	Telefon
+place_name_ph	Ime ovog mjesta
+qty_example_ph	Kol. (npr. 1.5 za kg)
+quantity_ph	Količina
+reason_required_ph	Razlog (obavezno)
+service_pct_ph	Usluga % nije obavezno 0/10/12
+short_code_ph	Kratki kod (MG02)
+starting_password_ph	Početna lozinka (nije obavezno)
+starting_pin_ph	Početni PIN (4–12 cifara)
+tax_rate_ph	Ime ili % poreske stope — Standardna, Snižena, 0, 5, 12, 18, 20
+to_code_ph	U kod (kg)
+uncleared_no_ph	Neusklađeni # iznad
+unit_cost_ph	Cijena jedinice
+unit_name_bag_ph	Ime (vreća)
+unit_plate_ph	Jedinica (prazno = svaka)
+pay_credit	Stranke
+book_kind_today	Današnje knjige
+book_kind_month	Knjige ovog mjeseca
+book_kind_aging	Otvoreno / dug-potraživanje
+book_kind_balance	Bilans
+order_help	Dodirnite stavku da je dodate.
+categories_help	Dodirnite «Koristi» da stavite artikl iznad u tu kategoriju. Fotografija daje kategoriji sliku; bez nje pokazuje inicijale.
+dish_search_ph	Traži naziv, sastav ili barkod…
+sizes_as_items_ph	Veličine kao zasebne stavke (nije obavezno) — Pola=120, Cijelo=200
+dish_group_ph	Grupa jačine / pakovanja (opcionalno) — npr. traka 500mg
+discount	Popust
+remove_discount	Ukloni popust
+apply_discount	Primijeni popust
+save_opening_cash	Sačuvaj početnu gotovinu
+close_shift_print	Zatvori smjenu i odštampaj listić
+discount_ph	10% ili 50
+discount_reason_ph	Razlog (npr. stalni gost, kasna hrana)
+opening_float_ph	Gotovina stavljena u ladicu jutros
+shift_counted_ph	Gotovina prebrojana pri primopredaji
+opening_float	Početna gotovina (kasa)
+shift_handover	Primopredaja smjene
+shift_since	Ova smjena od
+expected_in_drawer	Očekivano u ladici
+right_discount	Dati popust
+new_category_row	Nova kategorija — pravi se kad sačuvate stavku
+your_category	Vaša kategorija
+suggested_category	Predloženo — iz naših stavki
+category_search_ph	Kategorija — tražite svoje ili upišite novu
+cancel_item_short	Otkaži
+return_to_customer	Vrati mušteriji
+short_by	Manjak
+tip_not_sale	Napojnica (osoblju, nije prodaja)
+right_settle	Naplati
+right_allowed	Dozvoljeno
+right_with_approval	Uz odobrenje
+right_denied	Nije dozvoljeno
+editing_staff	Uređivanje
+finding_server	Tražim server lokala na ovom Wi‑Fi…
+no_server_found	Ništa nije pronađeno. Na Serveru: Podešavanja → Drugi uređaji → Dozvoli dodatne kase (isti Wi‑Fi). Ili upišite IP koji je tamo prikazan.
+servers_found_pick	Dodirnite lokal na koji se želite spojiti.
+server_host_selected	Koristi se {host} — unesite kod uparivanja, pa Upari sada.
+approval_pin_ph	PIN menadžera (samo ako se traži)
+menu_search_ph	Traži stavku ili kratki kod
+customer_paid_ph	Mušterija je platila
+tip_ph	Napojnica
+find_server	Pronađi server lokala
+bill_format	Oblik računa
+bill_header_ph	Adresa | telefon
+fssai_ph	Broj dozvole za droge (opcionalno — vaš izraz)
+bill_footer_ph	Podnožje (npr. Hvala, dođite opet)
+kot_field_on	prikaži
+kot_field_off	sakrij
+kot_field_show	Prikaži
+kot_field_hide	Sakrij
+bill_line_shop	Lokal
+bill_line_address	Adresa
+bill_line_fssai	FSSAI
+bill_line_title	Naslov
+bill_line_customer	Mušterija
+bill_line_bill_no	Br. računa
+bill_line_time	Vrijeme
+bill_line_cashier	Blagajnik
+bill_line_items	Stavke
+bill_line_total	Ukupno
+bill_line_footer	Podnožje
+bill_line_upi	UPI
+kot_weight_light	Tanko
+bill_kot_panel_help	Izgled računa i širina sadržaja. Blagajnik je onaj koji je izdao ili podmirio račun — cijela priča o prodaji ostaje u knjigama.
+std_size_ph	npr. 18, 20, 26…
+kot_weight_regular	Obično
+kot_weight_bold	Podebljano
+kot_align_start	Kreni
+kot_align_center	Sredina
+kot_align_end	Kraj
+content_width_bill	Širina sadržaja računa (mm)
+content_width_ph	Ili upišite širinu sadržaja, 40–210 mm
+content_width_bill_help	Koliko široko se štampa račun mušterije. Zadano 210 mm (stranica). 58 mm uski listić, 80 mm široki listić, 112 mm 4 inča, 210 mm širina A4. Unesite bilo koju vrijednost od 40 do 210. Tiketi imaju svoju širinu na kartici listića.
+vp_paper_width	Širina sadržaja (mm)
+vp_paper_width_ph	Ili upišite širinu sadržaja, 40–210 mm
+vp_paper_width_help	Širina sadržaja se podešava pod formatom računa i slip-a — odvojeno za račun (zadano 210 mm) i tiket (zadano 80 mm).
+std_size	Veličina slova
+kot_copies	Kopije
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Probni račun
+test_bill_sent	Pregled računa poslat
+test_print_no_printer	Nema štampača za taj posao — odaberite ga na ovom ekranu
+std_print	Veličina štampe računa
+std_print_help	Veličina fonta za Standardni Portret i Pejzaž račune na OS / dokument štampačima (unesite tačke — ne Malo/Normalno/Veliko). Ista veličina u oba orijentacije.
+save_std_print	Sačuvaj veličinu štampe računa
+std_print_saved	Veličina štampe računa sačuvana
+print_brand_kit	Komplet znaka za štampu
+print_brand_kit_help	Opcionalne slike pečata i QR za plaćanje na izgledima računa i na LAN ekranu mušterije. Dinamički UPI QR iz VPA iznad i dalje radi kad slika QR za plaćanje nije postavljena.
+choose_stamp	Odaberi pečat
+clear_stamp	Ukloni pečat
+stamp_set	Pečat: u fajlu — vidi se na ekranu mušterije i imenovan je na odštampanim računima
+stamp_none	Pečat: nema
+choose_payment_qr	Odaberi QR plaćanja
+clear_payment_qr	Ukloni QR plaćanja
+payment_qr_set	QR za plaćanje: u fajlu — vidi se na ekranu mušterije (tamo zamjenjuje UPI QR iznosa)
+payment_qr_none	QR plaćanja: nema — QR iznosa iz UPI ID-a pri plaćanju
+team_pick_ph	Osoblje za uređivanje — ime, korisničko ime ili odabir
+select_staff	Odaberi ovo osoblje
+rights_help	Finansijske akcije za ovu osobu — dodirnite da mijenjate: Dozvoljeno → Potreban PIN šefa → Nije dozvoljeno. Ponovo štampaj račun je samo računi; odjeljci su kontrolna lista ispod.
+own_item_name	Koristi ovo kao svoje ime stavke
+on_your_menu	U listi lijekova
+edit	Uredi
+schemes	Akcije / ponude
+schemes_help	Kupi-jednu-dobiješ-jednu, popust u procentima i fiksni paketi. Primjer: Kupi 2 paracetamola i dobiješ 1 vitamin.
+scheme_bogo_ph	Kupi 2 paracetamola i dobiješ 1 vitamin
+add_scheme	Dodaj BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	Ime primaoca UPI (nije obavezno)
+show_upi_qr	Prikaži UPI QR
+close_upi_qr	Zatvori
+upi_qr_help	Kupac skenira i plaća. Dodirnite Naplati nakon što plate. Drugi ekran: otvorite Server URL /display na LAN.
+role_help_customer	Uloga: mušterija — khata (duguju nam). Ista stranka može i dobavljati robu.
+role_help_both	Uloge: mušterija + dobavljač — jedna stranka, knjige khate i obaveza, neto u Izvještajima.
+role_help_supplier	Uloga: dobavljač — dugujemo im za nabavke.
+price_ph	Cijena
+price_ph_gst_inside	Cijena ({tax} u cijeni)
+taxable_value	Oporeziva vrijednost
+gst_inside_price_note	({tax} u cijeni)
+template_heading	Početne stavke
+template_info	{c} kategorija i {d} stavki s fotografijama, spremno za dodavanje. Cijene počinju od ₹0 — svoje postavite poslije.
+template_import	Uvezi cijeli šablon
+template_confirm	Dodaj {d} stavki sa njihovim kategorijama? Stavke koje već imate ostaju kako jesu.
+template_yes	Da, uvezi
+template_importing	Uvoz lijekova...
+template_import_progress	Uvoz… {d}/{t}
+template_done	Svaka stavka iz našeg šablona je na vašim stavkama.
+template_imported	Dodani {d} proizvodi i {c} kategorije — postavite njihove cijene na ovom ekranu
+client_template_heading	Uvezi katalog
+client_template_info	{title}: {c} kategorija, {d} stavki s cijenama, fotografijama i aliasima. Samo stavke koje nedostaju — nazivi koje već imate ostaju.
+client_template_import	Uvoz ovih lijekova
+client_template_confirm	Dodaj {d} stavki iz {title}? Stavke koje već imate ostaju kako jesu.
+client_template_importing	Uvoz {title}…
+client_template_done	Svaka stavka iz {title} je na vašim stavkama.
+client_template_imported	Dodano {d} stavki i {c} kategorija iz {title}
+app_template_heading	Šabloni za radnju
+app_template_blurb	Odaberite početni katalog i podešavanja lokala. «Preskoči za sada» ostavlja policu praznom.
+app_template_skip	Preskoči za sada
+app_template_status	Server spreman — uvezite šablon ili preskočite
+app_template_importing	Primjena {title}…
+app_template_import_selected	Uvezi odabrano
+app_template_wipe_warn	Ovo briše trgovačke podatke u knjigama (prodaja, konta) i primjenjuje podešavanja lokala iz šablona. Nastaviti?
+app_template_wipe_continue	Nastavi
+app_template_wipe_cancel	Otkaži
+app_template_from_device	Uvezi s ovog uređaja
+app_template_from_device_help	Odaberite folder koji sadrži template.json (i po želji shop_defaults.json).
+settings_app_tmpl_note	Potpuni paketi lokala: katalog i podešavanja lokala. Ponovni uvoz paketa briše prodaju i konta, a zatim primjenjuje podešavanja lokala iz paketa.
+app_tmpl_named	Šablon lokala {name}
+cancel	Otkaži
+removing	Uklanjanje…
+removed	Uklonjeno
+updating_order	Ažuriranje…
+order_updated	Narudžba ažurirana
+opening_client	Otvaram klijenta…
+preparing_desk	Pripremam pult…
+opening_server	Otvaram server…
+creating_server	Pravim server…
+setup_restoring	Vraćanje rezervne kopije…
+setup_restored	Vraćeno — otključajte vlasničkim PIN-om iz te kopije.
+add_dishes	Dodaj lijekove
+order_so_far	Na ovoj narudžbi: {n} · {total}
+no_dish_match	Nijedna stavka ne odgovara „{q}”
+pick_done	Gotovo
+dishes_n	{n} stavki
+reorder_ph	Naruči još pri
+set_reorder	Postavi nivo narudžbe
+low_stock_alert	Ponestaje — uskoro nabavite: {items}
+unpriced_note	{n} stavki među vašim stavkama još nema cijenu — računaju se kao 0 dok je ne postavite.
+show_unpriced	Prikaži samo stavke bez cijene
+show_all_dishes	Prikaži sve stavke
+role_title_rest_ph	Naziv uloge (npr. Kapetan, Glavni kuvar)
+preset_help_rest	Blagajnik: prodaja. Menadžer: prodaja + stavke + storno/ispravak.
+kind_resale	Kupljeno lijek
+kind_dish	Ne brojati zalihe
+buy_unit_ph	Jedinica (kg, litar, kom)
+add_another_way	+ Dodaj drugi način
+parts_status	Uneseno {a} od {b} · ostalo {c}
+save_expense	Sačuvaj trošak
+rest_ph	Ostatak
+low_badge	Malo
+stock_empty	Još nema ništa na zalihi — što upišete na Nabavci pojavljuje se ovdje.
+recent_changes	Nedavne promjene
+lane_declared_label	Porezni račun
+lane_owner_label	Gotovinski listić
+money_lane_bill	Račun: {lane}
+sel_copy	Kopiraj
+sel_select_all	Odaberi sve
+sel_copied	Kopirano
+nav_loading	Učitavanje…
+bill_line_logo	Logo
+bill_logo_picture	Slika
+bill_logo_help	Širina i visina u px. Prazno prati sliku: jedno prazno čuva oblik, oba prazna koriste njenu veličinu; oba zadana — slika se smješta unutra, nikad razvučena. Bez slike: prikazani logo čuva svoju visinu kao prazan prostor; Sakrij ga uklanja.
+bill_logo_choose	Odaberi sliku
+bill_logo_remove	Ukloni sliku
+bill_logo_none	Nema slike
+bill_logo_unreadable	Nije slika koju aplikacija može pročitati
+bill_logo_width	Širina (px)
+bill_logo_height	Visina (px)
+bill_logo_tones	Sive nijanse
+bill_logo_tones_help	Puno: svaka tačka crna ili bijela, za oštre logotipe. Sjenčano: sivo postaje fini uzorak tačaka, za fotografije i meke sjene.
+bill_logo_solid	Puno
+bill_logo_shaded	Sjenčano
+print_head_dots	Širina glave štampanja (tačke)
+print_head_dots_help	Tačke preko termalne glave — 384 na većini štampača od 58 mm, 576 na većini od 80 mm, 832 na nekima od 104 mm (vidi priručnik). Samo za ESC/POS. Širi račun se reže na rubu glave, a ne prelama u sljedeći red. Prazno: šalje se kako je nacrtan.
+settings_sec_sms	Lokalni SMS
+sms_local_help	Na telefonu: otvorite SMS Gateway, dozvolite novu aplikaciju, upišite 6-cifreni kod. Isti Wi-Fi. Bez telefona SMS ostaje u redu, a pult radi dalje.
+sms_local_code_ph	6-cifreni kod dozvole
+sms_local_pair	Upari telefon
+sms_local_forget	Zaboravi telefon
+sms_local_unpaired	Nema uparenog telefona — SMS ostaje u redu
+sms_local_paired	Upareno: {url}
+sms_local_server_only	Uparite SMS telefon na uređaju radnje
+sms_local_pairing	Tražim telefon na Wi-Fi...
+sms_local_paired_ok	Telefon je uparen. SMS iz reda će otići.
+sms_local_forgotten	SMS telefon je zaboravljen. Poruke ostaju u redu.
+sms_local_bad_code	Unesite 6-cifreni kod iz SMS Gateway
+sms_local_busy	Telefon se već traži
+sms_local_not_allowed	Nije dozvoljeno mijenjati SMS uparivanje

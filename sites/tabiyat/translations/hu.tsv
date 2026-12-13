@@ -1,0 +1,237 @@
+# Hungarian — Magyar (hu). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Példa
+download_free	Ingyenes letöltés
+whatsapp_for_a_demo	Bemutató WhatsAppon
+free_on_android_windows_and	Ingyenes Androidra, Windowsra és Linuxra.
+the_pharmacy_counter	a gyógyszertári pult
+pharmacy_counter	Gyógyszertári pult
+tabiyat_the_pharmacy_counter	TABIYAT · A GYÓGYSZERTÁRI PULT
+pharmacy_counter_offline_your_books	Gyógyszertári pult. Internet nélkül. Az Ön könyvei.
+medicines_barcode_and_salt_search	Gyógyszerek, keresés vonalkód és hatóanyag szerint, gyártási tétel és lejárat a saját nyilvántartásához — az Ön eszközein. Csak tulajdonosi jelölések; soha nem színlelt gyógyszertörvényi megfelelés.
+tap_the_bill_to_walk	Koppintson a nyugtára, és menjen végig egy pulti eladáson
+cash_memo	Nyugta
+ready	Kész
+total	Összesen
+tap_to_add_the_first	Koppintson az első gyógyszer hozzáadásához
+example_pharmacy_lines_not_a	Példa gyógyszertári tételsorok, nem valódi kassza. A Tabiyat ugyanazt az utat járja: eladás → fizetés → napi könyv.
+n_2_counter_sell	2 · PULTI ELADÁS
+medicine_quantity_pay_three_taps	Gyógyszer, mennyiség, fizetés — három koppintás.
+upi_qr_ready	UPI QR-kód kész
+example_bill	Példa nyugta
+fast_counter_billing	Gyors pulti számlázás
+add_the_line_set_the	Vegye fel a sort, adja meg a mennyiséget, fizettessen — készpénz, UPI vagy megosztva.
+gst_tax_invoice_or_cash	GST-adószámla vagy nyugta
+the_bill_lane_you_need	Az a bizonylattípus, amelyre az eladáshoz szüksége van.
+day_book_follows	A napi könyv követi
+every_tender_lands_in_books	Minden fizetés a Könyvekbe kerül, amikor lezárja az eladást.
+n_3_barcode_salt	3 · VONALKÓD ÉS HATÓANYAG
+scan_the_barcode_or_find	Olvassa be a vonalkódot — vagy keresse hatóanyag szerint.
+search	Keresés
+composition_paracetamol_strip_of_10	Összetétel: paracetamol · 10 db-os buborékcsomag
+salt_amoxicillin	Hatóanyag: amoxicillin
+ranks_barcode_name_and_composition	Együtt rangsorolja a vonalkódot, a nevet és az összetételt.
+wedge_scanner_or_type_enter	Billentyűzetként működő olvasó vagy Enter — a sor rákerül a nyugtára.
+barcode_first	Először a vonalkód
+scan_or_paste_the_code	Olvassa be vagy illessze be a kódot; megjelenik a katalógusbeli találat.
+salt_composition	Hatóanyag / összetétel
+type_the_salt_when_the	Írja be a hatóanyagot, ha a vevő nem a márkanevet mondta.
+owner_rx_schedule_h_flags	Tulajdonosi jelölések: vényköteles / Schedule H
+reminders_you_set_not_a	Az Ön által beállított emlékeztetők — nem hatósági nyilvántartás és nem orvosi tanács.
+n_4_batch_expiry	4 · GYÁRTÁSI TÉTEL ÉS LEJÁRAT
+batch_and_expiry_on_your	Gyártási tétel és lejárat a nyilvántartásában — figyelmeztetések a tulajdonosnak.
+buy_batch_a12	Beszerzés · A12 tétel
+expires_2027_03_alert_in	Lejár: 2027-03 · figyelmeztetés 7 nap múlva
+ors_sachets_batch_b04	ORS tasakok · B04 tétel
+expires_2026_11_near_expiry	Lejár: 2026-11 · „hamarosan lejár” sáv a Könyvekben
+shop_bookkeeping_only_not_drugs	Csak a bolt nyilvántartása — nem gyógyszertörvényi megfelelés.
+batch_on_buy	Gyártási tétel a beszerzésnél
+record_batch_and_expiry_when	Rögzítse a gyártási tételt és a lejáratot, amikor megérkezik az áru.
+near_expiry_alerts	Lejárati figyelmeztetések
+books_and_sell_can_hint	A Könyvek és az Eladás jelezhet, mielőtt a dátum lejár.
+owner_practice	Tulajdonosi gyakorlat
+fefo_hints_and_rx_notes	A FEFO-javaslatok és a vényes megjegyzések betartása az Ön dolga — a Tabiyat azt rögzíti, amit Ön bevisz.
+n_5_khata	5 · TARTOZÁSFÜZET
+customer_credit_and_supplier_dues	Vevői hitel és szállítói tartozás egyetlen partnerkönyvben.
+mehta_clinic_customer	Mehta Klinika · Ügyfél
+due_from_earlier	Korábbi tartozás
+today_s_sale_due	+ mai vásárlás (hitelre)
+balance	Egyenleg
+settle_later_part_cash_part	Rendezze később — részben készpénz, részben UPI. A szállítói tartozások ugyanazon a Felek képernyőn vannak.
+due_on_the_bill	Tartozás a nyugtán
+leave_a_balance_on_khata	Hagyjon egyenleget a tartozásfüzetben, külön nyilvántartó alkalmazás nélkül.
+supplier_buys_too	A szállítói beszerzések is
+who_you_owe_updates_when	Az, hogy kinek tartozik, frissül, amikor megérkezik az áru.
+auditable	Ellenőrizhető
+who_when_and_how_much	Ki, mikor és mennyit — a napi könyvben marad.
+n_6_internet_down	6 · NINCS INTERNET?
+the_internet_drops_the_counter	Elmegy az internet. A pult tovább árul.
+router_no_internet	Router: nincs internet
+main_counter_selling_and_settling	Fő pult: árul és fizettet
+second_till_joined_on_your	Második kassza: a saját Wi-Fi-jén csatlakozva
+books_live_on_the_shop	A könyvek a bolt eszközein vannak
+when_the_internet_drops_nothing	Ha elmegy az internet, a gyógyszertári pultnál semmi sem vár rá.
+one_server_lan_clients	Egy szerver, LAN-kliensek
+extra_tills_share_the_same	A további kasszák a bolt hálózatán ugyanazokat a könyveket használják.
+n_7_free_forever_locally	7 · HELYBEN ÖRÖKRE INGYENES
+free_forever_on_your_devices	Örökre ingyenes az Ön eszközein.
+no_per_bill_charge	Nincs nyugtánkénti díj
+no_fee_per_sale_medicine	A helyi telepítésen nincs díj eladásonként, gyógyszerenként, kasszánként vagy dolgozói PIN-kódonként.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Ugyanaz a Tabiyat a telefonon és az asztali kasszán.
+optional_kumkaj_cloud	Választható Kumkaj Cloud
+yearly_steady_6k_swift_12k	Évente Steady ₹6k · Swift ₹14k · Priority ₹28k adó nélkül (vagy egyedi ajánlat). Vásárlás: /shop.
+n_8_start	8 · KEZDJEN
+put_tabiyat_on_the_counter	Tegye a Tabiyatot a pultra.
+download_free_or_whatsapp_for	Töltse le ingyen, vagy kérjen bemutatót WhatsAppon a gyógyszertárára és városára szabva.
+privacy	Adatvédelem
+terms	Feltételek
+cancellation	Lemondás
+cloud_shop	Felhőbolt
+account	Fiók
+chapter_counter_sell	Pulti eladás
+chapter_barcode_salt	Vonalkód és hatóanyag
+chapter_batch_expiry	Tétel és lejárat
+chapter_khata	Tartozásfüzet
+chapter_extra_till	További kassza
+chapter_offline	Internet nélkül
+chapter_start	Kezdés
+bill_selling	Eladás folyamatban
+bill_settle	Fizetés
+bill_paid	Fizetett
+bill_next_line	Koppintson a következő sor hozzáadásához
+bill_settle_hint	Koppintson a fizetéshez — készpénz vagy UPI
+bill_upi_paid	UPI ₹ 162 · fizetve
+bill_paid_line	Fizetve · napi könyv frissítve
+lan_eyebrow	6 · TOVÁBBI KASSZA
+lan_title	Még egy kassza a bolt Wi-Fi-jén.
+cta_installers_note	A telepítők akkor kerülnek ide, amikor mindegyik átment a tiszta gépes telepítési próbán. Addig kérjen bemutatót WhatsAppon.
+cta_whatsapp_soon	A WhatsAppos bemutatóvonal hamarosan indul. Az üzenete így fog szólni: „{message}”.
+acct_page_title	Fiók — Tabiyat
+acct_lede	Egy fiók a weboldalhoz és az alkalmazásokhoz — ugyanaz az űrlap, akár új, akár visszatérő felhasználó.
+acct_email	E-mail
+acct_name_optional	Név (nem kötelező)
+acct_password	Jelszó
+acct_continue	Folytatás
+acct_forgot	Elfelejtette a jelszót?
+acct_reset_hint	E-mailben küldünk egy visszaállító linket. Azt a címet adja meg, amellyel regisztrált.
+acct_send_reset	Visszaállító link küldése
+acct_cancel	Mégsem
+acct_or_continue	vagy folytassa ezzel:
+acct_phone	Telefon
+acct_mobile	Mobilszám
+acct_send_sms	SMS-kód küldése
+acct_sms_code	SMS-kód
+acct_sms_expired	Az SMS-munkamenet lejárt — kérjen új kódot.
+acct_auth_timeout	Nem sikerült elérni a bejelentkezési szolgáltatásokat. Ellenőrizze az internetkapcsolatot, és frissítse az oldalt.
+acct_confirm_code	Kód megerősítése
+acct_signed_in	Bejelentkezve
+acct_signed_in_as	Bejelentkezve mint
+acct_status	Állapot
+acct_sign_in_methods	Bejelentkezési módok
+acct_cloud_username	Felhős felhasználónév
+acct_plan	Előfizetés
+acct_resend_verify	Megerősítő e-mail újraküldése
+acct_sign_out	Kijelentkezés
+acct_current_password	Jelenlegi jelszó
+acct_email_for_password	E-mail a jelszavas bejelentkezéshez
+acct_new_password	Új jelszó
+acct_confirm_new_password	Új jelszó megerősítése
+acct_add_way	Másik bejelentkezési mód hozzáadása
+acct_link_hint	Kapcsoljon több módot ugyanahhoz a fiókhoz, hogy visszanyerhesse a hozzáférést, ha az egyik nem működik.
+acct_link_google	Google összekapcsolása
+acct_link_microsoft	Microsoft összekapcsolása
+acct_link_github	GitHub összekapcsolása
+acct_link_phone	Telefon összekapcsolása
+acct_send_sms_link	SMS küldése az összekapcsoláshoz
+acct_confirm_link_phone	Megerősítés és telefon összekapcsolása
+shop_page_title	Bolt — Tabiyat
+shop_lede	Éves felhőcsomagok — az adót fizetéskor számítjuk fel. A teljes Tabiyat alkalmazás a saját eszközein örökre ingyenes marad, reklámok nélkül.
+shop_cart	Kosár
+shop_cart_empty_hint	A kosara üres. Tegye bele a Steady, Swift vagy Priority csomagot.
+shop_checkout	Fizetés
+shop_clear	Ürítés
+shop_checkout_hint	A fizetés előbb bejelentkezteti a Fiók oldalon, majd elindítja a fizetést.
+acct_billing_hint	Éves csomagok — az adót fizetéskor a fizetési szolgáltató számítja fel. A helyi használat örökre ingyenes marad. Az egyedi csomag árajánlat alapján (lehet a Steady alatt vagy a Priority felett).
+shop_cloud_plans	Felhőcsomagok
+acct_federated	Összevont bejelentkezés
+acct_err_invalid_email	Adjon meg érvényes e-mail-címet.
+acct_err_weak_password	Legalább 6 karakteres jelszót használjon.
+acct_err_wrong_password	Hibás jelszó.
+acct_err_invalid_credential	Hibás e-mail-cím vagy jelszó.
+acct_err_popup_closed	A bejelentkezési ablak bezárult.
+acct_err_popup_cancelled	A bejelentkezés megszakadt.
+acct_err_unauthorized_domain	Ez a domain nincs engedélyezve a Firebase Auth számára.
+acct_err_method_disabled	Ez a bejelentkezési mód még nincs bekapcsolva.
+acct_err_too_many	Túl sok próbálkozás. Próbálja újra később.
+acct_err_phone_format	Teljes telefonszámot adjon meg országkóddal (pl. +91…).
+acct_err_sms_code	Ez az SMS-kód hibás vagy lejárt.
+acct_err_no_account	Ezzel az e-mail-címmel nincs fiók. Folytassa, hogy létrehozzon egyet, vagy válasszon másik módot.
+acct_err_recent_login	Biztonsági okból jelentkezzen be újra, majd ismételje meg ezt a módosítást.
+acct_err_credential_in_use	Ezt a bejelentkezési módot már egy másik fiók használja.
+acct_err_email_in_use	Ezt az e-mail-címet már egy másik fiók használja.
+acct_err_already_linked	Ez a mód már össze van kapcsolva ezzel a fiókkal.
+acct_err_exists_other_method	Ezzel az e-mail-címmel már létezik fiók, de más bejelentkezési móddal. Előbb jelentkezzen be azzal a móddal, majd a fiókoldalon kapcsolja hozzá ezt is.
+acct_err_generic	Valami hiba történt.
+acct_method_password	E-mail és jelszó
+acct_pw_hint_change	Módosítsa a jelszavát. A jelenlegi jelszóval kell megerősítenie.
+acct_pw_hint_add	Adjon meg jelszót, hogy e-maillel is bejelentkezhessen (hasznos, ha egy szolgáltató nem érhető el).
+acct_pw_change	Jelszó módosítása
+acct_pw_add	Jelszó hozzáadása
+acct_billing_off	A számlázás még nincs bekapcsolva a felhő API-ban.
+price_quote	Árajánlat
+price_per_year	₹{amount}/év adó nélkül
+acct_pay_received	A fizetés beérkezett — frissítjük az előfizetését…
+acct_pay_declined	A fizetést elutasították, vagy sikertelen volt
+acct_pay_failed_detail	{detail}. Az előfizetése nem változott.
+acct_checkout_closed	A fizetés bezárult — nem történt fizetés. Az előfizetése változatlan.
+acct_checkout_failed	A fizetés nem sikerült
+acct_pay_with	Fizetés ezzel: {provider}
+acct_plan_until	{plan} · eddig: {date}
+acct_unavailable	Nem érhető el
+acct_continue_hint	Folytassa e-maillel, szolgáltatóval vagy telefonnal.
+acct_signed_in_fallback	(bejelentkezve)
+acct_email_verified	E-mail-cím megerősítve
+acct_email_unverified	Az e-mail-cím még nincs megerősítve — nézze meg a postafiókját
+acct_signed_in_phone	Bejelentkezve telefonnal
+acct_none_listed	Még nincs ilyen
+acct_signed_in_status	Bejelentkezett.
+acct_created	A fiók létrejött. Amikor teheti, nézze meg az e-mailjeit, és erősítse meg.
+acct_reset_sent	Ha ehhez az e-mail-címhez tartozik fiók, a visszaállító link úton van. Nézze meg a postafiókját.
+acct_another_method	egy másik mód
+acct_exists_via	Már létezik fiók ezzel a címmel: {email}, a következő móddal: {method}. Előbb jelentkezzen be így, majd a fiókoldalon kapcsolja hozzá ezt a szolgáltatót.
+acct_enter_current_pw	Adja meg a jelenlegi jelszavát.
+acct_relogin_retry	Jelentkezzen ki, majd be újra, és próbálja meg ismét.
+acct_pw_mismatch	Az új jelszó és a megerősítés nem egyezik.
+acct_pw_updated	A jelszó frissült.
+acct_enter_email_pw	Adjon meg egy e-mail-címet a jelszavas bejelentkezéshez.
+acct_pw_added	A jelszó hozzáadva. Mostantól e-maillel is bejelentkezhet.
+acct_method_linked	A bejelentkezési mód összekapcsolva.
+acct_phone_linked	A telefon összekapcsolva ezzel a fiókkal.
+acct_verify_sent	A megerősítő e-mailt elküldtük — nézze meg a postafiókját.
+shop_pricing_soon	Az árak hamarosan
+shop_request_quote	Árajánlatkérés
+shop_add_to_cart	Kosárba
+shop_notify_later	Értesítsenek később
+shop_included	Benne van
+shop_in_cart	A kosárban: {plan}.
+shop_remove	Eltávolítás
+shop_cart_is_empty	A kosár üres.
+shop_prices_unpublished	Ehhez a termékhez még nincsenek közzétéve az önkiszolgáló árak. Kérjen egyedi árajánlatot, vagy nézzen vissza később.
+shop_cart_cleared	A kosár kiürítve.
+plan_free_title	Örökre ingyenes
+plan_free_blurb	A teljes helyi termék az Ön eszközein. Felhődíj nélkül.
+plan_steady_blurb	Élő felhő · 10 GB · kisebb sávszélesség
+plan_swift_blurb	Élő felhő · 25 GB · közepes sávszélesség
+plan_priority_blurb	Élő felhő · 50 GB · a legnagyobb standard sávszélesség
+plan_custom_title	Egyedi
+plan_custom_blurb	Egyeztetett kvóta és sávszélesség. Az ajánlat lehet a Steady alatt vagy a Priority felett.
+boot_loading	Betöltés…
+boot_starting	Indítás…
+boot_reload	Újratöltés
+boot_slow	Lassú kapcsolat esetén ez kicsit tovább tarthat.
+boot_load_failed	Ezt az oldalt nem sikerült betölteni. Ellenőrizze a kapcsolatot.
+boot_start_failed	Ezt az oldalt nem sikerült elindítani.
+boot_no_webgl	Ehhez az oldalhoz WebGL szükséges, de ebben a böngészőben ki van kapcsolva.
+lang_search_placeholder	Keresés {n} nyelv között…
+lang_search_label	Nyelvek keresése
+lang_no_match	Egy nyelv sem illik a kereséshez

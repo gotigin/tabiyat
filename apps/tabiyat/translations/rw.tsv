@@ -1,0 +1,951 @@
+# Kinyarwanda — Ikinyarwanda (rw). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Barcode / EAN
+composition_ph	Umunyu / ibihimbano (birashoboka)
+schedule_h_off	Gahunda H - kuzimya (ibendera rya nyirayo)
+schedule_h_on	Gahunda H - kuri (ibendera rya nyirayo)
+rx_expected_off	Rx iteganijwe - kuzimya (ibendera rya nyirayo)
+rx_expected_on	Rx iteganijwe - kuri (ibendera rya nyirayo)
+rx_note_ph	Icyitonderwa (utabishaka - amagambo yawe)
+batch_ph	Batch no.
+expiry_ph	Igihe kirangiye (YYYY-MM-DD)
+expiry_alerts	Imenyesha rirangiye (iminsi 7 iri imbere)
+expiry_none	Nta cyiciro kirangira muminsi 7 iri imbere.
+rx_nudge	Nyirubwite yashyize ahagaragara Rx / Gahunda H - ongeraho inyandiko niba bikenewe.
+unlock	Fungura
+sell	Kugurisha
+buy	Kugura
+books	Igitabo cy'umunsi
+books_help	Uko umunsi uhagaze. Kugurisha = amafaranga yinjira. Kugura = ibyaguzwe n'amafaranga yasohotse. Abafatanyabikorwa = abakiriya bafata ideni n'abatanga ibicuruzwa.
+buy_help	Inyemezabwishyu n'inyemezabuguzi z'abatanga (amafaranga asohoka). Ibyo ku konti biguma ku gitabo cy'umufatanyabikorwa.
+sell_money_in	Kugurisha imiti
+buy_money_out	Inyemezabwishyu / inyemezabuguzi y'utanga
+record_purchase	Andika ibyo waguze
+add_expense	Inyemezabwishyu
+bank_book	Igitabo cya banki
+credit_help	Nomero y'umufatanyabikorwa ni iy'umwihariko (amazina ashobora gusubirwamo). Umukiriya afite konti ya khata (adufitiye umwenda); Utanga atugurisha ibicuruzwa (tumufitiye umwenda); kuba byombi birashoboka. Ibitabo biguma bitandukanye; raporo zerekana ikinyuranyo.
+party_kind_ph	Inshingano: Umukiriya, Utanga, bombi…
+reports_help	Igitabo cy'umunsi, abatubereyemo imyenda n'abo tubereyemo imyenda, igitabo cya banki, inyemezabwishyu, inyungu n'igihombo.
+reports_today	Igitabo cy'umunsi (uyu munsi)
+reports_month	Inyungu n'igihombo (ukwezi)
+reports_aging	Ibitarishyurwa / Dr-Cr
+reports_balance_sheet	Umutungo n'imyenda
+reports	Igitabo cya banki, inyungu n'igihombo
+undo	Subiza inyuma
+stock_minus	− Ububiko
+stock_plus	+ Ububiko
+settle_cash	Ishyura amafaranga mu ntoki
+settle_card	Ishyura ikarita
+items	Imiti
+nav_items	Imiti
+items_help	Kanda ikintu kugira ngo ugihindure. Ikintu gishya gisiba ifishi. Shakisha ukoresheje izina cyangwa kode ngufi, shyira igiciro (0 biremewe), hanyuma Ongeraho. Ibyagurishijwe byanditswe biguma bifite izina byishyujweho.
+add_item	Ongeraho ikintu
+new_item	Ikintu gishya
+adding_item	Urimo kongeraho ikintu gishya
+editing_item	Urimo guhindura
+save	Bika
+remove	Kuraho
+removed_items	Ibintu byakuweho
+removed_help	Garura isubiza ikintu mu Bintu nk'uko cyari — igiciro, ifoto n'icyiciro.
+restore_item	Garura
+empty_catalog	Nta miti.
+total	Igiteranyo
+cash	Amafaranga mu ntoki
+upi	UPI
+card	Ikarita
+credit	Abafatanyabikorwa
+clear	Siba
+today_prefix	Uyu munsi
+owed	bitarishyurwa
+back	Subira inyuma
+sold_out	Ntibihari
+restock	Ongeramo ububiko
+not_tracked	Ntabwo bikurikiranwa
+in_stock	mu bubiko
+marked_sold_out	Byashyizweho ntibihari
+qty	Ibiro/Umubare
+actual	Nyakuri
+applied	Byashyizweho
+note_ph	Icyitonderwa (bitari ngombwa)
+rounded	BYAZENGURUTSE
+split	Gabanya
+bill_item_layout	Imiterere y'ibintu
+bill_item_layout_columns	Inkingi
+bill_item_layout_stacked	Byunze hejuru
+bill_item_header	Imitwe y'inkingi
+bill_item_name	Izina ry'ubuvuzi
+bill_item_qty	Umubare
+bill_item_price	Igiciro
+bill_item_amount	Amafaranga
+bill_item_note	Rx / icyitonderwa cy'igurisha
+bill_item_col_sep	Imirongo y'inkingi
+slip_col_width	Ubugari (mm)
+paper_heading	Impapuro virtual
+paper_size	{w} × {h} mm
+paper_roll	umuzingo wa {w} mm
+paper_not_set	impapuro ntiramenyekana
+na	N/A
+virtual_width_mm	Ubugari virtual (mm)
+virtual_length_mm	Uburebure virtual (mm)
+reported_width_mm	Ubugari bwatangajwe (mm)
+reported_length_mm	Uburebure bwatangajwe (mm)
+reported_paper	Ibyatangajwe: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Ibyatangajwe ni impapuro porogaramu (driver) y'iyi mucapyi yashyizweho; iyi porogaramu irazisoma gusa, kandi N/A bivuga ko nta driver ihari yo kubaza. Virtual ni impapuro uvuga ko ziri muri mucapyi koko, muri mm; uburebure butanditse ni umuzingo. Mucapyi icapa ku mpapuro zayo bwite; impapuro virtual zibwira iyi porogaramu ingano yazo iriho impapuro nyazo, ku bw'igaragaza, uburebure bw'urupapuro n'aho agapapuro kajya. Shaka amacapyi yuzuza impapuro virtual zitanditse kandi ntijya ihindura izo washyizeho.
+preview_help	Aka gapapuro nk'uko gacapwa kuri mucapyi yatoranyijwe hepfo, mu bunini nyabwo ku mpapuro zayo virtual. Umweru ni aho icapa, impapuro z'ibara ry'ivu mucapyi ntizigeraho, kandi wino yerurutse irakatwa. Udusanduku icyenda ni urupapuro: kanda aho agapapuro kagomba kujya. Agapapuro karekare gakomereza ku zindi mpapuro. Gutoranya mucapyi bihindura igaragaza gusa.
+slip_col_start	Umwanya w’intangiriro (px)
+slip_col_end	Umwanya w’iherezo (px)
+slip_columns	Inkingi
+slip_col_header	Umutwe
+slip_columns_help	Ubugari bwa buri nkingi burimo umwanya wayo w’intangiriro n’uw’iherezo. Umwandiko ujya ku murongo mushya imbere mu nkingi yawo; ibirenga ubugari bw’ibirimo bicibwa, ku mpapuro no mu igaragaza.
+bill_total_qty_label	Umutwe w'umubare wose
+bill_total_subtotal_label	Umutwe w'igiteranyo gito
+bill_total_grand_label	Umutwe w'igiteranyo kinini
+bill_total_paid_label	Umutwe w'ibishyuwe
+bill_meta_pair	Sangira umurongo na
+bill_pair_alone	Wenine
+bill_item_piece_on	Kwatsa
+bill_item_piece_off	Kuzimya
+bill_total_qty	Umubare wose
+bill_total_subtotal	Igiteranyo gito
+bill_total_grand	Igiteranyo kinini
+bill_total_number_under	Umubare munsi ya
+bill_total_caption_under	Umutwe munsi ya
+bill_total_own_line	Umurongo wacyo
+bill_total_caption_with	Hamwe n'umubare
+bill_total_caption_none	Nta mutwe
+bill_total_place_help	Umurongo wacyo icapa iki giteranyo cyonyine. Munsi y'inkingi, umubare wacyo ucapwa muri iyo nkingi y'ibicuruzwa, mu bunini n'ubugari bw'uyu murongo; ibiteranyo bisangira umurongo umwe kugeza inkingi imwe ifashwe, hanyuma umurongo mushya ugatangira. Umutwe ujyana n'umubare, munsi y'indi nkingi, cyangwa ukavanwaho. Imirongo y'umusoro, serivisi, kwegeranya no kwishyura ikurikira Igiteranyo gito.
+kot_unassigned	Umukono
+settings_hub_help	Fungura agace kamwe ku gihe — gukurura bike, amahitamo asobanutse.
+settings_sec_language	Ururimi n'ifaranga
+settings_sec_country	Igihugu n'umusoro
+settings_sec_tills	Ibindi bikoresho
+settings_sec_brand	Ikirango cyawe
+settings_sec_units	Ibipimo n'impinduranya
+settings_sec_pickers	Ibiciro by'umusoro
+settings_sec_printers	Amacapyi
+settings_sec_bill	Imiterere y'inyemezabuguzi n'agapapuro
+settings_sec_selling	Gahunda n'igurisha
+settings_sec_alerts	Imenyesha
+alerts_help	Igihe ubutumwa bw'imiterere buguma ku rubuga rwawe (iyi ninjira).
+snack_secs_ph	Amasegonda (3–60, bisanzwe 10)
+snack_secs_save	Bika igihe cy'imenyesha
+snack_secs_saved	Igihe cy'imenyesha cyabitswe — amasegonda {n}
+settings_sec_backup	Kopi y'inyuma no kugarura
+settings_sec_diag	Isuzuma
+diag_privacy_help	Inyandiko ziguma kuri iki gikoresho. Ibanga (PIN, ijambo ry'ibanga) ntiribikwa. Gusangira ipaki hanze y'igikoresho bisaba uruhushya rwawe rwihariye buri gihe — ntirigurishwa cyangwa ngo hatangwe abandi.
+diag_level	Urwego rw'amakuru
+diag_level_error	Amakosa
+diag_level_warn	Iburira
+diag_level_info	Amakuru
+diag_level_debug	Gusuzuma
+diag_support_start	Tangira isaha y'ubufasha y'iminota 30
+diag_support_stop	Soza isaha y'ubufasha
+diag_support_started	Isaha y'ubufasha irakora — amakuru yo gusuzuma mu minota 30
+diag_support_ended	Isaha y'ubufasha yarangiye
+diag_export_local	Sohora kopi yo hano
+diag_export_local_done	Isuzuma ryo hano ryiteguye kuri {path} — hitamo aho kubika kopi
+diag_approve_send	Emera gusangira hanze y'iki gikoresho
+diag_send_help	Uruhushya ni ipaki imwe, hanyuma rurarangira. By'igihe gito — bikoreshwa gusa gukosora cyangwa kunoza igicuruzwa. Ntabwo bisangiwe n'abandi. Bikora kuri Linux, Windows, macOS, na Android.
+diag_send_approved	Gusangira byemejwe ku paki imwe (birarangira vuba)
+diag_export_send	Kora ipaki yo gusangira (bisaba uruhushya)
+diag_export_send_done	Ipaki yo gusangira yiteguye kuri {path} — hitamo aho kubika, hanyuma uyohereze gusa ku bufasha bwa Kumkaj
+diag_save_bundle	Bika kopi y'isuzuma
+diag_bundle_saved	Kopi y'isuzuma yabitswe kuri {path}
+diag_bundle_failed	Kopi y'isuzuma ntiyabitswe — ongera ugerageze
+diag_clear	Siba inyandiko z'isuzuma
+diag_cleared	Inyandiko z'isuzuma zasibwe
+sidebar_settings	Urubavu
+sidebar_settings_help	Udushushanyo tumwe n'urubavu. Kurura umurongo wongere urutonde. Hindura swishi kugira ngo werekane cyangwa uhishe. Igenamiterere na Funga biguma ku murongo.
+sidebar_always_on_short	Buri gihe
+sidebar_menu_items	Ibintu
+sidebar_enable_all	Emera byose
+sidebar_disable_all	Hagarika byose
+sidebar_order_saved	Urutonde rw'urubavu rwabitswe
+sidebar_visibility_saved	Kugaragara kw'urubavu kwabitswe
+sales	Ibyagurishijwe
+day_close	Gufunga umunsi
+reports_expenses	Igitabo cya banki, inyungu n'igihombo
+nav_reports	Raporo
+nav_settings	Igenamiterere
+nav_lock	Funga
+all_items	Ibintu byose
+frequent	Ibikunze
+added_items	Ibintu byongeweho
+added_items_empty	Nta kintu kiri kuri iyi nyemezabuguzi — ongeraho ikintu mu Bintu byose cyangwa mu cyiciro.
+frequent_config_help	Ibintu byagurishijwe cyane ku nyemezabuguzi zarangiye. Shyiraho iminsi yo kureba n'umubare w'ibintu byo kwerekana.
+frequent_days_ph	Iminsi (1)
+frequent_limit_ph	Ibintu (24)
+frequent_apply	Shyira
+frequent_saved	Kenshi: iminsi {d} iheruka, {n} bya mbere — ibintu {c}
+frequent_empty	Nta byagurishijwe byarangiye muri iki gihe — shyura inyemezabuguzi (₹0 yemerewe iyo Igenamiterere ibivuga) bigaragara hano.
+zero_sales	Igurisha rya zeru
+zero_sales_help	Emera ibintu bifite igiciro ₹0 n'inyemezabuguzi zishyuwe kuri ₹0 (ubuntu / icyifuzo cya nyir'iduka). Bikora mu buryo busanzwe kugira ngo iby'ubuntu bigaragare mu bikunze kugurwa no mu bitabo by'umunsi.
+zero_sales_on	Emera ₹0
+zero_sales_off	Saba igiciro
+zero_sales_saved_on	Igurisha rya zeru ryemerewe
+zero_sales_saved_off	Igurisha rigomba kugira igiciro rirenze ₹0
+added	Byongeweho
+owes_word	atwara
+selected_word	Byahiswemo
+chip_clear_credit	siba — Inguzanyo cyangwa fata amafaranga y'imbere
+chip_missing_customer	Umukiriya wahiswemo yabuze — ongera uhitemo
+chip_no_customer	Nta mukiriya — andika izina, hanyuma ukande Inguzanyo
+credit_summary_fmt	{} abakiriya · inguzanyo ifunguye {} · amafaranga y'imbere afashwe {}
+recent_label	Ibiheruka:
+inventory	Ububiko
+branches	Amashami
+credit_customers	Abafatanyabikorwa (khata n'abatanga)
+customer_name_ph	Izina ry'umufatanyabikorwa
+new_customer_ph	Izina rishya ry'umufatanyabikorwa
+item_price_ph	Igiciro
+start_template	Ibicuruzwa
+team	Ikipe
+team_pins	Ikipe na PIN
+my_pin_settings	PIN yanjye
+settings_hub_help_my_pin	Hindura PIN yo gufungura ku muntu winjiye kuri iki gikoresho.
+team_self_help	Ninjira imwe: PIN nshya, ijambo ry'ibanga rishya, cyangwa byombi. Siga agasanduku ubusa kugira ngo ugumane ibyo ufite. Baza nyir'iduka niba ukeneye ibindi birubuga cyangwa uburenganzira.
+pick	Hitamo
+advance	Amafaranga y'imbere
+owner	Nyir'iduka
+staff	Abakozi
+photo	Ifoto
+ok	Yego
+this_shop	Seriveri
+extra_till	Kiliya
+off	Kuzimya
+server	Seriveri
+client	Kiliya
+language_currency	Ururimi n'ifaranga
+language	Ururimi
+language_setup_hint	Kurikiza ururimi rw'iki gikoresho, cyangwa uhitemo rwawe.
+lang_follow_platform	Ururimi rw'igikoresho
+lang_pick_user	Hitamo ururimi
+lang_platform_now	Ururimi rw'igikoresho ubu
+selected_language	Byahiswemo
+this_device	IKI GIKORESHO
+device_use_q	Iki gikoresho kizakoreshwa gute?
+choose_server	Hitamo seriveri
+choose_server_hint	Fungura seriveri ihari, cyangwa ukore indi y'ubucuruzi bundi.
+create_new_server	Kora seriveri nshya
+open_server	Fungura
+new_server_name_ph	Izina rishya rya seriveri (bitari ngombwa)
+server_remove_pin_ph	PIN ya nyir'iduka yo gukuraho seriveri
+only_owner_remove_server	Nyir'iduka wenyine ashobora gukuraho seriveri
+owner_pin_remove_server	PIN ya nyir'iduka irakenewe gukuraho iyi seriveri
+device_setup_help	Iki gikoresho gishobora kuba iduka (Seriveri) cyangwa kontwari y'inyongera (Kiliya). Gufungura kimwe ntibisiba ikindi. Kiliya ihujwe yibuka iduka — nta kode yo guhuza buri uko wongeye gutangiza. Niba nta Seriveri irahari, «Garura kopi y'inyuma» ifungura ibitabo uhereye kuri dosiye uhitamo (igenzura rimwe n'iryo kugarura muri Igenamiterere).
+currency	Ifaranga
+backup	Kopi y'inyuma
+use	Koresha
+dont_use	Ntukoreshe
+add_branch	Ongeraho ishami
+add_conversion	Ongeraho impinduranya
+add_dishes_items	Ongeramo ibintu
+add_item_plain	Ongeraho ikintu
+add_note	Ongeraho icyitonderwa
+add_opening_balance	Ongeraho igisigaye cyo gutangira
+add_staff	Ongeraho umukozi
+add_unit	Ongeraho igipimo
+add_use_name	Ongeraho / koresha iri zina
+allow_extra_tills	Emera kontwari zindi
+amend	Kosora
+apply_country_pack	Shyira ipaki y'igihugu
+datetime_appearance	Imigaragarire y'itariki n'isaha
+datetime_appearance_help	Ibitabo bibika imbere itariki mu buryo bwa RFC3339 butangirwa n'umwaka.\n\nIbi bihindura gusa uko itariki n'isaha bigaragara ku nyemezabuguzi, kuri raporo no kuri ekarani.
+datetime_example	Urugero ubu: {ex}
+date_order	Urutonde rw'itariki
+date_order_dmy	U/K/M
+date_order_mdy	K/U/M
+date_order_ymd	M-K-U
+time_format	Isaha
+time_format_24h	Amasaha 24
+time_format_12h	Amasaha 12
+attach_bill_photo	Shyiraho ifoto y'inyemezabuguzi
+attach_pdf	Shyiraho PDF
+attach_photo	Shyiraho ifoto
+attachments_last_expense	Ibyashyizweho (inyemezabwishyu iheruka)
+bank	Banki
+bank_in	Kwinjira muri banki
+bank_out	Gusohoka muri banki
+bank_reconciliation	Guhuza banki
+bank_to_till	Banki → kontwari
+book_add_dish	Igitabo — ongeraho ikintu
+book_opening_credit	Igitabo — inguzanyo yo gutangira
+branch_name_sell_ph	Izina ry'ishami rizagurisha
+bring_my_book	Zana igitabo cyanjye
+business_tax_id_ph	Nomero y'umusoro w'ubucuruzi
+caption_bank	BANKI
+caption_bills	INYEMEZABUGUZI
+caption_outstanding	BITARISHYURWA
+caption_payments_today	KWISHYURA UYU MUNSI
+caption_today	UYU MUNSI
+card_amount_ph	Amafaranga y'ikarita
+cash_amount_ph	Amafaranga mu ntoki
+cash_memo	Inyandiko y'amafaranga mu ntoki
+choose_icon	Hitamo ikimenyetso
+choose_logo	Hitamo ikirango
+clear_icon	Siba ikimenyetso
+clear_photo	Siba ifoto
+copy_day_book_csv	Kopi CSV y'igitabo cy'umunsi
+copy_day_close	Kopi yo gufunga umunsi
+copy_items_csv	Kopi CSV y'ibintu
+copy_outstanding_csv	Kopi CSV y'ibitarishyurwa
+copy_parties_csv	Kopi CSV y'abafatanyabikorwa
+copy_party_ledger_csv	Kopi CSV y'igitabo cy'umufatanyabikorwa
+copy_receipt	Kopi y'inyemezabwishyu
+share_whatsapp	Sangira kuri WhatsApp
+lan_pages_heading	Impapuro z'abakiriya kuri Wi‑Fi
+lan_pages_help	Kuri Wi‑Fi y'iri duka, impapuro z'abakiriya zikora ku kibaho cyo kwerekana no ku bitekerezo. Abakoresha interineti ya telefone bazakenera Cloud nyuma. Imashini y'ikarita cyangwa umurongo wo kwishyura ni iby'ubushake kandi ntibihagarika kontwari.
+diag_send_heading	Sangira hanze y'iki gikoresho
+crm_heading	Abakiriya & ubutumwa
+crm_help	Isabukuru, ubudahemuka, abashyitsi batagihari n'abakoresha cyane — shyira SMS cyangwa WhatsApp mu murongo. Koresha {name} na {points} mu butumwa. Nyir'iduka akanda ohereza; nta kintu gihita cyonyine.
+crm_queue_sms	Shyira SMS mu murongo
+crm_queue_wa	Shyira WhatsApp mu murongo
+crm_seg_bday_week	Icyumweru cy'isabukuru
+crm_seg_bday_month	Ukwezi kw'isabukuru
+crm_seg_phone	Afite telefone
+crm_seg_loyalty	Ubudahemuka
+crm_seg_inactive	Ntakora
+crm_seg_top	Abakoresha cyane
+birthday_ph	Isabukuru (MM-DD cyangwa YYYY-MM-DD)
+crm_message_ph	Isabukuru nziza {name}! Ufite amanota {points}.
+till_apply_redeem	Shyira ku nyemezabuguzi
+till_clear_redeem	Siba gukoresha
+till_wallet_topup	Ongeramo muri wallet
+till_issue_voucher	Tanga voucher
+till_points_ph	Amanota yo gukoresha
+till_wallet_ph	Amafaranga ya wallet yo gukoresha
+till_voucher_code_ph	Kode ya voucher
+till_voucher_amt_ph	Amafaranga ya voucher (ubusa = yose)
+till_wallet_topup_ph	Amafaranga yo kongeramo muri wallet
+till_voucher_issue_amt_ph	Amafaranga ya voucher yo gutanga
+till_voucher_issue_code_ph	Kode nshya ya voucher
+bulk_price_apply	Shyira igiciro rusange
+copy_report	Kopi ya raporo
+counted_cash_ph	Amafaranga yabaruwe mu gikurura
+country_tax	Igihugu n'umusoro
+create_backup	Kora kopi y'inyuma
+credit_limit_heading	Umupaka w'inguzanyo (umufatanyabikorwa wahiswemo / ufite izina)
+delete_party	Siba umufatanyabikorwa wahiswemo
+done_open_books	Byarangiye — fungura ibitabo
+drawer_count	Kubara kabatira (bitari ngombwa)
+expense_heading	Inyemezabwishyu
+export_day	Sohora umunsi
+extra_note_bill_ph	Icyitonderwa cy'inyongera kuri iyi nyemezabuguzi / igurisha
+extra_tills_heading	Kontwari zindi
+other_devices_help_heading	Tegura ibindi bikoresho
+other_devices_help	Kuri iki gikoresho (Seriveri): Ibindi bikoresho → Emera kontwari zindi. Andika kode yo guhuza n'aderesi ya Wi‑Fi. Kanda Emera ko ibindi bikoresho bihuza niba bigaragara. Kuri mudasobwa, kanda Tangira na iyi mudasobwa. Kuri buri kindi gikoresho: shyiramo porogaramu, hitamo Uburyo bwa Kiliya, Shaka seriveri y'iduka (cyangwa wandike aderesi), shyira kode yo guhuza, Huza ubu. Amakomande ategereza ku gikoresho iyo Wi‑Fi ihagarara, akagenda iyo Seriveri isubije. Amacapyi y'inyongera ashyirwa kuri Seriveri (Igenamiterere → Amacapyi) — kontwari z'inyongera zohereza inyemezabuguzi aho.
+forget_shop	Ibira iri duka
+goods_received	Ibicuruzwa byakiriwe
+import_day	Injiza umunsi
+import_items_csv_plain	Injiza CSV y'ibintu…
+import_parties_csv	Injiza CSV y'abafatanyabikorwa…
+item_name	Izina ry'ikintu
+login_id_ph	Izina ry'ukoresha
+mark_cleared	Shyira byasobanuwe
+new_party_clear	Umufatanyabikorwa mushya (siba ifishi)
+new_party_kind_supplier_ph	Ubwoko bushya bw'umufatanyabikorwa (Utanga)
+next_order	Komande ikurikira (siba ameza)
+note_gstin_ph	Icyitonderwa / GSTIN / iwibutso ry'amasezerano
+notes_attach_party	Ibyitonderwa n'ibyashyizweho (umufatanyabikorwa wahiswemo)
+notes_attach_sale	Ibyitonderwa n'ibyashyizweho (igurisha ryahiswemo)
+on_account_ap	Ku konte (AP)
+org_optional_ph	Umuryango (bitari ngombwa)
+paid_by	Yishyuwe na
+paid_now	Yishyuwe ubu
+pair_now	Huza ubu
+pairing_code_ph	Kode yo guhuza
+party_name_selected_ph	Izina ry'umufatanyabikorwa (cyangwa koresha uwahiswemo)
+password_ph	Ijambo ry'ibanga
+pay_ap_card	Ishyura AP ikarita
+pay_ap_cash	Ishyura AP amafaranga mu ntoki
+pay_ap_heading	Ishyura ibyo tubatwara (AP)
+pay_ap_upi	Ishyura AP UPI
+pay_selected_heading	Ishyura byahiswemo (soza umwenda / fata amafaranga y'imbere)
+print_open	Capa / fungura
+reason_amend_ph	Impamvu yo gukosora / guhagarika / gusubiza
+reason_note_ph	Impamvu / icyitonderwa (ibyangiritse, kubara, …)
+record_day_close	Andika gufunga umunsi
+business_day	«Uyu munsi» itangira bundi bushya ryari?
+business_day_help	Iyo uhisemo «Kugeza umunsi ufunzwe», «Igitabo cy'umunsi» ikomeza na nyuma ya saa sita z'ijoro kugeza wanditse gufunga umunsi. Iyo uhisemo «Saa sita z'ijoro kuri kalendari», umunsi ucibwa saa 00:00 ku isaha y'aho uri.
+biz_day_until_close	Kugeza umunsi ufunzwe
+biz_day_midnight	Saa sita z'ijoro kuri kalendari
+business_day_saved	Umunsi w'akazi wabitswe
+report_day_lens	Erekana «Uyu munsi» ukurikije
+report_day_lens_help	Ni ukureba gusa — ntibihindura igihe «Gufunga umunsi» itangiza bundi bushya «Uyu munsi». «Ukurikije gufunga umunsi» ikurikiza gufunga umunsi guheruka; «Ukurikije saa sita z'ijoro» ica saa 00:00 ku isaha y'aho uri.
+report_lens_day_close	Ukurikije gufunga umunsi
+report_lens_midnight	Ukurikije saa sita z'ijoro
+refresh_from_shop	Vugurura uhereye ku iduka
+refund	Subiza
+remove_selected	Kuraho byahiswemo
+request_bill	Saba inyemezabuguzi
+restaurant_name_ph	Izina ryamaduka (bidashoboka)
+restore_backup	Garura kopi y'inyuma
+role_both	Bombi
+role_admin	Umuyobozi
+role_cashier	Ushinzwe amafaranga
+role_customer	Umukiriya
+role_manager	Umuyobozi w'igihe
+history_retention	Amateka y'ubucuruzi
+history_retention_help	Isiba ubwayo ibyagurishijwe bya kera n'amatike ya kera. Imiti, abakozi n'igenamiterere biguma. Siba ubu isiba imirongo yose y'ubucuruzi ikagumana imiterere.
+history_off	Gumana
+history_day_close	Mu gufunga umunsi
+history_after_hours	Nyuma y'amasaha
+history_hours_ph	Amasaha (1–168, bisanzwe 4)
+history_hours_save	Bika amasaha
+history_clear_now	Siba amateka ubu
+history_hours_saved	Amasaha y'amateka yabitswe
+rollup	Incamake
+save_brand	Bika ikirango
+save_business_id	Bika nomero y'ubucuruzi
+save_features	Bika
+save_features_named	Bika {name}
+save_features_ok	Imiterere yabitswe kuri {name}
+save_names	Bika amazina
+second_way	Ubundi buryo
+server_ip_ph	IP ya seriveri (urugero 192.168.1.10)
+set_credit_limit	Shyira umupaka ku mufatanyabikorwa
+set_login_selected	Shyira kwinjira ku wahiswemo
+set_login_named	Shyira kwinjira kuri {name}
+shop	Iduka
+show	Erekana
+spreadsheet_csv	Urupapuro rw'imibare (CSV)
+start_fresh	Tangira bushya
+stop_extra_tills	Hagarika kontwari zindi
+backup_auto	Birabikwa buri munsi ubwabyo · iheruka {when} · iminsi 14 ishize ibikwa muri {dir}.
+backup_auto_none	Birabikwa buri munsi ubwabyo — iya mbere iratangira mu kanya.
+backup_copy_to	Kopi zijya kandi muri {dir}.
+backup_copy_btn	Kopi y'inyuma ijye kandi mu bubiko…
+autostart_off	Tangira na iyi mudasobwa
+autostart_on	Itangira na iyi mudasobwa ✓ — kanda uhagarike
+autostart_done_on	Iyi mudasobwa ubu ifungura porogaramu iyo itangiye — seriveri y'iduka isubira nyuma y'umuriro uhagaze.
+autostart_done_off	Iyi mudasobwa ntikifunga porogaramu iyo itangiye.
+device_forgotten	Iduka ryibagiwe iki gikoresho — ryongere rihuze na kode y'iduka iriho ubu. Amakomande ategereza kuri cyo aguma.
+lan_offline	Seriveri y'iduka ntigerwaho
+forget_device	Ibira
+last_seen	yabonetse
+copy_pair_code	Kopi kode yo guhuza
+new_pair_code	Kode nshya yo guhuza
+pair_finishing	Gusoza guhuza… irimo gushyira ibitabo by'iduka
+pair_opening	Irimo gufungura kontwari…
+lan_offline_waiting	Seriveri y'iduka ntigerwaho · {n} birategereje
+lan_connecting	Irimo guhuza n'iduka…
+lan_live	Bikora
+lan_sending	{n} birimo koherezwa
+lan_sign_in_to_send	Ongera winjire kugira ngo wohereze {n}
+lan_pair_again	Ongera uhuze iki gikoresho
+lan_update_app	Vugurura porogaramu — iki gikoresho na seriveri y'iduka bifite verisiyo zitandukanye
+allow_firewall	Emera ko ibindi bikoresho bihuza
+firewall_blocked	Urukuta rwa mudasobwa iri rihagarika ibindi bikoresho — kanda Emera ko ibindi bikoresho bihuza.
+firewall_waiting	Itegereje ikibazo cy'umuyobozi…
+lan_join_help	Ku kindi gikoresho: Uburyo bwa Kiliya → Shaka seriveri y'iduka (cyangwa wandike {addr}) → kode yo guhuza {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Huza iki gikoresho na Wi‑Fi kugira ngo ubone aderesi.
+lan_not_listening	Ntabwo yakira ibikoresho (port {port} irakora). Ongera utangize porogaramu.
+lan_tills_off	Kontwari zindi zirazimye. Zemerere kugira ngo ikindi gikoresho gihuze.
+paired_with	Byahujwe · {url}
+not_paired	Ntabwo byahujwe
+choose_device_use	Hitamo Seriveri cyangwa Kiliya.
+paired_note	Byahujwe. Fungura kugira ngo ugurishe, cyangwa Vugurura ibiheruka.
+last_update_at	Ivugurura rya nyuma: {time}.
+pair_intro	Shaka seriveri, cyangwa wandike aderesi yayo na kode yo guhuza.
+queue_waiting	Itegereje kugera ku iduka ({n}):
+queue_tries	Byageragejwe inshuro {n} · igisubizo cya nyuma: {e}
+save_backup_copy	Bika kopi y'inyuma…
+backup_copy_saved	Kopi y'inyuma yabitswe — iyigumane hanze y'iki gikoresho (inkoni ya USB cyangwa ikindi gikoresho)
+backup_copy_overdue	Nta kopi y'inyuma yavuye kuri iki gikoresho mu minsi {n} — Igenamiterere → Kopi y'inyuma
+backup_copy_failed	Kopi y'inyuma ntiyabitswe aho — hitamo ahandi
+clock_off	Isaha y'iki gikoresho itandukanye n'iminota {min} na seriveri y'iduka — shyira isaha nyayo kuri iki gikoresho
+printers_heading	Amacapyi
+printers_help	Shaka amacapyi, kanda umwe kugira ngo umuhitemo, hanyuma Capa urupapuro rw'igerageza kuri icyo gikoresho gusa. Amacapyi y'inyemezabuguzi: Imiterere y'inyemezabuguzi n'agapapuro → Inyemezabuguzi.
+printers_host_only	Amacapyi ashyirwa ku gikoresho cy'iduka (Seriveri). Iyi kontwari yohereza inyemezabuguzi n'amatike ya kera aho — Shaka / ongeraho / shyira biguma kuri Seriveri. Urupapuro rw'igerageza n'ubunini bwo gucapa inyemezabuguzi bijya kuri Seriveri.
+printers_find_heading	Shaka amacapyi
+printers_find_tip	Shaka isuzuma iki gikoresho ikaguma urutonde ruhari.
+printers_pool_empty	(nta na kimwe — kanda Shaka)
+printer_assign_dd	Mucapyi nyakuri: {place}
+printer_assign_pick	Hitamo mucapyi nyakuri
+printer_profile_heading	Imiterere
+vp_delivery_heading	Gutanga
+vp_delivery_help	Uko uyu mucapyi w'ubuhanga wohereza akazi — inyandiko ya sisitemu, bytes zoroheje, cyangwa ESC/POS. Ibirimo ku gapapuro (ubunini bw'imyandikire, gupfunyika, intera) bigenwa n'imiterere y'inyemezabuguzi / y'agapapuro, si hano.
+vp_delivery_spooler	Inyandiko ya sisitemu (spooler ya sisitemu)
+vp_delivery_escpos	Amabwiriza y'ubushyuhe ESC/POS
+virtual_printer_new	Mucapyi mushya w'ubuhanga
+virtual_printer_selected	Urimo guhindura “{name}” — kanda undi ku rutonde uhindure
+config_layout_portrait	Uhagaze
+config_layout_landscape	Utambitse
+config_send_os	Spooler ya sisitemu
+config_send_escpos	ESC/POS
+virtual_printers_heading	Amacapyi y'ubuhanga
+virtual_printers_empty	Nta macapyi y'ubuhanga — shyira ibipimo hasi, hanyuma Bika. Nyuma yo kugira bimwe, kanda kimwe ku rutonde ukihindure.
+virtual_printer_name_ph	Izina rya mucapyi w'ubuhanga (bitari ngombwa)
+virtual_printer_create	Kora mucapyi w'ubuhanga
+virtual_printer_save	Bika mucapyi w'ubuhanga
+virtual_printer_delete	Siba mucapyi w'ubuhanga
+virtual_printer_created	Mucapyi w'ubuhanga “{name}” yakozwe
+virtual_printer_deleted	Mucapyi w'ubuhanga “{name}” yasibwe
+virtual_printer_updated	Mucapyi w'ubuhanga wavuguruwe
+virtual_printer_updated_named	Mucapyi w'ubuhanga “{name}” wavuguruwe
+virtual_draft_layout	Ibipimo byashyizweho ku mucapyi w'ubuhanga ukurikira
+virtual_need_real	Hitamo mucapyi nyakuri mbere
+virtual_need_select	Hitamo mucapyi w'ubuhanga wo gusiba
+real_printer_selected	Byahiswemo: {name}
+route_editing	Urimo guhindura: {name}
+route_cleared	Yasibwe {name}
+route_tap_selected	byahiswemo
+printer_target_ph	Izina rya mucapyi wa sisitemu cyangwa host:9100
+printer_target_default	mucapyi usanzwe wa iyi mudasobwa (aderesi ubusa)
+route_bill	Inyemezabuguzi
+station_print_pick_first	Tora igice cya dispanseri
+bill_printers_dd	Amacapyi y'inyemezabuguzi
+bill_printers_dd_n	Amacapyi {n} y'inyemezabuguzi · kanda uhindure
+printer_mode_first	Iya mbere ikora
+printer_mode_all	Capa kuri byose
+station_vp_attached	Mucapyi yashyizweho
+station_vp_detached	Mucapyi yakuwe kuri sitasiyo
+print_test_page	Capa urupapuro rw'igerageza
+no_printer_assigned	Nta mucapyi
+test_page_pick_first	Hitamo amacapyi y'urupapuro rw'igerageza mbere — hanyuma Capa urupapuro rw'igerageza
+test_printers_dd	Amacapyi y'urupapuro rw'igerageza
+test_printers_dd_n	Amacapyi {n} y'urupapuro rw'igerageza · kanda uhindure
+test_printer_picked	Igerageza kuri: {name}
+test_printer_cleared	Ntabwo igerageza kuri: {name}
+test_page_sent_n	Urupapuro rw'igerageza rwoherejwe ku macapyi {n}
+printers_saved	Byabitswe
+test_page_sent_one	Urupapuro rw'igerageza rwoherejwe kuri {name} — reba uwo mucapyi
+printers_found	Byabonetse {n}: {list}
+printers_find_synced	Byabonetse {n} — {new} bishya
+printer_already_added	byamaze kongerwaho
+printer_already_saved	Byamaze kubikwa: {name}
+find_printers	Shaka amacapyi
+printers_looking	Irimo gushaka…
+saving_printer	Irimo kongeraho mucapyi…
+cancelled	Byahagaritswe
+press_back_again_exit	Ongera ukande «Subira inyuma» kugira ngo usohoke
+printers_tap_find	Kanda Shaka kugira ngo ubone amacapyi iki gikoresho gishobora gukoresha.
+printers_none_found	Nta na kimwe cyabonetse — andika izina rya mucapyi wa sisitemu cyangwa IP (urugero 192.168.1.50).
+printer_from_find	Wongeyeho {name}
+queue_refused	Ntabwo byakiriwe n'iduka ({n}) — reba buri kimwe kuri kontwari:
+clear_not_accepted	Byarebwe — siba uru rutonde
+device_name_ph	Izina ry'iki gikoresho
+lan_last_update	ivugurura rya nyuma {time}
+lan_not_accepted	{n} ntabwo byakiriwe
+connected_now	byahujwe ubu
+backup_failed	Kopi y'inyuma ya nyuma yikora yananiwe: {e}
+backup_overdue	Nta kopi y'inyuma mu minsi {n} — siga porogaramu ifunguye kuri iki gikoresho kugira ngo ibike.
+disk_low	{mb} MB gusa zisigaye kuri iki gikoresho — kopi z'inyuma zizananirwa vuba. Siba bimwe kugira ngo ubone umwanya.
+connection_to_shop	Ihuza n'iduka
+supplier_name_ph	Izina ry'utanga (cyangwa umufatanyabikorwa)
+supplier_ph	Utanga
+switch_device	Hindura iki gikoresho
+take_payment	Kusanya amafaranga
+tax_added_till	{tax} itari mu giciro
+tax_inside_price	{tax} iri mu giciro
+tax_invoice	Inyemezabuguzi y'umusoro
+till_to_bank	Kontwari → banki
+units_heading	Ibipimo
+unlock_after_pairing	Shyira PIN
+unlock_with_login	Fungura ukoresheje kwinjira
+unmark	Kuraho akamenyetso
+update_my_password	Vugurura ijambo ryanjye ry'ibanga
+update_my_pin	Vugurura kwinjira kwanjye
+duress_heading	PIN yo gufungura mu bihe by'ihutirwa (Nyir'iduka gusa)
+duress_help	Ni iya Seriveri/Kiliya kuri LAN gusa, nta interineti — si serivisi ya cloud. Mu buryo busanzwe irazimye: Nyir'iduka ayifungura rimwe abika iyi PIN (Ikipe, no kuri kontwari ya Kiliya). Niba iyi PIN yanditswe mu gufungura aho kuba PIN nyakuri y'umukozi, inyandiko z'ibitabo zisibwa kuri Seriveri kandi kontwari igafunguka nk'iya Nyir'iduka isa neza — imiti, ibiciro, kontwari, abakozi n'igenamiterere biguma. Imiterere y'ububiko n'igenamiterere ntibisibwa. Ntigomba na rimwe kuba kimwe na PIN y'umuntu uwo ari we wese. Yizimye ukoresheje buto yo gusiba.
+duress_pin_ph	PIN y'ihutirwa (imibare 4–12)
+duress_confirm_ph	Ongera wandike wemeze
+save_duress_pin	Bika PIN y'ihutirwa
+clear_duress_pin	Zimya PIN y'ihutirwa
+duress_on	PIN yo gufungura mu bihe by'ihutirwa irakora
+duress_off	PIN yo gufungura mu bihe by'ihutirwa irazimye
+duress_saved	PIN yo gufungura mu bihe by'ihutirwa yabitswe
+duress_cleared	PIN yo gufungura mu bihe by'ihutirwa yazimye
+upi_amount_ph	Amafaranga ya UPI
+void	Siba burundu
+write_off_ap	Siba AP
+write_off_heading	Siba (siba utishyuye)
+write_off_nil	Kuraho umwenda / igisigaye cya zeru
+your_brand	Ikirango cyawe (muri porogaramu)
+your_categories	Ibyiciro byawe
+account_kind	Ubwoko bwa konti (kanda bumwe)
+actual_total_cap	IGITERANYO NYAKURI
+amend_help	Hitamo igurisha ryo gukosora, gusiba burundu, cyangwa gusubiza. Gukosora biguma amateka yose. Igiteranyo cyazengurutse gitangira kingana n'Ibyashyizweho — hindura gusa kugira ngo uzenguruke. Gusiba burundu no gusubiza bishobora gusaba PIN ya Nyir'iduka cyangwa Umuyobozi w'igihe (yanditswe hejuru; yandikwa n'izina ryawe).
+applied_total_cap	IGITERANYO CYASHYIZWEHO
+bank_balance	Amafaranga ari kuri banki
+bank_net_today	Net ya banki uyu munsi
+branch_export_help	Gusohora byandika branch_snapshot_CODE_DATE.json mu bubiko bw'inyuma kandi bikayikoporora ku kibaho cyo gukoporora. Kugira ngo winjize umunsi w'irindi shami, bika dosiye yaryo nka import_branch_snapshot.json mu bubiko bumwe, hanyuma ukande Injiza.
+brand_shown_help	Bigaragara ku birubuga byo muri porogaramu. Izina rya porogaramu yashyizwemo n'ikimenyetso kuri iki gikoresho biguma nk'uko byanditswe ku rubuga.
+app_icon	Ikimenyetso cya porogaramu
+logo_help	Ikimenyetso cy'iduka bitari ngombwa ku birubuga byo muri porogaramu.
+onboard_layout	Ibyo ubona
+item_photo_help	Bitari ngombwa. Nta foto, twerekana inyuguti z'itangiriro z'izina ry'ikintu.
+stamp_heading	Kashe
+stamp_image_help	Ifoto ya kashe bitari ngombwa ku nyemezabuguzi zacapwe no ku rubuga rw'abakiriya.
+payment_qr_heading	QR yo kwishyura
+payment_qr_image_help	QR idahinduka ku nyemezabuguzi no ku rubuga rw'abakiriya; bitabaye ibyo, kwishyura bikoresha QR ya UPI ihinduka iva kuri VPA iri hejuru.
+cash_in_hand	Amafaranga mu ntoki (kontwari)
+change_my_pin_heading	Kwinjira kwanjye
+connect_to_server	Huza na Seriveri
+counter_locked	Kontwari 01 · Ifunze
+country_pack_help	Ipaki y'igihugu ishyira izina ry'umusoro n'imibare, inzira yo kwishyura ako kanya, na nomero y'ubucuruzi icapwa ku nyemezabuguzi. Kumkaj ntimenyekanisha imisoro cyangwa ngo itange inyemezabuguzi za leta ahantu hose.
+currency_use_help	Nyereza ukande Koresha ku faranga ryose ryemewe.
+day_close_help	Kwandika gufunga umunsi bibika iyi ncamake (n'itandukaniro ry'amafaranga yo mu gikurura niba yabaruwe) mu nyandiko y'igenzura. Ntibihagarika kugurisha.
+expenses_word	Amafaranga yakoreshejwe
+feature_access_help	Ibyo bashobora gufungura — bitari ngombwa; akazi kari hejuru kamaze gushyira ibisanzwe
+fresh_book_tabiyat	Bushya = kataloge irimo ubusa (ongeraho ibintu nyuma). Igitabo = andika ibiri mu bubiko bwo gutangira n'abakubereyemo umwenda hasi.
+fresh_selected	Bushya byahiswemo — urutonde ruguma ubusa. Kanda Byarangiye iyo witeguye.
+gross_word	Rusange
+how_start	Ushaka gutangira ute?
+later_country_pack	Nyuma: Igenamiterere → shyira ipaki y'igihugu cyawe ku birango by'umusoro no kwishyura.
+local_badge	HANO
+mix_type_hint_tabiyat	Gabanya ku mafaranga mu ntoki / UPI / ikarita / inguzanyo niba bikenewe. Inguzanyo isaba umukiriya hejuru.
+money_in_sales	Amafaranga yinjiye (ibyagurishijwe)
+net_word	Neto
+offline_badge	NTA INTERINETI
+optional_login_help	Kwinjira bitari ngombwa (izina + ijambo ry'ibanga). Nyir'iduka ashyira rimwe; ukoresha wenyine ashobora guhindura ijambo ry'ibanga nyuma.
+or_unlock_login	Cyangwa fungura ukoresheje izina ryo kwinjira + ijambo ry'ibanga
+or_unlock_shop_login	Cyangwa fungura ukoresheje kwinjira kwa duka
+shop_login_help	Bitari ngombwa: fungura ukoresheje izina ry’ukoresha n’ijambo ry’ibanga ry’abakozi b’iri duka aho gukoresha PIN (bikora nta interineti).
+cloud_account_title	Konti ya Tabiyat
+cloud_account_help	Iyandikishe cyangwa winjire ukoresheje konti imwe na tabiyat.shop/account. Irema id ya cloud yawe na gahunda y’ubuntu.
+cloud_name_ph	Izina (bihitamo)
+cloud_email_ph	Imeri
+cloud_password_ph	Ijambo ry’ibanga
+cloud_continue	Komeza
+cloud_forgot	Wibagiwe ijambo ry’ibanga?
+cloud_web_methods	Google n’ubundi buryo ku rubuga
+cloud_signing_in	Irimo kwinjira…
+cloud_sending_reset	Kohereza umurongo wo gusubiramo…
+cloud_forgot_sent	Niba iyo imeri ifite konti, umurongo wo gusubiramo uri mu nzira.
+cloud_welcome	Winjiye nka {user} · {plan}
+cloud_created	Konti yaremwe. Reba imeri yawe kugira ngo wemeze iyo ushoboye.
+cloud_cancel	Hagarika
+permission_preset	Akazi
+product_only_tabiyat	Tabiyat ni sisitemu ya farumasi: kugurisha imiti, kubika ibitabo bya batch/itariki yo kurangira, inguzanyo n'ibitabo — bikora nta interineti ku bikoresho byawe. Ibimenyetso bya Schedule H / Rx ni inyandiko za nyir'iduka, si iyubahiriza ry'amategeko.
+purchases_cogs	Ibyo waguze (COGS)
+restore_help	Garura: hitamo kopi y'inyuma. Ibitabo bifunguka nk'uko byari icyo gihe; ibitabo biri ubu bibikwa mbere, niyo ibi bishobora gusubizwa inyuma.
+wipe_data_heading	Siba amakuru yo hano
+wipe_data_help	Nyir'iduka gusa — amahitamo amwe n'ayo gukuraho porogaramu kuri Windows. Inyandiko z'ubucuruzi zisiba amateka y'ubucuruzi ariko zigumana ibintu n'imiterere (nka PIN yo gufungura mu bihe by'ihutirwa). Imiterere y'iduka ikuraho ububiko bw'ibitabo. Ibyifuzo by'ekarani bisiba idirishya/ururimi. Emeza na PIN ya Nyir'iduka. PIN yo gufungura mu bihe by'ihutirwa iri kuri Ikipe iratandukanye (isiba mu ibanga mu gufungura).
+wipe_trading	Inyandiko z'ubucuruzi
+wipe_schema	Imiterere y'iduka
+wipe_ui	Ibyifuzo by'ikubuguru
+wipe_owner_pin_ph	PIN ya Nyir'iduka yo gusiba
+wipe_delete_selected	Siba byahiswemo
+wipe_owner_only	Nyir'iduka wenyine ashobora gusiba amakuru yo hano.
+restore_owner_only	Nyir'iduka wenyine ashobora kugarura kopi y'inyuma.
+wipe_owner_pin_needed	Shyira PIN ya Nyir'iduka kugira ngo usibe amakuru yo hano.
+wipe_nothing_selected	Hitamo icyo usiba mbere.
+wipe_done	Amakuru yo hano yahiswemo yasibwe.
+wipe_schema_done	Imiterere y'iduka yasibwe — hitamo Seriveri cyangwa Kiliya ukomeze.
+rounded_total	Igiteranyo cyazengurutse
+setup_app_tabiyat	Shiraho Tabiyat
+shop_logo_optional	Ikirango cy'iduka (bitari ngombwa)
+stock_type_help	Andika izina ry'ikintu (igice kirahagije), umubare, hanyuma uhindure. Ibintu bitarabarwa bikeneye Tangira gukurikirana rimwe.
+team_owner_help	Siga umuntu ubusa kugira ngo wongere umuntu: izina, akazi, izina ry'ukoresha, PIN, n'ijambo ry'ibanga bitari ngombwa, hanyuma Ongeraho. Hitamo umuntu uhindure ifishi imwe — izina, izina ry'ukoresha, ijambo ry'ibanga, imbuga, n'uburenganzira — hanyuma Bika. PIN yawe n'ijambo ry'ibanga ni kwinjira kumwe hasi. Nyir'iduka ntahindura PIN y'undi.
+staff_name_ph	Izina ry'umukozi
+staff_copy_hire_ph	Kopi imiterere uhereye kuri (bitari ngombwa)
+staff_copy_hire	Koresha imiterere y'uyu muntu
+staff_edit_name_ph	Izina ryo kwerekana
+staff_rename	Bika izina
+staff_copy_edit_ph	Kopi imiterere uhereye ku wundi
+staff_copy_edit	Kopi imiterere yabo ku wahiswemo
+staff_copy_edit_onto	Kopi imiterere yabo kuri {name}
+staff_deactivate_named	Kuraho {name}
+staff_renamed	Izina ryabitswe
+staff_setup_copied_hire	Imiterere yakopiwe uhereye kuri {name} — shyira izina nshya na PIN, hanyuma Ongeraho umukozi
+staff_setup_copied_edit	Yakopiye imiterere ya {from} kuri {to}
+staff_copy_need_selected	Hitamo uwo uhindura mbere
+staff_copy_same	Uwo ni umuntu umwe — hitamo undi
+staff_rename_need_selected	Hitamo uwo uhindura izina mbere
+team_pick_hint	Tora uwo ugomba guhindura - ecran, uburenganzira bwamafaranga, na sitasiyo bigaragara kuri uriya muntu gusa.
+team_features_changed	Imbuga zahindutse — Bika imiterere y'uyu muntu
+team_rights_changed	Uburenganzira bwahindutse — Bika imiterere y'uyu muntu
+they_owe_us	Batutwara
+unit_at_cap	Igipimo @
+units_help	Kode z'ibimenyetso by'ibintu (kg, igice, umufuka). Buri gipimo kigomba guhuzwa — ku buryo butaziguye cyangwa binyuze mu bindi bipimo — n'igipimo gisanzwe (kg · cm · ml · pc), urugero 1 crate = 2 box na 1 box = 20 cm. Impinduranya: 1 from = factor to. Amafaranga ntari ibipimo.
+units_picker_help	Kanda Kwatsa/Kuzimya kugira ngo werekane igipimo mu mahitamo ya Kugura n'Ibintu. Ibipimo bizimye biracyahinduka.
+unit_picker_on	Kwatsa
+unit_picker_off	Kuzimya
+we_owe_them	Tubatwara
+who_unlocking	Ninde uri gufungura?
+locked_word	Bifunze
+set_owner_pin	SHYIRA PIN YA NYIR'IDUKA
+enter_owner_passcode	SHYIRA KODE YA NYIR'IDUKA
+enter_staff_passcode	SHYIRA KODE Y'ABAKOZI
+pin_hint_choose	Hitamo imibare 4–12 · Enter cyangwa Fungura ubike
+pin_hint_new	PIN nshya ya Nyir'iduka y'imibare 4–12 · Enter cyangwa Fungura
+pin_hint_shop_code	Igikoresho cy'iduka · kode yo guhuza {}
+pin_hint_books	Iki gikoresho gifite ibitabo
+pin_hint_paired	Kontwari yindi yahujwe — fungura kugira ngo ugurishe
+pin_hint_pair_first	Kontwari yindi — huza n'igikoresho cy'iduka mbere
+unlock_to_continue	Fungura ukomeze
+no_staff_yet	Nta bakozi — fungura uri Nyir'iduka, hanyuma Ikipe
+icon_new_selected	Ikimenyetso: dosiye nshya yahiswemo — kanda Bika ikirango
+icon_custom	Ikimenyetso: ikimenyetso cy'ahantu cyihariye
+icon_default	Ikimenyetso: ikimenyetso cya Kumkaj (bisanzwe) — hitamo icyihariye
+logo_yours	Ikirango: ikirango cy'iduka ryawe — kigaragara ku birubuga no ku nyemezabwishyu
+logo_default	Ikirango: ikimenyetso cya Kumkaj (bisanzwe) — hitamo icyawe niba ugifite
+setup_complete	Imiterere yarangiye
+onboard_fresh_tmpl	Bushya · {} — urutonde rutangira ubusa; ongeraho ibintu mu Bintu, hanyuma Byarangiye.
+onboard_book_tmpl	Igitabo · {} — ongeraho ibintu n'inguzanyo yo gutangira, hanyuma Byarangiye.
+tmpl_blurb	Kontwari ya farumasi: imiti, batch/itariki yo kurangira, khata, ibitabo.
+reports_facet_title	Raporo
+reports_facet_help	Ibitabo by'umunsi, igihe imyenda y'abafatanyabikorwa imaze, inyandiko za banki, n'inyungu n'igihombo by'igihe.
+against_bill_ph	Ku nyemezabuguzi # (bitari ngombwa)
+aliases_ph	Guhindura, amazina magufi - koma yatandukanye
+amount_blank_full_ph	Amafaranga (ubusa = igisigaye cyose)
+amount_owed_ph	Amafaranga atwarwa
+amount_ph	Amafaranga
+amount_received_ph	Amafaranga yakiriwe
+amount_we_pay_ph	Amafaranga twishyura
+business_name_ph	Izina ry'ubucuruzi
+code_bag_ph	Kode (umufuka)
+conv_factor_ph	Igipimo (25 = umufuka 1 → 25 kg)
+country_code_ph	Kode y'igihugu urugero IN, GB, US, AE, BR
+credit_khata_amount_ph	Amafaranga y'inguzanyo / khata
+credit_limit_ph	Umupaka w'inguzanyo (0 = nta na kimwe)
+from_code_ph	Kode y'itangiriro (umufuka)
+login_id_opt_ph	Izina ry'ukoresha (birakenewe, ryihariye)
+manager_pin_ph	PIN y'umuyobozi w'igihe yo kwemeza (gusa niba udashobora gusiba burundu)
+new_branch_name_ph	Izina rishya ry'ishami
+new_password_ph	Ijambo rishya ry'ibanga (bitari ngombwa)
+new_pin_ph	PIN nshya (imibare 4–12)
+note_bank_ph	Icyitonderwa (kubitsa, kubikuza, …)
+note_buy_expense_ph	Icyitonderwa (lisansi, ubukode, …)
+options_tabiyat_ph	Amahitamo — Ingano*: Ntoya=199, Nini=399…
+phone_ph	Telefone
+place_name_ph	Izina ry'aha hantu
+qty_example_ph	Umubare (urugero 1.5 kuri kg)
+quantity_ph	Umubare
+reason_required_ph	Impamvu (birakenewe)
+service_pct_ph	Ijanisha ry'iserivisi bitari ngombwa 0/10/12
+short_code_ph	Kode ngufi (MG02)
+starting_password_ph	Ijambo ry'ibanga ryo gutangira (bitari ngombwa)
+starting_pin_ph	PIN yo gutangira (imibare 4–12)
+tax_rate_ph	Izina ry'igipimo cy'umusoro cyangwa % — Standard, Rigabanyijwe, 0, 5, 12, 18, 20
+to_code_ph	Kode y'iherezo (kg)
+uncleared_no_ph	Itarasobanuwe # iri hejuru
+unit_cost_ph	Igiciro cy'igipimo
+unit_name_bag_ph	Izina (Umufuka)
+unit_plate_ph	Igice (ubusa = buri)
+pay_credit	Inguzanyo
+book_kind_today	Ibitabo by'uyu munsi
+book_kind_month	Ibitabo by'uku kwezi
+book_kind_aging	Ibitarishyurwa / debit-kredi
+book_kind_balance	Umutungo n'imyenda
+order_help	Kanda ikintu kugira ngo ukongereho.
+categories_help	Kanda «Koresha» kugira ngo ushyire ikintu kiri hejuru muri icyo cyiciro. Ifoto iha icyiciro ifoto; nta yo igaragaza inyuguti za mbere.
+dish_search_ph	Shakisha izina, umunyu cyangwa barcode…
+sizes_as_items_ph	Ingano nk'ibintu bitandukanye (bitari ngombwa) — Igice=120, Yuzuye=200
+dish_group_ph	Imbaraga / gupakira itsinda (bidashoboka) - 500mg
+discount	Igabanywa
+remove_discount	Kuraho igabanywa
+apply_discount	Shyira igabanywa
+save_opening_cash	Bika amafaranga yo gutangira
+close_shift_print	Funga igihe ucape urupapuro
+discount_ph	10% cyangwa 50
+discount_reason_ph	Impamvu (urugero umushyitsi usanzwe, ibiryo byatinze)
+opening_float_ph	Amafaranga yo gutangira ari mu gikurura
+shift_counted_ph	Amafaranga yabaruwe mu ihererekanya
+opening_float	Amafaranga yo gutangira (float)
+shift_handover	Guha undi igihe
+shift_since	Iki gihe kuva
+expected_in_drawer	Biteganyijwe mu kabatira
+right_discount	Tanga igabanywa
+new_category_row	Icyiciro gishya — gikozwa iyo ubitse ikintu
+your_category	Icyiciro cyawe
+suggested_category	Igitekerezo - uhereye kubintu byacu
+category_search_ph	Icyiciro — shakisha icyawe cyangwa wandike igishya
+cancel_item_short	Hagarika
+return_to_customer	Subiza umukiriya
+short_by	Birabuze
+tip_not_sale	Agashimwe (k'abakozi, si igurisha)
+right_settle	Kusanya amafaranga
+right_allowed	Byemerewe
+right_with_approval	Bifite uruhushya
+right_denied	Ntabwo byemerewe
+editing_staff	Urimo guhindura
+finding_server	Irimo gushaka seriveri y'iduka kuri iyi Wi‑Fi…
+no_server_found	Nta na kimwe cyabonetse. Kuri Seriveri: Igenamiterere → Ibindi bikoresho → Emera kontwari zindi (Wi‑Fi imwe). Cyangwa wandike IP yerekanwe aho.
+servers_found_pick	Kanda iduka ushaka guhuza.
+server_host_selected	Irimo gukoresha {host} — shyira kode yo guhuza, hanyuma Huza ubu.
+approval_pin_ph	PIN y'umuyobozi w'igihe (gusa niba basabye)
+menu_search_ph	Shakisha ikintu cyangwa kode ngufi
+customer_paid_ph	Umukiriya yishyuye
+tip_ph	Agashimwe
+find_server	Shaka seriveri y'iduka
+bill_format	Imiterere y'inyemezabuguzi
+bill_header_ph	Aderesi | telefone
+fssai_ph	Uruhushya rwo gufata ibiyobyabwenge no. (bidashoboka - amagambo yawe)
+bill_footer_ph	Hasi (urugero Murakoze, mugaruke)
+kot_field_on	erekana
+kot_field_off	hisha
+kot_field_show	Erekana
+kot_field_hide	Hisha
+bill_line_shop	Iduka
+bill_line_address	Aderesi
+bill_line_fssai	FSSAI
+bill_line_title	Umutwe
+bill_line_customer	Umukiriya
+bill_line_bill_no	Nomero y'inyemezabuguzi
+bill_line_time	Isaha
+bill_line_cashier	Ushinzwe amafaranga
+bill_line_items	Ibintu
+bill_line_total	Igiteranyo
+bill_line_footer	Hasi
+bill_line_upi	UPI
+kot_weight_light	Byoroheje
+bill_kot_panel_help	Imiterere y'inyemezabuguzi n'ubugari bw'ibirimo. Ushinzwe amafaranga ni uwatanze cyangwa wasoje inyemezabuguzi — inkuru yose y'igurisha iguma mu bitabo.
+std_size_ph	urugero 18, 20, 26…
+kot_weight_regular	Bisanzwe
+kot_weight_bold	By'ingufu
+kot_align_start	Tangira
+kot_align_center	Hagati
+kot_align_end	Iherezo
+content_width_bill	Ubugari bw'ibirimo by'inyemezabuguzi (mm)
+content_width_ph	Cyangwa wandike ubugari bw'ibirimo, 40–210 mm
+content_width_bill_help	Ubugari inyemezabuguzi y'umukiriya icapwamo. Mburabuzi: 210 mm (urupapuro). 58 mm agapapuro gato, 80 mm agapapuro kagari, 112 mm inch 4, 210 mm ubugari bwa A4. Andika agaciro ako ari ko kose kuva kuri 40 kugeza kuri 210. Amatike afite ubugari bwayo ku gice cy'agapapuro.
+vp_paper_width	Ubugari bw'ibirimo (mm)
+vp_paper_width_ph	Cyangwa wandike ubugari bw'ibirimo, 40–210 mm
+vp_paper_width_help	Ubugari bw'ibirimo bushyirwa munsi y'Imiterere y'inyemezabuguzi n'agapapuro — bitandukanye ku nyemezabuguzi (bisanzwe 210 mm) no ku tike (bisanzwe 80 mm).
+std_size	Ubunini bw'imyandikire
+kot_copies	Kopi
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Inyemezabuguzi y'igerageza
+test_bill_sent	Igaragaza ry'inyemezabuguzi ryoherejwe
+test_print_no_printer	Nta mucapyi w'ako kazi — hitamo umwe kuri uru rubuga
+std_print	Ubunini bwo gucapa inyemezabuguzi
+std_print_help	Ubunini bw'imyandikire ku kazi k'inyemezabuguzi Uhagaze na Utambitse ku macapyi ya sisitemu / inyandiko (shyira points — si Ntoya/Bisanzwe/Nini). Ubunini bumwe ku mpande zombi.
+save_std_print	Bika ubunini bwo gucapa inyemezabuguzi
+std_print_saved	Ubunini bwo gucapa inyemezabuguzi bwabitswe
+print_brand_kit	Ibikoresho by'ikirango byo gucapa
+print_brand_kit_help	Amafoto ya kashe na QR yo kwishyura bitari ngombwa ku nyemezabuguzi no ku rubuga rw'abakiriya rwa LAN. QR ya UPI ihinduka iva kuri VPA iri hejuru ikora iyo nta foto ya QR yo kwishyura ishyizweho.
+choose_stamp	Hitamo kashe
+clear_stamp	Siba kashe
+stamp_set	Kashe: iri mu dosiye — igaragara ku rubuga rw'abakiriya kandi izina ryayo riri ku nyemezabuguzi zacapwe
+stamp_none	Kashe: nta yo
+choose_payment_qr	Hitamo QR yo kwishyura
+clear_payment_qr	Siba QR yo kwishyura
+payment_qr_set	QR yo kwishyura: iri mu dosiye — igaragara ku rubuga rw'abakiriya (isimbura QR ya UPI y'amafaranga aho)
+payment_qr_none	QR yo kwishyura: nta yo — QR y'amafaranga iva ku nomero ya UPI mu kwishyura
+team_pick_ph	Umukozi wo guhindura — izina, izina ry'ukoresha, cyangwa hitamo
+select_staff	Hitamo uyu mukozi
+rights_help	Ibikorwa by'amafaranga by'uyu muntu — kanda uhindure: Byemerewe → Bikeneye PIN y'umuyobozi → Ntabwo byemerewe. Ongera ucape inyemezabuguzi ni inyemezabuguzi gusa; ibice ni urutonde rwo hasi.
+own_item_name	Koresha ibi nk'izina ry'ikintu cyawe
+on_your_menu	Kurutonde rwimiti
+edit	Hindura
+schemes	Gahunda / ibyifuzo
+schemes_help	Gura kimwe ubone ikindi, igabanywa ry'ijanisha, n'amapaki afite igiciro kidahinduka. Urugero: Gura parasetamol 2 ubone vitamine 1.
+scheme_bogo_ph	Gura parasetamol 2 ubone vitamine 1
+add_scheme	Ongeraho BOGO
+schedule_ph	Amasaha - Ukwezi-Kuwa gatanu 07: 00-11: 00 cyangwa nimugoroba 17: 00-19: 00 = 150
+upi_vpa_ph	Nomero ya UPI (VPA)
+upi_payee_ph	Izina ry'wakira UPI (bitari ngombwa)
+show_upi_qr	Erekana UPI QR
+close_upi_qr	Funga
+upi_qr_help	Umukiriya arasikana akishyura. Kanda Fata ubwishyu nyuma y'uko yishyuye. Ekarani ya kabiri: fungura URL ya Seriveri /display kuri LAN.
+role_help_customer	Inshingano: Umukiriya — khata (badufitiye umwenda). Umufatanyabikorwa umwe ashobora no kutugurisha ibicuruzwa.
+role_help_both	Inshingano: Umukiriya + Utanga — umufatanyabikorwa umwe, ibitabo bya khata n'ibyo twishyura, ikinyuranyo muri Raporo.
+role_help_supplier	Inshingano: Utanga — tumufitiye umwenda w'ibyo twaguze.
+price_ph	Igiciro
+price_ph_gst_inside	Igiciro ({tax} iri mu giciro)
+taxable_value	Agaciro gashyirwaho umusoro
+gst_inside_price_note	({tax} iri mu giciro)
+template_heading	Ibintu byo gutangira
+template_info	Ibyiciro {c} n'ibintu {d} bifite amafoto, biteguye kongerwaho. Ibiciro bitangira kuri ₹0 — shyiraho ibyawe nyuma.
+template_import	Injiza inyandiko yuzuye
+template_confirm	Ongeraho ibintu {d} n'ibyiciro byabyo? Ibintu usanzwe ufite biguma uko biri.
+template_yes	Yego, injiza
+template_importing	Kuzana imiti…
+template_import_progress	Irimo kwinjiza… {d}/{t}
+template_done	Ikintu cyose cy'inyandikorugero yacu kiri mu bintu byawe.
+template_imported	Wongeyeho ibintu {d} n'ibyiciro {c} — shyira ibiciro byabyo kuri uru rubuga
+client_template_heading	Kuzana urutonde
+client_template_info	{title}: ibyiciro {c}, ibintu {d} bifite ibiciro, amafoto, n'andi mazina. Ibintu bibura gusa — amazina usanzwe ufite aguma.
+client_template_import	Kuzana iyi miti
+client_template_confirm	Ongeraho ibintu {d} biva kuri {title}? Ibintu usanzwe ufite biguma uko biri.
+client_template_importing	Irimo kwinjiza {title}…
+client_template_done	Ikintu cyose cya {title} kiri mu bintu byawe.
+client_template_imported	Wongeyeho ibintu {d} n'ibyiciro {c} biva kuri {title}
+app_template_heading	Inyandikorugero z'iduka
+app_template_blurb	Hitamo kataloge y'intangiriro n'igenamiterere ry'iduka. «Simbuka ubu» isiga ikibaho cy'ibicuruzwa kirimo ubusa.
+app_template_skip	Simbuka ubu
+app_template_status	Seriveri yiteguye — injiza inyandikorugero, cyangwa usimbuke
+app_template_importing	Irimo gushyira {title}…
+app_template_import_selected	Injiza icyatoranyijwe
+app_template_wipe_warn	Ibi bisiba amakuru y'ubucuruzi ari mu bitabo (ibyagurishijwe, ibitabo by'amakonti) bigashyiraho igenamiterere ry'iduka ry'inyandikorugero. Komeza?
+app_template_wipe_continue	Komeza
+app_template_wipe_cancel	Hagarika
+app_template_from_device	Injiza bivuye kuri iki gikoresho
+app_template_from_device_help	Hitamo ububiko burimo template.json (na shop_defaults.json niba ihari).
+settings_app_tmpl_note	Amapaki yuzuye y'iduka: kataloge n'igenamiterere ry'iduka. Kongera kwinjiza ipaki bisiba ibyagurishijwe n'ibitabo by'amakonti, hanyuma bigashyiraho igenamiterere ry'iduka ry'ipaki.
+app_tmpl_named	Inyandikorugero y'iduka {name}
+cancel	Hagarika
+removing	Birimo gukurwaho…
+removed	Byakuweho
+updating_order	Birimo kuvugururwa…
+order_updated	Komande yavuguruwe
+opening_client	Irimo gufungura kiliya…
+preparing_desk	Irimo gutegura ameza y'akazi…
+opening_server	Irimo gufungura seriveri…
+creating_server	Irimo gukora seriveri…
+setup_restoring	Biragarura backup…
+setup_restored	Byagaruye — fungura ukoresheje PIN nyirabyo ya backup.
+add_dishes	Ongeramo imiti
+order_so_far	Kuri iyi komande: {n} · {total}
+no_dish_match	Nta kintu gihuye na “{q}”
+pick_done	Byarangiye
+dishes_n	Ibintu {n}
+reorder_ph	Ongera ugure kuri
+set_reorder	Shyira urwego rwo kongera kugura
+low_stock_alert	Birarangira — gura vuba: {items}
+unpriced_note	Ibintu {n} mu bintu byawe nta giciro bifite — byishyurwa kuri 0 kugeza ushyizeho igiciro.
+show_unpriced	Erekana gusa ibintu bidafite igiciro
+show_all_dishes	Erekana ibintu byose
+role_title_rest_ph	Izina ry'inshingano (urugero Captain, Umukuru w'abateka)
+preset_help_rest	Ushinzwe amafaranga: gurisha. Umuyobozi w'igihe: gurisha + ibintu + siba burundu/kosora.
+kind_resale	Yaguze imiti
+kind_dish	Ntubare ububiko
+buy_unit_ph	Igipimo (kg, litiro, pcs)
+add_another_way	+ Ongeraho ubundi buryo
+parts_status	Byinjijwe {a} muri {b} · {c} bisigaye
+save_expense	Bika inyemezabwishyu
+rest_ph	Ibisigaye
+low_badge	Bike
+stock_empty	Nta kintu kiri mu bubiko — ibyo wandika kuri Kugura bigaragara hano.
+recent_changes	Impinduka ziheruka
+lane_declared_label	Inyemezabuguzi y'umusoro
+lane_owner_label	Inyandiko y'amafaranga mu ntoki
+money_lane_bill	Inyemezabuguzi: {lane}
+sel_copy	Kopera
+sel_select_all	Hitamo byose
+sel_copied	Byakoporowe
+nav_loading	Biriguma gufunguka…
+bill_line_logo	Ikirango
+bill_logo_picture	Ifoto
+bill_logo_help	Ubugari n'uburebure muri px. Ubusa bukurikiza ifoto: kimwe kirimo ubusa kigumana imiterere, byombi birimo ubusa bikoresha ingano yayo; byombi byashyizweho biyishyira imbere, ntibikayirambure. Nta foto: ikirango kigaragara kibika uburebure bwacyo nk'umwanya urimo ubusa; Hisha ikivanaho.
+bill_logo_choose	Hitamo ifoto
+bill_logo_remove	Kuraho ifoto
+bill_logo_none	Nta foto
+bill_logo_unreadable	Si ifoto porogaramu ishobora gusoma
+bill_logo_width	Ubugari (px)
+bill_logo_height	Uburebure (px)
+bill_logo_tones	Ibara ry'ivu
+bill_logo_tones_help	Rikomeye: buri kadomo ni umukara cyangwa umweru, ku birango bisobanutse. Rifite igicucu: ibara ry'ivu rihinduka uduce tw'udomo duto, ku mafoto n'igicucu cyoroshye.
+bill_logo_solid	Rikomeye
+bill_logo_shaded	Rifite igicucu
+print_head_dots	Ubugari bw'umutwe wo gucapa (utudomo)
+print_head_dots_help	Utudomo ku bugari bw'umutwe w'ubushyuhe — 384 kuri capyi nyinshi za 58 mm, 576 kuri nyinshi za 80 mm, 832 kuri zimwe za 104 mm (reba igitabo cyayo). Ni iya ESC/POS gusa. Inyemezabuguzi ireshya kurushaho iracibwa ku nkombe y'umutwe aho kuzingirwa ku murongo ukurikira. Ubusa: yoherezwa uko yashushanyijwe.
+settings_sec_sms	SMS yo hafi
+sms_local_help	Kuri telefoni: fungura SMS Gateway, emerera porogaramu nshya, andika kode y'imibare 6. Wi-Fi imwe. Nta telefoni ihujwe, SMS iguma mu murongo kandi counter ikomeza.
+sms_local_code_ph	Kode y'uruhushya y'imibare 6
+sms_local_pair	Huza telefoni
+sms_local_forget	Ibagirwe telefoni
+sms_local_unpaired	Nta telefoni ihujwe — SMS iguma mu murongo
+sms_local_paired	Yahujwe: {url}
+sms_local_server_only	Huza telefoni ya SMS ku gikoresho cy'iduka
+sms_local_pairing	Turashaka telefoni kuri Wi-Fi...
+sms_local_paired_ok	Telefoni yahujwe. SMS yo mu murongo izohereza.
+sms_local_forgotten	Telefoni ya SMS yibagiwe. Ubutumwa buguma mu murongo.
+sms_local_bad_code	Andika kode y'imibare 6 iva muri SMS Gateway
+sms_local_busy	Telefoni isanzwe irashakwa
+sms_local_not_allowed	Ntushobora guhindura guhuza SMS

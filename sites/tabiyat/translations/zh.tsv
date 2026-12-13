@@ -1,0 +1,237 @@
+# Chinese (Simplified) — 中文 (zh). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	示例
+download_free	免费下载
+whatsapp_for_a_demo	WhatsApp 预约演示
+free_on_android_windows_and	Android、Windows 和 Linux 上均免费。
+the_pharmacy_counter	药店柜台
+pharmacy_counter	药店柜台
+tabiyat_the_pharmacy_counter	TABIYAT · 药店柜台
+pharmacy_counter_offline_your_books	药店柜台。离线。您的账本。
+medicines_barcode_and_salt_search	药品、条码和成分搜索、批号和有效期，记入您自己的账本——都在您的设备上。仅为店主标记；绝不假装符合药品法规。
+tap_the_bill_to_walk	点按小票，走一遍柜台销售
+cash_memo	现金小票
+ready	已备好
+total	总计
+tap_to_add_the_first	点按添加第一种药品
+example_pharmacy_lines_not_a	示例药品明细，并非真实收银。Tabiyat 遵循同样的流程：销售 → 结算 → 日记账。
+n_2_counter_sell	2 · 柜台销售
+medicine_quantity_pay_three_taps	药品、数量、付款——点三下。
+upi_qr_ready	UPI 二维码已就绪
+example_bill	示例小票
+fast_counter_billing	快速柜台开单
+add_the_line_set_the	添加一行、设定数量、结算——现金、UPI 或分开付。
+gst_tax_invoice_or_cash	GST 税务发票或现金小票
+the_bill_lane_you_need	按销售所需选择票据类型。
+day_book_follows	日记账随之更新
+every_tender_lands_in_books	完成销售时，每笔付款都会记入账本。
+n_3_barcode_salt	3 · 条码与成分
+scan_the_barcode_or_find	扫描条码——或按成分查找。
+search	搜索
+composition_paracetamol_strip_of_10	成分：对乙酰氨基酚 · 每板 10 片
+salt_amoxicillin	成分：阿莫西林
+ranks_barcode_name_and_composition	综合条码、名称和成分进行排序。
+wedge_scanner_or_type_enter	用扫码枪或键入后按 Enter——该行就会出现在小票上。
+barcode_first	条码优先
+scan_or_paste_the_code	扫描或粘贴条码；目录中的匹配项随即出现。
+salt_composition	成分 / 组成
+type_the_salt_when_the	当顾客说的不是品牌名时，输入成分即可。
+owner_rx_schedule_h_flags	店主的处方 / Schedule H 标记
+reminders_you_set_not_a	您自己设置的提醒——不是法定登记簿，也不是医疗建议。
+n_4_batch_expiry	4 · 批号与有效期
+batch_and_expiry_on_your	批号和有效期记入您的账本——给店主提醒。
+buy_batch_a12	采购 · 批号 A12
+expires_2027_03_alert_in	2027-03 到期 · 7 天后提醒
+ors_sachets_batch_b04	ORS 口服补液盐 · 批号 B04
+expires_2026_11_near_expiry	2026-11 到期 · 账本上显示临期提示条
+shop_bookkeeping_only_not_drugs	仅用于店铺记账——不代表符合药品法规。
+batch_on_buy	采购时记批号
+record_batch_and_expiry_when	到货时记录批号和有效期。
+near_expiry_alerts	临期提醒
+books_and_sell_can_hint	账本和销售界面会在到期前给出提示。
+owner_practice	店主惯例
+fefo_hints_and_rx_notes	先到期先出（FEFO）提示和处方备注由您自行决定是否遵循——Tabiyat 只记录您输入的内容。
+n_5_khata	5 · 赊账簿
+customer_credit_and_supplier_dues	顾客赊账和供应商欠款在同一本往来账中。
+mehta_clinic_customer	梅塔诊所 · 顾客
+due_from_earlier	前欠
+today_s_sale_due	+ 今日销售（欠款）
+balance	余额
+settle_later_part_cash_part	以后再结——部分现金、部分 UPI。供应商应付款也在同一个往来方界面中。
+due_on_the_bill	小票欠款
+leave_a_balance_on_khata	余额直接留在赊账簿上，无需另装记账应用。
+supplier_buys_too	供应商进货也一样
+who_you_owe_updates_when	到货时，应付对象会随之更新。
+auditable	可审计
+who_when_and_how_much	谁、何时、多少，都留在日记账里。
+n_6_internet_down	6 · 断网了？
+the_internet_drops_the_counter	网络断了。柜台照常销售。
+router_no_internet	路由器：无网络
+main_counter_selling_and_settling	主柜台：照常销售和结算
+second_till_joined_on_your	第二台收银机：通过您自己的 Wi-Fi 连接
+books_live_on_the_shop	账本保存在店内设备上
+when_the_internet_drops_nothing	断网时，药店柜台上没有任何事情需要等网络。
+one_server_lan_clients	一台服务器，局域网客户端
+extra_tills_share_the_same	其他收银机通过店内网络共享同一套账本。
+n_7_free_forever_locally	7 · 本地永久免费
+free_forever_on_your_devices	在您的设备上永久免费。
+no_per_bill_charge	不按单收费
+no_fee_per_sale_medicine	本地安装不按销售、药品、收银机或员工 PIN 收费。
+android_windows_linux	Android、Windows、Linux
+the_same_tabiyat_on_the	手机和台式收银机上运行的是同一个 Tabiyat。
+optional_kumkaj_cloud	可选的 Kumkaj Cloud
+yearly_steady_6k_swift_12k	年度 Steady ₹6k · Swift ₹14k · Priority ₹28k（不含税，或定制报价）。在 /shop 购买。
+n_8_start	8 · 开始
+put_tabiyat_on_the_counter	把 Tabiyat 放上柜台。
+download_free_or_whatsapp_for	免费下载，或通过 WhatsApp 告诉我们您的药店和城市，预约演示。
+privacy	隐私
+terms	条款
+cancellation	取消政策
+cloud_shop	云商店
+account	账户
+chapter_counter_sell	柜台销售
+chapter_barcode_salt	条码与成分
+chapter_batch_expiry	批号与有效期
+chapter_khata	赊账簿
+chapter_extra_till	增加收银机
+chapter_offline	离线
+chapter_start	开始
+bill_selling	销售中
+bill_settle	结算
+bill_paid	已付款
+bill_next_line	点按添加下一行
+bill_settle_hint	点按结算——现金或 UPI
+bill_upi_paid	UPI ₹ 162 · 已付款
+bill_paid_line	已付款 · 日记账已更新
+lan_eyebrow	6 · 增加收银机
+lan_title	店内 Wi-Fi 上再接一台收银机。
+cta_installers_note	每个安装程序在全新机器上安装通过后，都会发布在这里。在此之前，请通过 WhatsApp 预约演示。
+cta_whatsapp_soon	WhatsApp 演示热线即将开通。您的消息内容为：“{message}”。
+acct_page_title	账户 — Tabiyat
+acct_lede	网站和应用共用一个账户——新用户和老用户都用同一张表单。
+acct_email	电子邮箱
+acct_name_optional	姓名（可选）
+acct_password	密码
+acct_continue	继续
+acct_forgot	忘记密码？
+acct_reset_hint	我们会通过电子邮件发送重置链接。请使用您注册时的邮箱地址。
+acct_send_reset	发送重置链接
+acct_cancel	取消
+acct_or_continue	或通过以下方式继续
+acct_phone	电话
+acct_mobile	手机号码
+acct_send_sms	发送短信验证码
+acct_sms_code	短信验证码
+acct_sms_expired	短信会话已过期，请重新获取验证码。
+acct_auth_timeout	无法连接登录服务。请检查网络连接并刷新页面。
+acct_confirm_code	确认验证码
+acct_signed_in	已登录
+acct_signed_in_as	当前登录账户
+acct_status	状态
+acct_sign_in_methods	登录方式
+acct_cloud_username	云用户名
+acct_plan	套餐
+acct_resend_verify	重新发送验证邮件
+acct_sign_out	退出登录
+acct_current_password	当前密码
+acct_email_for_password	用于密码登录的邮箱
+acct_new_password	新密码
+acct_confirm_new_password	确认新密码
+acct_add_way	添加其他登录方式
+acct_link_hint	将多种方式关联到同一账户，这样一种方式失效时仍能恢复访问。
+acct_link_google	关联 Google
+acct_link_microsoft	关联 Microsoft
+acct_link_github	关联 GitHub
+acct_link_phone	关联手机
+acct_send_sms_link	发送短信以关联
+acct_confirm_link_phone	确认并关联手机
+shop_page_title	商店 — Tabiyat
+shop_lede	年度云套餐——结账时计税。您设备上的完整 Tabiyat 应用永久免费，且无广告。
+shop_cart	购物车
+shop_cart_empty_hint	购物车是空的。请添加 Steady、Swift 或 Priority。
+shop_checkout	结账
+shop_clear	清空
+shop_checkout_hint	结账会先在“账户”页为您登录，然后开始付款。
+acct_billing_hint	年度套餐——结账时由支付网关计税。本地使用永久免费。定制方案需报价（可能低于 Steady，也可能高于 Priority）。
+shop_cloud_plans	云套餐
+acct_federated	联合登录
+acct_err_invalid_email	请输入有效的邮箱地址。
+acct_err_weak_password	密码至少需要 6 个字符。
+acct_err_wrong_password	密码错误。
+acct_err_invalid_credential	邮箱或密码错误。
+acct_err_popup_closed	登录窗口已关闭。
+acct_err_popup_cancelled	登录已取消。
+acct_err_unauthorized_domain	此域名未获 Firebase Auth 授权。
+acct_err_method_disabled	该登录方式尚未启用。
+acct_err_too_many	尝试次数过多，请稍后再试。
+acct_err_phone_format	请输入带国家代码的完整电话号码（例如 +91…）。
+acct_err_sms_code	该短信验证码错误或已过期。
+acct_err_no_account	该邮箱没有对应账户。继续即可创建，或使用其他方式。
+acct_err_recent_login	为了安全，请重新登录后再试一次此更改。
+acct_err_credential_in_use	该登录方式已被其他账户使用。
+acct_err_email_in_use	该邮箱已被其他账户使用。
+acct_err_already_linked	该方式已关联到此账户。
+acct_err_exists_other_method	此邮箱已有一个使用其他登录方式的账户。请先用那种方式登录，再在账户页面关联此方式。
+acct_err_generic	出了点问题。
+acct_method_password	邮箱和密码
+acct_pw_hint_change	修改密码。需要用当前密码确认。
+acct_pw_hint_add	添加密码后也可以用邮箱登录（在第三方登录不可用时很有用）。
+acct_pw_change	修改密码
+acct_pw_add	添加密码
+acct_billing_off	云 API 尚未启用计费。
+price_quote	报价
+price_per_year	₹{amount}/年（不含税）
+acct_pay_received	已收到付款——正在刷新您的套餐…
+acct_pay_declined	付款被拒或失败
+acct_pay_failed_detail	{detail}。您的套餐未变更。
+acct_checkout_closed	结账已关闭——未完成付款。您的套餐保持不变。
+acct_checkout_failed	结账失败
+acct_pay_with	使用 {provider} 付款
+acct_plan_until	{plan} · 有效期至 {date}
+acct_unavailable	不可用
+acct_continue_hint	通过邮箱、第三方账户或手机继续。
+acct_signed_in_fallback	（已登录）
+acct_email_verified	邮箱已验证
+acct_email_unverified	邮箱尚未验证——请查看收件箱
+acct_signed_in_phone	已通过手机登录
+acct_none_listed	暂无
+acct_signed_in_status	您已登录。
+acct_created	账户已创建。方便时请查收邮件完成验证。
+acct_reset_sent	如果该邮箱存在账户，重置链接正在发送中。请查看收件箱。
+acct_another_method	其他方式
+acct_exists_via	{email} 已通过 {method} 注册了账户。请先用该方式登录，再在账户页面关联此登录方式。
+acct_enter_current_pw	请输入当前密码。
+acct_relogin_retry	请退出后重新登录，然后重试。
+acct_pw_mismatch	新密码与确认密码不一致。
+acct_pw_updated	密码已更新。
+acct_enter_email_pw	请输入用于密码登录的邮箱。
+acct_pw_added	密码已添加。现在也可以用邮箱登录了。
+acct_method_linked	登录方式已关联。
+acct_phone_linked	手机已关联到此账户。
+acct_verify_sent	验证邮件已发送——请查看收件箱。
+shop_pricing_soon	价格即将公布
+shop_request_quote	索取报价
+shop_add_to_cart	加入购物车
+shop_notify_later	稍后通知我
+shop_included	已包含
+shop_in_cart	{plan} 已在您的购物车中。
+shop_remove	移除
+shop_cart_is_empty	购物车是空的。
+shop_prices_unpublished	该产品尚未公布自助购买价格。请索取定制报价，或稍后再来查看。
+shop_cart_cleared	购物车已清空。
+plan_free_title	永久免费
+plan_free_blurb	您设备上的完整本地产品。无云服务费。
+plan_steady_blurb	实时云 · 10 GB · 较低带宽
+plan_swift_blurb	实时云 · 25 GB · 中等带宽
+plan_priority_blurb	实时云 · 50 GB · 最高标准带宽
+plan_custom_title	定制
+plan_custom_blurb	按约定的配额和带宽。报价可能低于 Steady，也可能高于 Priority。
+boot_loading	正在加载…
+boot_starting	正在启动…
+boot_reload	重新加载
+boot_slow	网络较慢时可能需要多等一会儿。
+boot_load_failed	无法加载此页面。请检查网络连接。
+boot_start_failed	此页面无法启动。
+boot_no_webgl	此页面需要 WebGL，但此浏览器已将其关闭。
+lang_search_placeholder	搜索 {n} 种语言…
+lang_search_label	搜索语言
+lang_no_match	没有匹配结果

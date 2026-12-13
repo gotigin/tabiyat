@@ -1,0 +1,237 @@
+# Sindhi — سنڌي (sd). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مثال
+download_free	مفت ڊائونلوڊ ڪريو
+whatsapp_for_a_demo	ڊيمو لاءِ WhatsApp ڪريو
+free_on_android_windows_and	Android، Windows ۽ Linux تي مفت.
+the_pharmacy_counter	فارميسي جو ڪائونٽر
+pharmacy_counter	فارميسي ڪائونٽر
+tabiyat_the_pharmacy_counter	TABIYAT · فارميسي جو ڪائونٽر
+pharmacy_counter_offline_your_books	فارميسي ڪائونٽر. آف لائن. توهان جا ڪاتا.
+medicines_barcode_and_salt_search	دوائون، بارڪوڊ ۽ سالٽ سان ڳولا، پنهنجي کاتي لاءِ بيچ ۽ ميعاد — توهان جي ڊوائيس تي. صرف مالڪ جا نشان؛ ڊرگس ايڪٽ جي پابندي جي ڪوڙي دعويٰ ڪڏهن به نه.
+tap_the_bill_to_walk	ڪائونٽر جو هڪ وڪرو ڏسڻ لاءِ بل تي ٽيپ ڪريو
+cash_memo	ڪيش ميمو
+ready	تيار
+total	ڪل
+tap_to_add_the_first	پهرين دوا شامل ڪرڻ لاءِ ٽيپ ڪريو
+example_pharmacy_lines_not_a	مثالي فارميسي لائينون، حقيقي ڪائونٽر نه. Tabiyat ساڳيو رستو اختيار ڪري ٿو: وڪرو ← حساب ← روزنامچو.
+n_2_counter_sell	2 · ڪائونٽر وڪرو
+medicine_quantity_pay_three_taps	دوا، مقدار، ادائگي — ٽي ٽيپ.
+upi_qr_ready	UPI QR تيار
+example_bill	مثالي بل
+fast_counter_billing	تيز ڪائونٽر بلنگ
+add_the_line_set_the	لائين شامل ڪريو، مقدار لکو، حساب ڪريو — نقد، UPI يا ورهائي.
+gst_tax_invoice_or_cash	GST ٽيڪس انوائس يا ڪيش ميمو
+the_bill_lane_you_need	وڪري لاءِ گهربل بل جو قسم.
+day_book_follows	روزنامچو گڏ هلي ٿو
+every_tender_lands_in_books	جڏهن توهان وڪرو بند ڪريو، هر ادائگي ڪاتن ۾ پهچي ٿي.
+n_3_barcode_salt	3 · بارڪوڊ ۽ سالٽ
+scan_the_barcode_or_find	بارڪوڊ اسڪين ڪريو — يا سالٽ سان ڳوليو.
+search	ڳوليو
+composition_paracetamol_strip_of_10	ترڪيب: Paracetamol · 10 گولين جي پٽي
+salt_amoxicillin	سالٽ: amoxicillin
+ranks_barcode_name_and_composition	بارڪوڊ، نالو ۽ ترڪيب گڏ ترتيب ڏئي ٿو.
+wedge_scanner_or_type_enter	ويج اسڪينر يا Enter دٻايو — لائين بل تي اچي ٿي.
+barcode_first	پهريان بارڪوڊ
+scan_or_paste_the_code	ڪوڊ اسڪين يا پيسٽ ڪريو؛ ڪيٽلاگ ۾ ملندڙ دوا سامهون اچي ٿي.
+salt_composition	سالٽ / ترڪيب
+type_the_salt_when_the	جڏهن گراهڪ برانڊ جو نالو نه ٻڌائي، سالٽ لکو.
+owner_rx_schedule_h_flags	مالڪ جا Rx / Schedule H نشان
+reminders_you_set_not_a	توهان جا سيٽ ڪيل ريمائنڊر — نه قانوني رجسٽر، نه طبي صلاح.
+n_4_batch_expiry	4 · بيچ ۽ ميعاد
+batch_and_expiry_on_your	توهان جي ڪاتن ۾ بيچ ۽ ميعاد — مالڪ لاءِ الرٽ.
+buy_batch_a12	خريد · بيچ A12
+expires_2027_03_alert_in	ميعاد ختم 2027-03 · 7 ڏينهن ۾ الرٽ
+ors_sachets_batch_b04	ORS پيڪٽ · بيچ B04
+expires_2026_11_near_expiry	ميعاد ختم 2026-11 · ڪاتن تي ميعاد ويجهي پٽي
+shop_bookkeeping_only_not_drugs	صرف دڪان جو حساب ڪتاب — ڊرگس ايڪٽ جي پابندي نه.
+batch_on_buy	خريد تي بيچ
+record_batch_and_expiry_when	جڏهن اسٽاڪ اچي، بيچ ۽ ميعاد درج ڪريو.
+near_expiry_alerts	ميعاد ويجهي ٿيڻ جا الرٽ
+books_and_sell_can_hint	تاريخ گذرڻ کان اڳ ڪاتا ۽ وڪرو اشارو ڏئي سگهن ٿا.
+owner_practice	مالڪ جو طريقو
+fefo_hints_and_rx_notes	FEFO اشارا ۽ Rx نوٽ مڃڻ توهان جو ڪم آهي — Tabiyat صرف اهو درج ڪري ٿو جيڪو توهان لکو.
+n_5_khata	5 · کاتو
+customer_credit_and_supplier_dues	گراهڪ جو اڌار ۽ سپلائر جو بقايا هڪ ئي ڌرين جي ڪتاب ۾.
+mehta_clinic_customer	Mehta Clinic · گراهڪ
+due_from_earlier	اڳوڻو بقايا
+today_s_sale_due	+ اڄ جو وڪرو (بقايا)
+balance	باقي رقم
+settle_later_part_cash_part	پوءِ حساب ڪريو — ڪجهه نقد، ڪجهه UPI. سپلائر جو AP ساڳي ڌرين واري اسڪرين تي رهي ٿو.
+due_on_the_bill	بل تي بقايا
+leave_a_balance_on_khata	الڳ ليجر ايپ کان سواءِ کاتي ۾ بقايا ڇڏيو.
+supplier_buys_too	سپلائر کان خريد به
+who_you_owe_updates_when	اسٽاڪ اچڻ تي ڪنهن کي ڏيڻو آهي اهو اپڊيٽ ٿئي ٿو.
+auditable	جانچ لائق
+who_when_and_how_much	ڪير، ڪڏهن ۽ ڪيترو — روزنامچي ۾ رهي ٿو.
+n_6_internet_down	6 · انٽرنيٽ بند؟
+the_internet_drops_the_counter	انٽرنيٽ هليو وڃي ٿو. ڪائونٽر وڪرو جاري رکي ٿو.
+router_no_internet	روٽر: انٽرنيٽ ناهي
+main_counter_selling_and_settling	مکيه ڪائونٽر: وڪرو ۽ حساب جاري
+second_till_joined_on_your	ٻيو بلنگ ڪائونٽر: توهان جي پنهنجي Wi-Fi تي ڳنڍيل
+books_live_on_the_shop	ڪاتا دڪان جي ڊوائيسن تي رهن ٿا
+when_the_internet_drops_nothing	جڏهن انٽرنيٽ هليو وڃي، فارميسي ڪائونٽر تي ڪجهه به ان جو انتظار نٿو ڪري.
+one_server_lan_clients	هڪ سرور، LAN ڪلائنٽ
+extra_tills_share_the_same	اضافي بلنگ ڪائونٽر دڪان جي نيٽ ورڪ تي ساڳيا ڪاتا شيئر ڪن ٿا.
+n_7_free_forever_locally	7 · مقامي طور هميشه مفت
+free_forever_on_your_devices	توهان جي ڊوائيس تي هميشه مفت.
+no_per_bill_charge	في بل ڪو چارج ناهي
+no_fee_per_sale_medicine	مقامي انسٽال تي وڪري، دوا، بلنگ ڪائونٽر يا عملي جي PIN تي ڪا فيس ناهي.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	فون ۽ ڊيسڪ ٽاپ بلنگ ڪائونٽر تي ساڳيو Tabiyat.
+optional_kumkaj_cloud	اختياري Kumkaj Cloud
+yearly_steady_6k_swift_12k	سالياني Steady ₹6k · Swift ₹14k · Priority ₹28k، ٽيڪس کان سواءِ (يا ڪسٽم ڪوٽيشن). /shop تي خريد ڪريو.
+n_8_start	8 · شروع ڪريو
+put_tabiyat_on_the_counter	Tabiyat ڪائونٽر تي لڳايو.
+download_free_or_whatsapp_for	مفت ڊائونلوڊ ڪريو، يا پنهنجي فارميسي ۽ شهر ٻڌائي ڊيمو لاءِ WhatsApp ڪريو.
+privacy	رازداري
+terms	شرطون
+cancellation	منسوخي
+cloud_shop	ڪلائوڊ دڪان
+account	کاتو
+chapter_counter_sell	ڪائونٽر وڪرو
+chapter_barcode_salt	بارڪوڊ ۽ سالٽ
+chapter_batch_expiry	بيچ ۽ ميعاد
+chapter_khata	کاتو
+chapter_extra_till	اضافي بلنگ ڪائونٽر
+chapter_offline	آف لائن
+chapter_start	شروع ڪريو
+bill_selling	وڪرو جاري
+bill_settle	ادائگي
+bill_paid	ادا ٿيل
+bill_next_line	ايندڙ لائين شامل ڪرڻ لاءِ ٽيپ ڪريو
+bill_settle_hint	ادائگي لاءِ ٽيپ ڪريو — نقد يا UPI
+bill_upi_paid	UPI ₹ 162 · ادا ٿيل
+bill_paid_line	ادا ٿيل · روزنامچو اپڊيٽ
+lan_eyebrow	6 · اضافي بلنگ ڪائونٽر
+lan_title	دڪان جي Wi-Fi تي ٻيو بلنگ ڪائونٽر.
+cta_installers_note	هر انسٽالر صاف مشين تي انسٽال ٽيسٽ پاس ڪرڻ کان پوءِ هتي ايندو. تيستائين WhatsApp تي ڊيمو گهرو.
+cta_whatsapp_soon	WhatsApp ڊيمو لائن جلد کلندي. توهان جو پيغام هيئن هوندو: “{message}”.
+acct_page_title	کاتو — Tabiyat
+acct_lede	سائيٽ ۽ ايپن لاءِ هڪ ئي کاتو — نوان هجو يا واپس اچو، ساڳيو فارم.
+acct_email	اي ميل
+acct_name_optional	نالو (اختياري)
+acct_password	پاسورڊ
+acct_continue	جاري رکو
+acct_forgot	پاسورڊ وسري ويو؟
+acct_reset_hint	اسان ري سيٽ لنڪ اي ميل ڪنداسين. اهو ئي پتو استعمال ڪريو جنهن سان سائن اپ ڪيو هو.
+acct_send_reset	ري سيٽ لنڪ موڪليو
+acct_cancel	منسوخ
+acct_or_continue	يا هن سان جاري رکو
+acct_phone	فون
+acct_mobile	موبائل نمبر
+acct_send_sms	SMS ڪوڊ موڪليو
+acct_sms_code	SMS ڪوڊ
+acct_sms_expired	ايس ايم ايس سيشن ختم ٿي وئي — نئون ڪوڊ گهرايو.
+acct_auth_timeout	سائن ان جي خدمتن سان رابطو نه ٿي سگهيو. پنهنجو انٽرنيٽ جانچيو ۽ صفحو تازو ڪريو.
+acct_confirm_code	ڪوڊ جي تصديق ڪريو
+acct_signed_in	سائن ان ٿيل
+acct_signed_in_as	هن طور سائن ان
+acct_status	حالت
+acct_sign_in_methods	سائن ان جا طريقا
+acct_cloud_username	ڪلائوڊ يوزر نيم
+acct_plan	پلان
+acct_resend_verify	تصديقي اي ميل ٻيهر موڪليو
+acct_sign_out	سائن آئوٽ
+acct_current_password	موجوده پاسورڊ
+acct_email_for_password	پاسورڊ سائن ان لاءِ اي ميل
+acct_new_password	نئون پاسورڊ
+acct_confirm_new_password	نئين پاسورڊ جي تصديق ڪريو
+acct_add_way	سائن ان ڪرڻ جو ٻيو طريقو شامل ڪريو
+acct_link_hint	طريقن کي هڪ ئي کاتي سان ڳنڍيو، ته جيئن هڪ ناڪام ٿئي ته به رسائي واپس حاصل ڪري سگهو.
+acct_link_google	Google ڳنڍيو
+acct_link_microsoft	Microsoft ڳنڍيو
+acct_link_github	GitHub ڳنڍيو
+acct_link_phone	فون ڳنڍيو
+acct_send_sms_link	ڳنڍڻ لاءِ SMS موڪليو
+acct_confirm_link_phone	تصديق ڪري فون ڳنڍيو
+shop_page_title	دڪان — Tabiyat
+shop_lede	سالياني ڪلائوڊ پلان — ٽيڪس چيڪ آئوٽ تي شامل ٿئي ٿو. توهان جي پنهنجي ڊوائيس تي پوري Tabiyat ايپ هميشه مفت رهي ٿي، اشتهارن کان سواءِ.
+shop_cart	ڪارٽ
+shop_cart_empty_hint	توهان جو ڪارٽ خالي آهي. Steady، Swift يا Priority شامل ڪريو.
+shop_checkout	چيڪ آئوٽ
+shop_clear	صاف ڪريو
+shop_checkout_hint	چيڪ آئوٽ توهان کي کاتي ۾ سائن ان ڪرائي ٿو، پوءِ ادائگي شروع ڪري ٿو.
+acct_billing_hint	سالياني پلان — چيڪ آئوٽ تي گيٽ وي ٽيڪس شامل ڪري ٿو. مقامي استعمال هميشه مفت رهي ٿو. ڪسٽم هڪ ڪوٽيشن آهي (Steady کان گهٽ يا Priority کان وڌيڪ ٿي سگهي ٿي).
+shop_cloud_plans	ڪلائوڊ پلان
+acct_federated	فيڊريٽڊ سائن ان
+acct_err_invalid_email	صحيح اي ميل پتو لکو.
+acct_err_weak_password	گهٽ ۾ گهٽ 6 اکرن جو پاسورڊ استعمال ڪريو.
+acct_err_wrong_password	غلط پاسورڊ.
+acct_err_invalid_credential	اي ميل يا پاسورڊ غلط آهي.
+acct_err_popup_closed	سائن ان ونڊو بند ٿي وئي.
+acct_err_popup_cancelled	سائن ان منسوخ ٿي وئي.
+acct_err_unauthorized_domain	هي ڊومين Firebase Auth لاءِ بااختيار ناهي.
+acct_err_method_disabled	هي سائن ان طريقو اڃا فعال ناهي.
+acct_err_too_many	تمام گهڻيون ڪوششون. پوءِ ٻيهر ڪوشش ڪريو.
+acct_err_phone_format	ملڪ جي ڪوڊ سان پورو فون نمبر استعمال ڪريو (مثال طور +91…).
+acct_err_sms_code	اهو SMS ڪوڊ غلط آهي يا ان جي مدت ختم ٿي وئي.
+acct_err_no_account	هن اي ميل سان ڪو کاتو ناهي. نئون ٺاهڻ لاءِ جاري رکو، يا ٻيو طريقو استعمال ڪريو.
+acct_err_recent_login	حفاظت لاءِ ٻيهر سائن ان ڪريو، پوءِ هي تبديلي ٻيهر ڪريو.
+acct_err_credential_in_use	اهو سائن ان طريقو اڳ ئي ٻيو کاتو استعمال ڪري رهيو آهي.
+acct_err_email_in_use	اها اي ميل اڳ ئي ٻيو کاتو استعمال ڪري رهيو آهي.
+acct_err_already_linked	اهو طريقو اڳ ئي هن کاتي سان ڳنڍيل آهي.
+acct_err_exists_other_method	هن اي ميل سان ٻئي سائن ان طريقي وارو کاتو اڳ ئي موجود آهي. پهريان ان طريقي سان سائن ان ڪريو، پوءِ پنهنجي کاتي جي صفحي تان هي ڳنڍيو.
+acct_err_generic	ڪجهه غلط ٿي ويو.
+acct_method_password	اي ميل ۽ پاسورڊ
+acct_pw_hint_change	پنهنجو پاسورڊ بدلايو. موجوده پاسورڊ سان تصديق ڪرڻي پوندي.
+acct_pw_hint_add	پاسورڊ شامل ڪريو ته جيئن اي ميل سان به سائن ان ڪري سگهو (جيڪڏهن ڪو فراهم ڪندڙ دستياب نه هجي ته ڪارائتو).
+acct_pw_change	پاسورڊ بدلايو
+acct_pw_add	پاسورڊ شامل ڪريو
+acct_billing_off	ڪلائوڊ API تي بلنگ اڃا فعال ناهي.
+price_quote	ڪوٽيشن
+price_per_year	₹{amount}/سال، ٽيڪس کان سواءِ
+acct_pay_received	ادائگي ملي وئي — توهان جو پلان تازو ٿي رهيو آهي…
+acct_pay_declined	ادائگي رد يا ناڪام ٿي وئي
+acct_pay_failed_detail	{detail}. توهان جو پلان تبديل نه ٿيو.
+acct_checkout_closed	چيڪ آئوٽ بند ٿي ويو — ڪا ادائگي مڪمل نه ٿي. توهان جو پلان ساڳيو آهي.
+acct_checkout_failed	چيڪ آئوٽ ناڪام ٿيو
+acct_pay_with	{provider} سان ادا ڪريو
+acct_plan_until	{plan} · {date} تائين
+acct_unavailable	دستياب ناهي
+acct_continue_hint	اي ميل، فراهم ڪندڙ يا فون سان جاري رکو.
+acct_signed_in_fallback	(سائن ان ٿيل)
+acct_email_verified	اي ميل تصديق ٿيل
+acct_email_unverified	اي ميل اڃا تصديق ٿيل ناهي — پنهنجو ان باڪس ڏسو
+acct_signed_in_phone	فون سان سائن ان ٿيل
+acct_none_listed	اڃا ڪجهه به فهرست ۾ ناهي
+acct_signed_in_status	توهان سائن ان آهيو.
+acct_created	کاتو ٺهي ويو. جڏهن ٿي سگهي، تصديق لاءِ پنهنجي اي ميل ڏسو.
+acct_reset_sent	جيڪڏهن ان اي ميل جو کاتو موجود آهي، ته ري سيٽ لنڪ رستي ۾ آهي. پنهنجو ان باڪس ڏسو.
+acct_another_method	ٻيو طريقو
+acct_exists_via	{email} جو کاتو اڳ ئي {method} ذريعي موجود آهي. پهريان ان طريقي سان سائن ان ڪريو، پوءِ پنهنجي کاتي جي صفحي تان هي فراهم ڪندڙ ڳنڍيو.
+acct_enter_current_pw	پنهنجو موجوده پاسورڊ لکو.
+acct_relogin_retry	سائن آئوٽ ڪري ٻيهر سائن ان ڪريو، پوءِ ٻيهر ڪوشش ڪريو.
+acct_pw_mismatch	نئون پاسورڊ ۽ تصديق پاڻ ۾ نٿا ملن.
+acct_pw_updated	پاسورڊ اپڊيٽ ٿي ويو.
+acct_enter_email_pw	پاسورڊ سائن ان لاءِ هڪ اي ميل لکو.
+acct_pw_added	پاسورڊ شامل ٿي ويو. هاڻي اي ميل سان به سائن ان ڪري سگهو ٿا.
+acct_method_linked	سائن ان طريقو ڳنڍجي ويو.
+acct_phone_linked	فون هن کاتي سان ڳنڍجي ويو.
+acct_verify_sent	تصديقي اي ميل موڪلي وئي — پنهنجو ان باڪس ڏسو.
+shop_pricing_soon	اگهه جلد ايندا
+shop_request_quote	ڪوٽيشن گهرو
+shop_add_to_cart	ڪارٽ ۾ شامل ڪريو
+shop_notify_later	پوءِ مون کي ٻڌايو
+shop_included	شامل
+shop_in_cart	{plan} توهان جي ڪارٽ ۾ آهي.
+shop_remove	هٽايو
+shop_cart_is_empty	ڪارٽ خالي آهي.
+shop_prices_unpublished	هن پراڊڪٽ لاءِ پاڻ خريد ڪرڻ وارا اگهه اڃا شايع ناهن ٿيا. ڪسٽم ڪوٽيشن گهرو يا پوءِ ٻيهر ڏسو.
+shop_cart_cleared	ڪارٽ صاف ٿي وئي.
+plan_free_title	هميشه مفت
+plan_free_blurb	توهان جي ڊوائيس تي پوري مقامي پراڊڪٽ. ڪا ڪلائوڊ فيس ناهي.
+plan_steady_blurb	لائيو ڪلائوڊ · 10 GB · گهٽ بينڊوڊٿ
+plan_swift_blurb	لائيو ڪلائوڊ · 25 GB · وچولي بينڊوڊٿ
+plan_priority_blurb	لائيو ڪلائوڊ · 50 GB · سڀ کان وڌيڪ معياري بينڊوڊٿ
+plan_custom_title	ڪسٽم
+plan_custom_blurb	طئي ٿيل ڪوٽا ۽ بينڊوڊٿ. ڪوٽيشن Steady کان گهٽ يا Priority کان وڌيڪ ٿي سگهي ٿي.
+boot_loading	لوڊ ٿي رهيو آهي…
+boot_starting	شروع ٿي رهيو آهي…
+boot_reload	ٻيهر لوڊ ڪريو
+boot_slow	سست ڪنيڪشن تي ٿورو وڌيڪ وقت لڳي سگهي ٿو.
+boot_load_failed	هي صفحو لوڊ نه ٿي سگهيو. پنهنجو انٽرنيٽ ڪنيڪشن جانچيو.
+boot_start_failed	هي صفحو شروع نه ٿي سگهيو.
+boot_no_webgl	هن صفحي کي WebGL گهرجي، جيڪو هن برائوزر ۾ بند ٿيل آهي.
+lang_search_placeholder	{n} ٻولين ۾ ڳوليو…
+lang_search_label	ٻوليون ڳوليو
+lang_no_match	ڪا ٻولي نه ملي

@@ -1,0 +1,237 @@
+# Catalan — Català (ca). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Exemple
+download_free	Baixa’l gratis
+whatsapp_for_a_demo	Demostració per WhatsApp
+free_on_android_windows_and	Gratis per a Android, Windows i Linux.
+the_pharmacy_counter	el taulell de la farmàcia
+pharmacy_counter	Taulell de farmàcia
+tabiyat_the_pharmacy_counter	TABIYAT · EL TAULELL DE LA FARMÀCIA
+pharmacy_counter_offline_your_books	Taulell de farmàcia. Sense connexió. Els teus llibres.
+medicines_barcode_and_salt_search	Medicaments, cerca per codi de barres i principi actiu, lot i caducitat per als teus propis llibres — als teus dispositius. Només marques del propietari; mai un fals compliment de la llei del medicament.
+tap_the_bill_to_walk	Toca el tiquet per recórrer una venda a la caixa
+cash_memo	Tiquet de caixa
+ready	Llest
+total	Total a pagar
+tap_to_add_the_first	Toca per afegir el primer medicament
+example_pharmacy_lines_not_a	Línies d’exemple d’una farmàcia, no una caixa real. Tabiyat segueix el mateix camí: venda → cobrament → llibre del dia.
+n_2_counter_sell	2 · VENDA A LA CAIXA
+medicine_quantity_pay_three_taps	Medicament, quantitat, pagament — tres tocs.
+upi_qr_ready	QR d’UPI a punt
+example_bill	Tiquet d’exemple
+fast_counter_billing	Cobrament ràpid al taulell
+add_the_line_set_the	Afegeix la línia, posa la quantitat, cobra — efectiu, UPI o mixt.
+gst_tax_invoice_or_cash	Factura amb GST o tiquet de caixa
+the_bill_lane_you_need	El tipus de document que necessita la venda.
+day_book_follows	El llibre del dia ho segueix
+every_tender_lands_in_books	Cada pagament arriba a Llibres quan tanques la venda.
+n_3_barcode_salt	3 · CODI DE BARRES I PRINCIPI ACTIU
+scan_the_barcode_or_find	Escaneja el codi de barres — o troba’l pel principi actiu.
+search	Cerca
+composition_paracetamol_strip_of_10	Composició: paracetamol · blister de 10
+salt_amoxicillin	Principi actiu: amoxicil·lina
+ranks_barcode_name_and_composition	Ordena el codi de barres, el nom i la composició alhora.
+wedge_scanner_or_type_enter	Lector en mode teclat o tecla Retorn — la línia va al tiquet.
+barcode_first	Primer, el codi de barres
+scan_or_paste_the_code	Escaneja o enganxa el codi; apareix la coincidència del catàleg.
+salt_composition	Principi actiu / composició
+type_the_salt_when_the	Escriu el principi actiu quan el client no ha dit el nom comercial.
+owner_rx_schedule_h_flags	Marques del propietari: recepta / Schedule H
+reminders_you_set_not_a	Recordatoris que tu configures — no un registre oficial ni consell mèdic.
+n_4_batch_expiry	4 · LOT I CADUCITAT
+batch_and_expiry_on_your	Lot i caducitat als teus llibres — avisos per al propietari.
+buy_batch_a12	Compra · lot A12
+expires_2027_03_alert_in	Caduca el 2027-03 · avís d’aquí a 7 dies
+ors_sachets_batch_b04	Sobres d’SRO · lot B04
+expires_2026_11_near_expiry	Caduca el 2026-11 · franja «a prop de caducar» a Llibres
+shop_bookkeeping_only_not_drugs	Només comptabilitat de la botiga — no és compliment de la llei del medicament.
+batch_on_buy	Lot a la compra
+record_batch_and_expiry_when	Registra el lot i la caducitat quan arriba la mercaderia.
+near_expiry_alerts	Avisos de caducitat propera
+books_and_sell_can_hint	Llibres i Venda poden avisar abans que passi la data.
+owner_practice	Pràctica del propietari
+fefo_hints_and_rx_notes	Els suggeriments FEFO i les notes de recepta els segueixes tu — Tabiyat registra el que hi introdueixes.
+n_5_khata	5 · LLIBRETA DE DEUTES
+customer_credit_and_supplier_dues	Crèdit de clients i deutes amb proveïdors en un sol llibre de parts.
+mehta_clinic_customer	Clínica Mehta · Client
+due_from_earlier	Deute anterior
+today_s_sale_due	+ venda d’avui (a deure)
+balance	Saldo
+settle_later_part_cash_part	Liquida més tard — una part en efectiu, una part per UPI. Els pagaments a proveïdors comparteixen la mateixa pantalla de Parts.
+due_on_the_bill	Pendent del tiquet
+leave_a_balance_on_khata	Deixa un saldo a la llibreta sense una aplicació de comptabilitat a part.
+supplier_buys_too	També les compres a proveïdors
+who_you_owe_updates_when	El que deus s’actualitza quan arriba la mercaderia.
+auditable	Verificable
+who_when_and_how_much	Qui, quan i quant queda al llibre del dia.
+n_6_internet_down	6 · S’HA CAIGUT INTERNET?
+the_internet_drops_the_counter	Internet cau. La caixa continua venent.
+router_no_internet	Encaminador: sense internet
+main_counter_selling_and_settling	Caixa principal: ven i cobra
+second_till_joined_on_your	Segona caixa: connectada a la teva pròpia wifi
+books_live_on_the_shop	Els llibres són als dispositius de la botiga
+when_the_internet_drops_nothing	Quan cau internet, res del taulell de la farmàcia no l’espera.
+one_server_lan_clients	Un servidor, clients LAN
+extra_tills_share_the_same	Les caixes addicionals comparteixen els mateixos llibres per la xarxa de la botiga.
+n_7_free_forever_locally	7 · GRATIS PER SEMPRE EN LOCAL
+free_forever_on_your_devices	Gratis per sempre als teus dispositius.
+no_per_bill_charge	Sense cost per tiquet
+no_fee_per_sale_medicine	Sense cost per venda, medicament, caixa o PIN de personal en la instal·lació local.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	El mateix Tabiyat al telèfon i a la caixa de l’ordinador.
+optional_kumkaj_cloud	Kumkaj Cloud opcional
+yearly_steady_6k_swift_12k	Anual: Steady ₹6k · Swift ₹14k · Priority ₹28k sense impostos (o pressupost personalitzat). Compra a /shop.
+n_8_start	8 · COMENÇA
+put_tabiyat_on_the_counter	Posa Tabiyat al taulell.
+download_free_or_whatsapp_for	Baixa’l gratis o escriu-nos per WhatsApp per a una demostració adaptada a la teva farmàcia i a la teva ciutat.
+privacy	Privadesa
+terms	Condicions
+cancellation	Cancel·lació
+cloud_shop	Botiga del núvol
+account	Compte
+chapter_counter_sell	Venda a la caixa
+chapter_barcode_salt	Codi de barres i principi actiu
+chapter_batch_expiry	Lot i caducitat
+chapter_khata	Llibreta de deutes
+chapter_extra_till	Caixa addicional
+chapter_offline	Sense connexió
+chapter_start	Inici
+bill_selling	Venent
+bill_settle	Cobrament
+bill_paid	Pagada
+bill_next_line	Toca per afegir la línia següent
+bill_settle_hint	Toca per cobrar — efectiu o UPI
+bill_upi_paid	UPI ₹ 162 · pagat
+bill_paid_line	Pagat · llibre del dia actualitzat
+lan_eyebrow	6 · CAIXA ADDICIONAL
+lan_title	Una altra caixa a la wifi de la botiga.
+cta_installers_note	Els instal·ladors apareixeran aquí quan cadascun superi la prova d’instal·lació en una màquina neta. Mentrestant, demana una demostració per WhatsApp.
+cta_whatsapp_soon	La línia de demostració de WhatsApp obrirà aviat. El teu missatge dirà: «{message}».
+acct_page_title	Compte — Tabiyat
+acct_lede	Un sol compte per al web i les aplicacions — el mateix formulari tant si ets nou com si tornes.
+acct_email	Correu electrònic
+acct_name_optional	Nom (opcional)
+acct_password	Contrasenya
+acct_continue	Continua
+acct_forgot	Has oblidat la contrasenya?
+acct_reset_hint	T’enviarem un enllaç de restabliment per correu. Fes servir la mateixa adreça amb què et vas registrar.
+acct_send_reset	Envia l’enllaç de restabliment
+acct_cancel	Anul·la
+acct_or_continue	o continua amb
+acct_phone	Telèfon
+acct_mobile	Número de mòbil
+acct_send_sms	Envia el codi per SMS
+acct_sms_code	Codi SMS
+acct_sms_expired	La sessió d'SMS ha caducat: demaneu un codi nou.
+acct_auth_timeout	No s’ha pogut connectar amb els serveis d’inici de sessió. Comprova la connexió a internet i actualitza la pàgina.
+acct_confirm_code	Confirma el codi
+acct_signed_in	Sessió iniciada
+acct_signed_in_as	Sessió iniciada com a
+acct_status	Estat
+acct_sign_in_methods	Mètodes d’inici de sessió
+acct_cloud_username	Nom d’usuari al núvol
+acct_plan	Pla
+acct_resend_verify	Torna a enviar el correu de verificació
+acct_sign_out	Tanca la sessió
+acct_current_password	Contrasenya actual
+acct_email_for_password	Correu per iniciar la sessió amb contrasenya
+acct_new_password	Contrasenya nova
+acct_confirm_new_password	Confirma la contrasenya nova
+acct_add_way	Afegeix una altra manera d’iniciar la sessió
+acct_link_hint	Vincula diversos mètodes al mateix compte per poder recuperar l’accés si un falla.
+acct_link_google	Vincula Google
+acct_link_microsoft	Vincula Microsoft
+acct_link_github	Vincula GitHub
+acct_link_phone	Vincula el telèfon
+acct_send_sms_link	Envia un SMS per vincular
+acct_confirm_link_phone	Confirma i vincula el telèfon
+shop_page_title	Botiga — Tabiyat
+shop_lede	Plans anuals al núvol — els impostos s’afegeixen en pagar. L’aplicació Tabiyat completa als teus dispositius continua gratis per sempre, sense anuncis.
+shop_cart	Cistella
+shop_cart_empty_hint	La cistella és buida. Afegeix Steady, Swift o Priority.
+shop_checkout	Finalitza la compra
+shop_clear	Buida
+shop_checkout_hint	En finalitzar la compra, primer inicies la sessió a Compte i després comença el pagament.
+acct_billing_hint	Plans anuals — la passarel·la de pagament afegeix els impostos en pagar. L’ús local continua gratis per sempre. El pla personalitzat és amb pressupost (pot ser inferior a Steady o superior a Priority).
+shop_cloud_plans	Plans del núvol
+acct_federated	Inici de sessió federat
+acct_err_invalid_email	Introdueix una adreça electrònica vàlida.
+acct_err_weak_password	Fes servir una contrasenya d’almenys 6 caràcters.
+acct_err_wrong_password	Contrasenya incorrecta.
+acct_err_invalid_credential	El correu o la contrasenya no són correctes.
+acct_err_popup_closed	S’ha tancat la finestra d’inici de sessió.
+acct_err_popup_cancelled	S’ha cancel·lat l’inici de sessió.
+acct_err_unauthorized_domain	Aquest domini no està autoritzat per a Firebase Auth.
+acct_err_method_disabled	Aquest mètode d’inici de sessió encara no està activat.
+acct_err_too_many	Massa intents. Torna-ho a provar més tard.
+acct_err_phone_format	Fes servir el número de telèfon complet amb el prefix del país (p. ex. +91…).
+acct_err_sms_code	Aquest codi SMS és incorrecte o ha caducat.
+acct_err_no_account	No hi ha cap compte amb aquest correu. Continua per crear-ne un o fes servir un altre mètode.
+acct_err_recent_login	Per seguretat, torna a iniciar la sessió i després repeteix aquest canvi.
+acct_err_credential_in_use	Aquest mètode d’inici de sessió ja el fa servir un altre compte.
+acct_err_email_in_use	Aquest correu ja el fa servir un altre compte.
+acct_err_already_linked	Aquest mètode ja està vinculat a aquest compte.
+acct_err_exists_other_method	Ja existeix un compte amb aquest correu que fa servir un altre mètode d’inici de sessió. Inicia la sessió primer amb aquell mètode i després vincula aquest des de la pàgina del teu compte.
+acct_err_generic	Alguna cosa ha anat malament.
+acct_method_password	Correu i contrasenya
+acct_pw_hint_change	Canvia la contrasenya. Ho confirmaràs amb l’actual.
+acct_pw_hint_add	Afegeix una contrasenya per poder iniciar la sessió també amb el correu (útil si un proveïdor no està disponible).
+acct_pw_change	Canvia la contrasenya
+acct_pw_add	Afegeix una contrasenya
+acct_billing_off	La facturació encara no està activada a l’API del núvol.
+price_quote	Pressupost
+price_per_year	₹{amount}/any sense impostos
+acct_pay_received	Pagament rebut — actualitzem el teu pla…
+acct_pay_declined	El pagament s’ha rebutjat o ha fallat
+acct_pay_failed_detail	{detail}. El teu pla no ha canviat.
+acct_checkout_closed	S’ha tancat la compra — no s’ha completat cap pagament. El teu pla no ha canviat.
+acct_checkout_failed	La compra ha fallat
+acct_pay_with	Paga amb {provider}
+acct_plan_until	{plan} · fins al {date}
+acct_unavailable	No disponible
+acct_continue_hint	Continua amb el correu, un proveïdor o el telèfon.
+acct_signed_in_fallback	(sessió iniciada)
+acct_email_verified	Correu verificat
+acct_email_unverified	El correu encara no està verificat — revisa la safata d’entrada
+acct_signed_in_phone	Sessió iniciada amb el telèfon
+acct_none_listed	Encara no n’hi ha cap
+acct_signed_in_status	Has iniciat la sessió.
+acct_created	Compte creat. Revisa el correu per verificar-lo quan puguis.
+acct_reset_sent	Si hi ha un compte amb aquest correu, l’enllaç de restabliment és de camí. Revisa la safata d’entrada.
+acct_another_method	un altre mètode
+acct_exists_via	Ja existeix un compte per a {email} amb {method}. Inicia la sessió primer d’aquesta manera i després vincula aquest proveïdor des de la pàgina del teu compte.
+acct_enter_current_pw	Introdueix la contrasenya actual.
+acct_relogin_retry	Tanca la sessió, torna-la a iniciar i torna-ho a provar.
+acct_pw_mismatch	La contrasenya nova i la confirmació no coincideixen.
+acct_pw_updated	Contrasenya actualitzada.
+acct_enter_email_pw	Introdueix un correu per iniciar la sessió amb contrasenya.
+acct_pw_added	Contrasenya afegida. Ara també pots iniciar la sessió amb el correu.
+acct_method_linked	Mètode d’inici de sessió vinculat.
+acct_phone_linked	Telèfon vinculat a aquest compte.
+acct_verify_sent	Correu de verificació enviat — revisa la safata d’entrada.
+shop_pricing_soon	Preus aviat
+shop_request_quote	Demana un pressupost
+shop_add_to_cart	Afegeix a la cistella
+shop_notify_later	Avisa’m més tard
+shop_included	Inclòs
+shop_in_cart	{plan} és a la teva cistella.
+shop_remove	Elimina
+shop_cart_is_empty	La cistella és buida.
+shop_prices_unpublished	Els preus d’autoservei d’aquest producte encara no s’han publicat. Demana un pressupost personalitzat o torna més tard.
+shop_cart_cleared	Cistella buidada.
+plan_free_title	Gratis per sempre
+plan_free_blurb	El producte local complet als teus dispositius. Sense quota de núvol.
+plan_steady_blurb	Núvol actiu · 10 GB · amplada de banda menor
+plan_swift_blurb	Núvol actiu · 25 GB · amplada de banda mitjana
+plan_priority_blurb	Núvol actiu · 50 GB · la màxima amplada de banda estàndard
+plan_custom_title	Personalitzat
+plan_custom_blurb	Quota i amplada de banda acordades. El pressupost pot ser inferior a Steady o superior a Priority.
+boot_loading	S’està carregant…
+boot_starting	S’està iniciant…
+boot_reload	Torna a carregar
+boot_slow	Amb una connexió lenta pot trigar una mica més.
+boot_load_failed	No s’ha pogut carregar aquesta pàgina. Comprova la connexió.
+boot_start_failed	Aquesta pàgina no s’ha pogut iniciar.
+boot_no_webgl	Aquesta pàgina necessita WebGL, que està desactivat en aquest navegador.
+lang_search_placeholder	Cerca entre {n} llengües…
+lang_search_label	Cerca llengües
+lang_no_match	Cap coincidència

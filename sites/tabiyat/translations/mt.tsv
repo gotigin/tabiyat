@@ -1,0 +1,237 @@
+# Maltese — Malti (mt). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Eżempju
+download_free	Niżżel b’xejn
+whatsapp_for_a_demo	Dimostrazzjoni fuq WhatsApp
+free_on_android_windows_and	B’xejn fuq Android, Windows u Linux.
+the_pharmacy_counter	il-kawnter tal-ispiżerija
+pharmacy_counter	Kawnter tal-ispiżerija
+tabiyat_the_pharmacy_counter	TABIYAT · IL-KAWNTER TAL-ISPIŻERIJA
+pharmacy_counter_offline_your_books	Kawnter tal-ispiżerija. Mhux konness. Il-kotba tiegħek.
+medicines_barcode_and_salt_search	Mediċini, tfittxija bil-kodiċi tal-virgi u bis-sustanza attiva, lott u skadenza għall-kotba tiegħek — fuq l-apparat tiegħek. Marki tas-sid biss; qatt konformità finta mal-liġi tal-mediċini.
+tap_the_bill_to_walk	Agħfas fuq ir-riċevuta biex tgħaddi minn bejgħ fil-kaxxa
+cash_memo	Riċevuta tal-kontanti
+ready	Lest
+total	Totali
+tap_to_add_the_first	Agħfas biex iżżid l-ewwel mediċina
+example_pharmacy_lines_not_a	Linji ta’ eżempju minn spiżerija, mhux kaxxa vera. Tabiyat jimxi fl-istess triq: bejgħ → saldu → ktieb tal-ġurnata.
+n_2_counter_sell	2 · BEJGĦ FIL-KAXXA
+medicine_quantity_pay_three_taps	Mediċina, kwantità, ħlas — tliet daqqiet.
+upi_qr_ready	QR tal-UPI lest
+example_bill	Riċevuta ta’ eżempju
+fast_counter_billing	Ħlas mgħaġġel fil-kawnter
+add_the_line_set_the	Żid il-linja, issettja l-kwantità, issaldja — kontanti, UPI jew maqsum.
+gst_tax_invoice_or_cash	Fattura tat-taxxa GST jew riċevuta tal-kontanti
+the_bill_lane_you_need	It-tip ta’ dokument li jeħtieġ il-bejgħ.
+day_book_follows	Il-ktieb tal-ġurnata jsegwi
+every_tender_lands_in_books	Kull ħlas jidħol fil-Kotba meta tagħlaq il-bejgħ.
+n_3_barcode_salt	3 · KODIĊI TAL-VIRGI U SUSTANZA ATTIVA
+scan_the_barcode_or_find	Skennja l-kodiċi tal-virgi — jew sibha bis-sustanza attiva.
+search	Fittex
+composition_paracetamol_strip_of_10	Kompożizzjoni: paraċetamol · strixxa ta’ 10
+salt_amoxicillin	Sustanza attiva: amoxicillin
+ranks_barcode_name_and_composition	Jikklassifika l-kodiċi tal-virgi, l-isem u l-kompożizzjoni flimkien.
+wedge_scanner_or_type_enter	Skaner tat-tastiera jew Enter — il-linja tidħol fir-riċevuta.
+barcode_first	L-ewwel il-kodiċi tal-virgi
+scan_or_paste_the_code	Skennja jew waħħal il-kodiċi; tidher il-qbil mill-katalgu.
+salt_composition	Sustanza attiva / kompożizzjoni
+type_the_salt_when_the	Ikteb is-sustanza attiva meta l-klijent ma jsemmix l-isem tad-ditta.
+owner_rx_schedule_h_flags	Marki tas-sid: riċetta / Schedule H
+reminders_you_set_not_a	Tfakkiriet li tissettja int — mhux reġistru statutorju, mhux parir mediku.
+n_4_batch_expiry	4 · LOTT U SKADENZA
+batch_and_expiry_on_your	Lott u skadenza fil-kotba tiegħek — twissijiet għas-sid.
+buy_batch_a12	Xiri · lott A12
+expires_2027_03_alert_in	Jiskadi 2027-03 · twissija fi 7 ijiem
+ors_sachets_batch_b04	Qratas tal-ORS · lott B04
+expires_2026_11_near_expiry	Jiskadi 2026-11 · strixxa “qrib l-iskadenza” fil-Kotba
+shop_bookkeeping_only_not_drugs	Kontabilità tal-ħanut biss — mhux konformità mal-liġi tal-mediċini.
+batch_on_buy	Lott fuq ix-xiri
+record_batch_and_expiry_when	Irreġistra l-lott u l-iskadenza meta tasal il-merkanzija.
+near_expiry_alerts	Twissijiet ta’ skadenza qrib
+books_and_sell_can_hint	Il-Kotba u l-Bejgħ jistgħu javżawk qabel tgħaddi d-data.
+owner_practice	Prattika tas-sid
+fefo_hints_and_rx_notes	Is-suġġerimenti FEFO u n-noti tar-riċetti huma tiegħek biex issegwihom — Tabiyat jirreġistra dak li ddaħħal.
+n_5_khata	5 · KTIEB TAD-DJUN
+customer_credit_and_supplier_dues	Kreditu tal-klijenti u djun mal-fornituri f’ktieb wieħed tal-partijiet.
+mehta_clinic_customer	Klinika Mehta · Klijent
+due_from_earlier	Dejn minn qabel
+today_s_sale_due	+ il-bejgħ tal-lum (bid-dejn)
+balance	Bilanċ
+settle_later_part_cash_part	Saldja aktar tard — parti kontanti, parti UPI. Id-djun mal-fornituri jaqsmu l-istess skrin tal-Partijiet.
+due_on_the_bill	Dejn fuq ir-riċevuta
+leave_a_balance_on_khata	Ħalli bilanċ fil-ktieb tad-djun mingħajr app separata għall-kontabilità.
+supplier_buys_too	Ix-xiri mill-fornituri wkoll
+who_you_owe_updates_when	Id-djun tiegħek jiġu aġġornati meta tasal il-merkanzija.
+auditable	Verifikabbli
+who_when_and_how_much	Min, meta u kemm jibqgħu fil-ktieb tal-ġurnata.
+n_6_internet_down	6 · L-INTERNET WAQA’?
+the_internet_drops_the_counter	L-internet jaqa’. Il-kaxxa tibqa’ tbigħ.
+router_no_internet	Router: l-ebda internet
+main_counter_selling_and_settling	Kaxxa prinċipali: tbigħ u tissaldja
+second_till_joined_on_your	It-tieni kaxxa: magħquda fuq il-Wi-Fi tiegħek stess
+books_live_on_the_shop	Il-kotba jinsabu fuq l-apparat tal-ħanut
+when_the_internet_drops_nothing	Meta l-internet jaqa’, xejn fil-kawnter tal-ispiżerija ma jistennieh.
+one_server_lan_clients	Server wieħed, klijenti LAN
+extra_tills_share_the_same	Kaxxi żejda jaqsmu l-istess kotba fuq in-netwerk tal-ħanut.
+n_7_free_forever_locally	7 · B’XEJN GĦAL DEJJEM LOKALMENT
+free_forever_on_your_devices	B’xejn għal dejjem fuq l-apparat tiegħek.
+no_per_bill_charge	L-ebda ħlas għal kull riċevuta
+no_fee_per_sale_medicine	L-ebda tariffa għal kull bejgħ, mediċina, kaxxa jew PIN tal-impjegat fuq l-installazzjoni lokali.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	L-istess Tabiyat fuq il-mowbajl u fuq il-kaxxa tal-kompjuter.
+optional_kumkaj_cloud	Kumkaj Cloud mhux obbligatorju
+yearly_steady_6k_swift_12k	Annwali Steady ₹6k · Swift ₹14k · Priority ₹28k mingħajr taxxa (jew kwotazzjoni personalizzata). Ixtri minn /shop.
+n_8_start	8 · IBDA
+put_tabiyat_on_the_counter	Poġġi Tabiyat fuq il-kawnter.
+download_free_or_whatsapp_for	Niżżlu b’xejn, jew ibgħatilna fuq WhatsApp għal dimostrazzjoni skont l-ispiżerija u l-belt tiegħek.
+privacy	Privatezza
+terms	Termini
+cancellation	Kanċellazzjoni
+cloud_shop	Ħanut tal-cloud
+account	Kont
+chapter_counter_sell	Bejgħ fil-kaxxa
+chapter_barcode_salt	Kodiċi tal-virgi u sustanza attiva
+chapter_batch_expiry	Lott u skadenza
+chapter_khata	Ktieb tad-djun
+chapter_extra_till	Kaxxa żejda
+chapter_offline	Mhux konness
+chapter_start	Bidu
+bill_selling	Qed jinbiegħ
+bill_settle	Saldu
+bill_paid	Imħallsa
+bill_next_line	Agħfas biex iżżid il-linja li jmiss
+bill_settle_hint	Agħfas biex tissaldja — kontanti jew UPI
+bill_upi_paid	UPI ₹ 162 · imħallas
+bill_paid_line	Imħallas · ktieb tal-ġurnata aġġornat
+lan_eyebrow	6 · KAXXA ŻEJDA
+lan_title	Kaxxa oħra fuq il-Wi-Fi tal-ħanut.
+cta_installers_note	L-installaturi jitpoġġew hawn hekk kif kull wieħed jgħaddi minn installazzjoni fuq magna nadifa. Sa dakinhar, itlob dimostrazzjoni fuq WhatsApp.
+cta_whatsapp_soon	Il-linja tad-dimostrazzjoni fuq WhatsApp tiftaħ dalwaqt. Il-messaġġ tiegħek se jgħid: “{message}”.
+acct_page_title	Kont — Tabiyat
+acct_lede	Kont wieħed għas-sit u l-apps — l-istess formola kemm jekk int ġdid kif ukoll jekk qed terġa’ lura.
+acct_email	Imejl
+acct_name_optional	Isem (mhux obbligatorju)
+acct_password	Kelma tal-passaġġ
+acct_continue	Kompli
+acct_forgot	Insejt il-kelma tal-passaġġ?
+acct_reset_hint	Nibagħtulek link għar-reset bl-imejl. Uża l-istess indirizz li rreġistrajt bih.
+acct_send_reset	Ibgħat link għar-reset
+acct_cancel	Ikkanċella
+acct_or_continue	jew kompli permezz ta’
+acct_phone	Telefon
+acct_mobile	Numru tal-mowbajl
+acct_send_sms	Ibgħat kodiċi SMS
+acct_sms_code	Kodiċi SMS
+acct_sms_expired	Is-sessjoni tal-SMS skadiet — itlob kodiċi ġdid.
+acct_auth_timeout	Ma setgħux jintlaħqu s-servizzi tad-dħul. Iċċekkja l-konnessjoni tal-internet tiegħek u aġġorna l-paġna.
+acct_confirm_code	Ikkonferma l-kodiċi
+acct_signed_in	Dħalt
+acct_signed_in_as	Dħalt bħala
+acct_status	Stat
+acct_sign_in_methods	Metodi ta’ dħul
+acct_cloud_username	Isem tal-utent fil-cloud
+acct_plan	Pjan
+acct_resend_verify	Erġa’ ibgħat l-imejl tal-verifika
+acct_sign_out	Oħroġ
+acct_current_password	Kelma tal-passaġġ attwali
+acct_email_for_password	Imejl għad-dħul bil-kelma tal-passaġġ
+acct_new_password	Kelma tal-passaġġ ġdida
+acct_confirm_new_password	Ikkonferma l-kelma tal-passaġġ il-ġdida
+acct_add_way	Żid mod ieħor biex tidħol
+acct_link_hint	Orbot diversi metodi mal-istess kont biex tkun tista’ terġa’ tidħol jekk wieħed ifalli.
+acct_link_google	Orbot Google
+acct_link_microsoft	Orbot Microsoft
+acct_link_github	Orbot GitHub
+acct_link_phone	Orbot it-telefon
+acct_send_sms_link	Ibgħat SMS biex torbot
+acct_confirm_link_phone	Ikkonferma u orbot it-telefon
+shop_page_title	Ħanut — Tabiyat
+shop_lede	Pjanijiet annwali tal-cloud — it-taxxa tiżdied mal-ħlas. L-app sħiħa ta’ Tabiyat fuq l-apparat tiegħek tibqa’ b’xejn għal dejjem, mingħajr reklami.
+shop_cart	Karrettun
+shop_cart_empty_hint	Il-karrettun tiegħek huwa vojt. Żid Steady, Swift jew Priority.
+shop_checkout	Ħallas
+shop_clear	Battal
+shop_checkout_hint	Il-ħlas l-ewwel jdaħħlek fil-Kont, imbagħad jibda l-pagament.
+acct_billing_hint	Pjanijiet annwali — it-taxxa jżidha l-gateway mal-ħlas. L-użu lokali jibqa’ b’xejn għal dejjem. Il-pjan personalizzat huwa b’kwotazzjoni (jista’ jkun inqas minn Steady jew aktar minn Priority).
+shop_cloud_plans	Pjanijiet tal-cloud
+acct_federated	Dħul federat
+acct_err_invalid_email	Daħħal indirizz tal-imejl validu.
+acct_err_weak_password	Uża kelma tal-passaġġ ta’ mill-inqas 6 karattri.
+acct_err_wrong_password	Kelma tal-passaġġ ħażina.
+acct_err_invalid_credential	L-imejl jew il-kelma tal-passaġġ huma ħżiena.
+acct_err_popup_closed	It-tieqa tad-dħul ingħalqet.
+acct_err_popup_cancelled	Id-dħul ġie kkanċellat.
+acct_err_unauthorized_domain	Dan id-dominju mhuwiex awtorizzat għal Firebase Auth.
+acct_err_method_disabled	Dak il-metodu ta’ dħul għadu mhux attivat.
+acct_err_too_many	Wisq tentattivi. Erġa’ pprova aktar tard.
+acct_err_phone_format	Uża n-numru tat-telefon sħiħ bil-kodiċi tal-pajjiż (eż. +91…).
+acct_err_sms_code	Dak il-kodiċi SMS huwa ħażin jew skada.
+acct_err_no_account	M’hemm l-ebda kont b’dak l-imejl. Kompli biex toħloq wieħed, jew uża metodu ieħor.
+acct_err_recent_login	Għal raġunijiet ta’ sigurtà, erġa’ idħol, imbagħad erġa’ pprova din il-bidla.
+acct_err_credential_in_use	Dak il-metodu ta’ dħul diġà qed jintuża minn kont ieħor.
+acct_err_email_in_use	Dak l-imejl diġà qed jintuża minn kont ieħor.
+acct_err_already_linked	Dak il-metodu diġà marbut ma’ dan il-kont.
+acct_err_exists_other_method	Diġà jeżisti kont b’dan l-imejl b’metodu ta’ dħul differenti. L-ewwel idħol b’dak il-metodu, imbagħad orbot dan mill-paġna tal-kont tiegħek.
+acct_err_generic	Xi ħaġa marret ħażin.
+acct_method_password	Imejl u kelma tal-passaġġ
+acct_pw_hint_change	Biddel il-kelma tal-passaġġ tiegħek. Se tikkonferma bil-kelma attwali.
+acct_pw_hint_add	Żid kelma tal-passaġġ biex tkun tista’ tidħol ukoll bl-imejl (utli jekk fornitur ma jkunx disponibbli).
+acct_pw_change	Biddel il-kelma tal-passaġġ
+acct_pw_add	Żid kelma tal-passaġġ
+acct_billing_off	Il-ħlas għadu mhux attivat fuq l-API tal-cloud.
+price_quote	Kwotazzjoni
+price_per_year	₹{amount}/sena mingħajr taxxa
+acct_pay_received	Il-ħlas wasal — qed naġġornaw il-pjan tiegħek…
+acct_pay_declined	Il-ħlas ġie miċħud jew falla
+acct_pay_failed_detail	{detail}. Il-pjan tiegħek ma nbidilx.
+acct_checkout_closed	Il-ħlas ingħalaq — l-ebda pagament ma tlesta. Il-pjan tiegħek baqa’ l-istess.
+acct_checkout_failed	Il-ħlas falla
+acct_pay_with	Ħallas permezz ta’ {provider}
+acct_plan_until	{plan} · sa {date}
+acct_unavailable	Mhux disponibbli
+acct_continue_hint	Kompli bl-imejl, b’fornitur jew bit-telefon.
+acct_signed_in_fallback	(dħalt)
+acct_email_verified	Imejl ivverifikat
+acct_email_unverified	L-imejl għadu mhux ivverifikat — iċċekkja l-kaxxa tal-posta
+acct_signed_in_phone	Dħalt bit-telefon
+acct_none_listed	Għad m’hemm xejn
+acct_signed_in_status	Dħalt.
+acct_created	Il-kont inħoloq. Iċċekkja l-imejl biex tivverifikah meta tista’.
+acct_reset_sent	Jekk hemm kont għal dak l-imejl, link għar-reset qiegħed fi triqtu. Iċċekkja l-kaxxa tal-posta.
+acct_another_method	metodu ieħor
+acct_exists_via	Kont għal {email} diġà jeżisti permezz ta’ {method}. L-ewwel idħol b’dak il-mod, imbagħad orbot dan il-fornitur mill-paġna tal-kont tiegħek.
+acct_enter_current_pw	Daħħal il-kelma tal-passaġġ attwali.
+acct_relogin_retry	Oħroġ u erġa’ idħol, imbagħad erġa’ pprova.
+acct_pw_mismatch	Il-kelma tal-passaġġ il-ġdida u l-konferma ma jaqblux.
+acct_pw_updated	Il-kelma tal-passaġġ ġiet aġġornata.
+acct_enter_email_pw	Daħħal imejl biex tużah għad-dħul bil-kelma tal-passaġġ.
+acct_pw_added	Il-kelma tal-passaġġ ġiet miżjuda. Issa tista’ tidħol ukoll bl-imejl.
+acct_method_linked	Il-metodu ta’ dħul ġie marbut.
+acct_phone_linked	It-telefon ġie marbut ma’ dan il-kont.
+acct_verify_sent	L-imejl tal-verifika ntbagħat — iċċekkja l-kaxxa tal-posta.
+shop_pricing_soon	Il-prezzijiet dalwaqt
+shop_request_quote	Itlob kwotazzjoni
+shop_add_to_cart	Żid mal-karrettun
+shop_notify_later	Avżani aktar tard
+shop_included	Inkluż
+shop_in_cart	{plan} jinsab fil-karrettun tiegħek.
+shop_remove	Neħħi
+shop_cart_is_empty	Il-karrettun huwa vojt.
+shop_prices_unpublished	Il-prezzijiet għax-xiri dirett għal dan il-prodott għadhom mhux ippubblikati. Itlob kwotazzjoni personalizzata jew erġa’ ara aktar tard.
+shop_cart_cleared	Il-karrettun ġie żvojtat.
+plan_free_title	B’xejn għal dejjem
+plan_free_blurb	Il-prodott lokali sħiħ fuq l-apparat tiegħek. L-ebda tariffa tal-cloud.
+plan_steady_blurb	Cloud attiv · 10 GB · wisa’ tal-banda iżgħar
+plan_swift_blurb	Cloud attiv · 25 GB · wisa’ tal-banda medju
+plan_priority_blurb	Cloud attiv · 50 GB · l-ogħla wisa’ tal-banda standard
+plan_custom_title	Personalizzat
+plan_custom_blurb	Kwota u wisa’ tal-banda miftiehma. Il-kwotazzjoni tista’ tkun inqas minn Steady jew aktar minn Priority.
+boot_loading	Qed jitgħabba…
+boot_starting	Qed jibda…
+boot_reload	Erġa’ għabbi
+boot_slow	B’konnessjoni bil-mod, it-tagħbija tista’ ddum ftit aktar.
+boot_load_failed	Din il-paġna ma setgħetx titgħabba. Iċċekkja l-konnessjoni.
+boot_start_failed	Din il-paġna ma setgħetx tibda.
+boot_no_webgl	Din il-paġna teħtieġ WebGL, li huwa mitfi f’dan il-browser.
+lang_search_placeholder	Fittex fost {n}-il lingwa…
+lang_search_label	Fittex il-lingwi
+lang_no_match	Xejn ma jaqbel

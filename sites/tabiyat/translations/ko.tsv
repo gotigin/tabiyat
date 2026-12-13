@@ -1,0 +1,237 @@
+# Korean — 한국어 (ko). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	예시
+download_free	무료 다운로드
+whatsapp_for_a_demo	WhatsApp으로 데모 요청
+free_on_android_windows_and	Android, Windows, Linux에서 무료.
+the_pharmacy_counter	약국 카운터
+pharmacy_counter	약국 카운터
+tabiyat_the_pharmacy_counter	TABIYAT · 약국 카운터
+pharmacy_counter_offline_your_books	약국 카운터. 오프라인. 내 장부.
+medicines_barcode_and_salt_search	의약품, 바코드와 성분 검색, 내 장부를 위한 로트와 유통기한 — 내 기기에서. 약국 주인을 위한 표시일 뿐이며, 약사법 준수를 흉내 내지 않습니다.
+tap_the_bill_to_walk	영수증을 탭해 카운터 판매를 따라가 보세요
+cash_memo	현금 영수증
+ready	완료
+total	합계
+tap_to_add_the_first	탭해서 첫 의약품 추가
+example_pharmacy_lines_not_a	약국 예시 내역이며 실제 계산대가 아닙니다. Tabiyat도 같은 흐름을 따릅니다: 판매 → 정산 → 일계장.
+n_2_counter_sell	2 · 카운터 판매
+medicine_quantity_pay_three_taps	의약품, 수량, 결제 — 탭 세 번.
+upi_qr_ready	UPI QR 준비됨
+example_bill	영수증 예시
+fast_counter_billing	빠른 카운터 계산
+add_the_line_set_the	줄을 추가하고, 수량을 정하고, 정산 — 현금, UPI 또는 분할.
+gst_tax_invoice_or_cash	GST 세금계산서 또는 현금 영수증
+the_bill_lane_you_need	판매에 필요한 영수증 종류를 고르세요.
+day_book_follows	일계장도 함께
+every_tender_lands_in_books	판매를 마치면 모든 결제가 장부에 들어갑니다.
+n_3_barcode_salt	3 · 바코드와 성분
+scan_the_barcode_or_find	바코드를 스캔하거나 — 성분으로 찾으세요.
+search	검색
+composition_paracetamol_strip_of_10	성분: 파라세타몰 · 10정 1판
+salt_amoxicillin	성분: 아목시실린
+ranks_barcode_name_and_composition	바코드, 이름, 성분을 함께 순위를 매깁니다.
+wedge_scanner_or_type_enter	스캐너를 쓰거나 입력 후 Enter — 그 줄이 영수증에 들어갑니다.
+barcode_first	바코드 우선
+scan_or_paste_the_code	코드를 스캔하거나 붙여 넣으면 카탈로그에서 일치하는 품목이 나옵니다.
+salt_composition	성분 / 조성
+type_the_salt_when_the	손님이 말한 것이 상품명이 아닐 때는 성분을 입력하세요.
+owner_rx_schedule_h_flags	약국 주인의 처방 / Schedule H 표시
+reminders_you_set_not_a	직접 설정하는 알림 — 법정 대장도, 의학적 조언도 아닙니다.
+n_4_batch_expiry	4 · 로트와 유통기한
+batch_and_expiry_on_your	장부에 로트와 유통기한 — 약국 주인에게 알림.
+buy_batch_a12	매입 · 로트 A12
+expires_2027_03_alert_in	2027-03 만료 · 7일 후 알림
+ors_sachets_batch_b04	ORS 경구 수액 · 로트 B04
+expires_2026_11_near_expiry	2026-11 만료 · 장부에 만료 임박 띠
+shop_bookkeeping_only_not_drugs	매장 장부 관리용일 뿐 — 약사법 준수가 아닙니다.
+batch_on_buy	매입 시 로트
+record_batch_and_expiry_when	입고될 때 로트와 유통기한을 기록하세요.
+near_expiry_alerts	만료 임박 알림
+books_and_sell_can_hint	날짜가 지나기 전에 장부와 판매 화면이 미리 알려 줍니다.
+owner_practice	약국 주인의 운영 방식
+fefo_hints_and_rx_notes	선만료 선출고(FEFO) 안내와 처방 메모를 따를지는 주인이 정합니다 — Tabiyat는 입력한 내용을 기록할 뿐입니다.
+n_5_khata	5 · 외상 장부
+customer_credit_and_supplier_dues	고객 외상과 공급업체 미지급금을 하나의 거래처 장부에.
+mehta_clinic_customer	메타 클리닉 · 고객
+due_from_earlier	이전 미수금
+today_s_sale_due	+ 오늘 판매 (외상)
+balance	잔액
+settle_later_part_cash_part	나중에 정산 — 일부는 현금, 일부는 UPI. 공급업체 미지급금도 같은 거래처 화면에 있습니다.
+due_on_the_bill	영수증 미수금
+leave_a_balance_on_khata	별도 장부 앱 없이 외상 장부에 잔액을 남기세요.
+supplier_buys_too	공급업체 매입도
+who_you_owe_updates_when	입고되면 갚아야 할 곳이 갱신됩니다.
+auditable	감사 가능
+who_when_and_how_much	누가, 언제, 얼마나가 일계장에 남습니다.
+n_6_internet_down	6 · 인터넷이 끊겼나요?
+the_internet_drops_the_counter	인터넷이 끊겨도 카운터는 계속 판매합니다.
+router_no_internet	공유기: 인터넷 없음
+main_counter_selling_and_settling	메인 카운터: 판매하고 정산 중
+second_till_joined_on_your	두 번째 계산대: 매장 Wi-Fi로 연결됨
+books_live_on_the_shop	장부는 매장 기기에
+when_the_internet_drops_nothing	인터넷이 끊겨도 약국 카운터의 어떤 것도 기다리지 않습니다.
+one_server_lan_clients	서버 하나, LAN 클라이언트
+extra_tills_share_the_same	추가 계산대는 매장 네트워크로 같은 장부를 함께 씁니다.
+n_7_free_forever_locally	7 · 로컬에서는 평생 무료
+free_forever_on_your_devices	내 기기에서 평생 무료.
+no_per_bill_charge	영수증당 요금 없음
+no_fee_per_sale_medicine	로컬 설치에서는 판매, 의약품, 계산대, 직원 PIN당 요금이 없습니다.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	휴대폰에서도 데스크톱 계산대에서도 같은 Tabiyat.
+optional_kumkaj_cloud	선택 사항 Kumkaj Cloud
+yearly_steady_6k_swift_12k	연간 Steady ₹6k · Swift ₹14k · Priority ₹28k 세금 별도 (또는 맞춤 견적). /shop에서 구매하세요.
+n_8_start	8 · 시작
+put_tabiyat_on_the_counter	Tabiyat를 카운터에 놓으세요.
+download_free_or_whatsapp_for	무료로 내려받거나, 약국과 도시를 알려 주시면 WhatsApp으로 안내해 드립니다.
+privacy	개인정보 처리방침
+terms	이용약관
+cancellation	취소
+cloud_shop	클라우드 상점
+account	계정
+chapter_counter_sell	카운터 판매
+chapter_barcode_salt	바코드와 성분
+chapter_batch_expiry	로트와 유통기한
+chapter_khata	외상 장부
+chapter_extra_till	추가 계산대
+chapter_offline	오프라인
+chapter_start	시작
+bill_selling	판매 중
+bill_settle	정산
+bill_paid	결제 완료
+bill_next_line	탭해서 다음 줄 추가
+bill_settle_hint	탭해서 정산 — 현금 또는 UPI
+bill_upi_paid	UPI ₹ 162 · 결제 완료
+bill_paid_line	결제 완료 · 일계장 갱신됨
+lan_eyebrow	6 · 추가 계산대
+lan_title	매장 Wi-Fi에 계산대 하나 더.
+cta_installers_note	설치 파일은 각각 깨끗한 기기에서 설치 검증을 통과하면 여기에 올라갑니다. 그 전까지는 WhatsApp으로 데모를 요청하세요.
+cta_whatsapp_soon	WhatsApp 데모 상담이 곧 열립니다. 보내실 메시지: “{message}”.
+acct_page_title	계정 — Tabiyat
+acct_lede	사이트와 앱을 위한 하나의 계정 — 처음 오셨든 다시 오셨든 같은 양식입니다.
+acct_email	이메일
+acct_name_optional	이름 (선택)
+acct_password	비밀번호
+acct_continue	계속
+acct_forgot	비밀번호를 잊으셨나요?
+acct_reset_hint	재설정 링크를 이메일로 보내 드립니다. 가입할 때 쓴 주소를 사용하세요.
+acct_send_reset	재설정 링크 보내기
+acct_cancel	취소
+acct_or_continue	또는 다음으로 계속
+acct_phone	전화
+acct_mobile	휴대폰 번호
+acct_send_sms	SMS 코드 보내기
+acct_sms_code	SMS 코드
+acct_sms_expired	SMS 세션이 만료되었습니다. 새 코드를 요청하세요.
+acct_auth_timeout	로그인 서비스에 연결할 수 없습니다. 인터넷 연결을 확인하고 페이지를 새로 고치세요.
+acct_confirm_code	코드 확인
+acct_signed_in	로그인됨
+acct_signed_in_as	로그인 계정
+acct_status	상태
+acct_sign_in_methods	로그인 방법
+acct_cloud_username	클라우드 사용자 이름
+acct_plan	요금제
+acct_resend_verify	인증 메일 다시 보내기
+acct_sign_out	로그아웃
+acct_current_password	현재 비밀번호
+acct_email_for_password	비밀번호 로그인용 이메일
+acct_new_password	새 비밀번호
+acct_confirm_new_password	새 비밀번호 확인
+acct_add_way	다른 로그인 방법 추가
+acct_link_hint	여러 방법을 같은 계정에 연결해 두면 하나가 안 될 때도 다시 접속할 수 있습니다.
+acct_link_google	Google 연결
+acct_link_microsoft	Microsoft 연결
+acct_link_github	GitHub 연결
+acct_link_phone	휴대폰 연결
+acct_send_sms_link	연결용 SMS 보내기
+acct_confirm_link_phone	확인 후 휴대폰 연결
+shop_page_title	상점 — Tabiyat
+shop_lede	연간 클라우드 요금제 — 세금은 결제 시 부과됩니다. 내 기기의 Tabiyat 앱 전체는 광고 없이 평생 무료입니다.
+shop_cart	장바구니
+shop_cart_empty_hint	장바구니가 비어 있습니다. Steady, Swift 또는 Priority를 추가하세요.
+shop_checkout	결제
+shop_clear	비우기
+shop_checkout_hint	결제를 누르면 먼저 계정에 로그인한 다음 결제를 시작합니다.
+acct_billing_hint	연간 요금제 — 세금은 결제 시 결제 대행사가 부과합니다. 로컬 사용은 평생 무료입니다. 맞춤형은 견적입니다 (Steady보다 낮을 수도, Priority보다 높을 수도 있습니다).
+shop_cloud_plans	클라우드 요금제
+acct_federated	통합 로그인
+acct_err_invalid_email	올바른 이메일 주소를 입력하세요.
+acct_err_weak_password	6자 이상의 비밀번호를 사용하세요.
+acct_err_wrong_password	비밀번호가 틀렸습니다.
+acct_err_invalid_credential	이메일 또는 비밀번호가 틀렸습니다.
+acct_err_popup_closed	로그인 창이 닫혔습니다.
+acct_err_popup_cancelled	로그인이 취소되었습니다.
+acct_err_unauthorized_domain	이 도메인은 Firebase Auth에 승인되지 않았습니다.
+acct_err_method_disabled	그 로그인 방법은 아직 사용할 수 없습니다.
+acct_err_too_many	시도 횟수가 너무 많습니다. 나중에 다시 시도하세요.
+acct_err_phone_format	국가 번호를 포함한 전체 전화번호를 입력하세요 (예: +91…).
+acct_err_sms_code	SMS 코드가 틀렸거나 만료되었습니다.
+acct_err_no_account	그 이메일로 된 계정이 없습니다. 계속하면 새로 만들고, 아니면 다른 방법을 사용하세요.
+acct_err_recent_login	보안을 위해 다시 로그인한 다음 이 변경을 다시 시도하세요.
+acct_err_credential_in_use	그 로그인 방법은 이미 다른 계정에서 사용 중입니다.
+acct_err_email_in_use	그 이메일은 이미 다른 계정에서 사용 중입니다.
+acct_err_already_linked	그 방법은 이미 이 계정에 연결되어 있습니다.
+acct_err_exists_other_method	이 이메일로 다른 로그인 방법을 쓰는 계정이 이미 있습니다. 먼저 그 방법으로 로그인한 다음, 계정 페이지에서 이 방법을 연결하세요.
+acct_err_generic	문제가 발생했습니다.
+acct_method_password	이메일과 비밀번호
+acct_pw_hint_change	비밀번호를 변경합니다. 현재 비밀번호로 확인합니다.
+acct_pw_hint_add	비밀번호를 추가하면 이메일로도 로그인할 수 있습니다 (외부 로그인 서비스를 쓸 수 없을 때 유용합니다).
+acct_pw_change	비밀번호 변경
+acct_pw_add	비밀번호 추가
+acct_billing_off	클라우드 API에서 아직 결제가 활성화되지 않았습니다.
+price_quote	견적
+price_per_year	₹{amount}/연 (세금 별도)
+acct_pay_received	결제가 확인되었습니다 — 요금제를 새로 고치는 중…
+acct_pay_declined	결제가 거절되었거나 실패했습니다
+acct_pay_failed_detail	{detail}. 요금제는 변경되지 않았습니다.
+acct_checkout_closed	결제 창이 닫혔습니다 — 결제가 완료되지 않았습니다. 요금제는 그대로입니다.
+acct_checkout_failed	결제 실패
+acct_pay_with	{provider}(으)로 결제
+acct_plan_until	{plan} · {date}까지
+acct_unavailable	사용할 수 없음
+acct_continue_hint	이메일, 외부 로그인 서비스 또는 휴대폰으로 계속하세요.
+acct_signed_in_fallback	(로그인됨)
+acct_email_verified	이메일 인증됨
+acct_email_unverified	이메일이 아직 인증되지 않았습니다 — 받은편지함을 확인하세요
+acct_signed_in_phone	휴대폰으로 로그인됨
+acct_none_listed	아직 없음
+acct_signed_in_status	로그인되었습니다.
+acct_created	계정이 만들어졌습니다. 가능할 때 이메일을 확인해 인증하세요.
+acct_reset_sent	그 이메일의 계정이 있다면 재설정 링크를 보내는 중입니다. 받은편지함을 확인하세요.
+acct_another_method	다른 방법
+acct_exists_via	{email} 계정이 이미 {method}(으)로 만들어져 있습니다. 먼저 그 방법으로 로그인한 다음, 계정 페이지에서 이 서비스를 연결하세요.
+acct_enter_current_pw	현재 비밀번호를 입력하세요.
+acct_relogin_retry	로그아웃 후 다시 로그인한 다음 다시 시도하세요.
+acct_pw_mismatch	새 비밀번호와 확인이 일치하지 않습니다.
+acct_pw_updated	비밀번호가 변경되었습니다.
+acct_enter_email_pw	비밀번호 로그인에 쓸 이메일을 입력하세요.
+acct_pw_added	비밀번호가 추가되었습니다. 이제 이메일로도 로그인할 수 있습니다.
+acct_method_linked	로그인 방법이 연결되었습니다.
+acct_phone_linked	휴대폰이 이 계정에 연결되었습니다.
+acct_verify_sent	인증 메일을 보냈습니다 — 받은편지함을 확인하세요.
+shop_pricing_soon	요금 곧 공개
+shop_request_quote	견적 요청
+shop_add_to_cart	장바구니에 담기
+shop_notify_later	나중에 알림 받기
+shop_included	포함
+shop_in_cart	{plan}이(가) 장바구니에 있습니다.
+shop_remove	삭제
+shop_cart_is_empty	장바구니가 비어 있습니다.
+shop_prices_unpublished	이 제품의 셀프 구매 가격은 아직 공개되지 않았습니다. 맞춤 견적을 요청하거나 나중에 다시 확인하세요.
+shop_cart_cleared	장바구니를 비웠습니다.
+plan_free_title	평생 무료
+plan_free_blurb	내 기기에서 쓰는 완전한 로컬 제품. 클라우드 요금 없음.
+plan_steady_blurb	라이브 클라우드 · 10 GB · 낮은 대역폭
+plan_swift_blurb	라이브 클라우드 · 25 GB · 중간 대역폭
+plan_priority_blurb	라이브 클라우드 · 50 GB · 최고 표준 대역폭
+plan_custom_title	맞춤형
+plan_custom_blurb	합의한 용량과 대역폭. 견적은 Steady보다 낮을 수도, Priority보다 높을 수도 있습니다.
+boot_loading	불러오는 중…
+boot_starting	시작하는 중…
+boot_reload	새로고침
+boot_slow	연결이 느리면 시간이 조금 더 걸릴 수 있습니다.
+boot_load_failed	이 페이지를 불러올 수 없습니다. 연결을 확인하세요.
+boot_start_failed	이 페이지를 시작할 수 없습니다.
+boot_no_webgl	이 페이지에는 WebGL이 필요하지만, 이 브라우저에서 꺼져 있습니다.
+lang_search_placeholder	언어 {n}개 검색…
+lang_search_label	언어 검색
+lang_no_match	일치하는 항목 없음

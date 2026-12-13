@@ -1,0 +1,237 @@
+# Assamese — অসমীয়া (as). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	উদাহৰণ
+download_free	বিনামূলীয়াকৈ ডাউনলোড কৰক
+whatsapp_for_a_demo	ডেমোৰ বাবে WhatsApp কৰক
+free_on_android_windows_and	Android, Windows আৰু Linux-ত বিনামূলীয়া।
+the_pharmacy_counter	ফাৰ্মেচীৰ কাউণ্টাৰ
+pharmacy_counter	ফাৰ্মেচী কাউণ্টাৰ
+tabiyat_the_pharmacy_counter	TABIYAT · ফাৰ্মেচীৰ কাউণ্টাৰ
+pharmacy_counter_offline_your_books	ফাৰ্মেচী কাউণ্টাৰ। অফলাইন। আপোনাৰ হিচাপৰ বহী।
+medicines_barcode_and_salt_search	ঔষধ, বাৰক’ড আৰু ছল্টেৰে সন্ধান, আপোনাৰ নিজৰ হিচাপৰ বাবে বেচ আৰু ম্যাদ — আপোনাৰ ডিভাইচত। কেৱল মালিকৰ চিন; ড্ৰাগছ এক্টৰ নিয়ম মনা বুলি কেতিয়াও মিছা দাবী নকৰে।
+tap_the_bill_to_walk	কাউণ্টাৰৰ এটা বিক্ৰী চাবলৈ বিলত টেপ কৰক
+cash_memo	নগদ মেমো
+ready	সাজু
+total	মুঠ
+tap_to_add_the_first	প্ৰথম ঔষধ যোগ কৰিবলৈ টেপ কৰক
+example_pharmacy_lines_not_a	উদাহৰণ ফাৰ্মেচীৰ শাৰী, প্ৰকৃত বিলিং কাউণ্টাৰ নহয়। Tabiyat-এ একেটা পথ অনুসৰণ কৰে: বিক্ৰী → হিচাপ মিলোৱা → দিন বহী।
+n_2_counter_sell	2 · কাউণ্টাৰত বিক্ৰী
+medicine_quantity_pay_three_taps	ঔষধ, পৰিমাণ, পৰিশোধ — তিনিটা টেপ।
+upi_qr_ready	UPI QR সাজু
+example_bill	উদাহৰণ বিল
+fast_counter_billing	খৰতকীয়া কাউণ্টাৰ বিলিং
+add_the_line_set_the	শাৰী যোগ কৰক, পৰিমাণ দিয়ক, হিচাপ মিলাওক — নগদ, UPI বা ভাগ কৰি।
+gst_tax_invoice_or_cash	GST টেক্স ইনভইচ বা নগদ মেমো
+the_bill_lane_you_need	বিক্ৰীৰ বাবে আপোনাক লগা বিলৰ ধৰণ।
+day_book_follows	দিন বহী লগে লগে আপডেট হয়
+every_tender_lands_in_books	বিক্ৰী বন্ধ কৰাৰ লগে লগে প্ৰতিটো পৰিশোধ দিন বহীত উঠে।
+n_3_barcode_salt	3 · বাৰক’ড আৰু ছল্ট
+scan_the_barcode_or_find	বাৰক’ড স্কেন কৰক — বা ছল্টেৰে বিচাৰক।
+search	বিচাৰক
+composition_paracetamol_strip_of_10	উপাদান: Paracetamol · 10টাৰ ষ্ট্ৰিপ
+salt_amoxicillin	ছল্ট: amoxicillin
+ranks_barcode_name_and_composition	বাৰক’ড, নাম আৰু উপাদান একেলগে মিলাই সজায়।
+wedge_scanner_or_type_enter	ৱেজ স্কেনাৰ বা Enter টিপক — শাৰীটো বিলত উঠে।
+barcode_first	প্ৰথমে বাৰক’ড
+scan_or_paste_the_code	ক’ড স্কেন বা পেষ্ট কৰক; কেটেলগত মিলা ঔষধ ওলায়।
+salt_composition	ছল্ট / উপাদান
+type_the_salt_when_the	গ্ৰাহকে ব্ৰেণ্ডৰ নাম নক’লে ছল্টৰ নাম লিখক।
+owner_rx_schedule_h_flags	মালিকৰ Rx / Schedule H চিন
+reminders_you_set_not_a	আপুনি ছেট কৰা সোঁৱৰণী — আইনী পঞ্জী নহয়, চিকিৎসাৰ পৰামৰ্শ নহয়।
+n_4_batch_expiry	4 · বেচ আৰু ম্যাদ
+batch_and_expiry_on_your	আপোনাৰ হিচাপত বেচ আৰু ম্যাদ — মালিকৰ বাবে সতৰ্কবাণী।
+buy_batch_a12	ক্ৰয় · বেচ A12
+expires_2027_03_alert_in	ম্যাদ শেষ 2027-03 · 7 দিনত সতৰ্কবাণী
+ors_sachets_batch_b04	ORS পেকেট · বেচ B04
+expires_2026_11_near_expiry	ম্যাদ শেষ 2026-11 · দিন বহীত ম্যাদ শেষ হ’বলৈ ওচৰ চাপা পটি
+shop_bookkeeping_only_not_drugs	কেৱল দোকানৰ হিচাপ ৰখা — ড্ৰাগছ এক্টৰ নিয়ম পালন নহয়।
+batch_on_buy	কিনোঁতে বেচ
+record_batch_and_expiry_when	ষ্টক অহাৰ সময়ত বেচ আৰু ম্যাদ লিখি ৰাখক।
+near_expiry_alerts	ম্যাদ শেষ হোৱাৰ আগৰ সতৰ্কবাণী
+books_and_sell_can_hint	তাৰিখ পাৰ হোৱাৰ আগতেই দিন বহী আৰু বিক্ৰীয়ে সোঁৱৰাই দিব পাৰে।
+owner_practice	মালিকৰ নিয়ম
+fefo_hints_and_rx_notes	FEFO ইংগিত আৰু Rx টোকা আপুনি মানিব — Tabiyat-এ আপুনি দিয়া কথাখিনিহে লিখি ৰাখে।
+n_5_khata	5 · খাতা
+customer_credit_and_supplier_dues	গ্ৰাহকৰ বাকী আৰু যোগানকাৰীৰ পাওনা একেখন পাৰ্টি বহীত।
+mehta_clinic_customer	Mehta Clinic · গ্ৰাহক
+due_from_earlier	আগৰ বাকী
+today_s_sale_due	+ আজিৰ বিক্ৰী (বাকী)
+balance	মুঠ বাকী
+settle_later_part_cash_part	পিছত হিচাপ মিলাওক — অলপ নগদ, অলপ UPI। যোগানকাৰীৰ AP একেখন পাৰ্টি স্ক্ৰীণতে থাকে।
+due_on_the_bill	বিলত বাকী
+leave_a_balance_on_khata	সুকীয়া লেজাৰ এপ নোহোৱাকৈ খাতাত বাকী ৰাখক।
+supplier_buys_too	যোগানকাৰীৰ পৰা কিনাও
+who_you_owe_updates_when	ষ্টক আহিলে কাক দিব লাগে সেয়া আপডেট হয়।
+auditable	পৰীক্ষা কৰিব পৰা
+who_when_and_how_much	কোনে, কেতিয়া আৰু কিমান — দিন বহীত থাকে।
+n_6_internet_down	6 · ইণ্টাৰনেট নাই?
+the_internet_drops_the_counter	ইণ্টাৰনেট গ’ল। কাউণ্টাৰে বিক্ৰী চলাই থাকে।
+router_no_internet	ৰাউটাৰ: ইণ্টাৰনেট নাই
+main_counter_selling_and_settling	মূল কাউণ্টাৰ: বিক্ৰী আৰু হিচাপ মিলোৱা চলি আছে
+second_till_joined_on_your	দ্বিতীয় বিলিং কাউণ্টাৰ: আপোনাৰ নিজৰ Wi-Fi-ত সংযুক্ত
+books_live_on_the_shop	হিচাপৰ বহী দোকানৰ ডিভাইচতে থাকে
+when_the_internet_drops_nothing	ইণ্টাৰনেট গ’লেও ফাৰ্মেচী কাউণ্টাৰত একোৱেই তাৰ বাবে অপেক্ষা নকৰে।
+one_server_lan_clients	এটা ছাৰ্ভাৰ, LAN ক্লায়েণ্ট
+extra_tills_share_the_same	অতিৰিক্ত বিলিং কাউণ্টাৰে দোকানৰ নেটৱৰ্কত একেখন হিচাপৰ বহী ভাগ কৰি লয়।
+n_7_free_forever_locally	7 · লোকেলত চিৰদিন বিনামূলীয়া
+free_forever_on_your_devices	আপোনাৰ ডিভাইচত চিৰদিন বিনামূলীয়া।
+no_per_bill_charge	প্ৰতিখন বিলত মাচুল নাই
+no_fee_per_sale_medicine	লোকেল ইনষ্টলত বিক্ৰী, ঔষধ, বিলিং কাউণ্টাৰ বা কৰ্মচাৰীৰ PIN প্ৰতি কোনো মাচুল নাই।
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	ফোনত আৰু ডেস্কটপ বিলিং কাউণ্টাৰত একেটা Tabiyat।
+optional_kumkaj_cloud	ঐচ্ছিক Kumkaj Cloud
+yearly_steady_6k_swift_12k	বাৰ্ষিক Steady ₹6k · Swift ₹14k · Priority ₹28k, কৰৰ বাহিৰে (বা কাষ্টম কোটেচন)। /shop-ত কিনক।
+n_8_start	8 · আৰম্ভ কৰক
+put_tabiyat_on_the_counter	Tabiyat কাউণ্টাৰত লগাওক।
+download_free_or_whatsapp_for	বিনামূলীয়াকৈ ডাউনলোড কৰক, বা আপোনাৰ ফাৰ্মেচী আৰু চহৰ উল্লেখ কৰি ডেমোৰ বাবে WhatsApp কৰক।
+privacy	গোপনীয়তা
+terms	চৰ্তাৱলী
+cancellation	বাতিল নীতি
+cloud_shop	ক্লাউড দোকান
+account	একাউণ্ট
+chapter_counter_sell	কাউণ্টাৰত বিক্ৰী
+chapter_barcode_salt	বাৰক’ড আৰু ছল্ট
+chapter_batch_expiry	বেচ আৰু ম্যাদ
+chapter_khata	খাতা
+chapter_extra_till	অতিৰিক্ত বিলিং কাউণ্টাৰ
+chapter_offline	অফলাইন
+chapter_start	আৰম্ভ কৰক
+bill_selling	বিক্ৰী চলি আছে
+bill_settle	পৰিশোধ
+bill_paid	পইচা দিলে
+bill_next_line	পৰৱৰ্তী শাৰী যোগ কৰিবলৈ টেপ কৰক
+bill_settle_hint	পৰিশোধৰ বাবে টেপ কৰক — নগদ বা UPI
+bill_upi_paid	UPI ₹ 162 · পৰিশোধ হ’ল
+bill_paid_line	পৰিশোধ হ’ল · দিন বহী আপডেট হ’ল
+lan_eyebrow	6 · অতিৰিক্ত বিলিং কাউণ্টাৰ
+lan_title	দোকানৰ Wi-Fi-ত আন এটা বিলিং কাউণ্টাৰ।
+cta_installers_note	প্ৰতিটো ইনষ্টলাৰ পৰিষ্কাৰ মেচিনত ইনষ্টলৰ পৰীক্ষাত উত্তীৰ্ণ হোৱাৰ লগে লগে ইয়াত আহিব। তেতিয়ালৈকে WhatsApp-ত ডেমো বিচাৰক।
+cta_whatsapp_soon	WhatsApp ডেমো লাইন সোনকালে খোল খাব। আপোনাৰ বাৰ্তা এনে হ’ব: “{message}”।
+acct_page_title	একাউণ্ট — Tabiyat
+acct_lede	চাইট আৰু এপৰ বাবে এটাই একাউণ্ট — নতুন হওক বা ঘূৰি অহা, একেখন ফৰ্ম।
+acct_email	ইমেইল
+acct_name_optional	নাম (ঐচ্ছিক)
+acct_password	পাছৱৰ্ড
+acct_continue	আগবাঢ়ক
+acct_forgot	পাছৱৰ্ড পাহৰিলে?
+acct_reset_hint	আমি এটা ৰিছেট লিংক ইমেইল কৰিম। যি ঠিকনাৰে ছাইন আপ কৰিছিল সেইটোকে ব্যৱহাৰ কৰক।
+acct_send_reset	ৰিছেট লিংক পঠিয়াওক
+acct_cancel	বাতিল
+acct_or_continue	বা ইয়াৰে আগবাঢ়ক
+acct_phone	ফোন
+acct_mobile	মোবাইল নম্বৰ
+acct_send_sms	SMS ক’ড পঠিয়াওক
+acct_sms_code	SMS ক’ড
+acct_sms_expired	এছএমএছ ছেছন শেষ হৈছে — নতুন ক'ড অনুৰোধ কৰক।
+acct_auth_timeout	ছাইন-ইন সেৱাসমূহৰ সৈতে সংযোগ কৰিব পৰা নগ’ল। আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি পৃষ্ঠাটো পুনৰ লোড কৰক।
+acct_confirm_code	ক’ড নিশ্চিত কৰক
+acct_signed_in	ছাইন ইন হৈ আছে
+acct_signed_in_as	ছাইন ইন কৰা একাউণ্ট
+acct_status	স্থিতি
+acct_sign_in_methods	ছাইন-ইনৰ উপায়
+acct_cloud_username	ক্লাউড ইউজাৰনেম
+acct_plan	প্লেন
+acct_resend_verify	সত্যাপন ইমেইল আকৌ পঠিয়াওক
+acct_sign_out	ছাইন আউট
+acct_current_password	বৰ্তমানৰ পাছৱৰ্ড
+acct_email_for_password	পাছৱৰ্ড ছাইন-ইনৰ বাবে ইমেইল
+acct_new_password	নতুন পাছৱৰ্ড
+acct_confirm_new_password	নতুন পাছৱৰ্ড নিশ্চিত কৰক
+acct_add_way	ছাইন ইনৰ আন এটা উপায় যোগ কৰক
+acct_link_hint	উপায়বোৰ একেটা একাউণ্টৰ লগত সংযোগ কৰক, যাতে এটা বিফল হ’লেও প্ৰৱেশ ঘূৰাই পাব পাৰে।
+acct_link_google	Google সংযোগ কৰক
+acct_link_microsoft	Microsoft সংযোগ কৰক
+acct_link_github	GitHub সংযোগ কৰক
+acct_link_phone	ফোন সংযোগ কৰক
+acct_send_sms_link	সংযোগৰ বাবে SMS পঠিয়াওক
+acct_confirm_link_phone	নিশ্চিত কৰি ফোন সংযোগ কৰক
+shop_page_title	দোকান — Tabiyat
+shop_lede	বাৰ্ষিক ক্লাউড প্লেন — কৰ চেকআউটত যোগ হয়। আপোনাৰ নিজৰ ডিভাইচত সম্পূৰ্ণ Tabiyat এপ চিৰদিন বিনামূলীয়া, বিজ্ঞাপন নোহোৱাকৈ।
+shop_cart	কাৰ্ট
+shop_cart_empty_hint	আপোনাৰ কাৰ্ট খালী। Steady, Swift বা Priority যোগ কৰক।
+shop_checkout	চেকআউট
+shop_clear	মচক
+shop_checkout_hint	চেকআউটে আপোনাক একাউণ্টত ছাইন ইন কৰায়, তাৰ পিছত পৰিশোধ আৰম্ভ কৰে।
+acct_billing_hint	বাৰ্ষিক প্লেন — চেকআউটত গেটৱেই কৰ যোগ কৰে। লোকেল ব্যৱহাৰ চিৰদিন বিনামূলীয়া। কাষ্টমৰ বাবে কোটেচন (Steady-তকৈ কম বা Priority-তকৈ বেছি হ’ব পাৰে)।
+shop_cloud_plans	ক্লাউড প্লেন
+acct_federated	ফেডাৰেটেড ছাইন-ইন
+acct_err_invalid_email	সঠিক ইমেইল ঠিকনা দিয়ক।
+acct_err_weak_password	অন্ততঃ 6টা আখৰৰ পাছৱৰ্ড ব্যৱহাৰ কৰক।
+acct_err_wrong_password	ভুল পাছৱৰ্ড।
+acct_err_invalid_credential	ইমেইল বা পাছৱৰ্ড ভুল।
+acct_err_popup_closed	ছাইন-ইন উইণ্ড’ বন্ধ হ’ল।
+acct_err_popup_cancelled	ছাইন-ইন বাতিল হ’ল।
+acct_err_unauthorized_domain	এই ড’মেইন Firebase Auth-ৰ বাবে অনুমোদিত নহয়।
+acct_err_method_disabled	এই ছাইন-ইন উপায় এতিয়াও সক্ৰিয় হোৱা নাই।
+acct_err_too_many	বহুত বেছি চেষ্টা। পিছত আকৌ চেষ্টা কৰক।
+acct_err_phone_format	দেশৰ ক’ডৰ সৈতে সম্পূৰ্ণ ফোন নম্বৰ দিয়ক (যেনে +91…)।
+acct_err_sms_code	সেই SMS ক’ড ভুল বা ম্যাদ উকলিছে।
+acct_err_no_account	সেই ইমেইলত কোনো একাউণ্ট নাই। নতুন বনাবলৈ আগবাঢ়ক, বা আন উপায় ব্যৱহাৰ কৰক।
+acct_err_recent_login	সুৰক্ষাৰ বাবে আকৌ ছাইন ইন কৰক, তাৰ পিছত এই সলনি আকৌ কৰক।
+acct_err_credential_in_use	সেই ছাইন-ইন উপায় আন এটা একাউণ্টে ইতিমধ্যে ব্যৱহাৰ কৰিছে।
+acct_err_email_in_use	সেই ইমেইল আন এটা একাউণ্টে ইতিমধ্যে ব্যৱহাৰ কৰিছে।
+acct_err_already_linked	সেই উপায় ইতিমধ্যে এই একাউণ্টৰ লগত সংযোগ কৰা আছে।
+acct_err_exists_other_method	এই ইমেইলৰ এটা একাউণ্ট আন এটা ছাইন-ইন উপায়েৰে ইতিমধ্যে আছে। প্ৰথমে সেই উপায়েৰে ছাইন ইন কৰক, তাৰ পিছত আপোনাৰ একাউণ্ট পৃষ্ঠাৰ পৰা এইটো সংযোগ কৰক।
+acct_err_generic	কিবা এটা ভুল হ’ল।
+acct_method_password	ইমেইল আৰু পাছৱৰ্ড
+acct_pw_hint_change	আপোনাৰ পাছৱৰ্ড সলাওক। বৰ্তমানৰটোৰে নিশ্চিত কৰিব লাগিব।
+acct_pw_hint_add	এটা পাছৱৰ্ড যোগ কৰক যাতে ইমেইলেৰেও ছাইন ইন কৰিব পাৰে (কোনো প্ৰভাইডাৰ উপলব্ধ নহ’লে কামত আহে)।
+acct_pw_change	পাছৱৰ্ড সলাওক
+acct_pw_add	পাছৱৰ্ড যোগ কৰক
+acct_billing_off	ক্লাউড API-ত বিলিং এতিয়াও সক্ৰিয় কৰা হোৱা নাই।
+price_quote	কোটেচন
+price_per_year	₹{amount}/বছৰ, কৰৰ বাহিৰে
+acct_pay_received	পৰিশোধ পোৱা গ’ল — আপোনাৰ প্লেন নতুনকৈ লোড হৈ আছে…
+acct_pay_declined	পৰিশোধ নাকচ হ’ল বা বিফল হ’ল
+acct_pay_failed_detail	{detail}। আপোনাৰ প্লেন সলনি কৰা হোৱা নাই।
+acct_checkout_closed	চেকআউট বন্ধ হ’ল — কোনো পৰিশোধ সম্পূৰ্ণ নহ’ল। আপোনাৰ প্লেন সলনি হোৱা নাই।
+acct_checkout_failed	চেকআউট বিফল হ’ল
+acct_pay_with	{provider}-ৰে পৰিশোধ কৰক
+acct_plan_until	{plan} · {date} লৈকে
+acct_unavailable	উপলব্ধ নহয়
+acct_continue_hint	ইমেইল, প্ৰভাইডাৰ বা ফোনেৰে আগবাঢ়ক।
+acct_signed_in_fallback	(ছাইন ইন হৈ আছে)
+acct_email_verified	ইমেইল সত্যাপিত
+acct_email_unverified	ইমেইল এতিয়াও সত্যাপিত হোৱা নাই — আপোনাৰ ইনবক্স চাওক
+acct_signed_in_phone	ফোনেৰে ছাইন ইন কৰা হৈছে
+acct_none_listed	এতিয়ালৈকে একো তালিকাভুক্ত নাই
+acct_signed_in_status	আপুনি ছাইন ইন কৰিছে।
+acct_created	একাউণ্ট বনোৱা হ’ল। সুবিধামতে সত্যাপনৰ বাবে আপোনাৰ ইমেইল চাওক।
+acct_reset_sent	সেই ইমেইলৰ একাউণ্ট থাকিলে, ৰিছেট লিংক আহি আছে। আপোনাৰ ইনবক্স চাওক।
+acct_another_method	আন এটা উপায়
+acct_exists_via	{email}-ৰ একাউণ্ট {method}-ৰ জৰিয়তে ইতিমধ্যে আছে। প্ৰথমে সেইদৰে ছাইন ইন কৰক, তাৰ পিছত আপোনাৰ একাউণ্ট পৃষ্ঠাৰ পৰা এই প্ৰভাইডাৰ সংযোগ কৰক।
+acct_enter_current_pw	আপোনাৰ বৰ্তমানৰ পাছৱৰ্ড দিয়ক।
+acct_relogin_retry	ছাইন আউট কৰি আকৌ ছাইন ইন কৰক, তাৰ পিছত পুনৰ চেষ্টা কৰক।
+acct_pw_mismatch	নতুন পাছৱৰ্ড আৰু নিশ্চিতকৰণ নিমিলে।
+acct_pw_updated	পাছৱৰ্ড আপডেট কৰা হ’ল।
+acct_enter_email_pw	পাছৱৰ্ড ছাইন-ইনৰ বাবে এটা ইমেইল দিয়ক।
+acct_pw_added	পাছৱৰ্ড যোগ কৰা হ’ল। এতিয়া ইমেইলেৰেও ছাইন ইন কৰিব পাৰে।
+acct_method_linked	ছাইন-ইন উপায় সংযোগ কৰা হ’ল।
+acct_phone_linked	ফোন এই একাউণ্টৰ লগত সংযোগ কৰা হ’ল।
+acct_verify_sent	সত্যাপন ইমেইল পঠোৱা হ’ল — আপোনাৰ ইনবক্স চাওক।
+shop_pricing_soon	দাম সোনকালে আহিব
+shop_request_quote	কোটেচন বিচাৰক
+shop_add_to_cart	কাৰ্টত যোগ কৰক
+shop_notify_later	পিছত মোক জনাব
+shop_included	অন্তৰ্ভুক্ত
+shop_in_cart	{plan} আপোনাৰ কাৰ্টত আছে।
+shop_remove	আঁতৰাওক
+shop_cart_is_empty	কাৰ্ট খালী।
+shop_prices_unpublished	এই প্ৰডাক্টৰ নিজে কিনিব পৰা দাম এতিয়াও প্ৰকাশ কৰা হোৱা নাই। কাষ্টম কোটেচন বিচাৰক বা পিছত আকৌ চাওক।
+shop_cart_cleared	কাৰ্ট মচা হ’ল।
+plan_free_title	চিৰদিন বিনামূলীয়া
+plan_free_blurb	আপোনাৰ ডিভাইচত সম্পূৰ্ণ লোকেল প্ৰডাক্ট। ক্লাউডৰ মাচুল নাই।
+plan_steady_blurb	লাইভ ক্লাউড · 10 GB · কম বেণ্ডৱিথ
+plan_swift_blurb	লাইভ ক্লাউড · 25 GB · মধ্যম বেণ্ডৱিথ
+plan_priority_blurb	লাইভ ক্লাউড · 50 GB · সৰ্বোচ্চ মানক বেণ্ডৱিথ
+plan_custom_title	কাষ্টম
+plan_custom_blurb	সন্মত কোটা আৰু বেণ্ডৱিথ। কোটেচন Steady-তকৈ কম বা Priority-তকৈ বেছি হ’ব পাৰে।
+boot_loading	লোড হৈ আছে…
+boot_starting	আৰম্ভ হৈ আছে…
+boot_reload	পুনৰ লোড কৰক
+boot_slow	লেহেমীয়া সংযোগত অলপ বেছি সময় লাগিব পাৰে।
+boot_load_failed	এই পৃষ্ঠাটো লোড কৰিব পৰা নগ’ল। সংযোগ পৰীক্ষা কৰক।
+boot_start_failed	এই পৃষ্ঠাটো আৰম্ভ কৰিব পৰা নগ’ল।
+boot_no_webgl	এই পৃষ্ঠাটোৰ বাবে WebGL লাগে, কিন্তু এই ব্ৰাউজাৰত ই বন্ধ কৰি ৰখা হৈছে।
+lang_search_placeholder	{n}টা ভাষাত বিচাৰক…
+lang_search_label	ভাষা বিচাৰক
+lang_no_match	একো নিমিলিল

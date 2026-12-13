@@ -1,0 +1,951 @@
+# Filipino — Filipino (fil). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Barcode / EAN
+composition_ph	Asin / komposisyon (mahanap)
+schedule_h_off	Iskedyul H — naka-off (bandila ng may-ari)
+schedule_h_on	Iskedyul H — naka-on (bandera ng may-ari)
+rx_expected_off	Inaasahan ang Rx — naka-off (bandila ng may-ari)
+rx_expected_on	Inaasahan ang Rx — naka-on (flag ng may-ari)
+rx_note_ph	Tala ng reseta (opsyonal — ang iyong mga salita)
+batch_ph	Batch blg.
+expiry_ph	Petsa ng pag-expire (YYYY-MM-DD)
+expiry_alerts	Mga alerto sa pag-expire (susunod na 7 araw)
+expiry_none	Walang mga batch na mag-e-expire sa susunod na 7 araw.
+rx_nudge	Na-flag ng may-ari ang Rx / Iskedyul H — magdagdag ng tala kung kinakailangan.
+unlock	I-unlock
+sell	Ibenta
+buy	Bumili
+books	Day ledger
+books_help	Posisyon ngayon. Ibenta = pera sa. Bumili = mga pagbili at gastos. Mga Partido = mga customer at supplier ng credit.
+buy_help	Mga resibo ng gastos at mga singil sa supplier (nalabas ang pera). Ang on-account ay nananatili sa customer o supplier ledger.
+sell_money_in	Magbenta ng mga gamot
+buy_money_out	Gastos / bill ng supplier
+record_purchase	I-save ang binili
+add_expense	Resibo ng gastos
+bank_book	Bank ledger
+credit_help	Ang customer o supplier id ay natatangi (maaaring umulit ang mga pangalan). Ang isang Customer ay nagpapatakbo ng isang credit ledger (may utang sa amin); nagbebenta sa amin ng stock ang isang Supplier (may utang kami sa kanila); pareho ay maayos. Ang mga ledger ay mananatiling hiwalay; ang mga ulat ay nagpapakita ng net.
+party_kind_ph	Mga Tungkulin: Customer, Supplier, pareho…
+reports_help	Day ledger, mga may utang at nagpapautang, bank ledger, mga resibo ng gastos, kita at pagkawala.
+reports_today	Day ledger (ngayon)
+reports_month	Kita at pagkalugi (buwan)
+reports_aging	Natitirang / debit-credit
+reports_balance_sheet	Balanse sheet
+reports	Bank ledger at P&L
+undo	I-undo
+stock_minus	− Imbentaryo
+stock_plus	+ Imbentaryo
+settle_cash	Bayaran ng cash
+settle_card	Bayaran ng kard
+items	Mga gamot
+nav_items	Mga gamot
+items_help	Mag-tap ng item para i-edit ito. Ni-clear ng bagong item ang form. Maghanap ayon sa pangalan o maikling code, magtakda ng presyo (0 ay okay), pagkatapos ay Idagdag. Ang mga benta na naitala na ay panatilihin ang pangalan kung saan sila sinisingil.
+add_item	Magdagdag ng item
+new_item	Bagong item
+adding_item	Pagdaragdag ng bagong item
+editing_item	Pag-edit
+save	I-save
+remove	Alisin
+removed_items	Inalis ang mga item
+removed_help	Ibinabalik ng Restore ang item sa Mga Item nang eksakto tulad ng dati — presyo, larawan at kategorya.
+restore_item	Ibalik
+empty_catalog	Wala pang gamot.
+total	Kabuuan
+cash	Cash
+upi	UPI
+card	Kard
+credit	Mga customer at supplier
+clear	Maaliwalas
+today_prefix	Ngayong araw
+owed	natitirang
+back	Bumalik
+sold_out	Hindi available
+restock	Punuin muli
+not_tracked	Hindi sinusubaybayan
+in_stock	nasa stock
+marked_sold_out	Minarkahan na hindi available
+qty	Timbang/Dami
+actual	Aktwal
+applied	Inilapat
+note_ph	Tandaan (opsyonal)
+rounded	BILOG
+split	Hatiin
+bill_item_layout	Layout ng item
+bill_item_layout_columns	Mga hanay
+bill_item_layout_stacked	Nakasalansan
+bill_item_header	Mga header ng column
+bill_item_name	Pangalan ng gamot
+bill_item_qty	Dami
+bill_item_price	Presyo
+bill_item_amount	Halaga
+bill_item_note	Rx / tala sa pagbebenta
+bill_item_col_sep	Mga panuntunan sa hanay
+slip_col_width	Lapad (mm)
+paper_heading	Virtual na papel
+paper_size	{w} × {h} mm
+paper_roll	{w} mm na rolyo
+paper_not_set	hindi pa alam ang papel
+na	N/A
+virtual_width_mm	Virtual na lapad (mm)
+virtual_length_mm	Virtual na haba (mm)
+reported_width_mm	Iniulat na lapad (mm)
+reported_length_mm	Iniulat na haba (mm)
+reported_paper	Iniulat: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Ang iniulat ay ang papel kung saan nakatakda ang driver ng printer na ito; binabasa lang ito ng app, at ang N/A ay nangangahulugang walang driver na matatanong. Ang virtual ay ang papel na sinasabi mong talagang nasa printer, sa mm; ang blangkong haba ay rolyo. Nagpi-print ang printer sa sarili nitong papel; sinasabi ng virtual na papel sa app kung gaano karami roon ang totoong papel, para sa preview, haba ng pahina at puwesto ng resibo. Pinupunan ng Maghanap ng mga printer ang blangkong virtual na papel at hindi kailanman binabago ang itinakda mo.
+preview_help	Ang resibong ito kung paano ito mapi-print sa printer na pinili sa ibaba, sa totoong laki sa virtual na papel nito. Puti ang bahaging napi-print, ang kulay-abong papel ay hindi abot ng printer, at ang maputlang tinta ay napuputol. Ang siyam na kahon ay ang papel: i-tap kung saan dapat ilagay ang resibo. Ang mahabang resibo ay tumutuloy sa mas maraming pahina. Ang pagpili ng printer ay nagbabago lang sa preview.
+slip_col_start	Espasyo sa simula (px)
+slip_col_end	Espasyo sa dulo (px)
+slip_columns	Mga column
+slip_col_header	Header
+slip_columns_help	Kasama sa lapad ng bawat column ang espasyo nito sa simula at dulo. Bumabalot ang teksto sa loob ng column nito; ang lumalampas sa lapad ng nilalaman ay napuputol, sa papel at sa preview.
+bill_total_qty_label	Kabuuang dami ng label
+bill_total_subtotal_label	Sub kabuuang label
+bill_total_grand_label	Malaking kabuuang label
+bill_total_paid_label	Binayaran ang kabuuang label
+bill_meta_pair	Ibahagi ang linya sa
+bill_pair_alone	Mag-isa
+bill_item_piece_on	Naka-on
+bill_item_piece_off	Naka-off
+bill_total_qty	Kabuuang dami
+bill_total_subtotal	Bahaging kabuuan
+bill_total_grand	Malaking kabuuan
+bill_total_number_under	Numero sa ilalim ng
+bill_total_caption_under	Label sa ilalim ng
+bill_total_own_line	Sariling linya
+bill_total_caption_with	Kasama ng numero
+bill_total_caption_none	Walang label
+bill_total_place_help	Ang Sariling linya ay nagpi-print ng kabuuang ito nang mag-isa. Sa ilalim ng column, ang numero nito ay naka-print sa column na iyon ng mga item, sa laki at kapal ng linyang ito; magkakasama sa isang hilera ang mga kabuuan hanggang may column na okupado na, saka magsisimula ng bagong hilera. Ang label ay kasama ng numero, nasa ilalim ng ibang column, o hindi isinasama. Ang mga linya ng buwis, serbisyo, rounding at bayad ay sumusunod sa Bahaging kabuuan.
+kot_unassigned	Hindi nakatalaga
+settings_hub_help	Buksan ang isang lugar sa isang pagkakataon — mas kaunting pag-scroll, mas malinaw na mga pagpipilian.
+settings_sec_language	Wika at pera
+settings_sec_country	Bansa at buwis
+settings_sec_tills	Iba pang mga device
+settings_sec_brand	Ang iyong tatak
+settings_sec_units	Mga unit at conversion
+settings_sec_pickers	Mga rate ng buwis
+settings_sec_printers	Mga Printer
+settings_sec_bill	Format ng Bill at Slip
+settings_sec_selling	Mga scheme at benta
+settings_sec_alerts	Mga alerto
+alerts_help	Gaano katagal nananatili ang mga status message sa screen para sa iyo (pag-login na ito).
+snack_secs_ph	Segundo (3–60, default 10)
+snack_secs_save	I-save ang oras ng alerto
+snack_secs_saved	Na-save ang oras ng alerto — {n} segundo
+settings_sec_backup	I-backup at i-restore
+settings_sec_diag	Mga diagnostic
+diag_privacy_help	Nananatili ang mga log sa device na ito. Ang mga lihim (PIN, mga password) ay hindi kailanman iniimbak. Ang pagbabahagi ng package mula sa device ay nangangailangan ng iyong tahasang pag-apruba sa bawat pagkakataon — hindi kailanman ibinebenta o ibinigay sa mga third party.
+diag_level	Antas ng detalye
+diag_level_error	Mga pagkakamali
+diag_level_warn	Mga babala
+diag_level_info	Impormasyon
+diag_level_debug	I-debug
+diag_support_start	Magsimula ng 30-min na sesyon ng suporta
+diag_support_stop	Tapusin ang session ng suporta
+diag_support_started	Naka-on ang session ng suporta — Detalye ng pag-debug sa loob ng 30 minuto
+diag_support_ended	Natapos ang session ng suporta
+diag_export_local	I-export ang lokal na kopya
+diag_export_local_done	Handa ang mga lokal na diagnostic sa {path} — piliin kung saan magse-save ng kopya
+diag_approve_send	Aprubahan ang pagbabahagi sa device na ito
+diag_send_help	Ang pag-apruba ay isang pakete, pagkatapos ay mag-e-expire. Pansamantala — ginagamit lang para ayusin o pagandahin ang produkto. Hindi ibinahagi sa mga third party. Gumagana sa Linux, Windows, macOS, at Android.
+diag_send_approved	Naaprubahan ang pagbabahagi para sa isang pakete (malapit nang mag-expire)
+diag_export_send	Gumawa ng share package (kailangan ng pag-apruba)
+diag_export_send_done	Ibahagi ang package na handa na sa {path} — piliin kung saan magse-save, pagkatapos ay ipadala lamang sa Kumkaj na suporta
+diag_save_bundle	I-save ang diagnostics copy
+diag_bundle_saved	Na-save ang kopya ng diagnostic sa {path}
+diag_bundle_failed	Hindi ma-save ang diagnostics copy — subukang muli
+diag_clear	I-clear ang mga diagnostic log
+diag_cleared	Na-clear ang mga diagnostic log
+sidebar_settings	Gilid na bar
+sidebar_settings_help	Parehong mga icon tulad ng side rail. Mag-drag ng row para muling ayusin. I-flip ang switch para ipakita o itago. Palaging nananatili sa bar ang Mga Setting at Lock.
+sidebar_always_on_short	Laging naka-on
+sidebar_menu_items	Mga item
+sidebar_enable_all	Paganahin ang Lahat
+sidebar_disable_all	Huwag paganahin ang Lahat
+sidebar_order_saved	Na-save ang order sa sidebar
+sidebar_visibility_saved	Na-save ang visibility ng sidebar
+sales	Benta
+day_close	Pagsasara ng araw
+reports_expenses	Bank ledger at P&L
+nav_reports	Mga ulat
+nav_settings	Mga setting
+nav_lock	I-lock
+all_items	Lahat ng mga item
+frequent	Madalas
+added_items	Nagdagdag ng mga item
+added_items_empty	Wala pa sa bill na ito — magdagdag ng item mula sa Lahat ng item o isang kategorya.
+frequent_config_help	Karamihan sa mga nabentang item mula sa mga nakumpletong bill. Itakda kung ilang araw ang titingnan at kung gaano karaming mga item ang ipapakita.
+frequent_days_ph	Araw (1)
+frequent_limit_ph	Mga item (24)
+frequent_apply	Mag-apply
+frequent_saved	Madalas: huling (mga) araw ng {d}, nangungunang {n} — {c} na mga item
+frequent_empty	Wala pang nakumpletong benta sa panahong ito — bayaran ang isang bill (₹0 pinapayagan kapag sinabi ng Mga Setting) at makikita ang mga ito dito.
+zero_sales	Zero-value na benta
+zero_sales_help	Payagan ang mga item na may presyong ₹0 at binabayaran ang mga bayarin sa ₹0 (komplimentaryo / gusto ng may-ari). Naka-on bilang default kaya lumalabas pa rin ang mga libreng pabalat sa Mga Madalas at pang-araw na aklat.
+zero_sales_on	Payagan ang ₹0
+zero_sales_off	Nangangailangan ng presyo
+zero_sales_saved_on	Pinapayagan ang mga benta na walang halaga
+zero_sales_saved_off	Ang mga benta ay dapat na may presyong higit sa ₹0
+added	Idinagdag
+owes_word	may utang
+selected_word	Napili
+chip_clear_credit	malinaw - Credit o kumuha ng advance
+chip_missing_customer	Nawawala ang napiling customer — pumili muli
+chip_no_customer	Wala pang customer — mag-type ng pangalan, pagkatapos ay i-tap ang Credit
+credit_summary_fmt	{} mga customer · bukas na credit {} · mga advance na gaganapin {}
+recent_label	Kamakailan:
+inventory	Imbentaryo
+branches	Mga sanga
+credit_customers	Mga customer at supplier (mga credit account)
+customer_name_ph	Pangalan ng customer o supplier
+new_customer_ph	Bagong customer o pangalan ng supplier
+item_price_ph	Presyo
+start_template	produkto
+team	Koponan
+team_pins	Koponan at PINs
+my_pin_settings	Aking PIN
+settings_hub_help_my_pin	Baguhin ang pag-unlock PIN para sa taong naka-sign in sa device na ito.
+team_self_help	Isang pag-sign-in: isang bagong PIN, isang bagong password, o pareho. Mag-iwan ng isang kahon na blangko upang panatilihin kung ano ang mayroon ka. Tanungin ang May-ari kung kailangan mo ng iba't ibang screen o karapatan.
+pick	Pumili
+advance	Paunang bayad
+owner	May-ari
+staff	Mga tauhan
+photo	Larawan
+ok	OK
+this_shop	Server mode
+extra_till	Client mode
+off	Naka-off
+server	Server mode
+client	Client mode
+language_currency	Wika at pera
+language	Wika
+language_setup_hint	Sundin ang wika ng device na ito, o pumili ng isa.
+lang_follow_platform	Wika ng device
+lang_pick_user	Pumili ng wika
+lang_platform_now	Wika ng device ngayon
+selected_language	Napili
+this_device	ANG DEVICE NA ITO
+device_use_q	Paano gagamitin ang device na ito?
+choose_server	Pumili ng server
+choose_server_hint	Magbukas ng kasalukuyang server, o lumikha ng isa para sa isa pang negosyo.
+create_new_server	Gumawa ng bagong server
+open_server	Bukas
+new_server_name_ph	Bagong pangalan ng server (opsyonal)
+server_remove_pin_ph	May-ari PIN para mag-alis ng server
+only_owner_remove_server	Ang May-ari lang ang makakapag-alis ng server
+owner_pin_remove_server	Kinakailangan ng may-ari PIN na alisin ang server na ito
+device_setup_help	Maaaring maging ang tindahan (Server) o dagdag na kahera (Client) ang device na ito. Ang pagbukas ng isa ay hindi buburahin ang isa. Naalala ng naka-pair na Client ang tindahan — walang pairing code sa bawat restart. Kung wala pang Server, binubuksan ng «Ibalik ang backup» ang mga libro mula sa file na pipiliin mo (parehong tseke gaya ng I-restore sa Settings).
+currency	Pera
+backup	Reserbang kopya
+use	Gamitin
+dont_use	Huwag gumamit
+add_branch	Magdagdag ng sangay
+add_conversion	Magdagdag ng conversion
+add_dishes_items	Magdagdag ng mga item
+add_item_plain	Magdagdag ng item
+add_note	Magdagdag ng tala
+add_opening_balance	Magdagdag ng pambungad na balanse
+add_staff	Magdagdag ng mga tauhan
+add_unit	Magdagdag ng unit
+add_use_name	Idagdag / gamitin ang pangalang ito
+allow_extra_tills	Payagan ang mga dagdag na tills
+amend	Baguhin
+apply_country_pack	Ilapat ang country pack
+datetime_appearance	Petsa at oras na hitsura
+datetime_appearance_help	Pinapanatili ng mga aklat ang unang taon na RFC3339 sa loob. Binabago lang nito ang hitsura ng mga petsa at orasan sa mga bill, ulat, at screen.
+datetime_example	Halimbawa ngayon: {ex}
+date_order	Order ng petsa
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	orasan
+time_format_24h	24 na oras
+time_format_12h	12-oras
+attach_bill_photo	Maglakip ng larawan ng bill
+attach_pdf	Ilakip ang PDF
+attach_photo	Maglakip ng larawan
+attachments_last_expense	Mga Attachment (huling gastos)
+bank	Bangko
+bank_in	Pasok sa bangko
+bank_out	Cash out sa bangko
+bank_reconciliation	Pagtutugma sa bangko
+bank_to_till	Bangko → kaha
+book_add_dish	Aklat — magdagdag ng aytem
+book_opening_credit	Ledger — pagbubukas ng kredito
+branch_name_sell_ph	Pangalan ng branch kung saan ibebenta
+bring_my_book	Dalhin mo ang ledger ko
+business_tax_id_ph	ID ng buwis ng negosyo
+caption_bank	BANK
+caption_bills	MGA RESIBO
+caption_outstanding	NATITIRA
+caption_payments_today	MGA BAYAD NGAYON
+caption_today	NGAYONG ARAW
+card_amount_ph	Ang halaga ng card
+cash_amount_ph	Halaga ng pera
+cash_memo	Resibo ng cash
+choose_icon	Pumili ng icon
+choose_logo	Pumili ng logo
+clear_icon	I-clear ang icon
+clear_photo	Maaliwalas na larawan
+copy_day_book_csv	Kopyahin ang ledger ng araw CSV
+copy_day_close	Pagsara ng araw ng kopya
+copy_items_csv	Kopyahin ang CSV ng mga item
+copy_outstanding_csv	Kopyahin ang natitirang CSV
+copy_parties_csv	Kopyahin ang mga customer at supplier CSV
+copy_party_ledger_csv	Kopyahin ang ledger ng customer CSV
+copy_receipt	Kopyahin ang resibo
+share_whatsapp	Ibahagi WhatsApp
+lan_pages_heading	Mga page ng customer sa Wi‑Fi
+lan_pages_help	Sa Wi‑Fi ng shop na ito, gumagana ang mga page ng customer para sa display board at feedback. Kailangan ng mga tao sa mobile data ang Cloud sa ibang pagkakataon. Ang terminal ng card o link ng pagbabayad ay opsyonal at hindi kailanman hinaharangan ang counter.
+diag_send_heading	Ibahagi ang device na ito
+crm_heading	Mga customer at mensahe
+crm_help	Kaarawan, katapatan, hindi aktibo at nangungunang mga bisita — queue SMS o WhatsApp intent. Gamitin ang {name} at {points} sa mensahe. Nagpapadala ang mga gripo ng may-ari; walang sumasabog mag-isa.
+crm_queue_sms	Pila SMS
+crm_queue_wa	Pila WhatsApp
+crm_seg_bday_week	Linggo ng kaarawan
+crm_seg_bday_month	Buwan ng kaarawan
+crm_seg_phone	Gamit ang telepono
+crm_seg_loyalty	Katapatan
+crm_seg_inactive	Hindi aktibo
+crm_seg_top	Nangungunang gumastos
+birthday_ph	Kaarawan (MM-DD o YYYY-MM-DD)
+crm_message_ph	Maligayang kaarawan {name}! Mayroon kang {points} puntos.
+till_apply_redeem	Mag-apply sa bill
+till_clear_redeem	I-clear ang redeem
+till_wallet_topup	Mag-top up ng wallet
+till_issue_voucher	Maglabas ng voucher
+till_points_ph	Mga puntos na ire-redeem
+till_wallet_ph	Halaga ng pitaka na gagastusin
+till_voucher_code_ph	Kodigo ng voucher
+till_voucher_amt_ph	Halaga ng voucher (blangko = lahat)
+till_wallet_topup_ph	halaga ng top-up na wallet
+till_voucher_issue_amt_ph	Isyu ang halaga ng voucher
+till_voucher_issue_code_ph	Bagong voucher code
+bulk_price_apply	Ilapat ang maramihang presyo
+copy_report	Kopyahin ang ulat
+counted_cash_ph	Nagbilang ng cash sa drawer
+country_tax	Bansa at buwis
+create_backup	Gumawa ng backup
+credit_limit_heading	Limitasyon sa kredito (piling customer o supplier)
+delete_party	Tanggalin ang napiling customer o supplier
+done_open_books	Tapos na — buksan ang mga ledger
+drawer_count	Bilang ng drawer (opsyonal)
+expense_heading	Gastos
+export_day	Araw ng pag-export
+extra_note_bill_ph	Dagdag na tala sa bill / sale na ito
+extra_tills_heading	Mga dagdag na kaha
+other_devices_help_heading	Mag-set up ng iba pang device
+other_devices_help	Sa device na ito (Server): Iba pang mga device → Pahintulutan ang mga karagdagang kahera. Tandaan ang code ng pagpapares at Wi‑Fi address. I-tap ang Payagan ang ibang mga device na kumonekta kung lalabas ito. Sa isang computer, i-tap ang Magsimula sa computer na ito. Sa bawat isa na device: i-install ang app, piliin ang Client Mode, Hanapin ang server ng shop (o i-type ang address), ilagay ang code ng pagpapares, Ipares ngayon. Naghihintay ang mga order sa device kung bumaba ang Wi‑Fi at umalis kapag sumagot muli ang Server. Ang mga dagdag na printer ay nakatakda sa Server (Mga Setting → Mga Printer) — mga dagdag na kahera ay nagpapadala ng mga singil doon.
+forget_shop	Kalimutan ang tindahang ito
+goods_received	Natanggap ang mga kalakal
+import_day	Araw ng pag-import
+import_items_csv_plain	Mag-import ng mga item CSV…
+import_parties_csv	Mag-import ng mga customer at supplier CSV…
+item_name	Pangalan ng item
+login_id_ph	Pangalan ng gumagamit
+mark_cleared	Nag-clear si Mark
+new_party_clear	Bagong customer o supplier (malinaw na form)
+new_party_kind_supplier_ph	Bagong customer o uri ng supplier (Supplier)
+next_order	Susunod na order (clear desk)
+note_gstin_ph	Tandaan / GSTIN / paalala ng kasunduan
+notes_attach_party	Mga tala at attachment (piling customer o supplier)
+notes_attach_sale	Mga tala at attachment (piniling sale)
+on_account_ap	Sa account (AP)
+org_optional_ph	Organisasyon (opsyonal)
+paid_by	Binayaran ni
+paid_now	Bayad na ngayon
+pair_now	Ipares ngayon
+pairing_code_ph	Code ng pagpapares
+party_name_selected_ph	Pangalan ng customer o supplier (o napiling gamitin)
+password_ph	Kontrasenyas
+pay_ap_card	Magbayad ng AP card
+pay_ap_cash	Magbayad ng AP cash
+pay_ap_heading	Bayaran ang utang natin sa kanila (AP)
+pay_ap_upi	Magbayad ng AP UPI
+pay_selected_heading	Pinili ang pagbabayad (bayaran ang utang / kumuha ng advance)
+print_open	I-print / buksan
+reason_amend_ph	Dahilan para baguhin / walang bisa / refund
+reason_note_ph	Dahilan / tala (pag-aaksaya, bilang,…)
+record_day_close	I-save ang araw malapit
+business_day	Kailan nagsisimulang muli ang «Ngayong araw»?
+business_day_help	Sa «Hanggang pagsasara ng araw», tuloy ang «Day ledger» lampas hatinggabi hanggang i-record mo ang pagsasara ng araw. Sa «Hatinggabi sa kalendaryo», napuputol ang araw sa 00:00 lokal na oras.
+biz_day_until_close	Hanggang pagsasara ng araw
+biz_day_midnight	Hatinggabi sa kalendaryo
+business_day_saved	Na-save ang araw ng negosyo
+report_day_lens	Tingnan ang «Ngayong araw» bilang
+report_day_lens_help	Pagtingin lang — hindi nito binabago kung kailan sinisimulang muli ng «Pagsasara ng araw» ang «Ngayong araw». Sinusundan ng «Ayon sa pagsasara ng araw» ang huling pagsasara ng araw; pumuputol ang «Ayon sa hatinggabi» sa 00:00 lokal na oras.
+report_lens_day_close	Ayon sa pagsasara ng araw
+report_lens_midnight	Ayon sa hatinggabi
+refresh_from_shop	I-refresh mula sa tindahan
+refund	Ibalik ang bayad
+remove_selected	Alisin ang napili
+request_bill	Humiling ng bill
+restaurant_name_ph	Pangalan ng tindahan (opsyonal)
+restore_backup	Ibalik ang backup
+role_both	pareho
+role_admin	Admin
+role_cashier	Kahera
+role_customer	Kostumer
+role_manager	Tagapamahala
+history_retention	Kasaysayan ng kalakalan
+history_retention_help	Awtomatikong i-clear ang mga lumang benta at lumang tiket. Nananatili ang mga gamot, kawani, at mga setting. I-clear na ngayon ang lahat ng mga trading row at pinapanatili ang pag-setup.
+history_off	Panatilihin
+history_day_close	Sa malapit na araw
+history_after_hours	Pagkatapos ng mga oras
+history_hours_ph	Oras (1–168, default 4)
+history_hours_save	Makatipid ng mga oras
+history_clear_now	I-clear ang kasaysayan ngayon
+history_hours_saved	Na-save ang mga oras ng kasaysayan
+rollup	Rollup ng buod
+save_brand	I-save ang tatak
+save_business_id	I-save ang business id
+save_features	I-save
+save_features_named	I-save ang {name}
+save_features_ok	Naka-save na setup para sa {name}
+save_names	I-save ang mga pangalan
+second_way	Pangalawang paraan
+server_ip_ph	IP ng server (hal. 192.168.1.10)
+set_credit_limit	Ilapat ang limitasyon sa customer o supplier
+set_login_selected	Ilapat ang pag-login sa napili
+set_login_named	Ilapat ang pag-login sa {name}
+shop	Tindahan
+show	Ipakita
+spreadsheet_csv	Talaan (CSV)
+start_fresh	Magsimula ng bago
+stop_extra_tills	Itigil ang mga extra tills
+backup_auto	Awtomatikong bina-back up araw-araw · huling {when} · ang huling 14 na araw ay pinananatili sa {dir}.
+backup_auto_none	Awtomatikong bina-back up araw-araw — tatakbo ang una sa ilang sandali.
+backup_copy_to	Mapupunta rin ang mga kopya sa {dir}.
+backup_copy_btn	Kopyahin din ang mga backup sa isang folder...
+autostart_off	Magsimula sa computer na ito
+autostart_on	Nagsisimula sa computer na ito ✓ — i-tap para huminto
+autostart_done_on	Binubuksan na ngayon ng computer na ito ang app kapag nagsimula ito — bumalik ang server ng shop pagkatapos maputol ang kuryente.
+autostart_done_off	Hindi na binubuksan ng computer na ito ang app kapag nagsimula ito.
+device_forgotten	Nakalimutan ng shop ang device na ito — ipares itong muli sa kasalukuyang code ng shop. Ang mga order na naghihintay dito ay itinatago.
+lan_offline	Hindi maabot ang server ng tindahan
+forget_device	Kalimutan
+last_seen	nakita
+copy_pair_code	Kopyahin ang code ng pagpapares
+new_pair_code	Bagong code ng pagpapares
+pair_finishing	Tinatapos ang pares... inilalapat ang mga ledger ng shop
+pair_opening	Binubuksan ang kaha…
+lan_offline_waiting	Hindi maabot ang server ng tindahan · {n} naghihintay
+lan_connecting	Kumokonekta sa shop…
+lan_live	Mabuhay
+lan_sending	{n} nagpapadala
+lan_sign_in_to_send	Mag-sign in muli para ipadala ang {n}
+lan_pair_again	Ipares muli ang device na ito
+lan_update_app	I-update ang app — ang device na ito at ang server ng shop ay may iba't ibang bersyon
+allow_firewall	Payagan ang ibang mga device na kumonekta
+firewall_blocked	Bina-block ng firewall ng computer na ito ang iba pang mga device — i-tap ang Payagan ang ibang mga device na kumonekta.
+firewall_waiting	Naghihintay para sa prompt ng admin…
+lan_join_help	Sa kabilang device: Client Mode → Hanapin ang server ng shop (o i-type ang {addr}) → pairing code {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Ikonekta ang device na ito sa Wi‑Fi para sa isang address.
+lan_not_listening	Hindi tumatanggap ng mga device (port {port} busy). I-restart ang app.
+lan_tills_off	Naka-off ang mga extra tills. Payagan silang payagan ang isa pang device na sumali.
+paired_with	Ipinares · {url}
+not_paired	Hindi ipinares
+choose_device_use	Piliin ang Server o Kliyente.
+paired_note	Ipinares. I-unlock para ibenta, o I-refresh para sa pinakabago.
+last_update_at	Huling update: {time}.
+pair_intro	Hanapin ang server, o i-type ang address at code ng pagpapares nito.
+queue_waiting	Naghihintay na makarating sa tindahan ({n}):
+queue_tries	Sinubukan {n} beses · huling sagot: {e}
+save_backup_copy	Mag-save ng backup na kopya...
+backup_copy_saved	Naka-save ang backup na kopya — itago ito sa device na ito (isang USB stick o ibang device)
+backup_copy_overdue	Walang naiwang backup na kopya sa device na ito sa loob ng {n} araw — Mga Setting → Backup
+backup_copy_failed	Hindi ma-save doon ang backup na kopya — pumili ng ibang lugar
+clock_off	Ang orasan ng device na ito ay {min} min sa server ng shop — itakda ang tamang oras sa device na ito
+printers_heading	Mga Printer
+printers_help	Maghanap ng mga printer, i-tap ang isa para piliin ito, pagkatapos ay Mag-print ng test page sa device na iyon lang. Mga bill printer: Bill at Slip format → Bill.
+printers_host_only	Ang mga printer ay nakatakda sa aparatong tindahan (Server). Ang kaha na ito ay nagpapadala ng mga bill at lumang ticket doon — Maghanap / magdagdag / magtalaga ng pananatili sa Server. Ang pahina ng pagsubok at laki ng pag-print ng bill ay mapupunta sa Server.
+printers_find_heading	Maghanap ng mga printer
+printers_find_tip	Ini-scan ng Find ang device na ito at pinapanatiling napapanahon ang listahan.
+printers_pool_empty	(wala pa — i-tap ang Hanapin)
+printer_assign_dd	Tunay na printer: {place}
+printer_assign_pick	Piliin ang tunay na printer
+printer_profile_heading	Ayos
+vp_delivery_heading	Paghahatid
+vp_delivery_help	Paano nagpapadala ng mga trabaho ang virtual printer na ito — OS na dokumento, raw byte, o ESC/POS. Ang slip content (type size, wrap, margins) ay napagpasyahan ng bill / Slip format, hindi dito.
+vp_delivery_spooler	Dokumento ng OS (spooler ng system)
+vp_delivery_escpos	ESC/POS thermal command
+virtual_printer_new	Bagong virtual na printer
+virtual_printer_selected	Pag-edit ng “{name}” — tapikin ang isa pa sa listahan para lumipat
+config_layout_portrait	Larawan
+config_layout_landscape	Pahiga
+config_send_os	Spooler ng system
+config_send_escpos	ESC/POS
+virtual_printers_heading	Mga virtual na printer
+virtual_printers_empty	Wala pang virtual printer — magtakda ng mga value sa ibaba, pagkatapos ay I-save. Pagkatapos mong magkaroon ng ilan, i-tap ang isa sa listahan para i-edit.
+virtual_printer_name_ph	Pangalan ng virtual na printer (opsyonal)
+virtual_printer_create	Lumikha ng virtual na printer
+virtual_printer_save	I-save ang virtual na printer
+virtual_printer_delete	Tanggalin ang virtual na printer
+virtual_printer_created	Nagawa ang virtual na printer na “{name}”.
+virtual_printer_deleted	Tinanggal ang virtual printer na “{name}”
+virtual_printer_updated	Na-update ang virtual printer
+virtual_printer_updated_named	Na-update ang virtual printer na “{name}”.
+virtual_draft_layout	Itinakda ang mga halaga para sa susunod na virtual na printer
+virtual_need_real	Pumili muna ng totoong printer
+virtual_need_select	Pumili ng virtual na printer na tatanggalin
+real_printer_selected	Napili: {name}
+route_editing	Pag-edit: {name}
+route_cleared	Na-clear {name}
+route_tap_selected	pinili
+printer_target_ph	Pangalan o host ng system printer:9100
+printer_target_default	ang karaniwang printer ng computer na ito (blangko ang address)
+route_bill	Bill
+station_print_pick_first	Pumili muna ng seksyon ng dispensaryo
+bill_printers_dd	Mga printer para sa bill
+bill_printers_dd_n	{n} printer para sa bill · i-tap para baguhin
+printer_mode_first	Una na gumagana
+printer_mode_all	I-print sa lahat
+station_vp_attached	Naka-attach ang printer
+station_vp_detached	Inalis ang printer sa istasyon
+print_test_page	Mag-print ng test page
+no_printer_assigned	Walang printer
+test_page_pick_first	Pumili muna ng mga printer para sa isang test page — pagkatapos ay Mag-print ng isang test page
+test_printers_dd	Mga printer para sa isang test page
+test_printers_dd_n	{n} printer para sa isang test page · i-tap para baguhin
+test_printer_picked	Pagsubok sa: {name}
+test_printer_cleared	Hindi naka-on ang pagsubok: {name}
+test_page_sent_n	Ipinadala ang test page sa {n} na mga printer
+printers_saved	Nai-save
+test_page_sent_one	Ang pahina ng pagsubok ay ipinadala sa {name} — tingnan ang printer na iyon
+printers_found	Natagpuan {n}: {list}
+printers_find_synced	Natagpuan ang {n} — {new} bago
+printer_already_added	naidagdag na
+printer_already_saved	Nai-save na: {name}
+find_printers	Maghanap ng mga printer
+printers_looking	naghahanap…
+saving_printer	Nagdaragdag ng printer…
+cancelled	Kinansela
+press_back_again_exit	Pindutin muli ang Bumalik para lumabas
+printers_tap_find	I-tap ang Hanapin upang ilista ang mga printer na magagamit ng device na ito.
+printers_none_found	Walang nahanap — mag-type ng pangalan ng system printer o isang IP (hal. 192.168.1.50).
+printer_from_find	Idinagdag {name}
+queue_refused	Hindi tinatanggap ng tindahan ({n}) — tingnan ang bawat isa sa counter:
+clear_not_accepted	May check — i-clear ang listahang ito
+device_name_ph	Pangalan ng device na ito
+lan_last_update	huling update {time}
+lan_not_accepted	{n} hindi tinatanggap
+connected_now	konektado ngayon
+backup_failed	Nabigo ang huling awtomatikong pag-backup: {e}
+backup_overdue	Walang backup sa loob ng {n} araw — panatilihing bukas ang app sa device na ito para makapag-back up ito.
+disk_low	{mb} MB lang ang libre sa device na ito — malapit nang mabigo ang mga backup. Magbakante ng ilang espasyo.
+connection_to_shop	Koneksyon sa tindahan
+supplier_name_ph	Pangalan ng supplier (o customer)
+supplier_ph	Tagatustos
+switch_device	Ilipat ang device na ito
+take_payment	Kunin ang bayad
+tax_added_till	{tax} eksklusibo
+tax_inside_price	{tax} kasama
+tax_invoice	Invoice ng buwis
+till_to_bank	Kaha → bangko
+units_heading	Mga yunit
+unlock_after_pairing	Ilagay ang PIN
+unlock_with_login	I-unlock gamit ang pag-login
+unmark	Alisin ang marka
+update_my_password	I-update ang aking password
+update_my_pin	I-update ang aking pag-sign in
+duress_heading	Emergency unlock PIN (May-ari lang)
+duress_help	Opsyonal. Kung ang PIN na ito ay nai-type sa pag-unlock sa halip na sa iyo, ang lahat ng mga entry sa aklat ay mapupunas (mga benta, ledger, kasaysayan) at ang till ay magbubukas bilang May-ari na mukhang normal — ang mga gamot, presyo, counter, kawani at mga setting ay mananatili. Ang schema at config ay hindi tinatanggal. Gamitin lang kung napipilitan kang mag-unlock. Iwanang blangko at i-save para i-off. Hindi kailanman katulad ng PIN ng sinuman.
+duress_pin_ph	Emergency PIN (4–12 digit)
+duress_confirm_ph	Mag-type muli para kumpirmahin
+save_duress_pin	I-save ang emergency PIN
+clear_duress_pin	I-off ang emergency PIN
+duress_on	Naka-on ang emergency unlock PIN
+duress_off	Naka-off ang emergency unlock PIN
+duress_saved	Na-save ang emergency unlock PIN
+duress_cleared	Naka-off ang emergency unlock PIN
+upi_amount_ph	UPI halaga
+void	Walang bisa sa pagbebenta
+write_off_ap	Isulat ang AP
+write_off_heading	I-write off (i-clear nang walang bayad)
+write_off_nil	Isulat / walang balanse
+your_brand	Ang iyong brand (in-app)
+your_categories	Iyong mga kategorya
+account_kind	Uri ng account (i-tap ang isa)
+actual_total_cap	TUNAY NA KABUUAN
+amend_help	Pumili ng isang benta upang susugan, mawawalan ng bisa, o i-refund. Pinapanatili ng mga pagbabago ang buong kasaysayan. Ang Rounded Total ay nagsisimula katumbas ng Applied — i-edit lang sa round. Maaaring kailanganin ng walang bisa at refund ang isang May-ari o Tagapamahala PIN (naka-type sa itaas; naitala gamit ang iyong pangalan).
+applied_total_cap	NILAPAT NA KABUUAN
+bank_balance	Balanse sa bangko
+bank_net_today	Bank net ngayon
+branch_export_help	Isinulat ng export ang branch_snapshot_CODE_DATE.json sa folder ng mga backup at kinokopya ito sa clipboard. Upang mag-import ng isa pang araw ng outlet, i-save ang file nito bilang import_branch_snapshot.json sa parehong folder, pagkatapos ay i-tap ang Import.
+brand_shown_help	Ipinapakita sa mga screen sa loob ng app. Ang naka-install na pangalan at icon ng app sa device na ito ay nananatiling listahan ng platform.
+app_icon	Icon ng app
+logo_help	Opsyonal na marka ng tindahan sa mga screen sa app.
+onboard_layout	Kung ano ang makukuha mo
+item_photo_help	Opsyonal. Kung walang larawan, ipinapakita namin ang mga inisyal mula sa pangalan ng item.
+stamp_heading	selyo
+stamp_image_help	Opsyonal na stamp na imahe sa mga naka-print na bill at ang display ng customer.
+payment_qr_heading	QR ng pagbabayad
+payment_qr_image_help	Static QR sa mga bill at display ng customer; kung hindi, ang pagbabayad ay gumagamit ng isang dynamic na UPI QR mula sa VPA sa itaas.
+cash_in_hand	Cash sa kamay (kaha)
+change_my_pin_heading	Ang aking pag-sign-in
+connect_to_server	Kumonekta sa Server
+counter_locked	Counter 01 · Naka-lock
+country_pack_help	Itinatakda ng country pack ang pangalan ng buwis at matematika, ang instant-pay na tren, at ang business id na naka-print sa mga bill. Ang Kumkaj ay hindi naghahain ng buwis o nag-iisyu ng mga e-invoice ng gobyerno kahit saan.
+currency_use_help	Mag-scroll at i-tap ang Gamitin para sa anumang sinusuportahang pera.
+day_close_help	Ang pagre-record ng isang araw na pagsasara ay nagse-save sa buod na ito (at drawer variance kung binibilang) sa audit log. Hindi ito tumitigil sa pagbebenta.
+expenses_word	Mga gastos
+feature_access_help	Ano ang maaari nilang buksan — opsyonal; ang trabaho sa itaas ay nagtatakda na ng default
+fresh_book_tabiyat	Bago = walang laman na katalogo (magdagdag ng mga item sa ibang pagkakataon). Aklat = ilagay ang panimulang stock at kung sino ang may utang sa iyo sa ibaba.
+fresh_selected	Bagong napili — mananatiling walang laman ang katalogo. I-tap ang Tapos na kapag handa na.
+gross_word	Kabuuan
+how_start	Paano mo gustong magsimula?
+later_country_pack	Mamaya: Mga Setting → ilapat ang iyong country pack para sa mga label ng buwis at pagbabayad.
+local_badge	LOKAL
+mix_type_hint_tabiyat	Hatiin sa cash / UPI / card / credit kung kinakailangan. Kailangan ng credit ang isang customer sa itaas.
+money_in_sales	Pera sa (benta)
+net_word	Neto
+offline_badge	WALANG LINYA
+optional_login_help	Opsyonal na pag-login (id + password). Nagtatakda ang may-ari nang isang beses; ang user lang ang makakapagpalit ng password sa ibang pagkakataon.
+or_unlock_login	O i-unlock gamit ang login id + password
+or_unlock_shop_login	O i-unlock gamit ang pag-login sa tindahan
+shop_login_help	Opsyonal: i-unlock gamit ang username at password ng staff ng shop na ito sa halip na PIN (gumagana offline).
+cloud_account_title	Account ng Tabiyat
+cloud_account_help	Magrehistro o mag-sign in gamit ang parehong account gaya ng tabiyat.shop/account. Gumagawa ng cloud id at libreng plan mo.
+cloud_name_ph	Pangalan (opsyonal)
+cloud_email_ph	Email
+cloud_password_ph	Password
+cloud_continue	Magpatuloy
+cloud_forgot	Nakalimutan ang password?
+cloud_web_methods	Google at iba pang mga pamamaraan sa website
+cloud_signing_in	Nagsa-sign in…
+cloud_sending_reset	Ipinapadala ang link sa pag-reset...
+cloud_forgot_sent	Kung may account ang email na iyon, may paparating na link sa pag-reset.
+cloud_welcome	Naka-sign in bilang {user} · {plan}
+cloud_created	Nagawa ang account. Suriin ang iyong email upang i-verify kung kailan mo magagawa.
+cloud_cancel	Kanselahin
+permission_preset	Trabaho
+product_only_tabiyat	Ang Tabiyat ay ang operating system ng parmasya: pagbebenta ng gamot, batch/expire na bookkeeping, credit at mga aklat — offline sa iyong mga device. Ang mga flag ng schedule H / Rx ay mga tala ng may-ari, hindi pagsunod.
+purchases_cogs	Mga Pagbili (COGS)
+restore_help	I-restore: pumili ng backup. Bukas ang mga ledger tulad ng dati; ang mga ledger tulad ng mga ito ngayon ay nai-save muna, kaya maaari itong i-undo.
+wipe_data_heading	Tanggalin ang lokal na data
+wipe_data_help	May-ari lang — parehong mga pagpipilian sa pag-uninstall ng Windows. Ang mga talaan ng negosyo ay nag-clear ng kasaysayan ng kalakalan ngunit nagpapanatili ng mga item at setup (tulad ng emergency unlock PIN). Inaalis ng setup ng shop ang database ng mga aklat. Nililinis ng mga kagustuhan sa screen ang window/wika. Kumpirmahin gamit ang PIN ng May-ari. Ang PIN ng emergency sa pag-unlock sa Team ay hiwalay (tagong punasan sa pag-unlock).
+wipe_trading	Mga tala ng negosyo
+wipe_schema	Setup ng tindahan
+wipe_ui	Mga kagustuhan sa screen
+wipe_owner_pin_ph	May-ari PIN tanggalin
+wipe_delete_selected	Tanggalin ang napili
+wipe_owner_only	Ang May-ari lang ang makakapagtanggal ng lokal na data.
+restore_owner_only	Ang May-ari lang ang makakapag-restore ng backup.
+wipe_owner_pin_needed	Ilagay ang May-ari PIN para tanggalin ang lokal na data.
+wipe_nothing_selected	Piliin kung ano ang unang tatanggalin.
+wipe_done	Na-delete ang napiling lokal na data.
+wipe_schema_done	Na-wipe ang setup ng shop — piliin ang Server o Client para magpatuloy.
+rounded_total	Bilugan Kabuuan
+setup_app_tabiyat	I-set up ang Tabiyat
+shop_logo_optional	Logo ng tindahan (opsyonal)
+stock_type_help	I-type ang pangalan ng item (sapat na ang bahagi nito), isang dami, pagkatapos ay ayusin. Ang mga item na hindi pa binibilang ay nangangailangan ng Simulan ang pagsubaybay nang isang beses.
+team_owner_help	Iwanang blangko ang tao upang magdagdag ng isang tao: pangalan, trabaho, username, PIN, at isang opsyonal na password, pagkatapos ay Idagdag. Pumili ng taong mag-e-edit sa parehong uri ng form — pangalan, username, password, screen, at karapatan — pagkatapos ay I-save. Ang iyong sariling PIN at password ay isang pag-sign-in sa ibaba. Hindi binabago ng May-ari ang PIN ng sinuman.
+staff_name_ph	Pangalan ng tauhan
+staff_copy_hire_ph	Kopyahin ang setup mula sa (opsyonal)
+staff_copy_hire	Gamitin ang setup ng taong ito
+staff_edit_name_ph	Ipinapakitang pangalan
+staff_rename	I-save ang pangalan
+staff_copy_edit_ph	Kopyahin ang setup mula sa ibang tao
+staff_copy_edit	Kopyahin ang kanilang setup sa napili
+staff_copy_edit_onto	Kopyahin ang kanilang setup sa {name}
+staff_deactivate_named	Alisin ang {name}
+staff_renamed	Na-save ang pangalan
+staff_setup_copied_hire	Kinopya ang setup mula sa {name} — magtakda ng bagong pangalan at PIN, pagkatapos ay Magdagdag ng staff
+staff_setup_copied_edit	Kinopya ang setup ni {from} sa {to}
+staff_copy_need_selected	Piliin kung sino ang unang ie-edit
+staff_copy_same	Iyon ay ang parehong tao - pumili ng iba
+staff_rename_need_selected	Piliin kung sino ang unang papalitan ng pangalan
+team_pick_hint	Piliin kung sino ang ie-edit — lumalabas ang mga screen, karapatan sa pera, at istasyon para sa taong iyon lamang.
+team_features_changed	Binago ang mga screen — I-save ang setup para sa taong ito
+team_rights_changed	Binago ang mga karapatan — I-save ang setup para sa taong ito
+they_owe_us	May utang sila sa amin
+unit_at_cap	Yunit @
+units_help	Mga code para sa mga label ng item (kg, piraso, bag). Ang bawat unit ay dapat mag-link — direkta o sa pamamagitan ng iba pang mga unit — sa isang pamantayan (kg · cm · ml · pc), hal. 1 crate = 2 box at 1 box = 20 cm. Mga Conversion: 1 mula sa = salik sa. Ang mga pera ay hindi kailanman mga yunit.
+units_picker_help	I-tap ang On/Off para magpakita ng unit sa mga picker ng Bumili at Mga Item. Naka-off pa rin ang mga unit.
+unit_picker_on	Naka-on
+unit_picker_off	Naka-off
+we_owe_them	May utang tayo sa kanila
+who_unlocking	Sino ang nag-a-unlock?
+locked_word	Naka-lock
+set_owner_pin	Itakda ang MAY-ARI PIN
+enter_owner_passcode	ENTER PASSCODE NG MAY-ARI
+enter_staff_passcode	Ipasok ang STAFF PASSCODE
+pin_hint_choose	Pumili ng 4–12 digit · Ipasok o I-unlock para i-save
+pin_hint_new	Bagong 4–12 digit na May-ari PIN · Enter o I-unlock
+pin_hint_shop_code	Mamili ng device · code ng pagpapares {}
+pin_hint_books	Hawak ng device na ito ang mga ledger
+pin_hint_paired	Dagdag na kaha, naka-pair — i-unlock para magbenta
+pin_hint_pair_first	Extra till — ipares muna sa shop device
+unlock_to_continue	I-unlock upang magpatuloy
+no_staff_yet	Wala pang staff — i-unlock bilang May-ari, pagkatapos ay Team
+icon_new_selected	Icon: bagong file ang napili — i-tap ang I-save ang brand
+icon_custom	Icon: custom na marka ng lugar
+icon_default	Icon: Kumkaj mark (default) — pumili ng custom
+logo_yours	Logo: logo ng iyong tindahan — ipinapakita sa mga screen at resibo
+logo_default	Logo: Kumkaj markahan (default) — piliin ang sarili mo kung mayroon ka
+setup_complete	Kumpleto na ang setup
+onboard_fresh_tmpl	Bago · {} — walang laman ang katalogo sa umpisa; magdagdag ng item sa Mga gamot, tapos Tapos na.
+onboard_book_tmpl	Aklat · {} — magdagdag ng mga item at pambungad na credit, pagkatapos ay Tapos na.
+tmpl_blurb	Counter ng botika: mga gamot, batch/expire, khata, mga libro.
+reports_facet_title	Mga ulat
+reports_facet_help	Mga day ledger, customer o supplier na tumatanda, mga post sa bangko, at period P&L.
+against_bill_ph	Laban sa bill # sa itaas (opsyonal)
+aliases_ph	Mga alyas, maikling pangalan — pinaghihiwalay ng kuwit
+amount_blank_full_ph	Halaga (blangko = buong balanse)
+amount_owed_ph	Halaga ng utang
+amount_ph	Halaga
+amount_received_ph	Halagang natanggap
+amount_we_pay_ph	Ang halaga ng binabayaran namin
+business_name_ph	Pangalan ng negosyo
+code_bag_ph	Kodigo (supot)
+conv_factor_ph	Salik (25 = 1 bag → 25 kg)
+country_code_ph	Country code hal. SA, GB, US, AE, BR
+credit_khata_amount_ph	Halaga ng credit / credit ledger
+credit_limit_ph	Limitasyon sa kredito (0 = wala)
+from_code_ph	Mula sa code (bag)
+login_id_opt_ph	Username (kinakailangan, natatangi)
+manager_pin_ph	Manager PIN para aprubahan (kung hindi mo mapapawalang-bisa)
+new_branch_name_ph	Bagong pangalan ng sangay
+new_password_ph	Bagong password (opsyonal)
+new_pin_ph	Bago PIN (4–12 digit)
+note_bank_ph	Paalala (deposito, withdrawal,…)
+note_buy_expense_ph	Tala (gasolina, upa,…)
+options_tabiyat_ph	Mga Opsyon — Sukat*: Maliit=199, Malaki=399…
+phone_ph	Telepono
+place_name_ph	Pangalan ng lugar na ito
+qty_example_ph	Dami (hal. 1.5 para sa kg)
+quantity_ph	Dami
+reason_required_ph	Dahilan (kinakailangan)
+service_pct_ph	Serbisyo % opsyonal 0/10/12
+short_code_ph	Maikling code (MG02)
+starting_password_ph	Panimulang password (opsyonal)
+starting_pin_ph	Simula PIN (4–12 digit)
+tax_rate_ph	Pangalan ng rate ng buwis o % — Karaniwan, Binawasan, 0, 5, 12, 18, 20
+to_code_ph	Sa code (kg)
+uncleared_no_ph	Hindi na-clear ang # sa itaas
+unit_cost_ph	Gastos ng yunit
+unit_name_bag_ph	Pangalan (Bag)
+unit_plate_ph	Yunit (blangko = bawat isa)
+pay_credit	Sa account
+book_kind_today	Mga ledger ngayon
+book_kind_month	Mga ledger sa buwang ito
+book_kind_aging	Natitirang / debit-credit
+book_kind_balance	Balanse sheet
+order_help	Mag-tap ng item para idagdag ito.
+categories_help	I-tap ang «Gamitin» upang ilagay ang item sa itaas sa ilalim ng kategoryang iyon. Ang larawan ay nagbibigay ng litrato sa kategorya; kung wala, ipinapakita ang mga inisyal.
+dish_search_ph	Hanapin ang pangalan, asin o barcode...
+sizes_as_items_ph	Mga laki bilang hiwalay na mga item (opsyonal) — Kalahati=120, Buo=200
+dish_group_ph	Lakas / pangkat ng pack (opsyonal) — hal. 500mg strip
+discount	diskwento
+remove_discount	Alisin ang diskwento
+apply_discount	Mag-apply ng discount
+save_opening_cash	I-save ang pagbubukas ng cash
+close_shift_print	Isara ang shift at print slip
+discount_ph	10% o 50
+discount_reason_ph	Dahilan (hal. regular na bisita, late na pagkain)
+opening_float_ph	Inilagay ang pera sa drawer ngayong umaga
+shift_counted_ph	Binibilang ang pera sa handover
+opening_float	Pagbubukas ng cash (float)
+shift_handover	Paglipat ng shift
+shift_since	Ang shift na ito mula noon
+expected_in_drawer	Inaasahan sa drawer
+right_discount	Bigyan ng discount
+new_category_row	Bagong kategorya — nilikha kapag nai-save mo ang item
+your_category	Iyong kategorya
+suggested_category	Iminungkahing — mula sa aming mga item
+category_search_ph	Kategorya — maghanap sa iyo o mag-type ng bago
+cancel_item_short	Kanselahin
+return_to_customer	Bumalik sa customer
+short_by	Kulang ng
+tip_not_sale	Tip (mga tauhan, hindi benta)
+right_settle	Kunin ang bayad
+right_allowed	Pinayagan
+right_with_approval	Nang may pagsang-ayon
+right_denied	Hindi pinapayagan
+editing_staff	Pag-edit
+finding_server	Naghahanap ng server ng shop dito Wi‑Fi…
+no_server_found	Walang nahanap. Sa Server: Mga Setting → Iba pang mga device → Payagan ang mga dagdag na tills (pareho Wi‑Fi). O i-type ang IP na ipinapakita doon.
+servers_found_pick	I-tap ang shop na gusto mong kumonekta.
+server_host_selected	Gamit ang {host} — ilagay ang code ng pagpapares, pagkatapos ay Ipares ngayon.
+approval_pin_ph	Manager PIN (kung tatanungin lang)
+menu_search_ph	Maghanap ng item o maikling code
+customer_paid_ph	Nagbayad ang customer
+tip_ph	Dagdag
+find_server	Hanapin ang server ng shop
+bill_format	Format ng bill
+bill_header_ph	Address | telepono
+fssai_ph	Drug license no. (opsyonal - ang iyong mga salita)
+bill_footer_ph	Footer (hal. Salamat, bumisita muli)
+kot_field_on	palabas
+kot_field_off	itago
+kot_field_show	Ipakita
+kot_field_hide	Magtago
+bill_line_shop	Tindahan
+bill_line_address	Address
+bill_line_fssai	FSSAI
+bill_line_title	Pamagat
+bill_line_customer	Kostumer
+bill_line_bill_no	Blg. ng bill
+bill_line_time	Oras
+bill_line_cashier	Kahera
+bill_line_items	Mga item
+bill_line_total	Kabuuan
+bill_line_footer	Footer
+bill_line_upi	UPI
+kot_weight_light	Liwanag
+bill_kot_panel_help	Layout ng bill at lapad ng nilalaman. Ang cashier ay ang nag-isyu o nag-ayos ng bayarin — ang buong kuwento ng pagbebenta ay mananatili sa mga aklat.
+std_size_ph	hal. 18, 20, 26…
+kot_weight_regular	Karaniwan
+kot_weight_bold	Matapang
+kot_align_start	Magsimula
+kot_align_center	Gitna
+kot_align_end	Tapusin
+content_width_bill	Lapad ng nilalaman ng bill (mm)
+content_width_ph	O mag-type ng lapad ng nilalaman, 40–210 mm
+content_width_bill_help	Gaano kalawak ang pag-print ng bill ng customer. Default na 210 mm (pahina). 58 mm narrow slip, 80 mm wide slip, 112 mm 4-inch, 210 mm A4-wide. Mag-type ng anumang halaga mula 40 hanggang 210. Ang mga tiket ay may sariling lapad sa tab na slip.
+vp_paper_width	Lapad ng nilalaman (mm)
+vp_paper_width_ph	O mag-type ng lapad ng nilalaman, 40–210 mm
+vp_paper_width_help	Ang lapad ng nilalaman ay nakatakda sa ilalim ng Bill at Slip na format — hiwalay para sa bill (default 210 mm) at ang ticket (default na 80 mm).
+std_size	Laki ng font
+kot_copies	Mga kopya
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Subukin ang resibo
+test_bill_sent	Ipinadala ang preview ng bill
+test_print_no_printer	Walang printer para sa trabahong iyon — pumili ng isa sa screen na ito
+std_print	Laki ng pag-print ng bill
+std_print_help	Laki ng font para sa patayo at pahigang bill jobs sa OS / document printers (ilagay ang points — hindi Small/Normal/Large). Parehong laki sa parehong oryentasyon.
+save_std_print	I-save ang laki ng pag-print ng bill
+std_print_saved	Na-save ang laki ng pag-print ng bill
+print_brand_kit	Ilimbag ang tatak
+print_brand_kit_help	Opsyonal na selyo at pagbabayad ng mga QR na imahe sa mga mukha ng bill at ang display ng customer sa LAN. Gumagana pa rin ang Dynamic na UPI QR mula sa VPA sa itaas kapag walang nakatakdang QR image ng pagbabayad.
+choose_stamp	Pumili ng selyo
+clear_stamp	Maaliwalas na selyo
+stamp_set	Stamp: sa file — ipinapakita sa display ng customer at pinangalanan sa mga naka-print na bill
+stamp_none	Selyo: wala
+choose_payment_qr	Pumili ng QR ng pagbabayad
+clear_payment_qr	I-clear ang QR ng pagbabayad
+payment_qr_set	QR ng Pagbabayad: nasa file — ipinapakita sa display ng customer (pinapalitan ang halaga ng UPI QR doon)
+payment_qr_none	QR ng Pagbabayad: wala — halaga QR mula sa UPI ID kapag nagbabayad
+team_pick_ph	Mga tauhan na ie-edit — pangalan, username, o pipiliin
+select_staff	Piliin ang tauhan na ito
+rights_help	Mga aksyong pera para sa taong ito — i-tap para umikot: Pinapayagan → Kailangan ng boss PIN → Hindi pinapayagan. I-print muli ang bill ay mga bill lamang; ang mga seksyon ay ang checklist sa ibaba.
+own_item_name	Gamitin ito bilang iyong sariling pangalan ng item
+on_your_menu	Sa listahan ng gamot
+edit	I-edit
+schemes	Mga scheme / alok
+schemes_help	Buy-one-get-one, percent off, at fixed bundle. Halimbawa: Bumili ng 2 paracetamol makakuha ng 1 bitamina.
+scheme_bogo_ph	Bumili ng 2 paracetamol makakuha ng 1 bitamina
+add_scheme	Magdagdag ng BOGO
+schedule_ph	Hours (e.g. Mon-Fri 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	UPI pangalan ng nagbabayad (opsyonal)
+show_upi_qr	Ipakita ang UPI QR
+close_upi_qr	Isara
+upi_qr_help	Nag-scan at nagbabayad ang customer. I-tap ang Kumuha ng bayad pagkatapos nilang magbayad. Pangalawang screen: buksan ang Server URL /display sa LAN.
+role_help_customer	Tungkulin: Customer — credit ledger (may utang sila sa amin). Ang parehong customer o supplier ay maaari ding magbigay ng stock.
+role_help_both	Mga Tungkulin: Customer + Supplier — isang customer o supplier, credit ledger at payable ledger, net sa Reports.
+role_help_supplier	Tungkulin: Supplier — may utang tayo sa kanila para sa mga pagbili.
+price_ph	Presyo
+price_ph_gst_inside	Presyo ({tax} kasama)
+taxable_value	Nabubuwisan na halaga
+gst_inside_price_note	({tax} kasama)
+template_heading	Mga panimulang item
+template_info	Mga kategorya ng {c} at {d} item na may mga larawan, handa nang idagdag. Magsisimula ang mga presyo sa ₹0 — itakda ang sa iyo pagkatapos.
+template_import	Mag-import ng kumpletong template
+template_confirm	Magdagdag ng {d} item sa kanilang mga kategorya? Ang mga item na mayroon ka nang manatili sa kung ano sila.
+template_yes	Oo, import
+template_importing	Ini-import ang mga gamot…
+template_import_progress	Ini-import… {d}/{t}
+template_done	Ang bawat item mula sa aming template ay nasa iyong mga item.
+template_imported	Nagdagdag ng {d} item at {c} na mga kategorya — itakda ang kanilang mga presyo sa screen na ito
+client_template_heading	Mag-import ng katalogo
+client_template_info	{title}: Mga kategorya ng {c}, {d} item na may mga presyo, larawan, at alias. Mga nawawalang item lang — mga pangalan na mayroon ka nang pananatili.
+client_template_import	Mag-import ng mga gamot na ito
+client_template_confirm	Magdagdag ng {d} item mula sa {title}? Ang mga item na mayroon ka nang manatili sa kung ano sila.
+client_template_importing	Ini-import ang {title}…
+client_template_done	Ang bawat item mula sa {title} ay nasa iyong mga item.
+client_template_imported	Nagdagdag ng {d} item at {c} na mga kategorya mula sa {title}
+app_template_heading	Mga template ng tindahan
+app_template_blurb	Pumili ng panimulang katalogo at mga setting ng tindahan. Iiwanang walang laman ng «Laktawan sa ngayon» ang estante.
+app_template_skip	Laktawan sa ngayon
+app_template_status	Handa na ang server — mag-import ng template, o laktawan
+app_template_importing	Nag-a-apply {title}…
+app_template_import_selected	I-import ang napili
+app_template_wipe_warn	Buburahin nito ang trading data sa books (benta, mga ledger) at ilalapat ang mga setting ng tindahan mula sa template. Ituloy?
+app_template_wipe_continue	Magpatuloy
+app_template_wipe_cancel	Kanselahin
+app_template_from_device	I-import mula sa device na ito
+app_template_from_device_help	Pumili ng folder na may template.json (at shop_defaults.json kung mayroon).
+settings_app_tmpl_note	Mga buong pack ng tindahan: katalogo at mga setting ng tindahan. Kapag in-import ulit ang isang pack, mabubura ang benta at mga ledger, saka ilalapat ang mga setting ng tindahan mula sa pack.
+app_tmpl_named	Template ng tindahan na {name}
+cancel	Kanselahin
+removing	Inaalis…
+removed	Inalis
+updating_order	Ina-update…
+order_updated	Na-update ang order
+opening_client	Binubuksan ang kliyente…
+preparing_desk	Inihahanda ang desk…
+opening_server	Binubuksan ang server…
+creating_server	Gumagawa ng server…
+setup_restoring	Ibinabalik ang backup…
+setup_restored	Naibalik — i-unlock gamit ang Owner PIN mula sa backup na iyon.
+add_dishes	Magdagdag ng mga gamot
+order_so_far	Sa order na ito: {n} · {total}
+no_dish_match	Walang item na tumutugma sa "{q}"
+pick_done	Tapos na
+dishes_n	{n} item
+reorder_ph	Bumili ng higit pa sa
+set_reorder	Itakda ang antas ng muling pagkakaayos
+low_stock_alert	Paubos na — bumili agad: {items}
+unpriced_note	Ang {n} na mga item sa iyong mga item ay wala pang presyo — naniningil sila sa 0 hanggang sa magtakda ka ng isa.
+show_unpriced	Ipakita lamang ang mga item na walang presyo
+show_all_dishes	Ipakita ang lahat ng mga item
+role_title_rest_ph	Pamagat ng tungkulin (hal. Captain)
+preset_help_rest	Cashier: ibenta. Manager: ibenta + mga item + void/amend.
+kind_resale	Bumili ng gamot
+kind_dish	Huwag magbilang ng stock
+buy_unit_ph	Yunit (kg, litro, mga pcs)
+add_another_way	+ Magdagdag ng isa pang paraan
+parts_status	Naglagay ng {a} ng {b} · {c} ang natitira
+save_expense	I-save ang gastos
+rest_ph	Pahinga
+low_badge	Mababa
+stock_empty	Wala pang stock — lalabas dito ang itinala mo sa Bumili.
+recent_changes	Mga kamakailang pagbabago
+lane_declared_label	Invoice ng buwis
+lane_owner_label	Resibo ng cash
+money_lane_bill	Resibo: {lane}
+sel_copy	Kopyahin
+sel_select_all	Piliin lahat
+sel_copied	Nakopya na
+nav_loading	Naglo-load…
+bill_line_logo	Logo
+bill_logo_picture	Larawan
+bill_logo_help	Lapad at taas sa px. Ang blangko ay sumusunod sa larawan: isang blangko ay nananatili ang hugis, parehong blangko ay gagamit ng sariling laki; kapag parehong nakatakda, ipinapasok ito sa loob, hindi kailanman binabanat. Walang larawan: ang ipinapakitang logo ay nagtatabi ng taas nito bilang bakanteng espasyo; inaalis ito ng Itago.
+bill_logo_choose	Pumili ng larawan
+bill_logo_remove	Alisin ang larawan
+bill_logo_none	Walang larawan
+bill_logo_unreadable	Hindi ito larawang mababasa ng app
+bill_logo_width	Lapad (px)
+bill_logo_height	Taas (px)
+bill_logo_tones	Mga kulay-abo
+bill_logo_tones_help	Buo: bawat tuldok ay itim o puti, para sa malilinaw na logo. May lilim: nagiging pinong disenyo ng tuldok ang kulay-abo, para sa mga larawan at malambot na lilim.
+bill_logo_solid	Buo
+bill_logo_shaded	May lilim
+print_head_dots	Lapad ng print head (tuldok)
+print_head_dots_help	Mga tuldok sa lapad ng thermal head — 384 sa karamihan ng 58 mm na printer, 576 sa karamihan ng 80 mm, 832 sa ilang 104 mm (tingnan ang manual). Para lang sa ESC/POS. Ang mas malapad na resibo ay pinuputol sa gilid ng head sa halip na ibalot sa susunod na linya. Blangko: ipapadala ayon sa guhit.
+settings_sec_sms	Lokal na SMS
+sms_local_help	Sa telepono: buksan ang SMS Gateway, payagan ang bagong app, ilagay ang 6 na digit na code. Parehong Wi-Fi. Kung walang telepono, nananatili ang SMS sa pila at tuloy ang counter.
+sms_local_code_ph	6 na digit na code ng pahintulot
+sms_local_pair	Ipares ang telepono
+sms_local_forget	Kalimutan ang telepono
+sms_local_unpaired	Walang nakapares na telepono — nananatili ang SMS sa pila
+sms_local_paired	Naka-pares: {url}
+sms_local_server_only	Ipares ang SMS telepono sa device ng tindahan
+sms_local_pairing	Hinahanap ang telepono sa Wi-Fi...
+sms_local_paired_ok	Naka-pares ang telepono. Papadala ang SMS sa pila.
+sms_local_forgotten	Nakalimutan ang SMS telepono. Mananatili ang mensahe sa pila.
+sms_local_bad_code	Ilagay ang 6 na digit na code mula sa SMS Gateway
+sms_local_busy	Hinahanap na ang telepono
+sms_local_not_allowed	Hindi puwedeng baguhin ang pagpares ng SMS

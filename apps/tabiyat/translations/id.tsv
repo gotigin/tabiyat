@@ -1,0 +1,951 @@
+# Indonesian — Bahasa Indonesia (id). One key<TAB>text per line, in en() order; keep {placeholders}.
+barcode_ph	Kode Batang / EAN
+composition_ph	Zat aktif / komposisi (dapat dicari)
+schedule_h_off	Jadwal H — mati (bendera pemilik)
+schedule_h_on	Jadwal H — aktif (bendera pemilik)
+rx_expected_off	Rx diharapkan — mati (bendera pemilik)
+rx_expected_on	Rx diharapkan — aktif (bendera pemilik)
+rx_note_ph	Catatan resep (opsional — kata-kata Anda)
+batch_ph	Nomor angkatan.
+expiry_ph	Kedaluwarsa (YYYY-MM-DD)
+expiry_alerts	Peringatan kedaluwarsa (7 hari ke depan)
+expiry_none	Tidak ada batch yang kedaluwarsa dalam 7 hari ke depan.
+rx_nudge	Pemilik menandai Rx / Jadwal H — tambahkan catatan jika diperlukan.
+unlock	Buka kunci
+sell	Jual
+buy	Beli
+books	Buku harian
+books_help	Posisi hari ini. Jual = uang masuk. Beli = pembelian & pengeluaran. Pihak = pelanggan & pemasok kredit.
+buy_help	Voucher biaya dan tagihan pemasok (uang keluar). Yang di akun tetap di buku pihak.
+sell_money_in	Jual obat-obatan
+buy_money_out	Biaya / tagihan pemasok
+record_purchase	Catat pembelian
+add_expense	Voucher biaya
+bank_book	Buku bank
+credit_help	ID pihak unik (nama boleh sama). Pelanggan punya akun tab (berutang ke kita); pemasok menjual stok ke kita (kita berutang ke dia); keduanya boleh. Buku tetap terpisah; laporan menampilkan neto.
+party_kind_ph	Peran: pelanggan, pemasok, keduanya…
+reports_help	Buku harian, debitur & kreditur, buku bank, voucher biaya, laba rugi.
+reports_today	Buku harian (hari ini)
+reports_month	Laba rugi (bulan)
+reports_aging	Tunggakan / Dr-Cr
+reports_balance_sheet	Neraca
+reports	Laporan
+undo	Urungkan
+stock_minus	− Stok
+stock_plus	+ Stok
+settle_cash	Lunas tunai
+settle_card	Lunas kartu
+items	Obat
+nav_items	Obat
+items_help	Ketuk item untuk mengeditnya. Item baru menghapus formulir. Cari berdasarkan nama atau kode pendek, tetapkan harga (0 boleh), lalu Tambah. Penjualan sudah dicatat, simpan nama yang dibebankan kepada mereka.
+add_item	Tambah item
+new_item	Item baru
+adding_item	Menambah item baru
+editing_item	Mengedit
+save	Simpan
+remove	Hapus
+removed_items	Item dihapus
+removed_help	Pemulihan mengembalikan item ke Item persis seperti semula — harga, foto, dan kategori.
+restore_item	Pulihkan
+empty_catalog	Belum ada obat.
+total	Total
+cash	Tunai
+upi	UPI
+card	Kartu
+credit	Pihak
+clear	Hapus
+today_prefix	Hari ini
+owed	utang
+back	Kembali
+sold_out	Habis
+restock	Isi lagi
+not_tracked	Tidak dihitung
+in_stock	stok
+marked_sold_out	Ditandai habis
+qty	Jml
+actual	Aktual
+applied	Diterapkan
+note_ph	Catatan (opsional)
+rounded	Dibulatkan
+split	Pisah
+bill_item_layout	Tata letak item
+bill_item_layout_columns	Kolom
+bill_item_layout_stacked	Bertumpuk
+bill_item_header	Header kolom
+bill_item_name	Nama obat
+bill_item_qty	Jml
+bill_item_price	Harga
+bill_item_amount	Jumlah
+bill_item_note	Rx / catatan penjualan
+bill_item_col_sep	Garis kolom
+slip_col_width	Lebar (mm)
+paper_heading	Kertas virtual
+paper_size	{w} × {h} mm
+paper_roll	gulungan {w} mm
+paper_not_set	kertas belum diketahui
+na	Tidak ada
+virtual_width_mm	Lebar virtual (mm)
+virtual_length_mm	Panjang virtual (mm)
+reported_width_mm	Lebar yang dilaporkan (mm)
+reported_length_mm	Panjang yang dilaporkan (mm)
+reported_paper	Dilaporkan: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Dilaporkan adalah kertas yang diatur pada driver printer ini; aplikasi hanya membacanya, dan “Tidak ada” berarti tidak ada driver yang bisa ditanya. Virtual adalah kertas yang menurut Anda benar-benar ada di printer, dalam mm; panjang kosong berarti gulungan. Printer mencetak di kertasnya sendiri; kertas virtual memberi tahu aplikasi seberapa banyak darinya yang merupakan kertas nyata, untuk pratinjau, panjang halaman, dan letak struk. Cari printer mengisi kertas virtual yang kosong dan tidak pernah mengubah yang sudah Anda atur.
+preview_help	Struk ini seperti saat dicetak di printer yang dipilih di bawah, dalam ukuran sebenarnya di kertas virtualnya. Putih adalah tempat mencetak, kertas abu-abu di luar jangkauan printer, dan tinta pudar terpotong. Sembilan kotak itu adalah kertasnya: ketuk tempat struk seharusnya berada. Struk panjang berlanjut ke halaman berikutnya. Memilih printer hanya mengubah pratinjau.
+slip_col_start	Spasi awal (px)
+slip_col_end	Spasi akhir (px)
+slip_columns	Kolom
+slip_col_header	Judul
+slip_columns_help	Lebar setiap kolom sudah termasuk spasi awal dan akhirnya. Teks dibungkus di dalam kolomnya; bagian yang melewati lebar konten terpotong, di kertas maupun di pratinjau.
+bill_total_qty_label	Label jumlah total
+bill_total_subtotal_label	Label subtotal
+bill_total_grand_label	Label total
+bill_total_paid_label	Label dibayar
+bill_meta_pair	Satu baris dengan
+bill_pair_alone	Sendiri
+bill_item_piece_on	Aktif
+bill_item_piece_off	Mati
+bill_total_qty	Jumlah total
+bill_total_subtotal	Subtotal
+bill_total_grand	Total keseluruhan
+bill_total_number_under	Angka di bawah
+bill_total_caption_under	Label di bawah
+bill_total_own_line	Baris sendiri
+bill_total_caption_with	Bersama angka
+bill_total_caption_none	Tanpa label
+bill_total_place_help	Baris sendiri mencetak total ini sendirian. Di bawah kolom, angkanya dicetak di kolom barang itu, dengan ukuran dan ketebalan baris ini; total berbagi satu baris sampai sebuah kolom terisi, lalu baris baru dimulai. Label ikut bersama angka, di bawah kolom lain, atau tidak dicetak. Baris pajak, layanan, pembulatan, dan pembayaran mengikuti Subtotal.
+kot_unassigned	Belum ditetapkan
+settings_hub_help	Buka satu bagian sekaligus — lebih sedikit gulir, pilihan lebih jelas.
+settings_sec_language	Bahasa & mata uang
+settings_sec_country	Negara & pajak
+settings_sec_tills	Til tambahan & cabang
+settings_sec_brand	Merek Anda
+settings_sec_units	Satuan & konversi
+settings_sec_pickers	Tarif pajak
+settings_sec_printers	Printer
+settings_sec_bill	Format tagihan dan slip
+settings_sec_selling	Skema & penjualan
+settings_sec_alerts	Peringatan
+alerts_help	Berapa lama pesan status tetap di layar untuk Anda (login ini).
+snack_secs_ph	Detik (3–60, bawaan 10)
+snack_secs_save	Simpan waktu peringatan
+snack_secs_saved	Waktu peringatan disimpan — {n} detik
+settings_sec_backup	Cadangan & pulihkan
+settings_sec_diag	Diagnostik
+diag_privacy_help	Log tetap pada perangkat ini. Rahasia (PIN, kata sandi) tidak pernah disimpan. Berbagi paket dari perangkat memerlukan persetujuan eksplisit Anda setiap kali — tidak pernah dijual atau diberikan kepada pihak ketiga.
+diag_level	Tingkat detail
+diag_level_error	Error
+diag_level_warn	Peringatan
+diag_level_info	Info
+diag_level_debug	Debug
+diag_support_start	Mulai sesi dukungan 30 menit
+diag_support_stop	Selesaikan sesi dukungan
+diag_support_started	Sesi dukungan pada — Detail debug selama 30 menit
+diag_support_ended	Sesi dukungan telah selesai
+diag_export_local	Ekspor salinan lokal
+diag_export_local_done	Salinan diagnostik siap di {path} — pilih tempat untuk menyimpan salinan
+diag_approve_send	Persetujuan berbagi dari perangkat ini
+diag_send_help	Persetujuan adalah satu paket, kemudian kadaluarsa. Sementara — hanya digunakan untuk memperbaiki atau meningkatkan produk. Tidak dibagikan ke pihak ketiga. Berfungsi pada Linux, Windows, macOS, dan Android.
+diag_send_approved	Berbagi disetujui untuk satu paket (kadaluarsa segera)
+diag_export_send	Buat paket berbagi (membutuhkan persetujuan)
+diag_export_send_done	Paket berbagi siap di {path} — pilih tempat untuk menyimpan, lalu kirim hanya ke dukungan Kumkaj
+diag_save_bundle	Simpan salinan diagnostik
+diag_bundle_saved	Salinan diagnostik disimpan ke {path}
+diag_bundle_failed	Tidak dapat menyimpan salinan diagnostik — coba lagi
+diag_clear	Hapus log diagnostik
+diag_cleared	Log diagnostik telah dihapus
+sidebar_settings	Sidebar
+sidebar_settings_help	Ikon yang sama dengan rel samping. Seret baris untuk mengubah urutan. Balikkan sakelar untuk menampilkan atau menyembunyikan. Pengaturan dan Kunci selalu tetap berada pada bilah.
+sidebar_always_on_short	Selalu nyala
+sidebar_menu_items	Item
+sidebar_enable_all	Aktifkan Semua
+sidebar_disable_all	Nonaktifkan Semua
+sidebar_order_saved	Pesanan sidebar tersimpan
+sidebar_visibility_saved	Visibilitas sidebar tersimpan
+sales	Penjualan
+day_close	Tutup hari
+reports_expenses	Laporan & biaya
+nav_reports	Laporan
+nav_settings	Pengaturan
+nav_lock	Kunci
+all_items	Semua item
+frequent	Sering
+added_items	Ditambahkan
+added_items_empty	Belum ada apa pun di tagihan ini — tambahkan item dari Semua item atau kategori.
+frequent_config_help	Barang yang paling banyak terjual dari tagihan yang sudah selesai. Tetapkan berapa hari untuk dilihat dan berapa banyak item yang akan ditampilkan.
+frequent_days_ph	Hari (1)
+frequent_limit_ph	Item (24)
+frequent_apply	Terapkan
+frequent_saved	Sering: {d} hari terakhir, {n} teratas — item {c}
+frequent_empty	Belum ada penjualan selesai di periode ini — selesaikan tagihan (₹0 jika Pengaturan mengizinkan) lalu muncul di sini.
+zero_sales	Penjualan nilai nol
+zero_sales_help	Izinkan item dengan harga ₹0 dan tagihan diselesaikan pada ₹0 (gratis/keinginan pemilik). Diaktifkan secara default sehingga sampul gratis tetap muncul di Buku Harian dan Sering.
+zero_sales_on	Penjualan nol: aktif
+zero_sales_off	Penjualan nol: mati
+zero_sales_saved_on	Izin penjualan nol disimpan (aktif)
+zero_sales_saved_off	Izin penjualan nol disimpan (mati)
+added	Ditambahkan
+owes_word	berutang
+selected_word	Dipilih
+chip_clear_credit	lunas — beri kredit atau ambil uang muka
+chip_missing_customer	Pelanggan terpilih hilang — pilih lagi
+chip_no_customer	Belum ada pelanggan — tulis nama, lalu ketuk Kredit
+credit_summary_fmt	{} pelanggan · kredit terbuka {} · uang muka disimpan {}
+recent_label	Terbaru:
+inventory	Stok
+branches	Cabang
+credit_customers	Pihak (khata & pemasok)
+customer_name_ph	Nama pihak
+new_customer_ph	Nama pihak baru
+item_price_ph	Harga
+start_template	Produk
+team	Tim
+team_pins	Tim & PIN
+my_pin_settings	PIN saya
+settings_hub_help_my_pin	Ubah PIN buka kunci orang yang masuk di perangkat ini.
+team_self_help	Hanya Anda yang dapat mengubah PIN buka kunci (dan kata sandi masuk opsional). Layar atau hak lain: minta pemilik.
+pick	Pilih
+advance	Uang muka
+owner	Pemilik
+staff	Staf
+photo	Foto
+ok	OK
+this_shop	Mode server
+extra_till	Mode klien
+off	Mati
+server	Mode server
+client	Klien
+language_currency	Bahasa & mata uang
+language	Bahasa
+language_setup_hint	Ikuti bahasa perangkat ini, atau pilih sendiri.
+lang_follow_platform	Gunakan bahasa perangkat
+lang_pick_user	Gunakan bahasa pilihan
+lang_platform_now	Bahasa perangkat saat ini
+selected_language	Terpilih
+this_device	PERANGKAT INI
+device_use_q	Bagaimana perangkat ini akan digunakan?
+choose_server	Pilih server
+choose_server_hint	Perangkat ini sudah memiliki server. Buka satu, atau buat server baru untuk usaha lain.
+create_new_server	Buat server baru
+open_server	Buka
+new_server_name_ph	Nama server baru (opsional)
+server_remove_pin_ph	PIN Owner untuk hapus
+only_owner_remove_server	Hanya Owner yang boleh hapus server
+owner_pin_remove_server	PIN Owner wajib untuk menghapus server ini
+device_setup_help	Perangkat ini bisa jadi toko (Server) atau kasir tambahan (Klien). Membuka satu tidak menghapus yang lain. Klien yang terpasang mengingat toko — tanpa kode pasangan di setiap mulai ulang. Belum ada Server, «Pulihkan cadangan» membuka pembukuan dari berkas yang Anda pilih (pemeriksaan sama seperti Pulihkan di Pengaturan).
+currency	Mata uang
+backup	Cadangan
+use	Gunakan
+dont_use	Jangan pakai
+add_branch	Tambah cabang
+add_conversion	Tambah konversi
+add_dishes_items	Tambahkan item
+add_item_plain	Tambah item
+add_note	Tambah catatan
+add_opening_balance	Tambah saldo awal
+add_staff	Tambah staf
+add_unit	Tambah satuan
+add_use_name	Tambah / gunakan nama ini
+allow_extra_tills	Izinkan til tambahan
+amend	Ubah
+apply_country_pack	Terapkan paket negara
+datetime_appearance	Tampilan tanggal & waktu
+datetime_appearance_help	Buku menyimpan RFC3339 tahun pertama di dalamnya. Ini hanya mengubah tampilan tanggal dan jam pada tagihan, laporan, dan layar.
+datetime_example	Contoh sekarang: {ex}
+date_order	Urutan tanggal
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Jam
+time_format_24h	24-jam
+time_format_12h	12-jam
+attach_bill_photo	Lampirkan foto tagihan
+attach_pdf	Lampirkan PDF
+attach_photo	Lampirkan foto
+attachments_last_expense	Lampiran (biaya terakhir)
+bank	Bank
+bank_in	Masuk bank
+bank_out	Keluar bank
+bank_reconciliation	Rekonsiliasi bank
+bank_to_till	Bank → til
+book_add_dish	Buku — tambah item
+book_opening_credit	Booking — kredit awal
+branch_name_sell_ph	Nama cabang untuk menjual
+bring_my_book	Bawa buku saya
+business_tax_id_ph	ID pajak usaha
+caption_bank	BANK
+caption_bills	TAGIHAN
+caption_outstanding	TUNGGAKAN
+caption_payments_today	PEMBAYARAN HARI INI
+caption_today	HARI INI
+card_amount_ph	Jumlah kartu
+cash_amount_ph	Jumlah tunai
+cash_memo	Memo tunai
+choose_icon	Pilih ikon
+choose_logo	Pilih logo
+clear_icon	Hapus ikon
+clear_photo	Hapus foto
+copy_day_book_csv	Salin CSV buku harian
+copy_day_close	Salin tutup hari
+copy_items_csv	Salin CSV item
+copy_outstanding_csv	Salin CSV tunggakan
+copy_parties_csv	Salin CSV pihak
+copy_party_ledger_csv	Salin CSV buku pihak
+copy_receipt	Salin struk
+share_whatsapp	Bagikan WhatsApp
+lan_pages_heading	Halaman pelanggan di Wi‑Fi
+lan_pages_help	Di Wi‑Fi toko ini, halaman pelanggan berfungsi sebagai papan display dan umpan balik. Orang-orang yang menggunakan data seluler membutuhkan Cloud nanti. Terminal kartu atau tautan pembayaran bersifat opsional dan tidak pernah memblokir konter.
+diag_send_heading	Bagikan keluar perangkat ini
+crm_heading	Pelanggan & pesan
+crm_help	Ulang tahun & loyalitas — antrean SMS/WhatsApp. {name}, {points}. Pemilik mengirim.
+crm_queue_sms	Antre SMS
+crm_queue_wa	Antre WhatsApp
+crm_seg_bday_week	Ultah minggu ini
+crm_seg_bday_month	Ultah bulan ini
+crm_seg_phone	Punya telepon
+crm_seg_loyalty	Loyalitas
+crm_seg_inactive	Tidak aktif
+crm_seg_top	Pembelanja top
+birthday_ph	Ultah (MM-DD atau YYYY-MM-DD)
+crm_message_ph	Selamat ulang tahun {name}! Anda punya {points} poin.
+till_apply_redeem	Terapkan ke tagihan
+till_clear_redeem	Hapus tebus
+till_wallet_topup	Isi dompet
+till_issue_voucher	Terbitkan voucher
+till_points_ph	Poin ditebus
+till_wallet_ph	Belanja dompet
+till_voucher_code_ph	Kode voucher
+till_voucher_amt_ph	Nilai voucher (kosong = semua)
+till_wallet_topup_ph	Nominal isi dompet
+till_voucher_issue_amt_ph	Nilai voucher baru
+till_voucher_issue_code_ph	Kode voucher baru
+bulk_price_apply	Terapkan harga massal
+copy_report	Salin laporan
+counted_cash_ph	Tunai terhitung di laci
+country_tax	Negara & pajak
+create_backup	Buat cadangan
+credit_limit_heading	Batas kredit (pihak terpilih / bernama)
+delete_party	Hapus pihak terpilih
+done_open_books	Selesai — buka buku
+drawer_count	Hitung laci (opsional)
+expense_heading	Biaya
+export_day	Ekspor hari
+extra_note_bill_ph	Catatan tambahan pada tagihan / penjualan ini
+extra_tills_heading	Kasir tambahan
+other_devices_help_heading	Siapkan perangkat lain
+other_devices_help	Di perangkat ini (Server): Perangkat lain → Izinkan kasir tambahan. Catat kode penyandingan dan alamat Wi-Fi. Ketuk Izinkan perangkat lain untuk terhubung jika muncul. Di komputer, ketuk Mulai dengan komputer ini. Di setiap perangkat lain: instal aplikasi, pilih Mode Klien, Temukan server toko (atau ketik alamat), masukkan kode penyandingan, Pasangkan sekarang. Pesanan menunggu di perangkat jika Wi‑Fi terputus dan dilanjutkan saat Server menjawab lagi. Printer tambahan diatur di Server (Pengaturan → Printer) — kasir tambahan mengirim tagihan ke sana.
+forget_shop	Lupakan toko ini
+goods_received	Barang diterima
+import_day	Impor hari
+import_items_csv_plain	Impor CSV item…
+import_parties_csv	Impor CSV pihak…
+item_name	Nama item
+login_id_ph	ID login
+mark_cleared	Tandai selesai
+new_party_clear	Pihak baru (kosongkan formulir)
+new_party_kind_supplier_ph	Jenis pihak baru (pemasok)
+next_order	Pesanan berikutnya (bersihkan meja kasir)
+note_gstin_ph	Catatan / GSTIN / pengingat perjanjian
+notes_attach_party	Catatan & lampiran (pihak terpilih)
+notes_attach_sale	Catatan & lampiran (penjualan terpilih)
+on_account_ap	Di akun (AP)
+org_optional_ph	Organisasi (opsional)
+paid_by	Dibayar dengan
+paid_now	Dibayar sekarang
+pair_now	Pasangkan sekarang
+pairing_code_ph	Kode pasangan
+party_name_selected_ph	Nama pihak (atau gunakan yang terpilih)
+password_ph	Kata sandi
+pay_ap_card	Bayar AP kartu
+pay_ap_cash	Bayar AP tunai
+pay_ap_heading	Bayar yang kita utang ke mereka (AP)
+pay_ap_upi	Bayar AP UPI
+pay_selected_heading	Bayar terpilih (lunasi utang / ambil muka)
+print_open	Cetak / buka
+reason_amend_ph	Alasan ubah / batal / refund
+reason_note_ph	Alasan / catatan (susut, hitung, …)
+record_day_close	Catat tutup hari
+business_day	Kapan «Hari ini» dimulai ulang?
+business_day_help	Dengan «Sampai tutup hari», «Buku harian» terus berjalan melewati tengah malam sampai Anda mencatat tutup hari. Dengan «Tengah malam kalender», hari dipotong pukul 00.00 waktu setempat.
+biz_day_until_close	Sampai tutup hari
+biz_day_midnight	Tengah malam kalender
+business_day_saved	Hari kerja disimpan
+report_day_lens	Lihat «Hari ini» menurut
+report_day_lens_help	Hanya tampilan — tidak mengubah kapan «Tutup hari» memulai ulang «Hari ini». «Menurut tutup hari» mengikuti tutup hari terakhir; «Menurut tengah malam» memotong pukul 00.00 waktu setempat.
+report_lens_day_close	Menurut tutup hari
+report_lens_midnight	Menurut tengah malam
+refresh_from_shop	Segarkan dari toko
+refund	Pengembalian
+remove_selected	Hapus terpilih
+request_bill	Minta tagihan
+restaurant_name_ph	Nama toko (opsional)
+restore_backup	Pulihkan cadangan
+role_both	Keduanya
+role_admin	Admin
+role_cashier	Kasir
+role_customer	Pelanggan
+role_manager	Manajer
+history_retention	Riwayat perdagangan
+history_retention_help	Hapus otomatis penjualan lama dan tiket lama. Obat-obatan, staf, dan pengaturan tetap ada. Hapus sekarang menghapus semua baris perdagangan dan terus melakukan pengaturan.
+history_off	Pertahankan
+history_day_close	Pada penutupan hari
+history_after_hours	Setelah jam operasional
+history_hours_ph	Jam (1–168, default 4)
+history_hours_save	Simpan jam
+history_clear_now	Hapus riwayat sekarang
+history_hours_saved	Jam riwayat disimpan
+rollup	Gabungan
+save_brand	Simpan merek
+save_business_id	Simpan ID pajak & % layanan
+save_features	Simpan fitur staf terpilih
+save_features_named	Simpan {name}
+save_features_ok	Setup disimpan untuk {name}
+save_names	Simpan nama
+second_way	Cara kedua
+server_ip_ph	IP server (mis. 192.168.1.10)
+set_credit_limit	Atur batas kredit
+set_login_selected	Atur login terpilih
+set_login_named	Terapkan login ke {name}
+shop	Toko
+show	Tampilkan
+spreadsheet_csv	Spreadsheet (CSV)
+start_fresh	Mulai baru
+stop_extra_tills	Hentikan til tambahan
+backup_auto	Dicadangkan otomatis setiap hari · terakhir {when} · 14 hari terakhir disimpan di {dir}.
+backup_auto_none	Dicadangkan otomatis setiap hari — yang pertama segera berjalan.
+backup_copy_to	Salinan juga ke {dir}.
+backup_copy_btn	Salin cadangan juga ke folder…
+autostart_off	Mulai bersama komputer ini
+autostart_on	Mulai bersama komputer ini ✓ — ketuk untuk berhenti
+autostart_done_on	Aplikasi kini terbuka saat komputer menyala — server kembali setelah listrik padam.
+autostart_done_off	Komputer tidak lagi membuka aplikasi saat menyala.
+device_forgotten	Toko melupakan perangkat ini — pasangkan lagi dengan kode toko saat ini. Pesanan yang menunggu tetap tersimpan.
+lan_offline	Offline
+forget_device	Lupakan
+last_seen	terlihat
+copy_pair_code	Salin kode pasangan
+new_pair_code	Kode pasangan baru
+pair_finishing	Menyelesaikan pasangan… menerapkan buku toko
+pair_opening	Membuka kasir…
+lan_offline_waiting	Offline · {n} menunggu
+lan_connecting	Menghubungkan ke toko…
+lan_live	Langsung
+lan_sending	{n} sedang dikirim
+lan_sign_in_to_send	Masuk lagi untuk mengirim {n}
+lan_pair_again	Pasangkan perangkat ini lagi
+lan_update_app	Perbarui aplikasi — perangkat ini dan server toko beda versi
+allow_firewall	Izinkan perangkat lain terhubung
+firewall_blocked	Firewall komputer ini memblokir perangkat lain — ketuk “Izinkan perangkat lain terhubung”.
+firewall_waiting	Menunggu izin admin…
+lan_join_help	Perangkat lain dapat tersambung ke perangkat ini — kode pasangan {code}. Di perangkat lain pilih Mode klien, lalu Cari server toko, atau ketik alamat ini: {addr}
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Hubungkan perangkat ini ke Wi‑Fi untuk alamat.
+lan_not_listening	Saat ini tidak menerima perangkat — mungkin program lain memakai port {port}. Mulai ulang aplikasi.
+lan_tills_off	Til tambahan mati. Pembukuan toko ini tetap di perangkat ini. Izinkan til tambahan bila perangkat lain juga perlu menerima pesanan atau menagih.
+paired_with	Terpasang dengan toko di {url}
+not_paired	Belum terpasang — sambungkan ke server toko.
+choose_device_use	Pilih cara perangkat ini digunakan.
+paired_note	Terpasang. Buka kunci untuk menjual, atau Segarkan untuk mengambil data terbaru dari toko.
+last_update_at	Pembaruan terakhir dari toko: {time}.
+pair_intro	Cari server, atau ketik alamat dan kode pasangannya.
+queue_waiting	Menunggu sampai ke toko ({n}):
+queue_tries	{n} kali dicoba · jawaban terakhir: {e}
+save_backup_copy	Simpan salinan cadangan…
+backup_copy_saved	Salinan cadangan disimpan — simpan di luar perangkat ini (USB atau perangkat lain)
+backup_copy_overdue	Sudah {n} hari tidak ada salinan cadangan yang keluar dari perangkat ini — Pengaturan → Cadangan
+backup_copy_failed	Salinan cadangan tidak bisa disimpan di sana — pilih tempat lain
+clock_off	Jam perangkat ini selisih {min} menit dari server toko — atur waktu yang benar di perangkat ini
+printers_heading	Printer perangkat ini
+printers_help	Temukan printer, ketuk salah satu untuk memilihnya, lalu Cetak halaman uji hanya pada perangkat itu. Printer tagihan: Format Tagihan & Slip → Tagihan.
+printers_host_only	Printer diatur pada perangkat toko (Server). Kasir ini mengirimkan tagihan dan tiket lama ke sana — Temukan / tambahkan / tetapkan tetap di Server. Halaman uji dan ukuran cetak tagihan masuk ke Server.
+printers_find_heading	Printer
+printers_find_tip	Temukan memindai perangkat ini dan menjaga daftar tetap mutakhir. Printer sistem dulu; pemindaian jaringan bisa berlanjut di latar belakang.
+printers_pool_empty	(belum ada — tambah di bawah)
+printer_assign_dd	Pilih printer untuk {place}
+printer_assign_pick	Pilih printer nyata
+printer_profile_heading	Tata letak
+vp_delivery_heading	Pengiriman
+vp_delivery_help	Bagaimana printer virtual ini mengirimkan pekerjaan — dokumen OS, byte mentah, atau ESC/POS. Isi slip (ukuran jenis, bungkus, margin) ditentukan oleh format tagihan / Slip, bukan di sini.
+vp_delivery_spooler	Dokumen OS (spooler sistem)
+vp_delivery_escpos	Perintah termal ESC/POS
+virtual_printer_new	Printer virtual baru
+virtual_printer_selected	Mengedit “{name}” — ketuk yang lain di daftar untuk beralih
+config_layout_portrait	Tegak
+config_layout_landscape	Mendatar
+config_send_os	Spooler sistem
+config_send_escpos	ESC/POS
+virtual_printers_heading	Printer virtual
+virtual_printers_empty	Belum ada printer virtual — atur nilai di bawah, lalu Simpan. Setelah ada, ketuk satu di daftar untuk mengedit.
+virtual_printer_name_ph	Nama printer virtual (opsional)
+virtual_printer_create	Buat printer virtual
+virtual_printer_save	Simpan printer virtual
+virtual_printer_delete	Hapus printer virtual
+virtual_printer_created	Printer virtual “{name}” dibuat
+virtual_printer_deleted	Printer virtual “{name}” dihapus
+virtual_printer_updated	Printer virtual diperbarui
+virtual_printer_updated_named	Printer virtual “{name}” diperbarui
+virtual_draft_layout	Nilai disetel untuk printer virtual berikutnya
+virtual_need_real	Pilih printer nyata dulu
+virtual_need_select	Pilih printer virtual untuk dihapus
+real_printer_selected	Printer nyata: {name}
+route_editing	Mengedit: {name}
+route_cleared	Mengosongkan {name}
+route_tap_selected	terpilih
+printer_target_ph	Alamat atau nama sistem
+printer_target_default	printer default
+route_bill	Struk
+station_print_pick_first	Pilih bagian apotik terlebih dahulu
+bill_printers_dd	Printer untuk tagihan
+bill_printers_dd_n	{n} printer untuk tagihan · ketuk untuk mengubah
+printer_mode_first	Yang pertama yang berfungsi
+printer_mode_all	Cetak di semua
+station_vp_attached	Printer dipasang
+station_vp_detached	Printer dilepas dari stasiun
+print_test_page	Cetak halaman uji
+no_printer_assigned	Tidak ada printer
+test_page_pick_first	Pilih dulu printer uji — lalu Cetak halaman uji
+test_printers_dd	Printer untuk halaman uji
+test_printers_dd_n	{n} printer uji · ketuk untuk mengubah
+test_printer_picked	Uji di: {name}
+test_printer_cleared	Tidak uji di: {name}
+test_page_sent_n	Halaman uji terkirim ke {n} printer
+printers_saved	Printer perangkat ini disimpan
+test_page_sent_one	Halaman uji terkirim ke {name} — periksa printer itu
+printers_found	Menemukan {n}: {list}
+printers_find_synced	Ditemukan {n} — {new} baru
+printer_already_added	sudah ditambahkan
+printer_already_saved	Sudah disimpan: {name}
+find_printers	Cari printer
+printers_looking	Mencari printer di perangkat ini dan Wi‑Fi…
+saving_printer	Menambahkan printer…
+cancelled	Dibatalkan
+press_back_again_exit	Tekan Kembali sekali lagi untuk keluar
+printers_tap_find	Ketuk Cari untuk menampilkan printer yang dapat dipakai perangkat ini.
+printers_none_found	Tidak ada printer — ketik nama sistem atau alamat jaringan (mis. 192.168.1.50).
+printer_from_find	Ditambahkan {name}
+queue_refused	Tidak diterima toko ({n}) — periksa satu per satu di kasir:
+clear_not_accepted	Sudah diperiksa — hapus daftar ini
+device_name_ph	Nama perangkat ini
+lan_last_update	pembaruan terakhir {time}
+lan_not_accepted	{n} tidak diterima
+connected_now	terhubung sekarang
+backup_failed	Cadangan otomatis terakhir gagal: {e}
+backup_overdue	Tidak ada cadangan selama {n} hari — biarkan aplikasi terbuka di perangkat ini agar bisa mencadangkan.
+disk_low	Hanya {mb} MB tersisa di perangkat ini — cadangan akan segera gagal. Kosongkan sebagian ruang.
+connection_to_shop	Koneksi ke toko
+supplier_name_ph	Nama pemasok (atau pihak)
+supplier_ph	Pemasok
+switch_device	Ganti perangkat ini
+take_payment	Terima pembayaran
+tax_added_till	{tax} eksklusif
+tax_inside_price	{tax} inklusif
+tax_invoice	Faktur pajak
+till_to_bank	Til → bank
+units_heading	Satuan
+unlock_after_pairing	Masukkan PIN
+unlock_with_login	Buka kunci dengan login
+unmark	Batalkan tanda
+update_my_password	Ubah kata sandi saya
+update_my_pin	Ubah PIN saya
+duress_heading	PIN buka darurat (hanya pemilik)
+duress_help	Opsional. Jika PIN ini diketik saat membuka kunci, bukan PIN Anda, semua entri buku akan dihapus (penjualan, buku besar, riwayat) dan kasir terbuka karena Pemilik tampak normal — obat-obatan, harga, konter, staf, dan pengaturan tetap ada. Skema dan konfigurasi tidak dihapus. Gunakan hanya jika Anda terpaksa membuka kunci. Biarkan kosong dan simpan untuk mematikan. Tidak pernah sama dengan PIN siapa pun.
+duress_pin_ph	PIN darurat (4–12 digit)
+duress_confirm_ph	Ketik lagi untuk konfirmasi
+save_duress_pin	Simpan PIN darurat
+clear_duress_pin	Matikan PIN darurat
+duress_on	PIN darurat aktif
+duress_off	PIN darurat nonaktif
+duress_saved	PIN darurat disimpan
+duress_cleared	PIN darurat dimatikan
+upi_amount_ph	Jumlah UPI
+void	Batalkan
+write_off_ap	Hapus buku AP
+write_off_heading	Hapus piutang (selesaikan tanpa bayar)
+write_off_nil	Hapuskan / saldo nol
+your_brand	Merek Anda (di aplikasi)
+your_categories	Kategori Anda
+account_kind	Jenis akun (ketuk satu)
+actual_total_cap	TOTAL AKTUAL
+amend_help	Pilih penjualan untuk diubah, dibatalkan, atau dikembalikan. Perubahan menyimpan riwayat lengkap. Total dibulatkan mulai sama dengan yang diterapkan — ubah hanya untuk membulatkan. Pembatalan dan pengembalian mungkin perlu PIN Pemilik atau Manajer (ketik di atas; dicatat dengan nama Anda).
+applied_total_cap	TOTAL DITERAPKAN
+bank_balance	Saldo bank
+bank_net_today	Neto bank hari ini
+branch_export_help	Ekspormenulis branch_snapshot_CODE_DATE.json ke folder cadangan dan menyalinnya ke papan klip. Untuk mengimpor hari outlet lain, simpan filenya sebagai import_branch_snapshot.json di folder yang sama, lalu ketuk Import.
+brand_shown_help	Ditampilkan di layar dalam aplikasi. Nama dan ikon aplikasi yang terinstal di perangkat ini tetap seperti di daftar platform.
+app_icon	Ikon aplikasi
+logo_help	Tanda toko opsional pada layar di aplikasi.
+onboard_layout	Apa yang Anda dapatkan
+item_photo_help	Opsional. Tanpa foto, kami menampilkan inisial dari nama item.
+stamp_heading	Stempel
+stamp_image_help	Gambar stempel opsional pada tagihan yang dicetak dan tampilan pelanggan.
+payment_qr_heading	QR Pembayaran
+payment_qr_image_help	QR statis pada tagihan dan tampilan pelanggan; jika tidak, pembayaran menggunakan QR UPI dinamis dari VPA di atas.
+cash_in_hand	Tunai di tangan (til)
+change_my_pin_heading	Ubah PIN saya (hanya milik Anda)
+connect_to_server	Hubungkan ke server
+counter_locked	Konter 01 · Terkunci
+country_pack_help	Paket negara mengatur nama pajak dan hitungannya, rel pembayaran instan, dan ID pajak yang dicetak di tagihan. Kumkaj tidak mengajukan pajak atau menerbitkan e-faktur pemerintah di mana pun.
+currency_use_help	Gulir dan ketuk Gunakan untuk mata uang yang didukung.
+day_close_help	Mencatat tutup hari menyimpan ringkasan ini (dan selisih laci jika dihitung) ke log audit. Tidak menghentikan penjualan.
+expenses_word	Biaya
+feature_access_help	Akses fitur staf terpilih (ketuk setelah menambah)
+fresh_book_tabiyat	Baru = katalog kosong (tambah item nanti). Buku = ketik stok awal dan siapa yang berutang kepada Anda di bawah.
+fresh_selected	Fresh terpilih — katalog tetap kosong. Ketuk Done saat siap.
+gross_word	Kotor
+how_start	Bagaimana Anda ingin memulai?
+later_country_pack	Nanti: Pengaturan → terapkan paket negara Anda untuk label pajak dan pembayaran.
+local_badge	LOKAL
+mix_type_hint_tabiyat	Bagi ke tunai / UPI / kartu / kredit jika perlu. Kredit butuh pelanggan di atas.
+money_in_sales	Uang masuk (penjualan)
+net_word	Neto
+offline_badge	OFFLINE
+optional_login_help	Login opsional (ID + kata sandi). Pemilik mengaturnya sekali; setelah itu hanya pengguna yang bisa mengubah kata sandi.
+or_unlock_login	Atau buka kunci dengan ID login + kata sandi
+or_unlock_shop_login	Atau buka kunci dengan login toko
+shop_login_help	Opsional: buka kunci dengan nama pengguna dan kata sandi staf toko ini, bukan PIN (berfungsi offline).
+cloud_account_title	Akun Tabiyat
+cloud_account_help	Daftar atau masuk dengan akun yang sama seperti tabiyat.shop/account. Membuat id cloud dan paket gratis Anda.
+cloud_name_ph	Nama (opsional)
+cloud_email_ph	E-mail
+cloud_password_ph	Kata sandi
+cloud_continue	Melanjutkan
+cloud_forgot	Lupa kata sandi?
+cloud_web_methods	Google dan metode lain di situs web
+cloud_signing_in	Masuk…
+cloud_sending_reset	Mengirim tautan setel ulang…
+cloud_forgot_sent	Jika email tersebut memiliki akun, tautan setel ulang sedang dikirimkan.
+cloud_welcome	Masuk sebagai {user} · {plan}
+cloud_created	Akun dibuat. Periksa email Anda untuk memverifikasi kapan Anda bisa.
+cloud_cancel	Batal
+permission_preset	Preset izin
+product_only_tabiyat	Tabiyat adalah sistem operasi apotek: jual obat, buku batch/kedaluwarsa, kredit dan buku — offline di perangkat Anda. Tanda Schedule H / Rx adalah catatan pemilik, bukan kepatuhan.
+purchases_cogs	Pembelian (COGS)
+restore_help	Pulihkan: pilih cadangan. Pembukuan terbuka seperti saat itu; yang sekarang disimpan dulu, jadi bisa dibatalkan.
+wipe_data_heading	Hapus data lokal
+wipe_data_help	Khusus pemilik — pilihan yang sama seperti uninstall Windows. Catatan bisnis menghapus riwayat perdagangan tetapi menyimpan item dan pengaturan (seperti PIN buka kunci darurat). Pengaturan toko menghapus database buku. Preferensi layar menghapus jendela/bahasa. Konfirmasikan dengan PIN Pemilik. PIN buka kunci darurat di Tim terpisah (penghapusan rahasia saat membuka kunci).
+wipe_trading	Catatan bisnis
+wipe_schema	Pengaturan toko
+wipe_ui	Preferensi layar
+wipe_owner_pin_ph	PIN pemilik untuk hapus
+wipe_delete_selected	Hapus pilihan
+wipe_owner_only	Hanya pemilik yang dapat menghapus data lokal.
+restore_owner_only	Hanya pemilik yang dapat memulihkan cadangan.
+wipe_owner_pin_needed	Masukkan PIN pemilik untuk menghapus data lokal.
+wipe_nothing_selected	Pilih apa yang dihapus dulu.
+wipe_done	Data lokal terpilih dihapus.
+wipe_schema_done	Pengaturan toko dihapus — pilih Server atau Client untuk lanjut.
+rounded_total	Total dibulatkan
+setup_app_tabiyat	Siapkan Tabiyat
+shop_logo_optional	Logo toko (opsional)
+stock_type_help	Ketik nama item (sebagian saja cukup), jumlah, lalu sesuaikan. Item yang belum dihitung perlu Mulai hitung sekali.
+team_owner_help	Pemilik membuat setiap orang dengan nama, judul peran, preset izin, dan PIN awal. Pemilik tidak bisa mengubah PIN siapa pun nanti — hanya orang itu yang bisa memperbarui PIN-nya sendiri.
+staff_name_ph	Nama / id staf
+staff_copy_hire_ph	Salin pengaturan dari (opsional)
+staff_copy_hire	Gunakan pengaturan orang ini
+staff_edit_name_ph	Nama tampilan
+staff_rename	Simpan nama
+staff_copy_edit_ph	Salin pengaturan dari orang lain
+staff_copy_edit	Salin pengaturan mereka ke yang dipilih
+staff_copy_edit_onto	Salin pengaturan mereka ke {name}
+staff_deactivate_named	Hapus {name}
+staff_renamed	Nama disimpan
+staff_setup_copied_hire	Pengaturan disalin dari {name} — atur nama dan PIN baru, lalu Tambahkan staf
+staff_setup_copied_edit	Pengaturan {from} telah disalin ke {to}
+staff_copy_need_selected	Pilih siapa yang akan diedit terlebih dahulu
+staff_copy_same	Itu orang yang sama — pilih seseorang lain
+staff_rename_need_selected	Pilih siapa yang akan diubah namanya terlebih dahulu
+team_pick_hint	Pilih siapa yang akan diedit — layar, hak uang, dan stasiun hanya muncul untuk orang tersebut.
+team_features_changed	Layar diubah — Simpan pengaturan untuk orang ini
+team_rights_changed	Hak diubah — Simpan pengaturan untuk orang ini
+they_owe_us	Mereka berutang ke kita
+unit_at_cap	Harga satuan
+units_help	Kode untuk label item (kg, piece, bag). Setiap satuan harus terhubung — langsung atau lewat satuan lain — ke standar (kg · cm · ml · pc), mis. 1 crate = 2 box dan 1 box = 20 cm. Konversi: 1 from = factor to. Mata uang tidak pernah satuan.
+units_picker_help	Ketuk Nyala/Mati untuk menampilkan unit di pemilih Beli dan Barang. Unit mati masih mengkonversi.
+unit_picker_on	Aktif
+unit_picker_off	Nonaktif
+we_owe_them	Kita berutang ke mereka
+who_unlocking	Siapa yang membuka kunci?
+locked_word	Terkunci
+set_owner_pin	ATUR PIN PEMILIK
+enter_owner_passcode	MASUKKAN KODE PEMILIK
+enter_staff_passcode	MASUKKAN KODE STAF
+pin_hint_choose	Pilih 4–12 digit (keyboard atau pad) · Enter/OK untuk menyimpan
+pin_hint_new	PIN pemilik baru 4–12 digit (keyboard atau pad) · Enter/OK
+pin_hint_shop_code	Perangkat toko · kode pasangan {}
+pin_hint_books	Perangkat ini menyimpan buku
+pin_hint_paired	Til tambahan terpasang — buka kunci untuk menjual
+pin_hint_pair_first	Til tambahan — pasangkan ke perangkat toko dulu
+unlock_to_continue	Buka kunci untuk lanjut
+no_staff_yet	Belum ada staf — buka kunci sebagai Pemilik, lalu Tim
+icon_new_selected	Ikon: file baru dipilih — ketuk Simpan merek
+icon_custom	Ikon: tanda toko Anda sendiri
+icon_default	Ikon: tanda Kumkaj (bawaan) — pilih milik Anda
+logo_yours	Logo: logo toko Anda — ditampilkan di layar dan struk
+logo_default	Logo: tanda Kumkaj (bawaan) — pilih milik Anda jika ada
+setup_complete	Penyiapan selesai
+onboard_fresh_tmpl	Baru · {} — katalog mulai kosong; tambahkan item di Item, lalu ketuk Selesai.
+onboard_book_tmpl	Buku · {} — tambahkan item dan kredit awal, lalu ketuk Selesai.
+tmpl_blurb	Konter apotek: obat-obatan, batch/kadaluwarsa, khata, buku.
+reports_facet_title	Laporan
+reports_facet_help	Buku harian, umur piutang pihak, posting bank, dan laba rugi periode.
+against_bill_ph	Terhadap tagihan # di atas (opsional)
+aliases_ph	Alias, nama pendek — dipisahkan koma
+amount_blank_full_ph	Jumlah (kosong = saldo penuh)
+amount_owed_ph	Jumlah terutang
+amount_ph	Jumlah
+amount_received_ph	Jumlah diterima
+amount_we_pay_ph	Jumlah yang kami bayar
+business_name_ph	Nama bisnis
+code_bag_ph	Kode (bag)
+conv_factor_ph	Faktor (25 = 1 bag → 25 kg)
+country_code_ph	Kode negara mis. IN, GB, US, AE, BR
+credit_khata_amount_ph	Jumlah kredit / akun
+credit_limit_ph	Batas kredit (0 = tidak ada)
+from_code_ph	Dari kode (bag)
+login_id_opt_ph	Id login (opsional)
+manager_pin_ph	PIN manajer (hanya jika Anda tidak dapat membatalkan)
+new_branch_name_ph	Nama cabang baru
+new_password_ph	Kata sandi baru (opsional)
+new_pin_ph	PIN baru (4–12 digit)
+note_bank_ph	Catatan (setoran, penarikan, …)
+note_buy_expense_ph	Catatan (bahan bakar, sewa, …)
+options_tabiyat_ph	Opsi (Ukuran*: Kecil=199, Besar=399…)
+phone_ph	Telepon
+place_name_ph	Nama tempat ini
+qty_example_ph	Jumlah (mis. 1,5 untuk kg)
+quantity_ph	Jumlah
+reason_required_ph	Alasan (wajib)
+service_pct_ph	Layanan % opsional 0/10/12
+short_code_ph	Kode pendek (MG02)
+starting_password_ph	Kata sandi awal (opsional)
+starting_pin_ph	PIN awal (4–12 digit)
+tax_rate_ph	Tarif pajak atau % (mis. 5, 18)
+to_code_ph	Ke kode (kg)
+uncleared_no_ph	Nomor belum kliring di atas
+unit_cost_ph	Biaya satuan
+unit_name_bag_ph	Nama (Bag)
+unit_plate_ph	Satuan (kosong = tiap)
+pay_credit	Kredit
+book_kind_today	Buku hari ini
+book_kind_month	Buku bulan ini
+book_kind_aging	Terutang / debit-kredit
+book_kind_balance	Neraca
+order_help	Ketuk item untuk menambahkannya.
+categories_help	Ketuk «Gunakan» untuk menempatkan item di atas ke kategori itu. Foto memberi gambar pada kategori; tanpa foto menampilkan inisialnya.
+dish_search_ph	Cari nama, garam atau kode batang…
+sizes_as_items_ph	Ukuran sebagai item terpisah (opsional) — Half=120, Full=200
+dish_group_ph	Kelompok kekuatan / paket (opsional) — mis. strip 500mg
+discount	Diskon
+remove_discount	Hapus diskon
+apply_discount	Terapkan diskon
+save_opening_cash	Simpan kas awal
+close_shift_print	Tutup shift dan cetak slip
+discount_ph	10% atau 50
+discount_reason_ph	Alasan (pelanggan tetap, keterlambatan…)
+opening_float_ph	Kas yang dimasukkan pagi ini
+shift_counted_ph	Kas yang dihitung saat serah terima
+opening_float	Kas awal
+shift_handover	Serah terima shift
+shift_since	Shift ini sejak
+expected_in_drawer	Seharusnya di laci
+right_discount	Beri diskon
+new_category_row	Kategori baru — dibuat saat item disimpan
+your_category	Kategori Anda
+suggested_category	Disarankan — dari item kami
+category_search_ph	Kategori — cari milik Anda atau ketik baru
+cancel_item_short	Batal
+return_to_customer	Kembalikan ke pelanggan
+short_by	Kurang
+tip_not_sale	Tip (untuk staf, bukan penjualan)
+right_settle	Terima pembayaran
+right_allowed	Diizinkan
+right_with_approval	Dengan persetujuan
+right_denied	Tidak diizinkan
+editing_staff	Hak untuk
+finding_server	Mencari server toko di Wi‑Fi ini…
+no_server_found	Server tidak ditemukan. Pastikan perangkat toko di Wi‑Fi yang sama dan kasir tambahan diizinkan, atau ketik IP-nya.
+servers_found_pick	Ketuk toko yang ingin Anda hubungkan.
+server_host_selected	Menggunakan {host} — masukkan kode pasangan, lalu Pair sekarang.
+approval_pin_ph	PIN manajer (jika diminta)
+menu_search_ph	Cari item atau kode singkat
+customer_paid_ph	Dibayar pelanggan
+tip_ph	Tip
+find_server	Cari server toko
+bill_format	Format tagihan
+bill_header_ph	Alamat | telepon
+fssai_ph	Lisensi obat no. (opsional — kata-kata Anda)
+bill_footer_ph	Kaki (mis. Terima kasih, datang lagi)
+kot_field_on	tampil
+kot_field_off	sembunyi
+kot_field_show	Tampilkan
+kot_field_hide	Sembunyikan
+bill_line_shop	Toko
+bill_line_address	Alamat
+bill_line_fssai	FSSAI
+bill_line_title	Judul
+bill_line_customer	Pelanggan
+bill_line_bill_no	No. tagihan
+bill_line_time	Waktu
+bill_line_cashier	Kasir
+bill_line_items	Item
+bill_line_total	Total
+bill_line_footer	Kaki
+bill_line_upi	UPI
+kot_weight_light	Tipis
+bill_kot_panel_help	Tata letak tagihan dan lebar konten. Kasir adalah orang yang menerbitkan atau melunasi tagihan — kisah penjualan selengkapnya tetap tercatat.
+std_size_ph	mis. 18, 20, 26…
+kot_weight_regular	Biasa
+kot_weight_bold	Tebal
+kot_align_start	Mulai
+kot_align_center	Tengah
+kot_align_end	Akhir
+content_width_bill	Lebar konten tagihan (mm)
+content_width_ph	Atau ketik lebar konten, 40–210 mm
+content_width_bill_help	Seberapa lebar cetakan tagihan pelanggan. Default 210 mm (halaman). Slip sempit 58 mm, lebar slip 80 mm, 4 inci 112 mm, lebar A4 210 mm. Ketikkan nilai apa pun dari 40 hingga 210. Tiket memiliki lebarnya sendiri pada tab slip.
+vp_paper_width	Lebar konten (mm)
+vp_paper_width_ph	Atau ketik lebar konten, 40–210 mm
+vp_paper_width_help	Lebar konten diatur dalam format Bill & Slip — secara terpisah untuk tagihan (default 210 mm) dan tiket (default 80 mm).
+std_size	Ukuran huruf
+kot_copies	Salinan
+kot_copies_1	1
+kot_copies_2	2
+kot_copies_3	3
+test_bill_format	Uji tagihan
+test_bill_sent	Pratinjau tagihan dikirim
+test_print_no_printer	Tidak ada printer untuk pekerjaan tersebut — pilih satu di layar ini
+std_print	Ukuran cetak tagihan
+std_print_help	Ukuran font untuk pekerjaan tagihan Potret Standar dan Lansekap pada OS / printer dokumen (masukkan poin — bukan Kecil/Normal/Besar). Ukuran yang sama pada kedua orientasi.
+save_std_print	Simpan ukuran cetak
+std_print_saved	Ukuran cetak disimpan
+print_brand_kit	Kit merek cetak
+print_brand_kit_help	Stempel opsional dan gambar QR pembayaran pada bagian muka tagihan dan tampilan pelanggan LAN. QR UPI dinamis dari VPA di atas tetap berfungsi ketika tidak ada gambar QR pembayaran yang disetel.
+choose_stamp	Pilih stempel
+clear_stamp	Hapus stempel
+stamp_set	Stempel: tercatat — ditampilkan pada tampilan pelanggan dan diberi nama pada tagihan yang dicetak
+stamp_none	Stempel: tidak ada
+choose_payment_qr	Pilih QR bayar
+clear_payment_qr	Hapus QR bayar
+payment_qr_set	QR Pembayaran: tercatat — ditampilkan di layar pelanggan (menggantikan jumlah UPI QR di sana)
+payment_qr_none	QR bayar: tidak ada — QR jumlah dari UPI saat bayar
+team_pick_ph	Nama staf yang diubah
+select_staff	Pilih staf ini
+rights_help	Tindakan uang untuk orang ini — ketuk untuk memutar: Diizinkan → Membutuhkan PIN bos → Tidak diizinkan. Cetak tagihan lagi hanya tagihan saja; bagian adalah daftar periksa di bawah ini.
+own_item_name	Pakai sebagai nama item Anda sendiri
+on_your_menu	Di daftar obat
+edit	Ubah
+schemes	Skema
+schemes_help	Beli satu gratis satu, diskon, dan bundel. Contoh: 2 parasetamol dapat 1 vitamin.
+scheme_bogo_ph	2 parasetamol, 1 vitamin
+add_scheme	Tambah BOGO
+schedule_ph	Jam (mis. Sen-Jum 07:00-11:00)
+upi_vpa_ph	UPI ID (VPA)
+upi_payee_ph	Penerima UPI (opsional)
+show_upi_qr	Tampilkan QR UPI
+close_upi_qr	Tutup
+upi_qr_help	Pelanggan memindai dan membayar. Ketuk Terima pembayaran setelah mereka membayar. Layar kedua: buka URL Server /tampilan di LAN.
+role_help_customer	Peran: Pelanggan — AR (mereka berutang kepada kami). Firma yang sama juga bisa menjadi pemasok.
+role_help_both	Peran: Pengirim + Kurir — satu pihak, buku AR dan AP, bersih di Laporan.
+role_help_supplier	Peran: Pemasok — AP untuk pembelian.
+price_ph	Harga
+price_ph_gst_inside	Harga ({tax} termasuk)
+taxable_value	Nilai kena pajak
+gst_inside_price_note	({tax} termasuk)
+template_heading	Item pemula
+template_info	Kategori {c} dan item {d} dengan foto, siap ditambahkan. Harga mulai dari ₹0 — tentukan harga Anda setelahnya.
+template_import	Impor seluruh templat
+template_confirm	Tambahkan item {d} dengan kategorinya? Item yang sudah Anda miliki tetap apa adanya.
+template_yes	Ya, impor
+template_importing	Mengimpor obat…
+template_import_progress	Mengimpor… {d}/{t}
+template_done	Setiap item dari template kami ada di item Anda.
+template_imported	Menambahkan item {d} dan kategori {c} — tetapkan harganya di layar ini
+client_template_heading	Impor katalog
+client_template_info	{title}: Kategori {c}, item {d} dengan harga, foto, dan alias. Hanya item yang hilang — nama yang sudah Anda miliki tetap ada.
+client_template_import	Impor obat ini
+client_template_confirm	Tambahkan item {d} dari {title}? Item yang sudah Anda miliki tetap apa adanya.
+client_template_importing	Mengimpor {title}…
+client_template_done	Setiap item dari {title} ada di item Anda.
+client_template_imported	Menambahkan item {d} dan kategori {c} dari {title}
+app_template_heading	Templat toko
+app_template_blurb	Pilih katalog awal dan pengaturan toko. «Lewati untuk saat ini» membiarkan rak kosong.
+app_template_skip	Lewati untuk saat ini
+app_template_status	Server siap — impor templat, atau lewati
+app_template_importing	Menerapkan {title}…
+app_template_import_selected	Impor yang dipilih
+app_template_wipe_warn	Ini menghapus data transaksi di pembukuan (penjualan, buku besar) dan menerapkan pengaturan toko dari templat. Lanjut?
+app_template_wipe_continue	Lanjut
+app_template_wipe_cancel	Batal
+app_template_from_device	Impor dari perangkat ini
+app_template_from_device_help	Pilih folder yang berisi template.json (dan shop_defaults.json bila ada).
+settings_app_tmpl_note	Paket toko lengkap: katalog dan pengaturan toko. Mengimpor ulang sebuah paket menghapus penjualan dan buku besar, lalu menerapkan pengaturan toko dari paket.
+app_tmpl_named	Templat toko {name}
+cancel	Batal
+removing	Menghapus…
+removed	Dihapus
+updating_order	Memperbarui…
+order_updated	Pesanan diperbarui
+opening_client	Membuka klien…
+preparing_desk	Mempersiapkan meja…
+opening_server	Membuka pelayan…
+creating_server	Membuat pelayan…
+setup_restoring	Memulihkan cadangan…
+setup_restored	Dipulihkan — buka kunci dengan PIN Pemilik dari cadangan itu.
+add_dishes	Tambahkan obat-obatan
+order_so_far	Di pesanan ini: {n} · {total}
+no_dish_match	Tidak ada item yang cocok dengan “{q}”
+pick_done	Selesai
+dishes_n	item {n}
+reorder_ph	Beli lagi saat
+set_reorder	Atur batas pemesanan ulang
+low_stock_alert	Hampir habis — segera beli: {items}
+unpriced_note	Item {n} pada item Anda belum memiliki harga — tagihannya adalah 0 hingga Anda menetapkannya.
+show_unpriced	Tampilkan hanya item tanpa harga
+show_all_dishes	Tampilkan semua item
+role_title_rest_ph	Jabatan (mis. kapten)
+preset_help_rest	Kasir: jual. Manajer: jual + item + batal/ubah.
+kind_resale	Obat beli
+kind_dish	Tidak dihitung
+buy_unit_ph	Satuan (kg, liter, pcs)
+add_another_way	+ Cara lain
+parts_status	Terisi {a} dari {b} · sisa {c}
+save_expense	Simpan pengeluaran
+rest_ph	Sisa
+low_badge	Menipis
+stock_empty	Belum ada stok — yang dicatat di Beli akan muncul di sini.
+recent_changes	Perubahan terbaru
+lane_declared_label	Faktur pajak
+lane_owner_label	Memo tunai
+money_lane_bill	Tagihan: {lane}
+sel_copy	Salin
+sel_select_all	Pilih semua
+sel_copied	Disalin
+nav_loading	Memuat…
+bill_line_logo	Logo
+bill_logo_picture	Gambar
+bill_logo_help	Lebar dan tinggi dalam px. Kosong mengikuti gambar: satu kosong menjaga bentuknya, keduanya kosong memakai ukurannya sendiri; keduanya diisi memasukkannya ke dalam, tidak pernah ditarik. Tanpa gambar: logo yang ditampilkan menyimpan tingginya sebagai ruang kosong; Sembunyikan menghapusnya.
+bill_logo_choose	Pilih gambar
+bill_logo_remove	Hapus gambar
+bill_logo_none	Tidak ada gambar
+bill_logo_unreadable	Bukan gambar yang bisa dibaca aplikasi ini
+bill_logo_width	Lebar (px)
+bill_logo_height	Tinggi (px)
+bill_logo_tones	Abu-abu
+bill_logo_tones_help	Padat: setiap titik hitam atau putih, untuk logo yang tajam. Berbayang: abu-abu menjadi pola titik halus, untuk foto dan bayangan lembut.
+bill_logo_solid	Padat
+bill_logo_shaded	Berbayang
+print_head_dots	Lebar kepala cetak (titik)
+print_head_dots_help	Titik di sepanjang lebar kepala termal — 384 pada kebanyakan printer 58 mm, 576 pada kebanyakan printer 80 mm, 832 pada beberapa printer 104 mm (lihat manualnya). Hanya untuk ESC/POS. Struk yang lebih lebar dipotong di tepi kepala, bukan dilipat ke baris berikutnya. Kosong: dikirim apa adanya.
+settings_sec_sms	SMS lokal
+sms_local_help	Di ponsel: buka SMS Gateway, izinkan aplikasi baru, ketik kode 6 digit. Wi-Fi yang sama. Tanpa ponsel, SMS tetap antre dan meja kasir jalan terus.
+sms_local_code_ph	Kode izin 6 digit
+sms_local_pair	Pasangkan ponsel
+sms_local_forget	Lupakan ponsel
+sms_local_unpaired	Belum ada ponsel terpasang — SMS tetap antre
+sms_local_paired	Terpasang: {url}
+sms_local_server_only	Pasangkan ponsel SMS di perangkat toko
+sms_local_pairing	Mencari ponsel di Wi-Fi...
+sms_local_paired_ok	Ponsel terpasang. SMS dalam antrean akan terkirim.
+sms_local_forgotten	Ponsel SMS dilupakan. Pesan tetap antre.
+sms_local_bad_code	Ketik kode 6 digit dari SMS Gateway
+sms_local_busy	Ponsel sudah sedang dicari
+sms_local_not_allowed	Tidak boleh mengubah pemasangan SMS

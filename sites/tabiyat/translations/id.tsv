@@ -1,0 +1,237 @@
+# Indonesian — Bahasa Indonesia (id). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Contoh
+download_free	Unduh gratis
+whatsapp_for_a_demo	WhatsApp untuk demo
+free_on_android_windows_and	Gratis di Android, Windows, dan Linux.
+the_pharmacy_counter	konter apotek
+pharmacy_counter	Konter apotek
+tabiyat_the_pharmacy_counter	TABIYAT · KONTER APOTEK
+pharmacy_counter_offline_your_books	Konter apotek. Luring. Pembukuan Anda.
+medicines_barcode_and_salt_search	Obat, pencarian barcode dan zat aktif, batch dan kedaluwarsa untuk pembukuan Anda sendiri — di perangkat Anda. Hanya penanda pemilik; tidak pernah berpura-pura memenuhi Undang-Undang Obat.
+tap_the_bill_to_walk	Ketuk struk untuk menelusuri satu penjualan konter
+cash_memo	Nota tunai
+ready	Siap
+total	Jumlah
+tap_to_add_the_first	Ketuk untuk menambah obat pertama
+example_pharmacy_lines_not_a	Contoh baris apotek, bukan kasir sungguhan. Tabiyat mengikuti alur yang sama: jual → lunasi → buku harian.
+n_2_counter_sell	2 · JUAL DI KONTER
+medicine_quantity_pay_three_taps	Obat, jumlah, bayar — tiga ketukan.
+upi_qr_ready	QR UPI siap
+example_bill	Contoh struk
+fast_counter_billing	Penagihan konter yang cepat
+add_the_line_set_the	Tambah baris, atur jumlah, lunasi — tunai, UPI, atau dibagi.
+gst_tax_invoice_or_cash	Faktur pajak GST atau nota tunai
+the_bill_lane_you_need	Jenis tagihan yang Anda perlukan untuk penjualan itu.
+day_book_follows	Buku harian mengikuti
+every_tender_lands_in_books	Setiap pembayaran masuk ke Pembukuan saat Anda menutup penjualan.
+n_3_barcode_salt	3 · BARCODE & ZAT AKTIF
+scan_the_barcode_or_find	Pindai barcode — atau cari berdasarkan zat aktif.
+search	Cari
+composition_paracetamol_strip_of_10	Komposisi: Parasetamol · strip isi 10
+salt_amoxicillin	Zat aktif: amoksisilin
+ranks_barcode_name_and_composition	Mengurutkan barcode, nama, dan komposisi sekaligus.
+wedge_scanner_or_type_enter	Pemindai atau ketik lalu Enter — barisnya masuk ke struk.
+barcode_first	Barcode dulu
+scan_or_paste_the_code	Pindai atau tempel kodenya; padanan di katalog muncul.
+salt_composition	Zat aktif / komposisi
+type_the_salt_when_the	Ketik zat aktif bila nama merek bukan yang disebut pelanggan.
+owner_rx_schedule_h_flags	Penanda Rx / Schedule H milik pemilik
+reminders_you_set_not_a	Pengingat yang Anda atur — bukan register resmi, bukan nasihat medis.
+n_4_batch_expiry	4 · BATCH & KEDALUWARSA
+batch_and_expiry_on_your	Batch dan kedaluwarsa di pembukuan Anda — peringatan untuk pemilik.
+buy_batch_a12	Beli · batch A12
+expires_2027_03_alert_in	Kedaluwarsa 2027-03 · peringatan dalam 7 hari
+ors_sachets_batch_b04	Sachet ORS · batch B04
+expires_2026_11_near_expiry	Kedaluwarsa 2026-11 · strip hampir kedaluwarsa di Pembukuan
+shop_bookkeeping_only_not_drugs	Hanya pembukuan toko — bukan kepatuhan Undang-Undang Obat.
+batch_on_buy	Batch saat membeli
+record_batch_and_expiry_when	Catat batch dan kedaluwarsa saat stok datang.
+near_expiry_alerts	Peringatan hampir kedaluwarsa
+books_and_sell_can_hint	Pembukuan dan Jual bisa memberi tanda sebelum tanggalnya lewat.
+owner_practice	Kebiasaan pemilik
+fefo_hints_and_rx_notes	Petunjuk FEFO dan catatan Rx boleh Anda ikuti sesuai keputusan Anda — Tabiyat mencatat apa yang Anda masukkan.
+n_5_khata	5 · BUKU UTANG
+customer_credit_and_supplier_dues	Kredit pelanggan dan utang pemasok dalam satu buku pihak.
+mehta_clinic_customer	Klinik Mehta · Pelanggan
+due_from_earlier	Utang sebelumnya
+today_s_sale_due	+ penjualan hari ini (utang)
+balance	Saldo
+settle_later_part_cash_part	Lunasi nanti — sebagian tunai, sebagian UPI. Utang pemasok memakai layar Pihak yang sama.
+due_on_the_bill	Utang di struk
+leave_a_balance_on_khata	Simpan saldo di buku utang tanpa aplikasi buku besar terpisah.
+supplier_buys_too	Pembelian dari pemasok juga
+who_you_owe_updates_when	Utang Anda diperbarui saat stok datang.
+auditable	Dapat diaudit
+who_when_and_how_much	Siapa, kapan, dan berapa tetap tercatat di buku harian.
+n_6_internet_down	6 · INTERNET MATI?
+the_internet_drops_the_counter	Internet putus. Konter tetap berjualan.
+router_no_internet	Router: tanpa internet
+main_counter_selling_and_settling	Konter utama: berjualan dan melunasi
+second_till_joined_on_your	Kasir kedua: tersambung di Wi-Fi Anda sendiri
+books_live_on_the_shop	Pembukuan ada di perangkat toko
+when_the_internet_drops_nothing	Saat internet putus, tidak ada yang menunggu di konter apotek.
+one_server_lan_clients	Satu server, klien LAN
+extra_tills_share_the_same	Kasir tambahan berbagi pembukuan yang sama lewat jaringan toko.
+n_7_free_forever_locally	7 · GRATIS SELAMANYA SECARA LOKAL
+free_forever_on_your_devices	Gratis selamanya di perangkat Anda.
+no_per_bill_charge	Tanpa biaya per tagihan
+no_fee_per_sale_medicine	Tanpa biaya per penjualan, obat, kasir, atau PIN staf pada instalasi lokal.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Tabiyat yang sama di ponsel dan di kasir desktop.
+optional_kumkaj_cloud	Kumkaj Cloud opsional
+yearly_steady_6k_swift_12k	Tahunan Steady ₹6rb · Swift ₹14rb · Priority ₹28rb belum termasuk pajak (atau penawaran Khusus). Beli di /shop.
+n_8_start	8 · MULAI
+put_tabiyat_on_the_counter	Pasang Tabiyat di konter.
+download_free_or_whatsapp_for	Unduh gratis, atau WhatsApp untuk dipandu sesuai apotek dan kota Anda.
+privacy	Privasi
+terms	Ketentuan
+cancellation	Pembatalan
+cloud_shop	Toko cloud
+account	Akun
+chapter_counter_sell	Jual di konter
+chapter_barcode_salt	Barcode & zat aktif
+chapter_batch_expiry	Batch & kedaluwarsa
+chapter_khata	Buku utang
+chapter_extra_till	Kasir tambahan
+chapter_offline	Luring
+chapter_start	Mulai
+bill_selling	Menjual
+bill_settle	Lunasi
+bill_paid	Lunas
+bill_next_line	Ketuk untuk menambah baris berikutnya
+bill_settle_hint	Ketuk untuk melunasi — tunai atau UPI
+bill_upi_paid	UPI ₹ 162 · lunas
+bill_paid_line	Lunas · buku harian diperbarui
+lan_eyebrow	6 · KASIR TAMBAHAN
+lan_title	Satu kasir lagi di Wi-Fi toko.
+cta_installers_note	Penginstal akan dipasang di sini setelah masing-masing lolos uji instal di mesin bersih. Sampai saat itu, minta demo lewat WhatsApp.
+cta_whatsapp_soon	Jalur demo WhatsApp segera dibuka. Pesan Anda akan berbunyi: “{message}”.
+acct_page_title	Akun — Tabiyat
+acct_lede	Satu akun untuk situs dan aplikasi — formulir yang sama, baik Anda baru maupun kembali.
+acct_email	Alamat email
+acct_name_optional	Nama (opsional)
+acct_password	Kata sandi
+acct_continue	Lanjut
+acct_forgot	Lupa kata sandi?
+acct_reset_hint	Kami akan mengirim tautan atur ulang lewat email. Gunakan alamat yang sama dengan saat Anda mendaftar.
+acct_send_reset	Kirim tautan atur ulang
+acct_cancel	Batal
+acct_or_continue	atau lanjutkan dengan
+acct_phone	Telepon
+acct_mobile	Nomor ponsel
+acct_send_sms	Kirim kode SMS
+acct_sms_code	Kode SMS
+acct_sms_expired	Sesi SMS telah berakhir — minta kode baru.
+acct_auth_timeout	Tidak dapat menghubungi layanan masuk. Periksa koneksi internet Anda lalu muat ulang halaman.
+acct_confirm_code	Konfirmasi kode
+acct_signed_in	Sudah masuk
+acct_signed_in_as	Masuk sebagai
+acct_status	Status akun
+acct_sign_in_methods	Cara masuk
+acct_cloud_username	Nama pengguna cloud
+acct_plan	Paket
+acct_resend_verify	Kirim ulang email verifikasi
+acct_sign_out	Keluar
+acct_current_password	Kata sandi saat ini
+acct_email_for_password	Email untuk masuk dengan kata sandi
+acct_new_password	Kata sandi baru
+acct_confirm_new_password	Konfirmasi kata sandi baru
+acct_add_way	Tambah cara masuk lain
+acct_link_hint	Tautkan beberapa cara ke akun yang sama agar Anda bisa memulihkan akses jika salah satunya gagal.
+acct_link_google	Tautkan Google
+acct_link_microsoft	Tautkan Microsoft
+acct_link_github	Tautkan GitHub
+acct_link_phone	Tautkan telepon
+acct_send_sms_link	Kirim SMS untuk menautkan
+acct_confirm_link_phone	Konfirmasi & tautkan telepon
+shop_page_title	Toko — Tabiyat
+shop_lede	Paket cloud tahunan — pajak ditambahkan saat checkout. Aplikasi Tabiyat lengkap di perangkat Anda tetap gratis selamanya, tanpa iklan.
+shop_cart	Keranjang
+shop_cart_empty_hint	Keranjang Anda kosong. Tambahkan Steady, Swift, atau Priority.
+shop_checkout	Bayar
+shop_clear	Kosongkan
+shop_checkout_hint	Pembayaran akan memasukkan Anda ke Akun, lalu memulai pembayaran.
+acct_billing_hint	Paket tahunan — pajak ditambahkan saat checkout oleh gateway. Pemakaian lokal tetap gratis selamanya. Khusus berupa penawaran harga (bisa di bawah Steady atau di atas Priority).
+shop_cloud_plans	Paket cloud
+acct_federated	Masuk terfederasi
+acct_err_invalid_email	Masukkan alamat email yang valid.
+acct_err_weak_password	Gunakan kata sandi minimal 6 karakter.
+acct_err_wrong_password	Kata sandi salah.
+acct_err_invalid_credential	Email atau kata sandi salah.
+acct_err_popup_closed	Jendela masuk ditutup.
+acct_err_popup_cancelled	Masuk dibatalkan.
+acct_err_unauthorized_domain	Domain ini tidak diizinkan untuk Firebase Auth.
+acct_err_method_disabled	Cara masuk itu belum diaktifkan.
+acct_err_too_many	Terlalu banyak percobaan. Coba lagi nanti.
+acct_err_phone_format	Gunakan nomor telepon lengkap dengan kode negara (mis. +91…).
+acct_err_sms_code	Kode SMS itu salah atau kedaluwarsa.
+acct_err_no_account	Tidak ada akun dengan email itu. Lanjutkan untuk membuatnya, atau gunakan cara lain.
+acct_err_recent_login	Demi keamanan, masuk lagi, lalu ulangi perubahan ini.
+acct_err_credential_in_use	Cara masuk itu sudah dipakai oleh akun lain.
+acct_err_email_in_use	Email itu sudah dipakai oleh akun lain.
+acct_err_already_linked	Cara itu sudah tertaut ke akun ini.
+acct_err_exists_other_method	Sudah ada akun dengan email ini yang memakai cara masuk berbeda. Masuk dengan cara itu dulu, lalu tautkan cara ini dari halaman akun Anda.
+acct_err_generic	Terjadi kesalahan.
+acct_method_password	Email & kata sandi
+acct_pw_hint_change	Ubah kata sandi Anda. Anda akan mengonfirmasi dengan kata sandi saat ini.
+acct_pw_hint_add	Tambahkan kata sandi agar Anda juga bisa masuk dengan email (berguna jika penyedia tidak tersedia).
+acct_pw_change	Ubah kata sandi
+acct_pw_add	Tambah kata sandi
+acct_billing_off	Penagihan belum diaktifkan di API cloud.
+price_quote	Penawaran harga
+price_per_year	₹{amount}/thn belum termasuk pajak
+acct_pay_received	Pembayaran diterima — memperbarui paket Anda…
+acct_pay_declined	Pembayaran ditolak atau gagal
+acct_pay_failed_detail	{detail}. Paket Anda tidak diubah.
+acct_checkout_closed	Checkout ditutup — tidak ada pembayaran yang selesai. Paket Anda tidak berubah.
+acct_checkout_failed	Checkout gagal
+acct_pay_with	Bayar dengan {provider}
+acct_plan_until	{plan} · sampai {date}
+acct_unavailable	Tidak tersedia
+acct_continue_hint	Lanjutkan dengan email, penyedia, atau telepon.
+acct_signed_in_fallback	(sudah masuk)
+acct_email_verified	Email terverifikasi
+acct_email_unverified	Email belum diverifikasi — periksa kotak masuk Anda
+acct_signed_in_phone	Masuk dengan telepon
+acct_none_listed	Belum ada
+acct_signed_in_status	Anda sudah masuk.
+acct_created	Akun dibuat. Periksa email Anda untuk verifikasi bila sempat.
+acct_reset_sent	Jika ada akun untuk email itu, tautan atur ulang sedang dikirim. Periksa kotak masuk Anda.
+acct_another_method	cara lain
+acct_exists_via	Akun untuk {email} sudah ada lewat {method}. Masuk dengan cara itu dulu, lalu tautkan penyedia ini dari halaman akun Anda.
+acct_enter_current_pw	Masukkan kata sandi Anda saat ini.
+acct_relogin_retry	Keluar lalu masuk lagi, kemudian coba ulang.
+acct_pw_mismatch	Kata sandi baru dan konfirmasinya tidak cocok.
+acct_pw_updated	Kata sandi diperbarui.
+acct_enter_email_pw	Masukkan email untuk masuk dengan kata sandi.
+acct_pw_added	Kata sandi ditambahkan. Sekarang Anda juga bisa masuk dengan email.
+acct_method_linked	Cara masuk ditautkan.
+acct_phone_linked	Telepon ditautkan ke akun ini.
+acct_verify_sent	Email verifikasi terkirim — periksa kotak masuk Anda.
+shop_pricing_soon	Harga segera hadir
+shop_request_quote	Minta penawaran
+shop_add_to_cart	Tambah ke keranjang
+shop_notify_later	Beri tahu saya nanti
+shop_included	Termasuk
+shop_in_cart	{plan} ada di keranjang Anda.
+shop_remove	Hapus
+shop_cart_is_empty	Keranjang kosong.
+shop_prices_unpublished	Harga swalayan untuk produk ini belum diterbitkan. Minta penawaran Khusus atau periksa lagi nanti.
+shop_cart_cleared	Keranjang dikosongkan.
+plan_free_title	Gratis selamanya
+plan_free_blurb	Produk lokal lengkap di perangkat Anda. Tanpa biaya cloud.
+plan_steady_blurb	Cloud langsung · 10 GB · bandwidth lebih rendah
+plan_swift_blurb	Cloud langsung · 25 GB · bandwidth menengah
+plan_priority_blurb	Cloud langsung · 50 GB · bandwidth standar tertinggi
+plan_custom_title	Khusus
+plan_custom_blurb	Kuota & bandwidth sesuai kesepakatan. Penawaran bisa di bawah Steady atau di atas Priority.
+boot_loading	Memuat…
+boot_starting	Memulai…
+boot_reload	Muat ulang
+boot_slow	Koneksi yang lambat bisa memakan waktu sedikit lebih lama.
+boot_load_failed	Halaman ini tidak dapat dimuat. Periksa koneksi Anda.
+boot_start_failed	Halaman ini tidak dapat dimulai.
+boot_no_webgl	Halaman ini memerlukan WebGL, yang dinonaktifkan di peramban ini.
+lang_search_placeholder	Cari {n} bahasa…
+lang_search_label	Cari bahasa
+lang_no_match	Tidak ada yang cocok

@@ -1,0 +1,237 @@
+# Lithuanian — Lietuvių (lt). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Pavyzdys
+download_free	Atsisiųsti nemokamai
+whatsapp_for_a_demo	Demonstracija per WhatsApp
+free_on_android_windows_and	Nemokamai Android, Windows ir Linux.
+the_pharmacy_counter	vaistinės kasa
+pharmacy_counter	Vaistinės kasa
+tabiyat_the_pharmacy_counter	TABIYAT · VAISTINĖS KASA
+pharmacy_counter_offline_your_books	Vaistinės kasa. Be interneto. Jūsų apskaita.
+medicines_barcode_and_salt_search	Vaistai, paieška pagal brūkšninį kodą ir veikliąją medžiagą, partija ir galiojimo data jūsų pačių apskaitai — jūsų įrenginiuose. Tik savininko žymos; niekada netikras atitikimas Farmacijos įstatymui.
+tap_the_bill_to_walk	Bakstelėkite kvitą ir praeikite pardavimą prie kasos
+cash_memo	Kasos kvitas
+ready	Paruošta
+total	Iš viso
+tap_to_add_the_first	Bakstelėkite, kad pridėtumėte pirmą vaistą
+example_pharmacy_lines_not_a	Pavyzdinės eilutės iš vaistinės, ne tikra kasa. Tabiyat eina tuo pačiu keliu: pardavimas → atsiskaitymas → dienos knyga.
+n_2_counter_sell	2 · PARDAVIMAS PRIE KASOS
+medicine_quantity_pay_three_taps	Vaistas, kiekis, mokėjimas — trys bakstelėjimai.
+upi_qr_ready	UPI QR paruoštas
+example_bill	Kvito pavyzdys
+fast_counter_billing	Greitas atsiskaitymas prie kasos
+add_the_line_set_the	Pridėkite eilutę, nustatykite kiekį, atsiskaitykite — grynais, UPI arba dalimis.
+gst_tax_invoice_or_cash	GST mokesčių sąskaita faktūra ar kasos kvitas
+the_bill_lane_you_need	Dokumento tipas, kurio reikia pardavimui.
+day_book_follows	Dienos knyga seka paskui
+every_tender_lands_in_books	Kiekvienas mokėjimas patenka į Apskaitą, kai uždarote pardavimą.
+n_3_barcode_salt	3 · BRŪKŠNINIS KODAS IR VEIKLIOJI MEDŽIAGA
+scan_the_barcode_or_find	Nuskaitykite brūkšninį kodą — arba raskite pagal veikliąją medžiagą.
+search	Paieška
+composition_paracetamol_strip_of_10	Sudėtis: paracetamolis · 10 tablečių lizdinė plokštelė
+salt_amoxicillin	Veiklioji medžiaga: amoksicilinas
+ranks_barcode_name_and_composition	Kartu rikiuoja pagal brūkšninį kodą, pavadinimą ir sudėtį.
+wedge_scanner_or_type_enter	Klaviatūros režimo skaitytuvas arba Enter — eilutė atsiduria kvite.
+barcode_first	Pirmiausia brūkšninis kodas
+scan_or_paste_the_code	Nuskaitykite arba įklijuokite kodą; parodomas atitikmuo kataloge.
+salt_composition	Veiklioji medžiaga / sudėtis
+type_the_salt_when_the	Įveskite veikliąją medžiagą, kai klientas nepasakė prekinio pavadinimo.
+owner_rx_schedule_h_flags	Savininko žymos: receptinis / Schedule H
+reminders_you_set_not_a	Jūsų nustatyti priminimai — ne teisės aktuose numatytas registras ir ne medicininis patarimas.
+n_4_batch_expiry	4 · PARTIJA IR GALIOJIMAS
+batch_and_expiry_on_your	Partija ir galiojimo data jūsų apskaitoje — įspėjimai savininkui.
+buy_batch_a12	Pirkimas · partija A12
+expires_2027_03_alert_in	Galioja iki 2027-03 · įspėjimas po 7 dienų
+ors_sachets_batch_b04	ORS paketėliai · partija B04
+expires_2026_11_near_expiry	Galioja iki 2026-11 · juosta „baigiasi galiojimas“ Apskaitoje
+shop_bookkeeping_only_not_drugs	Tik parduotuvės apskaita — ne atitikimas Farmacijos įstatymui.
+batch_on_buy	Partija perkant
+record_batch_and_expiry_when	Užregistruokite partiją ir galiojimo datą, kai atkeliauja prekės.
+near_expiry_alerts	Įspėjimai apie baigiantį galiojimą
+books_and_sell_can_hint	Apskaita ir Pardavimas gali įspėti dar prieš praeinant datai.
+owner_practice	Savininko praktika
+fefo_hints_and_rx_notes	FEFO patarimų ir receptų pastabų laikytis — jūsų reikalas; Tabiyat užfiksuoja tai, ką įvedate.
+n_5_khata	5 · SKOLŲ SĄSIUVINIS
+customer_credit_and_supplier_dues	Klientų kreditas ir skolos tiekėjams — vienoje šalių knygoje.
+mehta_clinic_customer	Mehtos klinika · Klientas
+due_from_earlier	Ankstesnė skola
+today_s_sale_due	+ šiandienos pirkinys (skolon)
+balance	Likutis
+settle_later_part_cash_part	Atsiskaitykite vėliau — dalį grynais, dalį per UPI. Skolos tiekėjams yra tame pačiame ekrane Šalys.
+due_on_the_bill	Kvito skola
+leave_a_balance_on_khata	Palikite likutį skolų sąsiuvinyje be atskiros apskaitos programėlės.
+supplier_buys_too	Ir pirkimai iš tiekėjų
+who_you_owe_updates_when	Jūsų skolos atnaujinamos, kai atkeliauja prekės.
+auditable	Patikrinama
+who_when_and_how_much	Kas, kada ir kiek — lieka dienos knygoje.
+n_6_internet_down	6 · DINGO INTERNETAS?
+the_internet_drops_the_counter	Internetas dingsta. Kasa toliau parduoda.
+router_no_internet	Maršrutizatorius: nėra interneto
+main_counter_selling_and_settling	Pagrindinė kasa: parduoda ir atsiskaito
+second_till_joined_on_your	Antra kasa: prijungta per jūsų pačių Wi-Fi
+books_live_on_the_shop	Apskaita laikoma parduotuvės įrenginiuose
+when_the_internet_drops_nothing	Kai dingsta internetas, prie vaistinės kasos niekas jo nelaukia.
+one_server_lan_clients	Vienas serveris, LAN klientai
+extra_tills_share_the_same	Papildomos kasos naudoja tą pačią apskaitą per parduotuvės tinklą.
+n_7_free_forever_locally	7 · VIETOJE NEMOKAMAI VISAM LAIKUI
+free_forever_on_your_devices	Nemokamai visam laikui jūsų įrenginiuose.
+no_per_bill_charge	Jokio mokesčio už kvitą
+no_fee_per_sale_medicine	Vietiniame diegime jokio mokesčio už pardavimą, vaistą, kasą ar darbuotojo PIN kodą.
+android_windows_linux	Android, Windows, Linux
+the_same_tabiyat_on_the	Tas pats Tabiyat telefone ir stalinio kompiuterio kasoje.
+optional_kumkaj_cloud	Pasirinktinis Kumkaj Cloud
+yearly_steady_6k_swift_12k	Metiniai Steady ₹6k · Swift ₹14k · Priority ₹28k be mokesčių (arba individualus pasiūlymas). Pirkite /shop.
+n_8_start	8 · PRADĖKITE
+put_tabiyat_on_the_counter	Pastatykite Tabiyat prie kasos.
+download_free_or_whatsapp_for	Atsisiųskite nemokamai arba parašykite per WhatsApp — parodysime pagal jūsų vaistinę ir miestą.
+privacy	Privatumas
+terms	Sąlygos
+cancellation	Atšaukimas
+cloud_shop	Debesies parduotuvė
+account	Paskyra
+chapter_counter_sell	Pardavimas prie kasos
+chapter_barcode_salt	Brūkšninis kodas ir veiklioji medžiaga
+chapter_batch_expiry	Partija ir galiojimas
+chapter_khata	Skolų sąsiuvinis
+chapter_extra_till	Papildoma kasa
+chapter_offline	Be interneto
+chapter_start	Pradžia
+bill_selling	Parduodama
+bill_settle	Atsiskaitymas
+bill_paid	Apmokėta
+bill_next_line	Bakstelėkite, kad pridėtumėte kitą eilutę
+bill_settle_hint	Bakstelėkite, kad atsiskaitytumėte — grynais ar per UPI
+bill_upi_paid	UPI ₹ 162 · apmokėta
+bill_paid_line	Apmokėta · dienos knyga atnaujinta
+lan_eyebrow	6 · PAPILDOMA KASA
+lan_title	Dar viena kasa parduotuvės Wi-Fi tinkle.
+cta_installers_note	Diegimo programos atsiras čia, kai kiekviena praeis diegimo švariame kompiuteryje patikrą. Iki tol prašykite demonstracijos per WhatsApp.
+cta_whatsapp_soon	WhatsApp demonstracijų linija netrukus atsidarys. Jūsų žinutė bus tokia: „{message}“.
+acct_page_title	Paskyra — Tabiyat
+acct_lede	Viena paskyra svetainei ir programėlėms — ta pati forma, ar esate naujas, ar grįžtate.
+acct_email	El. paštas
+acct_name_optional	Vardas (neprivaloma)
+acct_password	Slaptažodis
+acct_continue	Tęsti
+acct_forgot	Pamiršote slaptažodį?
+acct_reset_hint	Atsiųsime atkūrimo nuorodą el. paštu. Naudokite tą patį adresą, kuriuo registravotės.
+acct_send_reset	Siųsti atkūrimo nuorodą
+acct_cancel	Atšaukti
+acct_or_continue	arba tęskite su
+acct_phone	Telefonas
+acct_mobile	Mobiliojo telefono numeris
+acct_send_sms	Siųsti SMS kodą
+acct_sms_code	SMS kodas
+acct_sms_expired	SMS seansas baigėsi — paprašykite naujo kodo.
+acct_auth_timeout	Nepavyko susisiekti su prisijungimo paslaugomis. Patikrinkite interneto ryšį ir atnaujinkite puslapį.
+acct_confirm_code	Patvirtinti kodą
+acct_signed_in	Prisijungta
+acct_signed_in_as	Prisijungta kaip
+acct_status	Būsena
+acct_sign_in_methods	Prisijungimo būdai
+acct_cloud_username	Debesies naudotojo vardas
+acct_plan	Planas
+acct_resend_verify	Iš naujo siųsti patvirtinimo laišką
+acct_sign_out	Atsijungti
+acct_current_password	Dabartinis slaptažodis
+acct_email_for_password	El. paštas prisijungimui slaptažodžiu
+acct_new_password	Naujas slaptažodis
+acct_confirm_new_password	Patvirtinkite naują slaptažodį
+acct_add_way	Pridėti kitą prisijungimo būdą
+acct_link_hint	Susiekite kelis būdus su ta pačia paskyra, kad galėtumėte atkurti prieigą, jei vienas nebeveiks.
+acct_link_google	Susieti Google
+acct_link_microsoft	Susieti Microsoft
+acct_link_github	Susieti GitHub
+acct_link_phone	Susieti telefoną
+acct_send_sms_link	Siųsti SMS susiejimui
+acct_confirm_link_phone	Patvirtinti ir susieti telefoną
+shop_page_title	Parduotuvė — Tabiyat
+shop_lede	Metiniai debesies planai — mokesčiai pridedami apmokant. Visa Tabiyat programėlė jūsų pačių įrenginiuose lieka nemokama visam laikui, be reklamų.
+shop_cart	Krepšelis
+shop_cart_empty_hint	Jūsų krepšelis tuščias. Pridėkite Steady, Swift arba Priority.
+shop_checkout	Apmokėti
+shop_clear	Išvalyti
+shop_checkout_hint	Apmokant pirmiausia prisijungiate skiltyje Paskyra, tada prasideda mokėjimas.
+acct_billing_hint	Metiniai planai — mokesčius prideda mokėjimų tarpininkas apmokant. Vietinis naudojimas lieka nemokamas visam laikui. Individualus planas — pagal pasiūlymą (gali būti mažiau nei Steady ar daugiau nei Priority).
+shop_cloud_plans	Debesies planai
+acct_federated	Federacinis prisijungimas
+acct_err_invalid_email	Įveskite galiojantį el. pašto adresą.
+acct_err_weak_password	Naudokite bent 6 simbolių slaptažodį.
+acct_err_wrong_password	Neteisingas slaptažodis.
+acct_err_invalid_credential	Neteisingas el. paštas arba slaptažodis.
+acct_err_popup_closed	Prisijungimo langas buvo uždarytas.
+acct_err_popup_cancelled	Prisijungimas atšauktas.
+acct_err_unauthorized_domain	Šis domenas neautorizuotas Firebase Auth.
+acct_err_method_disabled	Šis prisijungimo būdas dar neįjungtas.
+acct_err_too_many	Per daug bandymų. Bandykite vėliau.
+acct_err_phone_format	Naudokite visą telefono numerį su šalies kodu (pvz., +91…).
+acct_err_sms_code	Šis SMS kodas neteisingas arba nebegalioja.
+acct_err_no_account	Paskyros su šiuo el. paštu nėra. Tęskite, kad ją sukurtumėte, arba naudokite kitą būdą.
+acct_err_recent_login	Saugumo sumetimais prisijunkite iš naujo, tada pakartokite šį pakeitimą.
+acct_err_credential_in_use	Šis prisijungimo būdas jau naudojamas kitoje paskyroje.
+acct_err_email_in_use	Šis el. paštas jau naudojamas kitoje paskyroje.
+acct_err_already_linked	Šis būdas jau susietas su šia paskyra.
+acct_err_exists_other_method	Paskyra su šiuo el. paštu jau yra, bet su kitu prisijungimo būdu. Pirmiausia prisijunkite tuo būdu, tada susiekite šį paskyros puslapyje.
+acct_err_generic	Kažkas nepavyko.
+acct_method_password	El. paštas ir slaptažodis
+acct_pw_hint_change	Pakeiskite slaptažodį. Patvirtinsite dabartiniu.
+acct_pw_hint_add	Pridėkite slaptažodį, kad galėtumėte prisijungti ir el. paštu (naudinga, jei paslaugų teikėjas nepasiekiamas).
+acct_pw_change	Keisti slaptažodį
+acct_pw_add	Pridėti slaptažodį
+acct_billing_off	Atsiskaitymai debesies API dar neįjungti.
+price_quote	Pasiūlymas
+price_per_year	₹{amount}/metus be mokesčių
+acct_pay_received	Mokėjimas gautas — atnaujiname jūsų planą…
+acct_pay_declined	Mokėjimas atmestas arba nepavyko
+acct_pay_failed_detail	{detail}. Jūsų planas nepakeistas.
+acct_checkout_closed	Apmokėjimas uždarytas — mokėjimas neatliktas. Jūsų planas nepasikeitė.
+acct_checkout_failed	Apmokėti nepavyko
+acct_pay_with	Mokėti per {provider}
+acct_plan_until	{plan} · iki {date}
+acct_unavailable	Nepasiekiama
+acct_continue_hint	Tęskite el. paštu, per paslaugų teikėją arba telefonu.
+acct_signed_in_fallback	(prisijungta)
+acct_email_verified	El. paštas patvirtintas
+acct_email_unverified	El. paštas dar nepatvirtintas — patikrinkite pašto dėžutę
+acct_signed_in_phone	Prisijungta telefonu
+acct_none_listed	Kol kas nieko
+acct_signed_in_status	Esate prisijungę.
+acct_created	Paskyra sukurta. Kai galėsite, patikrinkite el. paštą ir patvirtinkite.
+acct_reset_sent	Jei šiuo el. paštu yra paskyra, atkūrimo nuoroda jau pakeliui. Patikrinkite pašto dėžutę.
+acct_another_method	kitas būdas
+acct_exists_via	Paskyra adresu {email} jau yra per {method}. Pirmiausia prisijunkite tuo būdu, tada susiekite šį paslaugų teikėją paskyros puslapyje.
+acct_enter_current_pw	Įveskite dabartinį slaptažodį.
+acct_relogin_retry	Atsijunkite ir vėl prisijunkite, tada bandykite dar kartą.
+acct_pw_mismatch	Naujas slaptažodis ir patvirtinimas nesutampa.
+acct_pw_updated	Slaptažodis atnaujintas.
+acct_enter_email_pw	Įveskite el. paštą prisijungimui slaptažodžiu.
+acct_pw_added	Slaptažodis pridėtas. Dabar galite prisijungti ir el. paštu.
+acct_method_linked	Prisijungimo būdas susietas.
+acct_phone_linked	Telefonas susietas su šia paskyra.
+acct_verify_sent	Patvirtinimo laiškas išsiųstas — patikrinkite pašto dėžutę.
+shop_pricing_soon	Kainos netrukus
+shop_request_quote	Prašyti pasiūlymo
+shop_add_to_cart	Į krepšelį
+shop_notify_later	Pranešti vėliau
+shop_included	Įskaičiuota
+shop_in_cart	{plan} yra jūsų krepšelyje.
+shop_remove	Pašalinti
+shop_cart_is_empty	Krepšelis tuščias.
+shop_prices_unpublished	Savitarnos kainos šiam produktui dar nepaskelbtos. Prašykite individualaus pasiūlymo arba užsukite vėliau.
+shop_cart_cleared	Krepšelis išvalytas.
+plan_free_title	Nemokamai visam laikui
+plan_free_blurb	Visas vietinis produktas jūsų įrenginiuose. Jokio mokesčio už debesį.
+plan_steady_blurb	Aktyvus debesis · 10 GB · mažesnis pralaidumas
+plan_swift_blurb	Aktyvus debesis · 25 GB · vidutinis pralaidumas
+plan_priority_blurb	Aktyvus debesis · 50 GB · didžiausias standartinis pralaidumas
+plan_custom_title	Individualus
+plan_custom_blurb	Sutarta kvota ir pralaidumas. Pasiūlymas gali būti mažesnis nei Steady ar didesnis nei Priority.
+boot_loading	Įkeliama…
+boot_starting	Paleidžiama…
+boot_reload	Įkelti iš naujo
+boot_slow	Esant lėtam ryšiui, tai gali užtrukti šiek tiek ilgiau.
+boot_load_failed	Šio puslapio nepavyko įkelti. Patikrinkite ryšį.
+boot_start_failed	Šio puslapio nepavyko paleisti.
+boot_no_webgl	Šiam puslapiui reikia WebGL, o šioje naršyklėje jis išjungtas.
+lang_search_placeholder	Ieškokite tarp {n} kalbų…
+lang_search_label	Kalbų paieška
+lang_no_match	Neatitinka jokia kalba
