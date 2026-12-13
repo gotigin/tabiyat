@@ -6,8 +6,8 @@
 #   KUMKAJ_MSI_PKG_PROD / KUMKAJ_MSI_PKG_DEV (reuse Windows package dirs),
 #   KUMKAJ_MSI_PACKAGE_PROD (script that builds the Windows folder package).
 #
-#   ./apps/khaynjo/scripts/msix.sh        # prod → dist/Khaynjo-<ver>.msix
-#   ./apps/khaynjo/scripts/msix.sh dev    # → dist/KhaynjoDev-<ver>.msix
+#   ./apps/tabiyat/scripts/msix.sh        # prod → dist/Tabiyat-<ver>.msix
+#   ./apps/tabiyat/scripts/msix.sh dev    # → dist/TabiyatDev-<ver>.msix
 #
 # Packs with Microsoft makemsix on Linux (valid AppxBlockMap for Partner Center).
 # Bash + ImageMagick.

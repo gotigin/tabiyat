@@ -2,8 +2,8 @@
 # Fetch OFL Noto script fonts + Font Awesome into an app or site
 # resources/fonts/ for WorldFonts / icon fallthrough. Each crate carries
 # its own copy. Safe to re-run.
-#   ./scripts/fetch-ui-fonts.sh apps/khaynjo    # one app
-#   ./scripts/fetch-ui-fonts.sh sites/khaynjo   # one Makepad site
+#   ./scripts/fetch-ui-fonts.sh apps/tabiyat    # one app
+#   ./scripts/fetch-ui-fonts.sh sites/tabiyat   # one Makepad site
 #   ./scripts/fetch-ui-fonts.sh                 # every app under apps/
 # Uses curl + jq 
 #

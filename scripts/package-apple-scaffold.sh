@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # macOS / iOS scaffold — no real Mac required for these steps.
-#   ./scripts/package-apple-scaffold.sh apps/moklanjo   -> dist/apple-moklanjo/
-#   ./scripts/package-apple-scaffold.sh apps/khaynjo   -> dist/apple-khaynjo/
+#   ./scripts/package-apple-scaffold.sh apps/tabiyat   -> dist/apple-tabiyat/
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 APP="${1:?usage: $0 apps/<app>}"

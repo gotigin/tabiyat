@@ -8,7 +8,7 @@
 # this catches what code paints at run time. Run it before calling a screen
 # clean, on a copy of a NEUTRAL demo shop (never a client's books).
 #
-#   ./scripts/ui-text-inventory.sh khaynjo /path/to/copy-of-demo-data [PIN]
+#   ./scripts/ui-text-inventory.sh tabiyat /path/to/copy-of-demo-data [PIN]
 #
 # Launches the debug binary on a private Xvfb with --remote (never :0 /
 # Wayland), opens the books as Server, unlocks with PIN (default 1234), walks
@@ -72,7 +72,7 @@ dump() { long; }
 wid=""
 for _ in $(seq 1 60); do
   wid=$(DISPLAY=$disp xdotool search --onlyvisible --pid "$app" 2>/dev/null | head -1)
-  [[ -z "$wid" ]] && wid=$(DISPLAY=$disp xdotool search --onlyvisible --name "Khaynjo|Kumkaj|Moklanjo|Kirano|Tabiyat" 2>/dev/null | head -1)
+  [[ -z "$wid" ]] && wid=$(DISPLAY=$disp xdotool search --onlyvisible --name "Tabiyat|Kumkaj" 2>/dev/null | head -1)
   [[ -n "$wid" ]] && break; sleep 0.25
 done
 [[ -n "$wid" ]] && DISPLAY=$disp xdotool windowsize "$wid" 1600 2900

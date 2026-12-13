@@ -196,7 +196,7 @@ android_release_sign() {
   if ! android_release_keystore_set; then
     echo "NOTE: $(basename "$apk") is signed with Makepad's debug key — fine to try out," >&2
     echo "      not for shops. Create \$HOME/<app>-release.jks and \$HOME/<app>-release.jks.password" >&2
-    echo "      (e.g. khaynjo-release.jks) — or set KUMKAJ_ANDROID_KEYSTORE / _PASS." >&2
+    echo "      (e.g. tabiyat-release.jks) — or set KUMKAJ_ANDROID_KEYSTORE / _PASS." >&2
     return 0
   fi
   local pass
@@ -248,7 +248,7 @@ android_aab_sign_opts() {
 # Usage: android_write_play_crash_files <libs_root> <aab> <out_dir>
 #   libs_root: …/makepad-android-aab/<crate>/lib  (arm64-v8a/libmakepad.so …)
 #   aab:       the signed .aab (for dex → class list)
-#   out_dir:   package folder (e.g. dist/khaynjo-android)
+#   out_dir:   package folder (e.g. dist/tabiyat-android)
 android_write_play_crash_files() {
   local libs_root="$1"
   local aab="$2"

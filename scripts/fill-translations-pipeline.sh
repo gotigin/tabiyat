@@ -4,7 +4,7 @@
 # After scaffolding English stand-ins, fill
 # packs by editing TSVs (or an agent), then run the bash check.
 #
-#   ./scripts/fill-translations-pipeline.sh --app khaynjo
+#   ./scripts/fill-translations-pipeline.sh --app tabiyat
 #   ./scripts/fill-translations-pipeline.sh --app all
 set -euo pipefail
 

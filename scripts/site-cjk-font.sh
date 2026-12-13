@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Cut the CJK faces a Kumkaj site needs for its own language packs.
 #
-#   ./scripts/site-cjk-font.sh <site>      # khaynjo | moklanjo | kirano | tabiyat | kumkaj
+#   ./scripts/site-cjk-font.sh <site>      # tabiyat
 #   ./scripts/site-cjk-font.sh apps/<app>  # AppCJK-{SC,TC,JP,KR}.otf for a native app (see below)
 #
 # Writes sites/<site>/resources/fonts/SiteCJK-{SC,TC,JP,KR}.otf: Noto Sans CJK
@@ -19,9 +19,9 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SITE="${1:?usage: site-cjk-font.sh <site> | apps/<app>}"
-# A site gets SiteCJK-*.otf; a native app (apps/khaynjo) gets AppCJK-*.otf —
+# A site gets SiteCJK-*.otf; a native app (apps/tabiyat) gets AppCJK-*.otf —
 # small cuts instead of the 19 MB LXGW face the app dropped for Android
-# start-up time (apps/khaynjo/src/ui_script.rs, WorldFonts).
+# start-up time (apps/tabiyat/src/ui_script.rs, WorldFonts).
 case "$SITE" in
   apps/*) DIR="$ROOT/$SITE"; PREFIX=AppCJK ;;
   *) DIR="$ROOT/sites/$SITE"; PREFIX=SiteCJK ;;

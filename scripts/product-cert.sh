@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Product Certification Kit — WACK-class gate before Linux / Play / Store ship.
 #
-#   ./scripts/product-cert.sh                 # all apps, default tiers
-#   ./scripts/product-cert.sh khaynjo         # one app
+#   ./scripts/product-cert.sh                 # Tabiyat, default tiers
+#   ./scripts/product-cert.sh tabiyat         # the same (this repo holds one app)
 #   ./scripts/product-cert.sh --tier=fast     # pre-push / agent gate
 #   ./scripts/product-cert.sh --tier=full     # fast+ui+visual+resilience
 #   ./scripts/product-cert.sh --tier=store    # full + cross-compile + store asserts
@@ -14,7 +14,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-ALL_APPS=(khaynjo moklanjo kirano tabiyat)
+ALL_APPS=(tabiyat)
 APPS=()
 TIER="default" # default = fast+ui+visual+resilience
 STAMP="$(date +%Y%m%d-%H%M%S)"
@@ -30,7 +30,7 @@ while [[ $# -gt 0 ]]; do
     -h|--help) usage ;;
     --tier) TIER="${2:-}"; shift 2 ;;
     --tier=*) TIER="${1#--tier=}"; shift ;;
-    khaynjo|moklanjo|kirano|tabiyat) APPS+=("$1"); shift ;;
+    tabiyat) APPS+=("$1"); shift ;;
     all) APPS=("${ALL_APPS[@]}"); shift ;;
     *) echo "unknown arg: $1" >&2; exit 2 ;;
   esac
@@ -68,9 +68,6 @@ esac
 
 bin_name_for() {
   case "$1" in
-    khaynjo) echo kumkaj-khaynjo ;;
-    moklanjo) echo kumkaj-moklanjo ;;
-    kirano) echo kumkaj-kirano ;;
     tabiyat) echo kumkaj-tabiyat ;;
     *) return 1 ;;
   esac
@@ -78,9 +75,6 @@ bin_name_for() {
 
 pkg_id_for() {
   case "$1" in
-    khaynjo) echo com.khaynjo ;;
-    moklanjo) echo com.moklanjo ;;
-    kirano) echo shop.kirano ;;
     tabiyat) echo shop.tabiyat ;;
     *) return 1 ;;
   esac
@@ -88,9 +82,6 @@ pkg_id_for() {
 
 crate_for() {
   case "$1" in
-    khaynjo) echo kumkaj-khaynjo ;;
-    moklanjo) echo kumkaj-moklanjo ;;
-    kirano) echo kumkaj-kirano ;;
     tabiyat) echo kumkaj-tabiyat ;;
     *) return 1 ;;
   esac
@@ -863,8 +854,8 @@ run_store() {
     else
       echo "NOTE: no $aab_dir yet — run apps/$app/scripts/package-android.sh before Play upload"
     fi
-    if [[ "${CERT_REQUIRE_AAB:-0}" == "1" || "$app" == "khaynjo" ]]; then
-      # Khaynjo Play resubmit: refuse green store cert without AAB+symbols.
+    if [[ "${CERT_REQUIRE_AAB:-0}" == "1" ]]; then
+      # CERT_REQUIRE_AAB=1: refuse green store cert without AAB+symbols.
       if [[ "$aab_found" -ne 1 ]]; then
         echo "FAIL: AAB missing under $aab_dir (required for store cert)" >&2
         exit 1
@@ -893,20 +884,7 @@ run_store() {
       fi
     fi
     echo "== MSIX identity documented =="
-    case "$app" in
-      khaynjo)
-        grep -q 'MearajBhagad.Khaynjo' "$ROOT/.cursor/rules/windows-packaging.mdc"
-        ;;
-      moklanjo)
-        grep -q 'MearajBhagad.Moklanjo' "$ROOT/.cursor/rules/windows-packaging.mdc"
-        ;;
-      kirano)
-        grep -q 'MearajBhagad.Kirano' "$ROOT/.cursor/rules/windows-packaging.mdc"
-        ;;
-      tabiyat)
-        grep -q 'MearajBhagad.Tabiyat' "$ROOT/.cursor/rules/windows-packaging.mdc"
-        ;;
-    esac
+    grep -q 'MearajBhagad.Tabiyat' "$ROOT/.cursor/rules/windows-packaging.mdc"
     echo "== Apple scaffold runnable =="
     if [[ "${CERT_RUN_APPLE_SCAFFOLD:-0}" == "1" ]]; then
       bash "$ROOT/scripts/package-apple-scaffold.sh" "apps/$app"

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Fill the website language packs one language at a time.
-# Many site texts repeat across the five sites (account / shop pages, plans,
-# footer), so each distinct English text is translated once per language and
-# written into every site that uses it.
+# A text the site shows in several places (account / shop pages, plans,
+# footer) is translated once per language and written into every row that
+# uses it.
 #
 #   ./scripts/site-translation-batch.sh export <code> [--all] > hi.todo.tsv
 #       One line per distinct English text whose <code> row still holds the
@@ -32,8 +32,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SITES=(khaynjo moklanjo kirano tabiyat kumkaj)
-APPS=(khaynjo moklanjo kirano tabiyat)
+SITES=(tabiyat)
+APPS=(tabiyat)
 MARK='@@EN@@ '
 
 usage() { sed -n '2,33p' "$0"; exit 2; }
@@ -199,7 +199,7 @@ case "$cmd" in
     done | gawk -F'\t' '!seen[$1 "\t" $2]++'
     ;;
   status)
-    for f in "$ROOT"/sites/khaynjo/translations/*.tsv; do
+    for f in "$ROOT"/sites/tabiyat/translations/*.tsv; do
       code="$(basename "$f" .tsv)"
       n=0
       for site in "${SITES[@]}"; do
