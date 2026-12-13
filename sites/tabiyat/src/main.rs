@@ -30,6 +30,9 @@ mod locale;
 mod site_i18n;
 use site_i18n::{FitSizes, ScriptGroup, SiteLang};
 
+mod auth_face;
+use auth_face::AuthFace;
+
 app_main!(App);
 
 include!("ui.rs");
@@ -327,9 +330,14 @@ pub struct App {
     /// CTA note currently shown under the buttons (repainted on a language change).
     #[rust]
     cta_note_key: Option<String>,
-    /// Signed-in initials from `#auth=XX` (firebase-init.js), or None.
+    /// Who is signed in (`#auth=`, firebase-init.js) and their profile photo
+    /// (`#ap=`, auth-nav.js): the footer's account control shows one face of
+    /// it — "Account", the initials or the photo (`auth_face`).
     #[rust]
-    auth_chip_label: Option<String>,
+    auth: AuthFace,
+    /// The fetch of the profile photo's PNG that is under way.
+    #[rust]
+    auth_photo_request: Option<LiveId>,
 }
 
 /// Font files that draw a script's copy (crate-relative) — the `Ui*`
@@ -471,21 +479,103 @@ impl App {
         }
     }
 
-    /// Footer account link, one control either way: "Account" while signed
-    /// out; the visitor's initials while firebase-init.js keeps `#auth=XX` in
-    /// the hash (signed in) — a click then opens auth-nav.js's Account /
-    /// Sign out menu (`#authmenu`). Never the word and the initials together.
+    /// Footer account control, one face at a time (`auth_face`): the
+    /// `to_account` link saying "Account" (signed out) or the visitor's
+    /// initials (signed in, no profile photo to draw), or — in the link's
+    /// stead, in the same place — the visitor's profile photo
+    /// (`to_account_face`). Never two of them, and the photo is never laid
+    /// over the link: the one not shown is hidden (`paint_account_face`).
+    /// firebase-init.js keeps `#auth=XX` in the hash while someone is signed
+    /// in and auth-nav.js hands over the photo (`#ap=`); a click on the
+    /// signed-in control opens auth-nav.js's Account / Sign out menu
+    /// (`#authmenu`).
     fn paint_account_link(&mut self, cx: &mut Cx) {
-        let next = read_auth_chip_label(cx);
-        let changed = next != self.auth_chip_label;
-        self.auth_chip_label = next.clone();
-        let label = next.unwrap_or_else(|| self.tr("account"));
-        self.ui.button(cx, ids!(to_account)).set_text(cx, &label);
+        let initials = read_auth_chip_label(cx);
+        let photo = match cx.os_type() {
+            OsType::Web(page) => auth_face::photo_signal(&page.hash),
+            _ => auth_face::PhotoSignal::Unchanged,
+        };
+        let before = self.auth.face();
+        match self.auth.take(initials, photo) {
+            auth_face::Next::Fetch(png_url) => {
+                let id = LiveId::unique();
+                cx.http_request(id, HttpRequest::new(png_url, HttpMethod::GET));
+                self.auth_photo_request = Some(id);
+            }
+            auth_face::Next::Forget => {
+                self.auth_photo_request = None;
+                self.ui
+                    .image(cx, ids!(to_account_photo))
+                    .set_texture(cx, None);
+            }
+            auth_face::Next::Nothing => {}
+        }
+        forget_photo_segment(cx);
+        let changed = self.auth.face() != before;
+        // Always: a language change puts the link's own word back.
+        self.paint_account_face(cx);
         if changed {
-            // The footer link changed width: the footer measures again.
-            self.fit_frames = FIT_FRAMES;
-            let _ = cx.new_next_frame();
-            self.ui.redraw(cx);
+            self.account_face_changed(cx);
+        }
+    }
+
+    /// Show the account control's one face: the link with its text, or the
+    /// photo's place — and hide the other.
+    fn paint_account_face(&mut self, cx: &mut Cx) {
+        let face = self.auth.face();
+        let account = self.tr("account");
+        let text = face.text(&account);
+        if let Some(text) = text {
+            self.ui.button(cx, ids!(to_account)).set_text(cx, text);
+        }
+        self.ui
+            .button(cx, ids!(to_account))
+            .set_visible(cx, text.is_some());
+        self.ui
+            .view(cx, ids!(to_account_face))
+            .set_visible(cx, face.photo_place());
+        self.ui
+            .widget(cx, ids!(to_account_photo))
+            .set_visible(cx, face.photo());
+    }
+
+    /// The account control changed width: the footer measures again.
+    fn account_face_changed(&mut self, cx: &mut Cx) {
+        self.fit_frames = FIT_FRAMES;
+        let _ = cx.new_next_frame();
+        self.ui.redraw(cx);
+    }
+
+    /// The profile photo's PNG is here (or could not be fetched): it goes
+    /// into the account control's photo place, or the control falls back to
+    /// the initials.
+    fn handle_auth_photo_response(&mut self, cx: &mut Cx, responses: &NetworkResponsesEvent) {
+        let Some(wanted) = self.auth_photo_request else {
+            return;
+        };
+        for response in responses {
+            let (request_id, body) = match response {
+                NetworkResponse::HttpResponse { request_id, response } => (
+                    *request_id,
+                    (200..300)
+                        .contains(&response.status_code)
+                        .then(|| response.body.clone())
+                        .flatten(),
+                ),
+                NetworkResponse::HttpError { request_id, .. } => (*request_id, None),
+                _ => continue,
+            };
+            if request_id != wanted {
+                continue;
+            }
+            self.auth_photo_request = None;
+            let photo = self.ui.image(cx, ids!(to_account_photo));
+            let drawn = body.is_some_and(|png| photo.load_png_from_data(cx, &png).is_ok())
+                && photo.has_texture();
+            self.auth.photo_fetched(drawn);
+            self.paint_account_face(cx);
+            self.account_face_changed(cx);
+            return;
         }
     }
 
@@ -1440,8 +1530,11 @@ impl MatchEvent for App {
             let url = self.site_url(cx, SHOP_PATH);
             open_link(cx, &url);
         }
-        if self.ui.button(cx, ids!(to_account)).clicked(actions) {
-            if self.auth_chip_label.is_some() {
+        // Either face of the account control (the link, or the profile photo).
+        if self.ui.button(cx, ids!(to_account)).clicked(actions)
+            || self.ui.button(cx, ids!(open_account_face)).clicked(actions)
+        {
+            if self.auth.signed_in() {
                 open_auth_menu(cx);
             } else {
                 let url = self.site_url(cx, ACCOUNT_PATH);
@@ -1473,6 +1566,7 @@ impl AppMain for App {
     fn handle_event(&mut self, cx: &mut Cx, event: &Event) {
         if let Event::NetworkResponses(responses) = event {
             self.handle_lang_responses(cx, responses);
+            self.handle_auth_photo_response(cx, responses);
         }
         // The visitor scrolls, touches, clicks or types: the page is theirs.
         if matches!(
@@ -1634,5 +1728,18 @@ fn read_auth_chip_label(cx: &Cx) -> Option<String> {
         return None;
     };
     auth_label_from_hash(&page.hash)
+}
+
+/// Take the `ap=` segment (the profile photo's PNG, `auth_face`) out of the
+/// address once it is read: it is not kept, shared or reloaded.
+fn forget_photo_segment(cx: &mut Cx) {
+    let OsType::Web(page) = cx.os_type() else {
+        return;
+    };
+    let Some(hash) = auth_face::hash_without_photo(&page.hash) else {
+        return;
+    };
+    let address = format!("{}{}{}", page.pathname, page.search, hash);
+    cx.browser_update_url(&address, true);
 }
 
